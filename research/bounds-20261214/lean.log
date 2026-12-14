@@ -1,0 +1,7 @@
+'Bounds.normalJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bounds.lastGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bounds.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bounds.matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bounds.self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bounds.largeIntersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bounds.oneTied' depends on axioms: [propext, Classical.choice, Quot.sound]
