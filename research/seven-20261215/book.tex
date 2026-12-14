@@ -39,7 +39,7 @@ section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,after
 
 \medskip
 \noindent\textbf{不限亏格的约束。}
-修正非约化主边界对典范除子的贡献，用交型证明真正分歧轴在加权正规化上共有一个无穷点。由此计算特殊圆周数，再研究一条二重真轴何时给出射影直线纤维化。
+修正非约化主边界对典范除子的贡献，用交型证明真正分歧轴在加权正规化上共有一个无穷点。由此计算特殊圆周数，再研究一条二重真轴何时给出射影直线纤维化。若指定截断已本原，像次数 $(pj,qj)$ 中的 $j$ 至少为四。四次情形导出次数公因数十六问题的 Abel 方程。按本卷的初值条件，若有多项式解即可给出反例。现已排除其中 $\deg E\le7$ 的情形。
 
 \medskip
 \noindent\textbf{多分量。}
@@ -49,7 +49,7 @@ section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,after
 \noindent\textbf{结论范围。}
 各章注明几何依赖与计算边界，完整证明链仍待独立复核。尚未证明或否定一般二维雅可比猜想。
 
-\tableofcontents
+\begingroup\setlength{\parskip}{0pt}\tableofcontents\endgroup
 \mainmatter
 \input{part0}
 \input{part1}
@@ -71,6 +71,16 @@ section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,after
 \input{part17}
 \input{part18}
 \input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
 \backmatter
 \chapter*{输入、证书与复核}
 \addcontentsline{toc}{chapter}{输入、证书与复核}
@@ -86,8 +96,10 @@ section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,after
 平面二色图的实现及三价树构造参见
 \href{https://pakovich.github.io/book.pdf#page=22}{\textcolor{pine}{Pakovich 与 Zvonkin，命题 2.9、2.12 和例 2.14}}。
 
+Abel 方程及初值对照见 \href{https://arxiv.org/pdf/1310.8249v3#page=7}{\textcolor{pine}{Valqui、Jorge A. Guccione、Juan J. Guccione，式 (3.8) 和 (3.9)}}。本卷不使用其有差异的附加初值。
+
 \section*{计算的覆盖范围}
-\texttt{verify.py} 依次调用十三个程序。前卷的独立行组合另有复核记录。几何建模、覆盖与截断的延拓及全局紧化仍依靠手证。\texttt{Jets.lean} 核对九条局部代数与整数结论。
+\texttt{verify.py} 依次调用十六个程序。前卷的独立行组合另有复核记录。几何建模、覆盖与截断的延拓及全局紧化仍依靠手证。\texttt{Jets.lean} 核对十一条局部代数与整数结论。
 
 \section*{逐项核查}
 原文链接、逐行依赖、运算环境、风险与续研入口均在仓库中。不同卷的行号不能直接互换。

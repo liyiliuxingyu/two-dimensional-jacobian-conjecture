@@ -255,4 +255,35 @@ w=7, tree classes=19, simultaneous bound=561
 w=8, tree classes=49, simultaneous bound=1859
 w=9, tree classes=150, simultaneous bound=6292
 All phase differences checked for four sample pairs, w=1,2,3,5.
-Passed 13 programs.
+Running abelcheck10.py
+Jacobian coefficients, elimination, published equation, 2-adic substitution: OK
+Formal solution through order 12: 38008183705*w**12/18144 + 1601991835*w**11/4032 + 2115009*w**10/28 + 1034537*w**9/72 + 16373*w**8/6 + 2057*w**7/4 + 289*w**6/3 + 17*w**5 + 13*w**4/4 + w**2 + w - 1/4
+Initial-value comparison: 2 -2
+Running b2root10.py
+c = 1/3 j1 = 33*t*(314432*eta*r**2 - 1131*t**3)/(46771760*r**2)
+w^4: 12358435328*x**2 - 196205568*x - 48281373
+w^3: 951599520256*x**2 - 8061407616*x - 1986398181
+resultant = 457732603453636652720910871536599040000 mod 7 = 3
+c = -1 j1 = -3*t*(75*eta*r**2 - 2*t**3)/(125*r**2)
+w^4: 1375*x + 118
+w^3: 775*x + 68
+resultant = 2050 mod 7 = 6
+Running ranks10.py
+python-flint 0.9.0 prime 1151
+n 2 lambda 378 weight 4 rows 1 columns 1 rank 1
+n 2 lambda 1118 weight 4 rows 1 columns 1 rank 1
+n 4 lambda 301 weight 16 rows 29 columns 25 rank 25
+n 4 lambda 301 weight 18 rows 42 columns 30 rank 30
+n 4 lambda 540 weight 16 rows 29 columns 25 rank 25
+n 4 lambda 540 weight 18 rows 42 columns 30 rank 30
+n 5 lambda 47 weight 24 rows 176 columns 141 rank 141
+n 5 lambda 47 weight 25 rows 210 columns 156 rank 156
+n 5 lambda 393 weight 24 rows 176 columns 141 rank 141
+n 5 lambda 393 weight 25 rows 210 columns 156 rank 156
+n 6 lambda 620 weight 36 rows 1617 columns 1072 rank 1072
+n 6 lambda 942 weight 36 rows 1617 columns 1072 rank 1072
+n 7 lambda 13 weight 40 rows 3708 columns 3310 rank 3310
+n 7 lambda 13 weight 42 rows 5014 columns 4022 rank 4022
+n 7 lambda 56 weight 40 rows 3708 columns 3310 rank 3310
+n 7 lambda 56 weight 42 rows 5014 columns 4022 rank 4022
+Passed 16 programs.

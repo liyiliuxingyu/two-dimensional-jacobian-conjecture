@@ -26,6 +26,9 @@ checks = (
     "tube10.py",
     "seed10.py",
     "split10.py",
+    "abelcheck10.py",
+    "b2root10.py",
+    "ranks10.py",
 )
 for name in checks:
     print("Running", name, flush=True)

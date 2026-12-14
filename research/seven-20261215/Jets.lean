@@ -84,6 +84,17 @@ theorem growth (a b c r j l : ℤ)
   have bound := mul_le_mul_of_nonneg_left (show j-l ≤ l by omega) p.le
   linarith only [q,k,bound,ineq]
 
+/- G145c. The required top equality for j = 3, L = 2. -/
+theorem noThree (r : ℤ) (eq : r*3*2 = r*(2+2)+1) :
+    False := by omega
+
+/- G145c. Cleared equality of two neighboring scales in the e = 3 case.
+   x, y, z represent r*lambda, r*L, r*alphaStar after scaling by b. -/
+theorem middle (x y z b : ℤ) (split : y+z = 2*b)
+    (eq : 4*x = 3*b + 3*(x-z)) : x = 3*y-3*b := by omega
+
+#print axioms noThree
+#print axioms middle
 #print axioms transverse
 #print axioms growth
 #print axioms firstPair
