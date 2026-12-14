@@ -34,8 +34,8 @@ $$
  M\equiv{}&(1+6B^2+B^4) Z-3B(C^2+H^2)+B r^2 w^4\\
  &+(1+B^2)(3H-\theta H)-2B^2\theta H+6BC\\
  &-(3+B^2)B\theta C-2\delta w(1+3B^2)+\delta w(C+BH)\\
- &-2B(1+B^2)rw^2 .                                             \tag{183b}
-\end{aligned}
+ &-2B(1+B^2)rw^2 .
+\end{aligned}\tag{183b}
 $$
 含 $A$ 的误差利用 $\nu(\theta A)\ge1+\nu(A)$。由 $\nu(\theta C),\nu(3H-\theta H)\ge1+m$，除首项外每项赋值至少 $2m$，首项的乘子为单位赋值，得证。在 $f$ 的赋值 $m$ 层即有 $C_*=\bar B H_*$。星号表示用同一赋值为 $m$ 的数归一后约化，允许得到零。式中 $-2B^2\theta H+6BC$ 和 $\delta w(C+BH)$ 在 $2m$ 层消失。
 
@@ -72,8 +72,8 @@ $$
 \begin{aligned}
  g &\equiv -B^2 H \qquad\qquad\qquad\qquad\;\;(\nu>m),\\
  M &\equiv (B^4+6B^2k^2+k^4-A^2B^2-A^2 k^2)Z\\
-   &\quad -3B(C^2+H^2)-B^3\theta C \qquad(\nu>2m) .             \tag{183d}
-\end{aligned}
+   &\quad -3B(C^2+H^2)-B^3\theta C \qquad(\nu>2m) .
+\end{aligned}\tag{183d}
 $$
 第二式中若 $\nu(Z)=1$，$k^4 Z$ 的赋值在 $p\le1/4$ 时可能不超过二，故先保留。其余含 $A$ 的项中，$6A^2B^3$ 由 $1+2y>2$ 控制，$9AB Ck$ 由 $y+p+m>2m$ 控制，$3A B^2\delta w$ 由 $y+\nu(\delta)>2$ 控制。含 $H$ 的若干线性项须先合成 $3B^2k(H-\theta H)+k^3(3H-\theta H)$。全部单项误差的核对见[程序](travel13.py)。
 

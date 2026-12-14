@@ -25,8 +25,7 @@ $$
                   -6 B_3 U_0 U_2 \\
  &+k^2\left(-3 B_3^2\,\frac{(\theta-1)V_3}{2}
        +3 B_3 U_2-3B_3(V_1^2+V_3^2)-3 B_3\,\frac{\theta U_2}{2}\right).
-                                                                    \tag{183e}
-\end{aligned}
+\end{aligned}\tag{183e}
 $$
 这里 $\theta=w\,d/dw$。展开时，含 $\delta$ 的项赋值至少 $\nu(\delta)+p-1>2p$。含 $r$ 的项中 $B_3r^2 w^4/4$ 和 $B_3^3 rw^2/2$ 属第三类。含 $k^4$ 的项整理后有因子 $(3V-\theta V)/2$ 或 $T$，均整。[核对程序](cross13.py)用带幂次类的变量独立展开 (160a)，逐项检查余项。
 

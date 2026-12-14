@@ -8,18 +8,19 @@ if not __debug__:
     raise RuntimeError("Enable assertions")
 
 
-def equations(n,p,lam):
+def equations(n,p,lam,weights=None):
     assert n%2 and p>4*n and sp.isprime(p)
-    assert isqrt(3*n)**2 != 3*n
     assert (16*(4*n-3)*lam**2 + 24*lam - 3) % p == 0
     assert (32*(4*n-3)*lam + 24) % p != 0
     # Exponents occupy 7 bits. All weights are positive and total weight <128.
     assert 4*n<128
-    w=tuple(range((n-3)//2,0,-1))
+    all_weights=tuple(range((n-3)//2,0,-1))
+    w=all_weights if weights is None else weights
+    assert w==tuple(i for i in all_weights if i in w)
     E=[{} for _ in range(n+1)]
     E[0]={1:1}
     for j in range(len(w)):
-        E[2*j+3]={128**(j+1):1}
+        E[n-2*w[j]]={128**(j+1):1}
     E[n]={0:1}
     D=[{} for _ in range(2*n+1)]
     D[0]={2:-pow(4,-1,p)%p}
@@ -78,7 +79,10 @@ def equations(n,p,lam):
     b=P.pop(2)
     assert b and all(m%128==0 for m in P)
     T={m:-v*pow(b,-1,p)%p for m,v in P.items()}
-    print("n",n,"p",p,"lambda",lam,"eta**2 pivot",b,flush=True)
+    if weights is None:
+        print("n",n,"p",p,"lambda",lam,"eta**2 pivot",b,flush=True)
+    else:
+        assert (n,p,lam,b) in ((27,127,19,7),(27,127,59,123))
     out=[]
     for t in range(2*n-1,3,-1):
         P=residual(t)
@@ -153,6 +157,7 @@ def identity(w,eq):
 
 
 def prove(n,p,lam,ds):
+    assert isqrt(3*n)**2 != 3*n
     w,eq=equations(n,p,lam)
     for d in ds:
         if d==1:
