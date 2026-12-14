@@ -1,0 +1,8 @@
+# Preserve checked research files when Git uses automatic line ending conversion.
+baseline/** -text
+AGENTS.md text eol=lf
+START.md text eol=lf
+KIT-SHA256SUMS text eol=lf
+requirements.txt text eol=lf
+research/STATUS.md text eol=lf
+research/baseline-check.log text eol=lf

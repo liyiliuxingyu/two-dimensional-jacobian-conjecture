@@ -1,0 +1,18 @@
+All 24 current volume checksums matched.
+Dependency checks passed.
+Running verify_delta_projection.py
+Origin jet columns and ranks [68, 58, 68, 58] [62, 52, 62, 52] total length 24
+150 rows. Spanning bounds 416 and 104.
+Characteristic polynomial up to a nonzero factor: (U-1)^6 K98.
+K98 irreducible modulo 757. Leading coefficient 111251944868187033853572321437534895795374652307399018198400566846507145925985835983458621564750000
+Running verify_delta_ray.py
+Contraction, nonzero V, U-1 and c4, unique (2,5) singular parameter verified.
+One transverse crossing and isolated matched heights for |t| >= 18.
+Running verify_two_projection.py
+203 rows, spanning bounds 484 and 128. Characteristic factors (U-1)^37 K8 K83.
+K83 irreducible modulo 227; leading coefficient 263173016709347881154106695685178239392072750121836999772156533998717600164
+Running verify_two_rays.py
+U=1, contact at least 4: only B has a common quadratic factor.
+Two ordinary cusps, no other common derivative roots, c4 != 0, V != 0, U != 1.
+Paired ray certified: 1 Bernstein intervals, depth 0
+Verification complete.
