@@ -16,6 +16,7 @@ checks = (
     "verify_rows11.py",
     "phase11.py",
     "adic11.py",
+    "end11.py",
 )
 for name in checks:
     print("Running", name, flush=True)

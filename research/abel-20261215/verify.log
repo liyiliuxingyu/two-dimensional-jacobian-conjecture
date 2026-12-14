@@ -28,4 +28,13 @@ G156c: Riccati equation implies quadratic and square test in characteristic 3
 G158b: general scaling for U checked
 G160a--b: eta nonzero and parity formulas checked
 G160d--e: both residuals and divisibility by 2 checked
-Passed 3 programs.
+G160f: nonzero constant and the adjusted cusp remainder checked
+G160g: congruences at full precision modulo 2 checked
+Running end11.py
+direction 0 constraints [0, -12*a + 4*l, 6*e, -9*e]
+solution {a: l/3, e: 0} Jacobian -6*K**3 - 6*K*d
+direction sqrt(6)*I/2 constraints [-3*sqrt(6)*I*a/2 + 2*sqrt(6)*I*l, -12*a + 4*l - 891/32, 6*e + 3*sqrt(6)*I*l/2, -27*sqrt(6)*I*a/8 + 3*sqrt(6)*I*d/2 - 63*e/4 + 27*sqrt(6)*I*l/16]
+solution {a: -99/32, l: -297/128, d: 891/512, e: 297*sqrt(6)*I/512} Jacobian -6*K**3 + 189*sqrt(6)*I*K**2/32 - 2673*K/64 + 9*sqrt(6)*I*f/2 - 184437*sqrt(6)*I/32768
+direction -sqrt(6)*I/2 constraints [3*sqrt(6)*I*a/2 - 2*sqrt(6)*I*l, -12*a + 4*l - 891/32, 6*e - 3*sqrt(6)*I*l/2, 27*sqrt(6)*I*a/8 - 3*sqrt(6)*I*d/2 - 63*e/4 - 27*sqrt(6)*I*l/16]
+solution {a: -99/32, l: -297/128, d: 891/512, e: -297*sqrt(6)*I/512} Jacobian -6*K**3 - 189*sqrt(6)*I*K**2/32 - 2673*K/64 - 9*sqrt(6)*I*f/2 + 184437*sqrt(6)*I/32768
+Passed 4 programs.

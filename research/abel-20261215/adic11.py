@@ -111,3 +111,31 @@ verify(co.nth(2)-w**2*(4*w**2+4*w*X**2+6*w*X*X1-4*w*X-4*w*X1
 mod_check(co.nth(2).subs(X1, 0)-w**2*X**2*(X-1), 2)
 mod_check(co.nth(3), 2)
 print("G160d--e: both residuals and divisibility by 2 checked")
+
+# In G160f use x = g + y in place of X.
+g, y, y1, v, v1 = symbols("g y y1 v v1")
+x = g+y
+s = x**2-g*x+w+r*w**2+v
+s1 = 2*x*y1-g*y1+w+2*r*w**2+v1
+check = (shifted(s, s1).subs({X:x, X1:y1}) +
+         (g-1)*(-3*x*s+3*x**3-r*w**2*x))
+verify(check - G(v+r*w**2, v1+2*r*w**2, y, y1)
+       - g*(2*y*r*w**2+3*y*v)-g**2*(-y*y1+3*v-v1))
+variables = (w, y)
+a, x = y**3/w, y+y**3/w
+mod_check(w*a**2*y+x**2*a*y**2-(x**2*(w*y+a*y**2)+w*y**3), 2)
+print("G160f: nonzero constant and the adjusted cusp remainder checked")
+
+h0, h1 = symbols("h0 h1")
+H = h0+h1
+variables = (h0, h1, A, B, delta, w, r)
+x = A+B
+s = H+x*(A-1)+delta*w+r*w**2
+s1 = h1+B*(A-1)+delta*w
+g = H**2+(x+delta*w)*H+x**2*h1+delta*w*x*B+r**2*w**4
+mod_check(shifted(s, s1, delta).subs({X:x, X1:B})-g, 2)
+mod_check(g.subs({h0:delta*w*B, h1:0})-delta**2*w**2*(B**2+B)-r**2*w**4, 2)
+odd = B*H + delta*w*h0 + x*(1+x)*h1 + delta*w*B**2
+odd_g = cancel((g-g.subs({w:-w, B:-B, h1:-h1}))/2)
+mod_check(odd_g-odd, 2)
+print("G160g: congruences at full precision modulo 2 checked")
