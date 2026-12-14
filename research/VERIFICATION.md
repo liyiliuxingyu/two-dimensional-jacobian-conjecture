@@ -1,5 +1,33 @@
 # 验证记录 · 2026-12-14
 
+## 第九卷 · 2026-12-15
+
+从仓库根目录运行，保持断言启用。本轮使用 Python 3.12.16、SymPy 1.14.0、NumPy 2.3.5 和 Lean 4.37.0-rc2，使用匹配的 Mathlib。第八卷十五个常规程序已重跑，见[原始日志](fibers-20261215/previous.log)，第八卷的十九项 Lean 输出亦已比对。
+
+~~~sh
+python -B research/fibers-20261215/verify.py
+python -B research/fibers-20261215/verify_rows9.py 9
+lean research/fibers-20261215/Witness.lean
+~~~
+
+第三条命令需在已能导入 Mathlib 的环境中执行。亦可在相应项目用 lake env lean 和该文件绝对路径。本次各命令完成。
+
+- [常规入口](fibers-20261215/verify.py) 按次序运行二十个脚本，[日志](fibers-20261215/verify.log) 包括旧十三行的恢复、37→20 的整数筛选、三叉图修正后的六个构型、良约化的非零子式、七片六组数值、实种子及三组小行组合。bridge9.py 的中间输出还没有施加后续几何条件。remaining9.py 只重取对应过滤后的数字。negative9.py 在临时副本清零第 2 字节（从零编号）的一个非零系数，验证器按预期拒绝。
+- **大例另跑。** [独立程序](fibers-20261215/verify_rows9.py) 只用标准库与文本行系数。$s=6,7,8,9$ 对应权 $44,54,64,75$，非零行数 $57,681,9456,280777$。最大例有 $737079$ 个系数，逐项合并 $204339100$ 次乘积后仅余系数一的 $b_9^{75}$。见[小例](fibers-20261215/small.log)及[完整大例](fibers-20261215/large.log)末尾。power9.rows 的 SHA-256 为 cf763c7c4ac14fd202bc8d0fec276e4ce3a24aef54ec69694bd4ca9b28eb30b0。
+- 生成器 [trace9.py](fibers-20261215/trace9.py) 沿用[前卷整数库](boundary-20261215/fast8.c)，本次用 Zig cc、优化 O3、znver5 和共享库选项编译。在兼容该指令集的机器上向脚本传入动态库路径和参数 6 7 8 9，会重新生成系数文件。大例保存的临时分层记录约 26.3 GB，可设置 JC_TAPE 为有足够空间的新目录。独立验证不需要这些临时文件。消元返回的约束秩 43844 和核维数五仅属生成器记录。
+- [Witness.lean](fibers-20261215/Witness.lean) 的六项检查为域中行组合的代入、Clifford 算术、双投影预算、模四范数、单轴不等式及九片集中。逐项输出的依赖只有 propext、Classical.choice 和 Quot.sound，见 [Lean 日志](fibers-20261215/lean.log)。没有形式化整套几何、数域提升或七十余万行系数。
+- B6 的 [find9.c](fibers-20261215/find9.c) 只生成候选，不参与认证。even9.py 读取 even9.txt，整数检验 14、17、6 个实种子及其 84、85、84 个不同相位系数。many9.py 另核对十二次的 88 个实中心及 704 个系数。隐函数、覆盖及路径论证仍须手工复核。
+
+**中文稿。** 在 research/fibers-20261215 运行以下命令生成各章和 PDF。需要 XeLaTeX、ctex 与 Fandol 字体。两遍编译通过，无缺字和超宽行警告，抽查标题、行表、消元、总结及末页。交付的 101 页 [PDF](fibers-20261215/book.pdf) 的 SHA-256 为 dbdb4787333712a03d1f774b57c913a850f6c7a9c72ba9496b2175db9c7d5127。重编的元数据可能因环境而异。
+
+~~~sh
+python -B make_chapters.py
+xelatex -no-shell-escape -halt-on-error book.tex
+xelatex -no-shell-escape -halt-on-error book.tex
+~~~
+
+本轮还检查 Git 对象、分支父链、基线 KIT 摘要、相对链接和空白差异。没有将未改动的历史压缩包重复提交。
+
 ## 第八卷 · 2026-12-15
 
 从仓库根目录执行，保留断言。环境为 Python 3.12.16、SymPy 1.14.0、NumPy 2.3.5、Lean 4.37.0-rc2 和配套预编译 Mathlib。上轮 [九个常规程序](boundary-20261215/previous.log)、Weights.lean 和 pivot7.py 参数一至七已重跑。第七卷参数八大消元本轮未重跑。

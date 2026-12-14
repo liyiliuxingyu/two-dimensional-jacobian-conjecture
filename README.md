@@ -1,5 +1,17 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第九卷 · 亏格四的分歧与边界
+
+**尚无一般证明或真实反例。** [第九卷中文研究稿，101 页](research/fibers-20261215/book.pdf) · [手证与计算](research/fibers-20261215/) · [六组未决数据](research/fibers-20261215/remaining9.md) · [依赖表](research/PROOF_DEPENDENCIES.md) · [复算](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
+
+取 Keller 映射函数域扩张的任一中间域，包括原源函数域。相对目标次数记为 $m$。在目标坐标 $X,Y$ 下，假设消项后的次数比 $\deg(Y\circ F)/\deg(X\circ F)=q/p<1$，且 $p,q$ 互素。记一般 $X$ 纤维光滑完备模型的亏格为 $G$。
+
+- [G118–119](research/fibers-20261215/genus9.md) 在 $m\ge6,G=4$ 时给三十七行必要数据，分片后余二十行。[G126](research/fibers-20261215/mass9.md) 从解消后的交数限制每个分歧组。[G132](research/fibers-20261215/remaining9.md) 汇合各条手证与计算，在所列输入成立时只剩 $m=7,(p,q)=(3,2)$ 的三种双片、六组数值。尚待复核，未构造相应映射。尤其要再查 [G120n–p](research/fibers-20261215/crown9.md) 和 [G121h–p](research/fibers-20261215/pair9.md)。
+- [A69–71](research/fibers-20261215/trace9.md) 给出参数九的原方程行组合。[标准库验证器](research/fibers-20261215/verify_rows9.py) 在模三十七下重建 $b_9^{75}$，独立于原消元算法。特征零提升另有前提。
+- [B6-20–28](research/fibers-20261215/even9.md) 处理固定六次曲线及共用截断的若干无限族，区分种子认证、变形、共同生成和整组删除。[G131](research/fibers-20261215/graphs9.md) 用有理函数复合限制两条图像的局部交数。
+
+[常规复算日志](research/fibers-20261215/verify.log) · [最大恒等式](research/fibers-20261215/large.log) · [六条 Lean 引理](research/fibers-20261215/lean.log) · [研究状态](research/STATUS.md) · [风险记录](research/FAILED_APPROACHES.md)。
+
 ## 第八卷 · 纵纤维的亏格与六片覆盖
 
 **一般二维雅可比猜想仍未解决。** [中文研究稿，101 页](research/boundary-20261215/book.pdf) · [全部材料](research/boundary-20261215/) · [研究状态](research/STATUS.md) · [依赖](research/PROOF_DEPENDENCIES.md) · [复算](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
