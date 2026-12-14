@@ -1,0 +1,4 @@
+C14-C16 grid: 17970 inputs; 418 positive cases passed C13.
+r=6 m=1 e=6 chars=(9,11) classified: False passes necessary sieve: False
+r=6 m=1 e=6 chars=(9,13) classified: True passes necessary sieve: True
+This test does not assert sufficiency of the sieve.

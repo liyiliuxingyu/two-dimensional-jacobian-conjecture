@@ -1,0 +1,196 @@
+# 验证记录 · 2026-12-14
+
+## 第七卷复算 · 2026-12-14 启动
+
+在仓库根运行，保留 Python 断言。此次使用 Python 3.12.16、SymPy 1.14.0、NumPy 2.3.5、OpenBLAS 全精度双精度乘加和 mpmath 1.3.0。已将[第六卷九项](recurrence-20261214/previous.log)及该卷两份 Lean 输出与上轮记录对照。
+
+```sh
+python -B research/recurrence-20261214/verify.py
+python -B research/recurrence-20261214/pivot7.py
+DETAIL=1 python -B research/recurrence-20261214/pivot7.py 8
+lean research/recurrence-20261214/Weights.lean
+```
+
+PowerShell 下第三条先设 `$env:DETAIL='1'`，再运行 `python -B research/recurrence-20261214/pivot7.py 8`。这一步内存开销大，单列执行，建议使用有数十 GB 可用内存的机器。前两条复算无需先生成矩阵或手工输入任何旧表。
+
+| 记录 | 实际覆盖 |
+|---|---|
+| [verify.log](recurrence-20261214/verify.log) | 九个脚本。direct7 直接微分核对八个参数的正次余式，六个小矩阵对照完整消元。abel7、strict7 核对符号恒等式及有限整数界，含模 37 的次数六。 |
+| 同上，几何部分 | checkgeo7、braid7、link7 和 checklink7 重建 18 行、15 行合法递降、5 行传递、17 个轨道。两个方向各自恢复经线和边矩阵，共用 SymPy 的 Smith 标准形。checkbend7 和 checkbend_extra7 验证指定曲线的区间与避让，不验证全局拓扑。 |
+| [pivot.log](recurrence-20261214/pivot.log) | 参数一至七，参数二分别跑两个有理分支。参数六、七的矩阵权为 52、60，列数 13338、51755，所选满阶子式模 311 为 69、22。 |
+| [eight.log](recurrence-20261214/eight.log) | 参数八逐权到 62，133089 行、108456 列，子式为 106。权十七关系的轴系数为 143，未直接消失的变量权为六。日志中的 -1 表示使用混合单项式。 |
+| [Weights.lean](recurrence-20261214/Weights.lean) 及 [lean.log](recurrence-20261214/lean.log) | Lean 4.37.0-rc2，使用配套预编译 Mathlib 和其依赖，十六项声明均通过，打印的依赖限于 propext、Classical.choice、Quot.sound。含混合单项式、若干系数与次数运算和交型推导最后的算术。未形式化几何归约、辫、秩计算或一般猜想。 |
+
+A47 的矩阵内积使用可精确表示的小整数，程序逐次检查内维与素数平方的乘积小于二的 53 次方。运行环境必须使用完整 binary64 普通乘加。参数六至八独立比对的是全部余式系数，只有参数一至五用第二套程序消元整个矩阵。索引摘要用于核对选行选列的次序。
+
+```sh
+cd research/recurrence-20261214
+python -B make_chapters.py
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+```
+
+[第七卷 PDF](recurrence-20261214/book.pdf) 由十四章 Markdown 与 [ctexbook 主文件](recurrence-20261214/book.tex) 生成。TeX Live 2026、Fandol、构建时间参数 SOURCE_DATE_EPOCH=1797260400、FORCE_SOURCE_DATE=1。43 页，第二遍无缺字或越界警告。已提取文本并渲染逐页图像，抽查封面、目录、公式、矩阵和末章。存档 SHA-256 为 `10799be7d6ea854a1398b1bafca1d9d4748ef174c22973bea28cfeca006718b8`。
+
+## 第六卷复算
+
+在 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0 下，从仓库根运行，不关闭断言。第五卷的七项另已重跑，见 [previous.log](levels-20261214/previous.log)。第六卷九个脚本全部通过，见 [verify.log](levels-20261214/verify.log)。
+
+```sh
+python -B research/levels-20261214/verify.py
+lean research/levels-20261214/Families.lean
+lean research/levels-20261214/Ends.lean
+```
+
+- [audit6.py](levels-20261214/audit6.py) 测 720 个置换模型、240 个形式根簇和 54,726 项整除。[families6.py](levels-20261214/families6.py) 核对四个次数的参数图及雅可比，另有 173,603 项互素检验和 29,232 组数字条件。均未判定几何可实现性。
+- [lower6.py](levels-20261214/lower6.py) 计 2,848 次转移、59,940 组终端参数和 529 组自同构对照。[section6.py](levels-20261214/section6.py) 核验两张图及除子次数。[jets6.py](levels-20261214/jets6.py) 验证显式基的四个元素、两条逆公式及行列式全部系数，并对照 906,000 行的维数。
+- [eliminate6.py](levels-20261214/eliminate6.py) 在有理数域或二次数域中消元，再在素数 1009 下对齐次系数矩阵作精确行消元。$j=1,\ldots,5$ 用权 $6,20,21,27,33$，列满秩分别为 $2,20,63,277,1060$。第二个参数的两个有理根分别计算，另外四个参数每个取一共轭代表。结论依赖 [A43–44](levels-20261214/rank6.md) 的权、非零斜率与子式提升。
+- [four6.py](levels-20261214/four6.py)、[more6.py](levels-20261214/more6.py)、[block6.py](levels-20261214/block6.py) 使用前卷脚本，近似值只用于寻找区间或逆矩阵。四伴随总数 $\binom{139}4=14891626$。最后一条直弧的 278 段连续追踪通过，但另一支阻挡证书也通过。不得把程序退出成功理解成这条路径可用。
+- Lean 4.37.0-rc2，沿用前卷的 Mathlib 预编译环境。[Families](levels-20261214/lean.log) 九项与 [Ends](levels-20261214/ends.log) 六项的依赖打印均只含 propext、Classical.choice、Quot.sound。它们验证局部算术和行列式，不含 Puiseux 归约、有限覆盖、拓扑、数域消元或整个猜想的形式证明。
+
+论文在 research/levels-20261214 内运行以下命令。已检查 XeLaTeX 输出无缺字及越界警告，用 Poppler 渲染 47 页，抽看封面、目录、秩表及卷末。提交版 [book.pdf](levels-20261214/book.pdf) 的 SHA-256 为 `853d5cd783cd0aec839f9237b5d0a6e706f119d39bc48eafed32f59651474ace`。
+
+```sh
+python -B make_chapters.py
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+```
+
+## 第五卷复算
+
+Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0。仓库根目录分别运行以下命令，均已检查退出状态。须开启 Python 断言。Lean 沿用第四卷预编译 Mathlib 设置。
+
+```sh
+python -B research/bounds-20261214/verify.py
+lean research/bounds-20261214/Bounds.lean
+```
+
+[复算入口](bounds-20261214/verify.py)及[七个脚本输出](bounds-20261214/verify.log)。程序核对指定身份式、曲线样本及区间条件。没有将有限试验用于推出一般性。旧压缩工程的 5115 项重建采用第四卷的记录，未重新生成原始资料。
+
+| 程序 | 实际核验 |
+|---|---|
+| [proofchecks5](bounds-20261214/proofchecks5.py) | 两个双覆盖和 24 组曲线结式，9926 个末级整数间隙、10786 组末端参数，二次型改变量，四阶消去和 48 组加权散度。 |
+| [self5](bounds-20261214/self5.py) | 960 个中心模型、5412 组 Riemann–Hurwitz 算术、15016 个交换置换和六对曲线。交数依次为 20、28、10、28、20、28。未验证解消或拓扑。 |
+| [audit5](bounds-20261214/audit5.py) | 外和及末阶、严格二次规范例、二阶作用的 $3a^5/2$ 障碍、无作用见证的 $-27/112$ 和 $-27/2$。 |
+| [top5](bounds-20261214/top5.py) | 叶权递推与端点极限、4380 个有理不等式、五组多项式规范对。未检验所有反向树。 |
+| [gap5](bounds-20261214/gap5.py) | 9 个复合自同构各取三条切片，5 个最大公因数例各取两条切片，另对 A27 的角方程和首项做符号化简。 |
+| [triple5](bounds-20261214/triple5.py) | 重算 B6-5 的 154 段。B6-6 复路 259 段，正实路 $1+53+1$ 段，外路 $1+148+131$ 段。 |
+| [seven5](bounds-20261214/seven5.py) | B6-7 的 64 和 $1+217$ 段，B6-8 的 201、12、$9+1$、$1+244$ 段。三伴随分类数 $333549+280+104160=\binom{139}3$，前项由上一程序给出。此为按轨道和选择规则计数，没有逐一构造 437989 个覆盖。 |
+
+**Lean 4.37.0-rc2**，Mathlib f1d23bf8abfec4356d6244d4312d37a6d53bc89a。[源文件](bounds-20261214/Bounds.lean)及[输出](bounds-20261214/lean.log)。normalJet 检查有限截断的阶数，lastGap 检查两个不等整数的乘积，terminal、matched、self 检查 G31–32 的数值推论，largeIntersection、oneTied 检查 G39 的两种乘积估计。七项只引用 propext、Classical.choice 和 Quot.sound。Lean 中的几何不等式均为显式假设，解析、拓扑与曲面证明没有整体形式化。
+
+**中文论文。** 在 research/bounds-20261214 中运行 `python -B make_chapters.py` 后两次运行 `xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex`。沿用 TeX Live 2026 和 Fandol，未见溢出版心或缺字警告。已用 pdftotext、pdftoppm 检查 [47 页 PDF](bounds-20261214/book.pdf)，抽查第 1、2、13、37、47 页。SHA-256 为 a125484fbb9107f16b7accbfcf8e5b0e24015bfe9c3c0d5b42cb145509e3f55b。
+
+## 第四卷复算
+
+本轮 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0。沿用前卷依赖，须开启断言。以下命令在仓库根运行。已执行并检查退出状态。
+
+```sh
+python -B baseline/verify_project.py --rebuild-braids
+python -B research/slices-20261214/verify.py
+python -B research/seven-20261214/verify.py
+lean research/seven-20261214/Rigidity.lean
+lean research/seven-20261214/Blocks.lean
+```
+
+[历史重建](seven-20261214/rebuild.log)重新匹配 5,115 段全部字段。Windows 初次嵌套解包遇到 WinError 267，缩短当前进程临时目录并重跑成功。无改动原稿。[第三卷六项](seven-20261214/previous.log)及[第四卷十二项](seven-20261214/verify.log)均通过。
+
+| 程序 | 核验范围 |
+|---|---|
+| [seven](seven-20261214/seven.py) | 核对两个七阶局部模型的完整雅可比。对照 C13 必要筛的 38,960 个输入有 533 个通过。 |
+| [tree_audit4](seven-20261214/tree_audit4.py)、[high4](seven-20261214/high4.py)、[four4](seven-20261214/four4.py) | 八片两例的第二坐标分别有 873 和 854 个单项式，完整雅可比按有理数复核。三层等号样本第十二项的极点阶为 35。四层最小模型验证三个权、七列行列式、差分和常数解微分。 |
+| [obstruction4](seven-20261214/obstruction4.py)、[binary4](seven-20261214/binary4.py) | 素数障碍五行与第五层增量。横向指数 12、24、48 三例的检验基秩为 3、7、15，检查尺度、两项留数比。 |
+| [passport4](seven-20261214/passport4.py) | A16 对照 C14–C16 的 17,970 组中 418 组通过，对照 C17 的 38,960 组中 533 组通过，与 seven.py 的七阶网格重复，不累加计数。4,992 个单特征对指定作用输入与 C18 相符，其中 245 个通过。另验五个全深度次数及 1224 片例的跳标号解。 |
+| [eight4](seven-20261214/eight4.py) | 横向指数七的 77,000 组中 368 组通过，八的 52,500 组中 172 组通过，并核对六组指定作用正反例。与 A16 共享部分数学推导，并非独立存在证明。 |
+| [immersed4](seven-20261214/immersed4.py)、[g22check4](seven-20261214/g22check4.py) | 四标号平均式 25 个对角、85 个不交尺寸，五边形的误用反例。494 个分块计数、369,556 对交换子及 22,968 个对角项代换。未验证交数几何。 |
+| [pair4](seven-20261214/pair4.py)、[pair31](seven-20261214/pair31.py) | 两类共轭对的有限域分解及相位，复盘包围。先验 17 段、326 段、32 个符号、12 和 5 段四相位条件，再验三十一次轨道 154 段。群作用推论、极阶和经线同痕另见手证。 |
+
+**Lean。** 使用 Lean 4.37.0-rc2 与 Mathlib f1d23bf8abfec4356d6244d4312d37a6d53bc89a，沿用下文的 LEAN_PATH 方法。[Rigidity.lean](seven-20261214/Rigidity.lean) 的 lowMultiple、kernel、passportBound、zeroCluster 验证 C18 微分核中的多项式唯一性、次数界和 C17 的零子簇算术。[Blocks.lean](seven-20261214/Blocks.lean) 的 flip、opposite、movesHalf 证明传递族同时保持两个不同二分时，将一个二分送到另一个至少移动一半片。见[输出一](seven-20261214/lean.log)、[输出二](seven-20261214/blocks.log)。七项只引用 propext、Classical.choice、Quot.sound 的子集。尚未形式化解析、曲面交数或拓扑拼合。
+
+**排版。** [第四卷](seven-20261214/book.pdf) 87 页、32 章及文献索引。进入 research/seven-20261214 后，运行 `python -B make_chapters.py`，再两次运行 `xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex`。使用前卷本地 TeX Live 2026 及 Fandol 格式。已用 pdftotext 检查分页，用 pdftoppm 渲染全书并抽查封面、目录、积分、表格、扭转、等号章与索引。最终无溢出版心或缺字警告。存档 PDF 的 SHA-256 为 79960dee340eabc48da565b92bfadebe1ee92dbbb484cd6de0f4090636acfd05。
+
+## 第三卷复算
+
+与第二卷相同的 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、NumPy 2.3.5 环境。从仓库根运行，不能使用 -O。
+
+```sh
+python -m pip install -r requirements.txt mpmath==1.3.0
+python -B baseline/verify_project.py --rebuild-braids
+python -B research/contact-20261214/verify.py
+python -B research/slices-20261214/verify.py
+python -B research/slices-20261214/crosscheck.py
+lean research/slices-20261214/Arithmetic.lean
+```
+
+前三组核验均退出 0。[原卷及嵌套证书](slices-20261214/rebuild.log)完成 5,115 段逐字段重建，[第二卷](slices-20261214/previous.log)再次通过，[第三卷](slices-20261214/verify.log)有六项。
+
+| 库内脚本 | 实际复核范围 |
+|---|---|
+| [jets.py](slices-20261214/jets.py) | 在有理数域生成 C8 方程及逆元条件，Gröbner 基检查八个普通、两个等变小例。没有对大输入的时空保证。 |
+| [models.py](slices-20261214/models.py) | 按四次式取余后精确检验整个 $(6;10,13)$ 多项式对的雅可比及单位常项。另有 24 个单根样本、C9b 的 15 个标记根、C11 有理微分方程算例与 C12 的反例。复核 C15 的一般四次系数、判别式与两族各 15 个样本。 |
+| [sieve.py](slices-20261214/sieve.py) | G7 对 $2\le e\le8$ 的筛选结果与手证一致，$e=8$ 仅余 $(m,c)=(1,13)$。复核 G8 的两个约数列表。较晚的标号由 C13 排除，筛的通过本身不证明存在。 |
+| [review12.py](slices-20261214/review12.py) | 从前卷 88 个种子出发，浮点数只提议有理点和矩阵，验收为整数或有理数。复核中心、梯度和二阶导数、压缩界与系数间隙。Cauchy 估计、相位去重及几何推导另由手证。 |
+| [adjacent.py](slices-20261214/adjacent.py) | 调用前卷两个程序，核验旋转相位结式的十一个严格同号系数、从 $7/20$ 开始的正实高度及计数。未认证经线同痕。 |
+| [global.py](slices-20261214/global.py) | 四个有限芽的结式、交数、Milnor 数、共轭差阶及最低权。有限算例不承担 G1–G8 的一般论证。 |
+
+另运行 [crosscheck.py](slices-20261214/crosscheck.py)，[输出](slices-20261214/crosscheck.log)记录 $2\le r\le12,1\le m\le6,2\le e\le6$ 和程序指定的一、二特征对输入，共 17,970 组。分类判为可行的 418 组均未被必要条件筛误杀。对 $(6;9,11)$ 和 $(6;9,13)$ 的 $e=6,m=1$ 结果不同。此为一致性测试，未声称对所有通过筛的组合构造了芽。
+
+**形式化范围。** Lean 4.37.0-rc2 配合 Mathlib 提交 f1d23bf8abfec4356d6244d4312d37a6d53bc89a。沿用下文 LEAN_PATH 设置。[源文件](slices-20261214/Arithmetic.lean)与[内核输出](slices-20261214/lean.log)记录 childStep、strictDrop、lastSplit、reverseStep 四个命题。验证从给定阶等式推出子簇增量、标号严格下降、逐根两侧不等式和不变簇反推分母及界。只报告 propext、Classical.choice、Quot.sound 三项标准依赖。没有形式化 C11 的 Laurent 重排、解析输入、极点计数和全局拼合。
+
+**论文。** 在 research/slices-20261214 运行以下命令，沿用第二卷的 TeX Live 2026、Fandol 和临时重建的格式。
+
+```sh
+python -B make_chapters.py
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+```
+
+[成稿](slices-20261214/book.pdf) 37 页，十章及引用索引，SHA-256 为 324db452cee1dec06bfedb6d9c86cc3eaaa8d2e51d00e9892232db5f818fd3de。已用 pdftotext 核对分页、pdftoppm 渲染并抽查目录、公式、表格与索引。最终无越界盒或缺字报告。目录中的 part0.tex 至 part9.tex 由 Markdown 生成。
+
+## 可复算入口
+
+以下命令以仓库根目录为起点。Python 3.12.16，SymPy 1.14.0，NumPy 2.3.5，mpmath 1.3.0。启用断言，未用 -O。SageMath、Singular、GAP 在本轮命令路径中未找到，未作为证据。
+
+```sh
+python -m pip install -r requirements.txt mpmath==1.3.0
+python -B baseline/verify_project.py --rebuild-braids
+python -B research/contact-20261214/verify.py
+python -B research/contact-20261214/inventory.py
+```
+
+- [原卷和五层前卷日志](contact-20261214/rebuild.log) 对应第一条复算，退出码 0。24 个本卷摘要匹配，K98 模 757、K83 模 227 不可约性和代表射线复算通过，逐层重建 5,115 段标记辫，所有字段一致。脚本还检查了前卷校验清单。日志不能认证拓扑输送。
+- [新增计算日志](contact-20261214/verify.log) 对应第二条复算，退出码 0。audit.py 复算高度和有理模型。verify_m2.py 检查 88 个不同的实中心、复多圆盘上的收缩、非零第十三项及第十一项的统一扰动界。general.py 验证结点模型及 492 个部分分式样本。realize.py 精确构造 C7 首例的全多项式恒等式。companions_extra.py 也运行 companions.py，覆盖域范数、实高、旋转射线和第八、九阶符号。
+- [原树清单](contact-20261214/inventory.log) 的生成另向 inventory.py 传入临时文本目录，需 pdftotext 和历史提交 1252503。无参数时仅输出 Git 清单统计及 ZIP 树摘要、检查全部内部 CRC。公开副本的 KIT-SHA256SUMS 记录原版，修改研究记录后可用 git show 从基准提交取原字节核对。未重写旧摘要。
+- 双精度 [search_real.py](contact-20261214/search_real.py) 只用于发现实起点。搜索输出可能随平台而变，证书使用固定 [seeds.txt](contact-20261214/seeds.txt)。mpmath 仅提议中心和逆矩阵，验收测试 全用整数向外舍入。程序没有枚举全部复解。
+
+## Lean
+
+Lean 4.37.0-rc2，Mathlib 提交 `f1d23bf8abfec4356d6244d4312d37a6d53bc89a`。本轮用预编译库，将 Mathlib 与其依赖的构建目录加入 LEAN_PATH 后执行。也可在相同版本且已构建的 Mathlib 项目中用 lake env lean 后接源文件的绝对路径。
+
+```sh
+lean research/contact-20261214/Audit.lean
+lean research/contact-20261214/Certificate.lean
+```
+
+[Lean 输出](contact-20261214/lean.log) 中两个文件均成功。Audit 只需 Std，证明根重符号和自然数分母增长。Certificate 用 Mathlib，证明在完备赋范加法群中，给定单射、中心位移及 Lipschitz 界后，闭球中方程有唯一根。五条定理的 #print axioms 只列 propext、Classical.choice、Quot.sound。无跳过证明或自设公理。区间程序的正确性、导数界到 Lipschitz 界的桥接、复几何、拓扑和主猜想都没有由 Lean 验证。
+
+## 中文续卷
+
+```sh
+cd research/contact-20261214
+python -B make_chapters.py
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+```
+
+[中文续卷](contact-20261214/book.pdf) 使用 ctexbook、Fandol 字体和 TeX Live 2026。make_chapters.py 从分章 Markdown 生成局部 TeX 文件，另直接输入 degree12.tex。此机旧格式与更新后的宏包版本不一致，首次编译中止。在临时目录用下列命令按现有宏包重建专用格式，将该目录放在 TEXFORMATS 搜索路径前端后编译成功，未改动系统安装。
+
+```sh
+xetex -ini -etex -no-shell-escape -jobname=xelatex -progname=xelatex -interaction=nonstopmode -halt-on-error xelatex.ini
+```
+
+核对了 PDF 文本和渲染页，修正目录标题与长公式换行。环境和字体版本变化会影响 PDF 字节。原卷和本轮数学复算均不依赖本地历史目录。
+
+## 复核边界
+
+查阅 Chau 定理 1 的次数和源坐标假设，Orevkov 引理 2.1 的链端点及引理 5.2 的局部次数相等前提，Favre–Ruggiero §5.1 的循环商描述，链接见[依赖表](PROOF_DEPENDENCIES.md)。保留这些外部依赖。没有重算 Guccione 等人的分类，没有逐篇复证历史 PDF，也没有把局部分支模型识别为真实 Keller 反例。

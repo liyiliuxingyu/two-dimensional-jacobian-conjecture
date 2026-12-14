@@ -1,6 +1,69 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第七卷 · 五片覆盖与一元递推
+
+**二维雅可比猜想仍未解决。** [中文论文，43 页](research/recurrence-20261214/book.pdf) · [本卷全部材料](research/recurrence-20261214/) · [状态](research/STATUS.md) · [依赖](research/PROOF_DEPENDENCIES.md) · [验证](research/VERIFICATION.md) · [继续研究](research/NEXT_TASK.md)
+
+- [五次中间域](research/recurrence-20261214/checkgeo7.md)有一份待审排除稿。单真像从 18 行降至 5 行，顺逆两向独立计算[两个边界](research/recurrence-20261214/link7.md)，再用[交叉形式](research/recurrence-20261214/form7.md)排除。结论依赖前卷几何手证，不适用于仅知五整除的情形。
+- [一元系统](research/recurrence-20261214/checkpivot7.md)在参数 $1\le j\le8$ 有满秩排除证书，含[权 62 的混合单项式](research/recurrence-20261214/mixed7.md)。若采用第六卷已约化且总次数公因数恰为 16 的归约，余下两总次数分别至少为 304、448。另得[素数约化下的次数界](research/recurrence-20261214/strict7.md)及[一般留数检验](research/recurrence-20261214/residue7.md)。
+- 在指定曲线与前卷输入下，[两次平移](research/recurrence-20261214/checkbend7.md)补足四伴随表末余 560 组，另覆盖[五伴随中的 672 组](research/recurrence-20261214/checkbend_extra7.md)。高次数情形仍开放。
+
+[常规复算](research/recurrence-20261214/verify.log) · [前七个参数](research/recurrence-20261214/pivot.log) · [参数八](research/recurrence-20261214/eight.log) · [十六项 Lean 检查](research/recurrence-20261214/lean.log)。主命题没有全部形式化。
+
+## 第六卷 · 中间覆盖与无穷远的根簇
+
+**一般二维雅可比猜想仍未解决。** [中文论文，共 47 页](research/levels-20261214/book.pdf) · [第六卷推导与源码](research/levels-20261214/) · [状态](research/STATUS.md) · [依赖](research/PROOF_DEPENDENCIES.md) · [验证](research/VERIFICATION.md) · [下一轮起点](research/NEXT_TASK.md)
+
+- [一般 Keller 对](research/levels-20261214/lower6.md)的根簇按符号分开计算。总次数已约化且最大公因数恰为 16 时，得到[特殊纤维](research/levels-20261214/section6.md)和[四条一元恒等式](research/levels-20261214/basis6.md)。[满秩证书](research/levels-20261214/rank6.md)排除该系统的前五个参数。无界参数仍未解决。
+- [中间覆盖](research/levels-20261214/budget6.md)给出仿射交点限制。[四次情形](research/levels-20261214/quarter6.md)和[两条非平行浸入分量](research/levels-20261214/audit6.md)各有待复审的排除手证，使用的曲面和单值群不同。
+- [指定六次曲线的七阶表](research/levels-20261214/more6.md)在既有分类与拼合假设下累计处理 14,891,066 组四伴随选择。另有 560 组。[失败证书](research/levels-20261214/block6.md)记录了其中一条接入路径的实际阻挡。
+
+[九个计算脚本](research/levels-20261214/verify.log)和十五项 Lean 检查（[第一组](research/levels-20261214/lean.log)、[第二组](research/levels-20261214/ends.log)）只覆盖文中注明的步骤。旧卷、原稿和历史记录保留。
+
+## 第五卷 · 双覆盖、边界树与解析规范形
+
+**一般二维雅可比猜想仍未解决。** [47 页中文论文](research/bounds-20261214/book.pdf) · [手稿和源码](research/bounds-20261214/) · [现状](research/STATUS.md) · [证明依赖](research/PROOF_DEPENDENCIES.md) · [复算](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
+
+- [一般曲线](research/bounds-20261214/singular5.md)。任取两条非平行非固有值分量，其方程给出次数等于仿射交数的有限映射。交数为二时有双覆盖描述，允许奇异支。
+- [两分量界](research/bounds-20261214/uniform5.md)。在完整集合恰有两条非平行浸入分量的假设下，本卷手证给出 $N\le\max(\delta_1,\delta_2)$，其中 $\delta_i$ 为仿射自交数。新末端论证尚需复审。
+- [解析右等价](research/bounds-20261214/normal5.md)与[有限 Laurent 系数](research/bounds-20261214/gap5.md)。前者针对光滑源解析芽。后者给一般 Keller 对的一组可逆充分条件，并说明为何不能反用。
+- [固定曲线](research/bounds-20261214/seven5.md)。在前卷分类、群作用及拼合输入下，六次七阶表的 437,989 组三伴随选择均有条件排除。高次数与四条及以上尚有遗漏。
+
+第四卷 A16 末段有重复且前两份外和错误，见[第五卷 A20 勘误](research/bounds-20261214/audit5.md)。
+
+## 第四卷 · 漏片权、消失环与根簇分裂
+
+**一般二维雅可比猜想仍未解决。** [87 页中文论文](research/seven-20261214/book.pdf) · [32 章证明与计算](research/seven-20261214/) · [状态](research/STATUS.md) · [依赖](research/PROOF_DEPENDENCIES.md) · [核验](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
+
+- 对有限处正规化浸入的非固有值分量，本卷给出漏片权严格小于几何次数一半的手证。若完整集合恰有两条浸入分量，证明稿推出次数为奇数，单值群含交错群。进一步研究平行纤维的消失环与非平行时的次数上界。
+- 在光滑解析芽上提出任意根簇树的实现判据。用分裂面、留数积分和整数分拆处理指定循环作用，闭式分类到横向指数八。局部实现到全局多项式映射的推理仍有缺口。
+- 固定曲线的六次七阶表中，全部 9,591 个双伴随选择已给出条件性排除。原分类和有限区域拼合仍是输入。程序只认证部分代数与路径条件。
+
+从仓库根运行 `python -B research/seven-20261214/verify.py`。本卷包含独立手审、有限核验和局部 Lean 证明，均按命题分别记录。
+
 本仓库汇集二维雅可比猜想的三路研究材料，包括论文、计算源码、核验记录和续作工程。
+
+## 第三卷 · 分歧支的局部实现与根分裂
+
+**一般二维雅可比猜想仍未解决。** [37 页中文论文](research/slices-20261214/book.pdf) · [分章证明、TeX 和程序](research/slices-20261214/) · [研究状态](research/STATUS.md) · [下一轮起点](research/NEXT_TASK.md)
+
+- 在给定局部解析条件下，提取有限个 Laurent 系数即可判定第二坐标是否存在。给出两类秩一切片的逐支实现和横向指数不超过六的局部分类。
+- 手写证明将每个根簇的分裂与目标的特征指数联系起来。固定目标重数及横向指数后，即使未知边界标记次数，也得到有限上界。应用到全局次数另需前卷的边界几何与求和输入。
+- 独立复核十二次解证书，处理同轨道四个相位的共同经线。指定曲线及完整分量表等条件见[依赖表](research/PROOF_DEPENDENCIES.md)。拓扑论证仍需要独立复核。
+
+按[验证说明](research/VERIFICATION.md)在根目录运行 `python -B research/slices-20261214/verify.py`。原卷、第二卷和第三卷的证据分别保留。
+
+## 第二卷 · 接近方程与局部切片
+
+**二维雅可比猜想仍未解决。** 本轮从 2026-12-14 原卷出发，保留原稿及全部历史。
+
+[24 页中文续卷](research/contact-20261214/book.pdf) · [TeX 与证书](research/contact-20261214/) · [当前结论](research/STATUS.md) · [下一轮起点](research/NEXT_TASK.md)
+
+- 复核比较引理及接近阶界，证明固定完整截断及横次数后，归一化本原参数只有有限多组，包括非浸入情形。
+- 对指定曲线的十二次接近方程，以区间证书构造至少 352 条十三阶曲线。十一阶的非零首系数固定在一般值时，至少有 704 条。这些是代数候选，尚未证明它们能出现在 Keller 映射中。
+- 给出多条六次伴随分量的条件排除论证，并建立不指定目标曲线的局部 Milnor 数限制。给出秩一情形下一族有限解析芽的多项式实现。拓扑与局部输入的复核范围见[依赖表](research/PROOF_DEPENDENCIES.md)。
+
+用下文环境执行 `python -B research/contact-20261214/verify.py`。另见[验证记录](research/VERIFICATION.md)、[进展](research/PROGRESS.md)、[未决问题](research/OPEN_PROBLEMS.md)和[失败记录](research/FAILED_APPROACHES.md)。
 
 ## 2026 年 12 月 14 日续卷
 
