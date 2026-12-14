@@ -46,6 +46,12 @@ def polynomial_pair():
 
 
 def checks():
+    f = y**3-z**3*y
+    g = y**4-Q(4, 3)*z**3*y**2+Q(2, 9)*z**6
+    assert expand(diff(f, z)*diff(g, y)-diff(f, y)*diff(g, z)) == Q(4, 3)*z**8
+    assert [g.subs({z: v**2, y: j*v**3}) for j in (0, 1, -1)] == [
+        Q(2, 9)*v**12, -v**12/9, -v**12/9]
+    print("C12: 3 branches with intersection sum 18, not divisible by 4.")
     for p in (3, 5, 7):
         for n in range(4, 20, 2):
             b = p*(n-1)+1
