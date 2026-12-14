@@ -1,5 +1,16 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第十卷 · 七片余表与无穷接入点
+
+[中文论文 PDF](research/seven-20261215/book.pdf) · [ctexbook 主文件](research/seven-20261215/book.tex) · [本卷目录](research/seven-20261215) · [当前状态](research/STATUS.md) · [下一轮](research/NEXT_TASK.md)
+
+**二维雅可比猜想仍未解决。** 本卷从第九卷的六项数值出发，在所列前置结论下逐项得到矛盾。对相对目标次数 $m\ge6$ 的中间域，在指定互素次数比 $q/p<1$ 下，较高次数坐标的一般紧纤维亏格条件下界提高到五。完整证明链仍待独立审查。亏格五有二十九行初筛数据，见 [G139](research/seven-20261215/fifth10.md)。
+
+- **可独立复查的代数问题。** [单个 Abel 方程](research/seven-20261215/completed10.md)若有满足 [G150](research/seven-20261215/lift10.md) 全部初值的复多项式解，即可按 [G148](research/seven-20261215/reverse10.md) 得到二维反例。[初值及文献核对](research/seven-20261215/abel10.md)解释了为何保留较弱的局部条件。[结式](research/seven-20261215/b2root10.md)和[齐次矩阵](research/seven-20261215/ranks10.md)排除了 $\deg E\le7$。尚无实际解，未证明所有潜在反例都能化成这一方程。
+- 对不限亏格的情形，研究[真分歧轴的唯一无穷接点](research/seven-20261215/point10.md)及[特殊圆周数](research/seven-20261215/circle10.md)。单条二重真轴另见[本原截断和纤维化](research/seven-20261215/pencil10.md)及[增长限制](research/seven-20261215/growth10.md)。
+- 对固定曲线，构造[不同次数的有限截断链](research/seven-20261215/tube10.md)和[同层多分量](research/seven-20261215/split10.md)。排除须保留单支、共同生成和固定内组条件。
+- [十六个程序的日志](research/seven-20261215/verify.log)、[十一条 Lean 引理](research/seven-20261215/Jets.lean)及[复算说明](research/VERIFICATION.md)分别标明核验范围。
+
 ## 第九卷 · 亏格四的分歧与边界
 
 **尚无一般证明或真实反例。** [第九卷中文研究稿，101 页](research/fibers-20261215/book.pdf) · [手证与计算](research/fibers-20261215/) · [六组未决数据](research/fibers-20261215/remaining9.md) · [依赖表](research/PROOF_DEPENDENCIES.md) · [复算](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)

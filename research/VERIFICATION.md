@@ -1,5 +1,33 @@
 # 验证记录 · 2026-12-14
 
+## 第十卷 · 2026-12-15
+
+[上卷重跑输出](seven-20261215/previous.log)包含第九卷二十个常规程序、最大行组合和六个 Lean 声明的比对。最后一组 $s=9$ 的行组合有 737079 行，使用 280777 行，共重算 204339100 个单项式乘积，得到指定的七十五次幂。
+
+第十卷采用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0，从仓库根目录执行，启用断言。SymPy 的底层整数选 Python，模矩阵单独由 FLINT 计算。下列为兼容 sh 的复算命令。在 PowerShell 下先将环境变量 SYMPY_GROUND_TYPES 设为 python 后运行相同的 Python 命令。
+
+~~~sh
+SYMPY_GROUND_TYPES=python python -B research/seven-20261215/verify.py
+lean research/seven-20261215/Jets.lean
+~~~
+
+[十六个程序的日志](seven-20261215/verify.log)与 [Lean 日志](seven-20261215/lean.log)已保存。Lean 4.37.0-rc2 配匹配的 Mathlib，需在可导入 Mathlib 的环境中执行。逐声明核对，十一项仅报告 propext、Classical.choice 和 Quot.sound。它们覆盖代数消去及不等式，未形式化整个几何证明。
+
+- G133–136 用五次域、无穷桥、负定矩阵、三次曲线、插值、局部平方、结式与独立参数图。G139 用整数表并核对两种方向。B6 记录相位枚举与种子证书。有限样本只解释相应参数。
+- [abelcheck10.py](seven-20261215/abelcheck10.py) 直接核验四条系数式、消元差、文献式及二进换元。形式解精确算至十二次，递推见 G152。局部两初值算得 $2,-2$。
+- [b2root10.py](seven-20261215/b2root10.py) 用有理运算分别得两个非零整数结式，模七为三、六。[ranks10.py](seven-20261215/ranks10.py) 以素数 1151 验证两个首项根、所有主元、各权齐次矩阵满列秩以及每个变量的纯幂覆盖。最大矩阵 5014 行 4022 列，两个分支秩均为 4022。提升依据和具体次数见 [G151b](seven-20261215/ranks10.md)。
+- 其余几何、形式级数及全局延拓仍依赖手证，核查依据见[依赖表](PROOF_DEPENDENCIES.md)。文献核对不假设其最小反例分类已经复审。
+
+在 [卷目录](seven-20261215) 用 TeX Live 2026、ctexbook、Fandol 编译。先执行下列章节生成器，生成的片段由版本库中的 Markdown 复原。此轮设置 SOURCE_DATE_EPOCH=1797272100 和 FORCE_SOURCE_DATE=1。
+
+~~~sh
+python -B make_chapters.py
+xelatex -no-shell-escape -halt-on-error book.tex
+xelatex -no-shell-escape -halt-on-error book.tex
+~~~
+
+[论文](seven-20261215/book.pdf)共八十页，已抽查目录、公式、初值、矩阵表和末页。该版 SHA-256 为 436f8e48cfc550b306a5708aa528703836e7243c0764030b777ea00342806281。
+
 ## 第九卷 · 2026-12-15
 
 从仓库根目录运行，保持断言启用。本轮使用 Python 3.12.16、SymPy 1.14.0、NumPy 2.3.5 和 Lean 4.37.0-rc2，使用匹配的 Mathlib。第八卷十五个常规程序已重跑，见[原始日志](fibers-20261215/previous.log)，第八卷的十九项 Lean 输出亦已比对。
