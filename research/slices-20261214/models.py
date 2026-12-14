@@ -46,6 +46,19 @@ def polynomial_pair():
 
 
 def checks():
+    s = symbols("s")
+    # C15: shifted binomial coefficients, computed before specialization.
+    fourth = sum(binomial(s, 4-j)*binomial(4-j, j)*l**j for j in range(3))
+    fifth = sum(binomial(s, 5-j)*binomial(5-j, j)*l**j for j in range(3))
+    S = l**2+(s-2)*l+(s-2)*(s-3)/12
+    assert expand((fourth-binomial(s, 2)*S).expand(func=True)) == 0
+    assert expand(Poly(S, l).discriminant()-(s-2)*(2*s-3)/3) == 0
+    for a in range(2, 17):
+        p4, p5 = [Poly(q.subs(s, Q(3*a, 2*a+1)), l, domain=QQ)
+                  for q in (fourth, fifth)]
+        assert p4.degree() == 2 and p4.gcd(p5).degree() == 0
+        assert face_polynomial(4, 3*a+1, 2*a).sqf_part().degree() == 4
+    print("C15: general coefficient/discriminant; 15 tests per family.")
     f = y**3-z**3*y
     g = y**4-Q(4, 3)*z**3*y**2+Q(2, 9)*z**6
     assert expand(diff(f, z)*diff(g, y)-diff(f, y)*diff(g, z)) == Q(4, 3)*z**8

@@ -1,5 +1,43 @@
 # 验证记录 · 2026-12-14
 
+## 第三卷复算
+
+与第二卷相同的 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、NumPy 2.3.5 环境。从仓库根运行，不能使用 -O。
+
+```sh
+python -m pip install -r requirements.txt mpmath==1.3.0
+python -B baseline/verify_project.py --rebuild-braids
+python -B research/contact-20261214/verify.py
+python -B research/slices-20261214/verify.py
+python -B research/slices-20261214/crosscheck.py
+lean research/slices-20261214/Arithmetic.lean
+```
+
+前三组核验均退出 0。[原卷及嵌套证书](slices-20261214/rebuild.log)完成 5,115 段逐字段重建，[第二卷](slices-20261214/previous.log)再次通过，[第三卷](slices-20261214/verify.log)有六项。
+
+| 库内脚本 | 实际复核范围 |
+|---|---|
+| [jets.py](slices-20261214/jets.py) | 在有理数域生成 C8 方程及逆元条件，Gröbner 基检查八个普通、两个等变小例。没有对大输入的时空保证。 |
+| [models.py](slices-20261214/models.py) | 按四次式取余后精确检验整个 $(6;10,13)$ 多项式对的雅可比及单位常项。另有 24 个单根样本、C9b 的 15 个标记根、C11 有理微分方程算例与 C12 的反例。复核 C15 的一般四次系数、判别式与两族各 15 个样本。 |
+| [sieve.py](slices-20261214/sieve.py) | G7 对 $2\le e\le8$ 的筛选结果与手证一致，$e=8$ 仅余 $(m,c)=(1,13)$。复核 G8 的两个约数列表。较晚的标号由 C13 排除，筛的通过本身不证明存在。 |
+| [review12.py](slices-20261214/review12.py) | 从前卷 88 个种子出发，浮点数只提议有理点和矩阵，验收为整数或有理数。复核中心、梯度和二阶导数、压缩界与系数间隙。Cauchy 估计、相位去重及几何推导另由手证。 |
+| [adjacent.py](slices-20261214/adjacent.py) | 调用前卷两个程序，核验旋转相位结式的十一个严格同号系数、从 $7/20$ 开始的正实高度及计数。未认证经线同痕。 |
+| [global.py](slices-20261214/global.py) | 四个有限芽的结式、交数、Milnor 数、共轭差阶及最低权。有限算例不承担 G1–G8 的一般论证。 |
+
+另运行 [crosscheck.py](slices-20261214/crosscheck.py)，[输出](slices-20261214/crosscheck.log)记录 $2\le r\le12,1\le m\le6,2\le e\le6$ 和程序指定的一、二特征对输入，共 17,970 组。分类判为可行的 418 组均未被必要条件筛误杀。对 $(6;9,11)$ 和 $(6;9,13)$ 的 $e=6,m=1$ 结果不同。此为一致性测试，未声称对所有通过筛的组合构造了芽。
+
+**形式化范围。** Lean 4.37.0-rc2 配合 Mathlib 提交 f1d23bf8abfec4356d6244d4312d37a6d53bc89a。沿用下文 LEAN_PATH 设置。[源文件](slices-20261214/Arithmetic.lean)与[内核输出](slices-20261214/lean.log)记录 childStep、strictDrop、lastSplit、reverseStep 四个命题。验证从给定阶等式推出子簇增量、标号严格下降、逐根两侧不等式和不变簇反推分母及界。只报告 propext、Classical.choice、Quot.sound 三项标准依赖。没有形式化 C11 的 Laurent 重排、解析输入、极点计数和全局拼合。
+
+**论文。** 在 research/slices-20261214 运行以下命令，沿用第二卷的 TeX Live 2026、Fandol 和临时重建的格式。
+
+```sh
+python -B make_chapters.py
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+```
+
+[成稿](slices-20261214/book.pdf) 37 页，十章及引用索引，SHA-256 为 324db452cee1dec06bfedb6d9c86cc3eaaa8d2e51d00e9892232db5f818fd3de。已用 pdftotext 核对分页、pdftoppm 渲染并抽查目录、公式、表格与索引。最终无越界盒或缺字报告。目录中的 part0.tex 至 part9.tex 由 Markdown 生成。
+
 ## 可复算入口
 
 以下命令以仓库根目录为起点。Python 3.12.16，SymPy 1.14.0，NumPy 2.3.5，mpmath 1.3.0。启用断言，未用 -O。SageMath、Singular、GAP 在本轮命令路径中未找到，未作为证据。
