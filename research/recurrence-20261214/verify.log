@@ -1,0 +1,98 @@
+Python 3.12.16 SymPy 1.14.0 NumPy 2.3.5
+Running direct7.py
+  direct D=6 shape=(2, 2) rank=2 det=283 target=1 sha256=7605713c8dae56537c6f3beb182bfc4efa2ae399d80004a20a45425fd1b25762
+j=1 root=95 q=291 slopes=[98, 268]
+  direct j=1 rho=95 equations=2 terms=2 coefficient match
+  direct D=20 shape=(43, 20) rank=20 det=265 target=19 sha256=31b38217861e0d77e13e904e8c78e83d80da8ad49d74f647ee1aa269c8469c9f
+j=2 root=3 q=105 slopes=[191, 70, 260, 139]
+  direct j=2 rho=3 equations=4 terms=16 coefficient match
+  direct D=20 shape=(43, 20) rank=20 det=27 target=19 sha256=90321e778327b0b3b7169df7091bb8ede9cd1eb602a71563311f46129f670e42
+j=2 root=308 q=1 slopes=[51, 103, 155, 207]
+  direct j=2 rho=-3 equations=4 terms=14 coefficient match
+  direct D=21 shape=(110, 63) rank=63 det=166 target=62 sha256=151444790c17cf715ce0e093790c1f2e68b32540c2e8eafe0268ae647936e204
+j=3 root=50 q=298 slopes=[147, 70, 304, 227, 150, 73]
+  direct j=3 rho=50 equations=6 terms=78 coefficient match
+  direct D=27 shape=(424, 277) rank=277 det=45 target=276 sha256=f2ed93e0deb919e82923264248e331f300fb5fe05d10bba5adb8697f4822b03b
+j=4 root=126 q=119 slopes=[67, 92, 117, 142, 167, 192, 217, 242]
+  direct j=4 rho=126 equations=8 terms=297 coefficient match
+  direct D=33 shape=(1393, 1060) rank=1060 det=20 target=1059 sha256=020aacf5d0852f141611eee7c942f21ff351760e9f9a86632173f9d97c35239e
+j=5 root=113 q=245 slopes=[300, 44, 99, 154, 209, 264, 8, 63, 118, 173]
+  direct j=5 rho=113 equations=10 terms=980 coefficient match
+j=6 root=79 q=272 slopes=[243, 45, 158, 271, 73, 186, 299, 101, 214, 16, 129, 242]
+  direct j=6 rho=79 equations=12 terms=2901 coefficient match
+j=7 root=121 q=65 slopes=[5, 177, 38, 210, 71, 243, 104, 276, 137, 309, 170, 31, 203, 64]
+  direct j=7 rho=121 equations=14 terms=7865 coefficient match
+j=8 root=75 q=55 slopes=[274, 212, 150, 88, 26, 275, 213, 151, 89, 27, 276, 214, 152, 90, 28, 277]
+  direct j=8 rho=75 equations=16 terms=20027 coefficient match
+Running abel7.py
+A51--52: generic Jacobian coefficients and initial identities verified.
+A53, A56, A58: scaling, first nonzero layer and derivative identity verified.
+A54--59: primes and possible degree pairs through l=500: 146 16991
+Running checkgeo7.py
+G62 ordered four-label products over 120 choices [48, -96, 48]
+r = 2 local P0, P1 [0, 4]
+r = 3 local P0, P1 [2, 8]
+G64  E n m middle(e,u) d u_last h b delta
+1 6 9 () 3 2 2 6 4
+1 6 9 () 3 4 0 12 6
+1 8 12 () 4 3 2 12 7
+1 8 12 ((2, 2),) 2 5 2 10 6
+2 6 8 () 2 9 2 18 10
+2 6 8 () 2 11 0 22 11
+2 6 9 () 3 4 0 12 6
+2 6 9 () 3 5 -1 15 7
+2 6 10 () 2 13 2 26 14
+2 6 15 () 3 8 2 24 13
+2 8 12 () 4 3 2 12 7
+2 8 12 () 4 5 0 20 10
+2 8 12 ((2, 6),) 2 9 2 18 10
+2 8 12 ((2, 6),) 2 11 0 22 11
+2 8 12 ((2, 10),) 2 13 2 26 14
+2 10 15 () 5 4 2 20 11
+2 12 18 ((2, 4),) 2 13 2 26 14
+2 12 18 ((3, 3),) 3 8 2 24 13
+E = 1 rows 4 degree pairs [(6, 9), (8, 12)]
+E = 2 rows 14 degree pairs [(6, 8), (6, 9), (6, 10), (6, 15), (8, 12), (10, 15), (12, 18)]
+Running checkbend7.py
+Verified all crossing signs, degree-15 cutoff, and seven strict negative signs.
+Verified the real ray and mod-11 irreducibility of the degree-seven parameter polynomial.
+Verified one simple crossing, the marked positive ray, and both off-axis collisions.
+Verified the signed gap coefficient 1/72 for the two marked heights.
+K7 norm and local nonsquare verified.
+K7 real-height and orders 7,9 verified.
+Contraction test passed. U lies in (-1,0), V positive, c_7 nonzero.
+Discriminant positive on [0.35,infinity).
+Unique simple positive-ray crossing with t between 0.61 and 0.62.
+Contraction test passed. U lies in (-1,0), V positive, c_7 nonzero.
+K31 crossing precedes W and seventh coefficients are ordered.
+No rotated heights on D* segment, Bezoutian degree bound 28
+No rotated heights on D* segment, Bezoutian degree bound 29
+D* discriminant on positive real axis verified.
+Two exterior points with separated directions to the inner disk.
+F to B intervals before and after 0.99: 27 1
+F to SG intervals before and after 0.99: 21 2
+F to SbarG intervals before and after 0.99: 20 1
+Conjugation doubles the three paths. Added 560 total 14891626
+Running checkbend_extra7.py
+Verified all crossing signs, degree-15 cutoff, and seven strict negative signs.
+Verified the real ray and mod-11 irreducibility of the degree-seven parameter polynomial.
+Verified one simple crossing, the marked positive ray, and both off-axis collisions.
+Verified the signed gap coefficient 1/72 for the two marked heights.
+K7 norm and local nonsquare verified.
+K7 real-height and orders 7,9 verified.
+Contraction test passed. U lies in (-1,0), V positive, c_7 nonzero.
+Discriminant positive on [0.35,infinity).
+Unique simple positive-ray crossing with t between 0.61 and 0.62.
+Contraction test passed. U lies in (-1,0), V positive, c_7 nonzero.
+K31 crossing precedes W and seventh coefficients are ordered.
+No rotated heights on D* segment, Bezoutian degree bound 28
+No rotated heights on D* segment, Bezoutian degree bound 29
+D* discriminant on positive real axis verified.
+Three exterior points and their directions to the inner disk verified.
+F to B direct intervals: 32 2
+F to SG direct intervals: 26 2
+F to SbarG direct intervals: 27 1
+E to B direct intervals: 19 1
+E to SG direct intervals: 19 1
+Five arcs, nine after reflection, 672 cases.
+Quick checks passed. Run pivot7.py separately for the large minors.
