@@ -114,4 +114,21 @@ theorem orderBound (A B r g : ℤ) (ha : A ≥ 1) (hb : B ≥ 1)
 #print axioms single
 #print axioms smallSum
 #print axioms orderBound
+/- G99. The one extra jet is forced; G102. Last two equations. -/
+theorem extraJet {K : Type} [Field K] (z B dz dh : K)
+    (hz : z ≠ 0) (hb : B ≠ 0) (h2 : (2:K) ≠ 0)
+    (a : dh = 4*B*z*dz) (b : z*dh-2*B*z^2*dz = 0) :
+    dz = 0 ∧ dh = 0 := by
+  have h : (2:K)*B*z^2*dz = 0 := by linear_combination b-z*a
+  have hd : dz = 0 := (mul_eq_zero.mp h).resolve_left
+      (mul_ne_zero (mul_ne_zero h2 hb) (pow_ne_zero 2 hz))
+  exact ⟨hd,by rw [a,hd,mul_zero]⟩
+
+theorem finalPair {K : Type} [Field K] (b : K)
+    (h : b+1 ≠ 0) (f : 3*b^2+8*b+2 = 0) (g : b^2+3*b+1 = 0) : False := by
+  apply h
+  linear_combination 3*g-f
+
+#print axioms extraJet
+#print axioms finalPair
 end Bounds

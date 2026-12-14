@@ -12,3 +12,5 @@
 'Bounds.single' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Bounds.smallSum' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Bounds.orderBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bounds.extraJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bounds.finalPair' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -90,9 +90,13 @@ def presentation(series):
             rels[-1].append(R + B + power(R,-1) + power(B,-1))
     return rels, B
 
-vertices = tuple(range(5))
-group = tuple(permutations(vertices))
-swaps = tuple(p for p in group if sum(i != v for i,v in enumerate(p)) == 2)
+def configure(degree):
+    global vertices, group, swaps
+    vertices = tuple(range(degree))
+    group = tuple(permutations(vertices))
+    swaps = tuple(p for p in group if sum(i != v for i,v in enumerate(p)) == 2)
+
+configure(5)
 
 @cache
 def inverse(p):
@@ -104,9 +108,9 @@ def change(p,h):
 
 def connected(reps):
     s = {0}
-    for _ in range(4):
+    for _ in vertices:
         s |= {p[i] for i in s for p in reps}
-    return len(s) == 5
+    return len(s) == len(vertices)
 
 def identity(reps,rel):
     val = vertices
@@ -145,7 +149,7 @@ def lift(reps, rels, B, h):
                 comp = [comp[u] if c==comp[v] else c for c in comp]
             elif a != m or u != v:
                 edge[a,u] = len(edge)
-    assert len(set(comp)) == 1 and len(edge)==5*m-7
+    assert len(set(comp)) == 1 and len(edge)==len(vertices)*(m-2)+3
 
     def chain(v, w):
         start = v
