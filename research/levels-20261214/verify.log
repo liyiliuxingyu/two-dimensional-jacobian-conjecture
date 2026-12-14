@@ -1,0 +1,76 @@
+Python 3.12.16 SymPy 1.14.0 mpmath 1.3.0
+Running audit6.py
+G41/G43 model permutation actions: 720
+G42/G43 synthetic Puiseux clusters: 240
+G43 singleton divisibility checks: 54726
+Finite models only. No Keller realization or proof is inferred.
+Running families6.py
+G47-49: four homogeneous chart, Wronskian and rational Jacobian tests.
+G47: coprime exclusion checks: 173603
+G50-52: admissible two-component numerical data: 29232
+Running lower6.py
+preterminal r <= 22 transitions 2848
+relaxed survivors (r,H), H<r: [(12, 8), (15, 9), (16, 12), (18, 12), (20, 15), (20, 16), (21, 12), (21, 14), (22, 16)]
+terminal tuples 59940 passing divisibility 1662
+automorphism weight checks 529
+Running section6.py
+A35-38: chart inverse, first-order Jacobian, divisors and genera verified symbolically.
+A32-38: 18 polynomial shears, 1000 parameter and rotation checks (not a general proof).
+Running four6.py
+Verified all crossing signs, degree-15 cutoff, and seven strict negative signs.
+Verified the real ray and mod-11 irreducibility of the degree-seven parameter polynomial.
+Verified one simple crossing, the marked positive ray, and both off-axis collisions.
+Verified the signed gap coefficient 1/72 for the two marked heights.
+K7 norm and local nonsquare verified.
+K7 real-height and orders 7,9 verified.
+Contraction test passed. U lies in (-1,0), V positive, c_7 nonzero.
+Discriminant positive on [0.35,infinity).
+Unique simple positive-ray crossing with t between 0.61 and 0.62.
+Contraction test passed. U lies in (-1,0), V positive, c_7 nonzero.
+K31 crossing precedes W and seventh coefficients are ordered.
+No rotated heights on D* segment, Bezoutian degree bound 28
+No rotated heights on D* segment, Bezoutian degree bound 29
+D* discriminant on positive real axis verified.
+Contraction at a nonreal U with V nonzero, maximum radius 10^-40.
+Contraction at a nonreal U with V nonzero, maximum radius 10^-40.
+rect 234
+Oother 102
+Pother 85
+R 1 53
+E 11
+D* 1 240
+mixed R 100
+mixed R 24
+mix return F 20
+mix return SFbar 16
+Inner disks for R and D* in mixed cases: 1 2
+E pair in q^2 then q: 1 16
+Real E ray, inner and outer complex intervals: 12 1 42
+Real E ray, inner and outer complex intervals: 11 1 53
+Added by degree: [0, 0, 0, 0, 13072080, 394547664, 1897125104, 2469477360, 1189437760, 235609920, 0, 0]
+Cumulative by degree: [1, 139, 9591, 437989, 14874326, 396922450, 1898497998, 2469958546, 1189593349, 235666991, 11935, 1085]
+Independent union and missing profiles agree through degree 11.
+Running more6.py
+Verified all crossing signs, degree-15 cutoff, and seven strict negative signs.
+Verified the real ray and mod-11 irreducibility of the degree-seven parameter polynomial.
+Verified one simple crossing, the marked positive ray, and both off-axis collisions.
+Verified the signed gap coefficient 1/72 for the two marked heights.
+K7 norm and local nonsquare verified.
+K7 real-height and orders 7,9 verified.
+Contraction test passed. U lies in (-1,0), V positive, c_7 nonzero.
+Discriminant positive on [0.35,infinity).
+Unique simple positive-ray crossing with t between 0.61 and 0.62.
+Contraction test passed. U lies in (-1,0), V positive, c_7 nonzero.
+K31 crossing precedes W and seventh coefficients are ordered.
+No rotated heights on D* segment, Bezoutian degree bound 28
+No rotated heights on D* segment, Bezoutian degree bound 29
+D* discriminant on positive real axis verified.
+Contraction at a nonreal U with V nonzero, maximum radius 10^-40.
+Direction of outward first variation has angle in (0,pi/4).
+Divided difference for k = 1 18
+Divided difference for k = 2 1241
+Divided difference for k = 3 18
+D* 1 244
+New by degree: [0, 0, 0, 0, 16740, 39060, 35340, 16740, 3720, 0, 0, 0]
+Cumulative by degree: [1, 139, 9591, 437989, 14891066, 396961510, 1898533338, 2469975286, 1189597069, 235666991, 11935, 1085]
+All calculation scripts passed.
