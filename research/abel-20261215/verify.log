@@ -37,4 +37,17 @@ direction sqrt(6)*I/2 constraints [-3*sqrt(6)*I*a/2 + 2*sqrt(6)*I*l, -12*a + 4*l
 solution {a: -99/32, l: -297/128, d: 891/512, e: 297*sqrt(6)*I/512} Jacobian -6*K**3 + 189*sqrt(6)*I*K**2/32 - 2673*K/64 + 9*sqrt(6)*I*f/2 - 184437*sqrt(6)*I/32768
 direction -sqrt(6)*I/2 constraints [3*sqrt(6)*I*a/2 - 2*sqrt(6)*I*l, -12*a + 4*l - 891/32, 6*e - 3*sqrt(6)*I*l/2, 27*sqrt(6)*I*a/8 - 3*sqrt(6)*I*d/2 - 63*e/4 - 27*sqrt(6)*I*l/16]
 solution {a: -99/32, l: -297/128, d: 891/512, e: -297*sqrt(6)*I/512} Jacobian -6*K**3 - 189*sqrt(6)*I*K**2/32 - 2673*K/64 - 9*sqrt(6)*I*f/2 + 184437*sqrt(6)*I/32768
-Passed 4 programs.
+Running dual11.py
+G157e Laurent coefficients -3*b*(a**2 - 4*c)/16 -b**3/16
+G157j Jacobian determinant coefficients [(0, 0), (0, 1), (1, 0), (1, 1), (2, 0), (3, 0)]
+G157k coefficient of T^2 R^2 before and after reduction -3*alpha**2/4
+Running polar11.py
+G159g p,k 3 1 (lambda, exceptional count) [('1/2', 4), ('2/3', 6), ('5/6', 8)]
+G159g p,k 3 2 (lambda, exceptional count) [('2/3', 5), ('3/4', 6)]
+G159g p,k 4 1 (lambda, exceptional count) [('3/4', 7), ('5/6', 8)]
+G159f quartic-to-cubic identity checked
+G159g critical equations and discriminants checked
+G159h [0, 10, 15, 20, 25, 35] ord 35 delta 15 global [18, 17]
+G159h [0, 6, 9, 15] ord 15 delta 6 global [16]
+G159i correction 3 and genus checks passed
+Passed 6 programs.

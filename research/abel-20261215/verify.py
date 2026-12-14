@@ -17,6 +17,8 @@ checks = (
     "phase11.py",
     "adic11.py",
     "end11.py",
+    "dual11.py",
+    "polar11.py",
 )
 for name in checks:
     print("Running", name, flush=True)
