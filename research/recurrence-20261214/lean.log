@@ -9,3 +9,8 @@
 'Weights.differential' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Weights.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Weights.gapZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weights.sharpGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weights.adjust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weights.oddBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weights.squareBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weights.indexTwo' depends on axioms: [propext, Classical.choice, Quot.sound]

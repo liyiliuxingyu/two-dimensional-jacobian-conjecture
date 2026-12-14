@@ -1,5 +1,7 @@
 """Lifted edge chains on the boundary of a resolved cover, G66."""
-from braid7 import *
+from braid7 import (check_degrees, decode, group, one, act, parity, solve,
+                    transitive, redirect_stdout, io)
+from math import isqrt, prod
 from sympy import ZZ, Matrix
 from sympy.matrices.normalforms import smith_normal_form
 from collections import Counter
@@ -65,28 +67,45 @@ def chain_test(tree,x,delta):
     assert len(set(forest))==1
     W=[]
     a=1
+    cycle=set()
     # phi on a transported word conjugates the next arc. Need
     # phi^n(a) = phi^{n-1}(U_a) ... U_{phi^{n-1}a} a ...
     # on lifted chains phi(W)=W by the previous relations.
     for _ in range(n):
+        cycle.add(a)
         a,U=phi[a-1]
         W.extend(U)
-    assert a==1
+    assert a==1 and len(cycle)==n
     e=sum(1 if t>0 else -1 for t in W)
-    delta=-delta  # clockwise base
-    assert (e-2*delta)%2==0
+    adjust=-2*delta-e  # clockwise base
+    assert adjust%2==0
     i=next(i for i in one if x[0][i]!=i)
-    j,v=lift(i,W+[1 if e<=2*delta else -1]*abs(e-2*delta))
+    j,v=lift(i,W+[1 if adjust>=0 else -1]*abs(adjust))
     assert i==j,(e,j,i)
     def invs(L):
         d=smith_normal_form(Matrix(L),domain=ZZ).diagonal()
         return tuple(abs(int(k)) for k in d if abs(k)!=1)
-    return invs(rel),invs(rel+branch),invs(rel+[v])
+    return e,adjust,invs(rel),invs(rel+branch),invs(rel+[v])
+
+
+def reject(E,Z,X):
+    # The topological implications are in G67, not assumptions on all links.
+    z,x=prod(Z),prod(X)
+    assert z>0 and x>0
+    if E==1:
+        assert x%2==1
+        return "even form of rank one required"
+    assert E==2
+    if isqrt(x)**2!=x:
+        return "square required"
+    assert z==1 and x==4
+    return "odd characteristic evaluation required"
 
 
 if __name__=="__main__":
     with redirect_stdout(io.StringIO()):
         rows=check_degrees()
+    checked=0
     for row in rows:
         tree,ps=decode(row)
         if tree is None:continue
@@ -99,4 +118,10 @@ if __name__=="__main__":
             assert len(orbit)==120 and orbit<=good
             good-=orbit
             orbits[chain_test(tree,x,row[-1])]+=1
-        print(row[:3],ps,orbits)
+        for (e,adjust,open_group,Z,X),num in orbits.items():
+            assert e == -row[-2] and adjust == -row[-3]
+            print(row[:3],ps,"orbits",num,"exponent",e,"adjust",adjust,
+                  "before filling",open_group,"Z",Z,"X",X,reject(row[0],Z,X))
+            checked+=num
+    print("G66-67: excluded orbits, counting distinct excesses separately:",checked)
+    assert checked==17

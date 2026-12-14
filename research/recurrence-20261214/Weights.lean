@@ -58,4 +58,37 @@ theorem gapZero (l s a : ℕ) (ha : a+2*l=4*s)
 #print axioms differential
 #print axioms gap
 #print axioms gapZero
+/- A62: after the polynomial degree and order estimates. -/
+theorem sharpGap (l s a k : ℕ) (ha : a+2*l = 4*s)
+    (h : 2*s+k+1 ≤ 3*a) : 3*l+k/2+1 ≤ 5*s := by omega
+
+/- G66-67: only the numerical contradictions, conditional on topology. -/
+theorem adjust (b h d : ℤ) (hbh : b+h=2*d) : -2*d-(-b) = -h := by omega
+
+theorem oddBoundary (m t : ℕ) : 2*m*t^2 ≠ 5 := by
+  rw [mul_assoc]
+  omega
+
+theorem squareBoundary (t : ℕ) (bad : t^2 = 3 ∨ t^2 = 5 ∨ t^2 = 15) : False := by
+  have h : t ≤ 3 := by
+    by_contra! h'
+    have : 4 ≤ t := by omega
+    rcases bad with b | b | b <;> nlinarith
+  have : t = 0 ∨ t = 1 ∨ t = 2 ∨ t = 3 := by omega
+  rcases this with rfl | rfl | rfl | rfl <;> norm_num at bad
+
+theorem indexTwo (t : ℕ) (h : t^2 = 4) (odd : t%2 = 1) : False := by
+  have ht : t = 2 := by
+    by_cases a : t ≤ 1
+    · nlinarith
+    · by_cases b : 3 ≤ t
+      · nlinarith
+      · omega
+  omega
+
+#print axioms sharpGap
+#print axioms adjust
+#print axioms oddBoundary
+#print axioms squareBoundary
+#print axioms indexTwo
 end Weights

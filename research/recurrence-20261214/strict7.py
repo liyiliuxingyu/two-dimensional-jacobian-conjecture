@@ -1,5 +1,5 @@
 """Algebraic checks for A60--62. Python 3.12 and SymPy 1.14, without -O."""
-from sympy import Rational, cancel, diff, expand, isprime, symbols
+from sympy import Matrix, Poly, Rational, cancel, diff, expand, isprime, symbols
 
 if not __debug__:
     raise RuntimeError("Enable assertions")
@@ -103,8 +103,41 @@ def degree_checks():
     print(f"A60--62: l<=500 degree pairs={total} first={first} second={second} bound={bound}")
 
 
+def residue_37():
+    x, c = symbols("x c")
+    b2, A2, D2, b3, A3, D3, b4, A4, D4 = symbols("b2 A2 D2 b3 A3 D3 b4 A4 D4")
+    b = -1+b2*x**2+b3*x**3+b4*x**4
+    A = 1+A2*x**2+A3*x**3+A4*x**4
+    D = -1+D2*x**2+D3*x**3+D4*x**4
+    C = b+19  # 1/2 = 19 in GF(37)
+    T = 20*A+x*diff(A, x)
+    W = 4*x*A*diff(C, x)-T*C
+    S = W*C+3*A**2+10*T  # 3/4 = 10 in GF(37)
+    residuals = Matrix([A*D-b**4-2*b**3-8*c*x**2*b,
+                        3*A-2*x*diff(D, x)+3*D-6*(b**2+b), S])
+    assignments = {}
+
+    def vanishes(entry):
+        return Poly(entry, c, b2, A2, D2, b3, A3, D3, b4, A4, D4, modulus=37).is_zero
+
+    for i, variables, row, rhs, solution, det in [
+        (2, (b2, A2, D2), [16, 17, 0], [8, 0, 0], [-12, -17, -12], 36),
+        (4, (b4, A4, D4), [12, 18, 0], [4, -13, -1], [18, -14, 18], 26),
+    ]:
+        M = Matrix([[-2, -1, 1], [6, 3, 3-2*i], row])
+        assert M.det() % 37 == det
+        actual = residuals.applyfunc(lambda f: expand(f).coeff(x, i).subs(assignments))
+        expected = M*Matrix(variables) + c**(i//2)*Matrix(rhs)
+        assert all(vanishes(v) for v in actual-expected)
+        assignments.update(zip(variables, [c**(i//2)*t for t in solution]))
+        assert all(vanishes(v.subs(assignments)) for v in actual)
+    assert vanishes(expand(W).coeff(x, 4).subs(assignments)-12*c**2)
+    print("A62: p=37, s=6, determinants 36 and 26, W_4=12*c^2 verified.")
+
+
 if __name__ == "__main__":
     equality_at_zero()
     constant_derivative()
     polynomial_identities()
     degree_checks()
+    residue_37()

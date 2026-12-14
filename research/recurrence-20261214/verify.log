@@ -28,6 +28,12 @@ Running abel7.py
 A51--52: generic Jacobian coefficients and initial identities verified.
 A53, A56, A58: scaling, first nonzero layer and derivative identity verified.
 A54--59: primes and possible degree pairs through l=500: 146 16991
+Running strict7.py
+A60: factored derivative, first positive term and root identity verified.
+A61: coefficients of y^8, y^7, y^6 and the cubic at A=0 verified.
+A61--62: V, E, C^2*S and both jets of S verified.
+A60--62: l<=500 degree pairs=14532 first=4766 second=23 bound=14483
+A62: p=37, s=6, determinants 36 and 26, W_4=12*c^2 verified.
 Running checkgeo7.py
 G62 ordered four-label products over 120 choices [48, -96, 48]
 r = 2 local P0, P1 [0, 4]
@@ -53,6 +59,55 @@ G64  E n m middle(e,u) d u_last h b delta
 2 12 18 ((3, 3),) 3 8 2 24 13
 E = 1 rows 4 degree pairs [(6, 9), (8, 12)]
 E = 2 rows 14 degree pairs [(6, 8), (6, 9), (6, 10), (6, 15), (8, 12), (10, 15), (12, 18)]
+Running braid7.py
+(1, 6, 9) [9, -7] ((2, 3, 3), (3, -16, 1)) 970 0
+(1, 6, 9) [9, -5] ((2, 3, 3), (3, -14, 1)) 610 0
+(1, 8, 12) [12, -9] ((2, 3, 4), (4, -21, 1)) 1270 360
+invalid order (1, 8, 12, ((2, 2),), 2, 5, 2, 10, 6) -10 -9
+(2, 6, 8) [8, -7] ((3, 4, 2), (2, -15, 1)) 430 0
+(2, 6, 8) [8, -5] ((3, 4, 2), (2, -13, 1)) 10 0
+(2, 6, 9) [9, -5] ((2, 3, 3), (3, -14, 1)) 610 0
+(2, 6, 9) [9, -4] ((2, 3, 3), (3, -13, 1)) 70 0
+(2, 6, 10) [10, -7] ((3, 5, 2), (2, -17, 1)) 10 0
+(2, 6, 15) [15, -7] ((2, 5, 3), (3, -22, 1)) 190 0
+(2, 8, 12) [12, -9] ((2, 3, 4), (4, -21, 1)) 1270 360
+(2, 8, 12) [12, -7] ((2, 3, 4), (4, -19, 1)) 130 120
+(2, 8, 12) [12, -6, -9] ((2, 3, 4), (2, -9, 2), (2, -3, 1)) 2950 1080
+(2, 8, 12) [12, -6, -7] ((2, 3, 4), (2, -9, 2), (2, -1, 1)) 10 0
+(2, 8, 12) [12, -2, -9] ((2, 3, 4), (2, -7, 2), (2, -7, 1)) 10 0
+(2, 10, 15) [15, -11] ((2, 3, 5), (5, -26, 1)) 190 120
+invalid order (2, 12, 18, ((2, 4),), 2, 13, 2, 26, 14) -14 -13
+invalid order (2, 12, 18, ((3, 3),), 3, 8, 2, 24, 13) -15 -13
+Running link7.py
+(1, 8, 12) [12, -9] orbits 3 exponent -12 adjust -2 before filling (0,) Z () X (5,) even form of rank one required
+invalid order (1, 8, 12, ((2, 2),), 2, 5, 2, 10, 6) -10 -9
+(2, 8, 12) [12, -9] orbits 3 exponent -12 adjust -2 before filling (0,) Z () X (5,) square required
+(2, 8, 12) [12, -7] orbits 1 exponent -20 adjust 0 before filling (0,) Z () X (4,) odd characteristic evaluation required
+(2, 8, 12) [12, -6, -9] orbits 9 exponent -18 adjust -2 before filling (3, 0) Z (3,) X (3,) square required
+(2, 10, 15) [15, -11] orbits 1 exponent -20 adjust -2 before filling (3, 0) Z (3,) X (15,) square required
+invalid order (2, 12, 18, ((2, 4),), 2, 13, 2, 26, 14) -14 -13
+invalid order (2, 12, 18, ((3, 3),), 3, 8, 2, 24, 13) -15 -13
+G66-67: excluded orbits, counting distinct excesses separately: 17
+Running checklink7.py
+6 9 (-7,) 4 ((2, -3), (3, 16)) Counter()
+6 9 (-5,) 6 ((2, -3), (3, 14)) Counter()
+8 12 (-9,) 7 ((2, -3), (4, 21)) Counter({((0,), (), (5,)): 3})
+invalid 8 12 [-10, -9]
+6 8 (-7,) 10 ((3, -4), (2, 15)) Counter()
+6 8 (-5,) 11 ((3, -4), (2, 13)) Counter()
+6 9 (-5,) 6 ((2, -3), (3, 14)) Counter()
+6 9 (-4,) 7 ((2, -3), (3, 13)) Counter()
+6 10 (-7,) 14 ((3, -5), (2, 17)) Counter()
+6 15 (-7,) 13 ((2, -5), (3, 22)) Counter()
+8 12 (-9,) 7 ((2, -3), (4, 21)) Counter({((0,), (), (5,)): 3})
+8 12 (-7,) 10 ((2, -3), (4, 19)) Counter({((0,), (), (4,)): 1})
+8 12 (-6, -9) 10 ((2, -3), (2, 9), (2, 3)) Counter({((3, 0), (3,), (3,)): 9})
+8 12 (-6, -7) 11 ((2, -3), (2, 9), (2, 1)) Counter()
+8 12 (-2, -9) 14 ((2, -3), (2, 7), (2, 7)) Counter()
+10 15 (-11,) 11 ((2, -3), (5, 26)) Counter({((3, 0), (3,), (15,)): 1})
+invalid 12 18 [-14, -13]
+invalid 12 18 [-15, -13]
+checked 15 rows and 17 transitive orbits
 Running checkbend7.py
 Verified all crossing signs, degree-15 cutoff, and seven strict negative signs.
 Verified the real ray and mod-11 irreducibility of the degree-seven parameter polynomial.

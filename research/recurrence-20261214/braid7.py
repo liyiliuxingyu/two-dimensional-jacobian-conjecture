@@ -92,10 +92,15 @@ def decode(row):
 if __name__=="__main__":
     with redirect_stdout(io.StringIO()):
         rows = check_degrees()
+    count = skipped = kept = 0
     for row in rows:
         tree,ps = decode(row)
         if tree is None:
+            skipped += 1
             continue
         solutions = [x for P in group if parity(P)==0 for x in solve(tree,P,one)]
         good = [x for x in solutions if transitive(x)]
+        count += 1
+        kept += bool(good)
         print(row[:3],ps,tree, len(solutions),len(good),flush=True)
+    assert (count, skipped, kept) == (15, 3, 5)
