@@ -25,6 +25,7 @@ checks = (
     "laurent12.py",
     "last12.py",
     "table12.py",
+    "fan12.py",
 )
 for name in checks:
     print("Running", name, flush=True)

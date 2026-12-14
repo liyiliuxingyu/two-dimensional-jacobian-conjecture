@@ -3,7 +3,7 @@ from pathlib import Path
 import re
 
 HERE = Path(__file__).resolve().parent
-FILES = ('review12', 'chart12', 'ends12', 'forced12', 'multiple12', 'double12', 'terms12', 'arm12', 'even12', 'quartic12', 'glue12', 'slope12', 'tac12', 'table12', 'syzygy12', 'laurent12', 'pole12', 'last12', 'next12', 'summary12', 'free12', 'jump12', 'eta12', 'rescue12')
+FILES = ('review12', 'chart12', 'ends12', 'forced12', 'multiple12', 'double12', 'terms12', 'arm12', 'even12', 'quartic12', 'glue12', 'slope12', 'tac12', 'table12', 'syzygy12', 'laurent12', 'pole12', 'last12', 'next12', 'summary12', 'covers12', 'final12', 'free12', 'jump12', 'eta12', 'rescue12')
 
 
 def inline(s):

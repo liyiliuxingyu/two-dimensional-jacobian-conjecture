@@ -36,7 +36,7 @@ section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,after
 
 \medskip
 \noindent\textbf{单片。}
-转到内片和回路亏格为零的记录。用完整边界投影、光滑有理曲线收缩及截面构造继续筛选。对一端有简单极点、另一端两个正极阶相差二的 Laurent 多项式对，从射影闭包的偏导关系推出线性对称的障碍。依本卷手证，只剩十六行、四十四条分配，均有 $p=q+1$ 和 $2\le q\le4$。
+转到内片和回路亏格为零的记录。用完整边界投影、光滑有理曲线收缩及截面构造继续筛选。对一端有简单极点、另一端两个正极阶相差二的 Laurent 多项式对，从射影闭包的偏导关系推出线性对称的障碍。依本卷手证，只剩十三行、四十一条分配，均有 $p=q+1$ 和 $2\le q\le3$。
 
 \medskip
 \noindent\textbf{无次数上界的必要条件。}
@@ -46,7 +46,7 @@ section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,after
 \noindent\textbf{研究状态。}
 以上应用依赖前卷的几何与代数输入。正文区分手证、符号计算和 Lean 核验，尚无完整的一般证明或真实反例。
 
-\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.85}\selectfont\tableofcontents\endgroup
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
 \mainmatter
 \input{part0}
 \input{part1}
@@ -72,6 +72,8 @@ section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,after
 \input{part21}
 \input{part22}
 \input{part23}
+\input{part24}
+\input{part25}
 \backmatter
 \chapter*{输入、证书与复核}
 \addcontentsline{toc}{chapter}{输入、证书与复核}
@@ -95,7 +97,7 @@ Abel 方程的初值对照见
 \href{https://arxiv.org/pdf/1310.8249v3#page=7}{\textcolor{pine}{Valqui、Guccione 与 Guccione，式 (3.8)–(3.9)}}。本卷算术论证从前卷 G150 的系统出发，不增加未经推导的初值。
 
 \section*{复核入口}
-目录为 \texttt{research/contact-20261215}。用 \texttt{python -B replay12.py} 重跑计算并核对日志，增加 \texttt{--previous} 核对第十、十一卷常规输出。各程序以有理数、整数或注明关系的代数数为系数。第十卷枚举的接续程序为 \texttt{table12.py}。其中的余表取决于正文的手证。
+目录为 \texttt{research/contact-20261215}。用 \texttt{python -B replay12.py} 重跑计算并核对日志，增加 \texttt{--previous} 核对第十、十一卷常规输出。各程序以有理数、整数或注明关系的代数数为系数。第十卷枚举的接续程序为 \texttt{table12.py} 和 \texttt{fan12.py}。其中的余表取决于正文的手证。
 
 Lean 声明及其公理依赖见 \texttt{Ends.lean} 和 \texttt{lean.log}，范围是 G162d、G163g、G163i、G166c、G171b、G174a 和 G176 的部分代数步骤。几何构造、解析局部论证和赋值归纳尚未形式化。研究目录另有依赖表、失败记录及验证说明。
 
