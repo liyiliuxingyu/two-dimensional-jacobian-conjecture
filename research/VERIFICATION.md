@@ -1,5 +1,27 @@
 # 验证记录 · 2026-12-14
 
+## 第十三卷 · 2026-12-15
+
+在仓库根目录使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0，保留第十至十二卷的依赖，Lean 4.37.0-rc2 及可由 LEAN_PATH 导入的匹配 Mathlib。启用断言，执行
+
+~~~sh
+python -B research/nodes-20261215/replay13.py --previous
+python -B research/nodes-20261215/residual13.py
+~~~
+
+- [常规入口](nodes-20261215/replay13.py) 将 SymPy 系数后端指定为 python，矩阵程序另直接导入 flint。比较统一行尾后的完整标准输出。[本卷十七项](nodes-20261215/verify.log)、[Lean](nodes-20261215/lean.log)、[旧卷重放](nodes-20261215/previous.log) 与[实际哈希](nodes-20261215/replay.log) 均已提交。第十至十三卷共五十二个常规计算入口与三十九条 Lean 声明，未重建旧卷的可选大型矩阵。第二条命令单独核验待审 Q192 的数值部分，见[输出](nodes-20261215/residual13.log)。
+- [Nodes.lean](nodes-20261215/Nodes.lean) 七条声明分别覆盖秩界、亏格矛盾、桥修正、格配对、两种三次或六次轴消元中的代数步骤及折点单根。公理输出只出现 propext、Classical.choice、Quot.sound。未形式化几何归约及一般猜想。
+- [二十三次行组合](nodes-20261215/odd23.rows) SHA-256 为 47d093c64bd017f7f4067ebb70793beeb3499fc141847dc85b4c75c659282801。生成算法见 [trace13.py](nodes-20261215/trace13.py)，常规核验由 [odd13.py](nodes-20261215/odd13.py) 独立重建消元式，检查 23173761 个乘积项。二十七次两根各检验十个小矩阵。
+- 在 research/nodes-20261215 内运行下列命令生成[中文论文](nodes-20261215/book.pdf)。本次用 Fandol 字体，54 页，复查编译日志、目录、正文公式、末表的渲染。所交付 PDF 的 SHA-256 为 6e801b156fe8561679d5371d42b3dac106c7d695278cff4f691b0ff569c8bc32，重新编译的元数据可变。
+
+~~~sh
+python -B make_chapters.py
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+~~~
+
+几何输入和首式降阶仍需独立核对。[计数脚本](nodes-20261215/count13.py) 对比完整极阶和行号，不证明各条排除。
+
 ## 第十二卷 · 2026-12-15
 
 使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、Lean 4.37.0-rc2 及匹配的 Mathlib。启用断言，确保 lean 可导入 Mathlib，保留前卷依赖。仓库根目录执行

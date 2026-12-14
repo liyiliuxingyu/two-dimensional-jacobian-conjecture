@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第十三卷 · 双片节点与平面分歧轴
+
+**二维雅可比猜想仍未解决。** 2026-12-15，分支 research/20261215-nodes。阅读[中文论文](research/nodes-20261215/book.pdf)、[本卷余表](research/nodes-20261215/end13.md)、[证明依赖](research/PROOF_DEPENDENCIES.md)、[复算方法](research/VERIFICATION.md)与[下一轮任务](research/NEXT_TASK.md)。
+
+在第十卷 G139b 的亏格五范围和既有几何前提下，上一卷的四十一条片分配中，本卷条件排除二十条双片和一条单片。剩九行二十条，三片十条全部保留。对特定两片分组另有[无亏格上界的必要条件](research/nodes-20261215/plane13.md)。[纯奇多项式](research/nodes-20261215/odd13.md)的次数与支集限制以 G150 初值为前提，一般映射的次数仍无此界。
+
+以下各卷记录保留当时的行号、结论和待审状态。以有父链的最新卷及其明确列出的修正为准。
+
 ## 第十二卷 · 尖点、接触阶与边界收缩
 
 [中文论文 PDF](research/contact-20261215/book.pdf) · [ctexbook 源码](research/contact-20261215/book.tex) · [推导与计算](research/contact-20261215) · [条件余表](research/contact-20261215/final12.md) · [复算](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
