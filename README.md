@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第七卷 · 五片覆盖与一元递推
+
+**二维雅可比猜想仍未解决。** [中文论文，43 页](research/recurrence-20261214/book.pdf) · [本卷全部材料](research/recurrence-20261214/) · [状态](research/STATUS.md) · [依赖](research/PROOF_DEPENDENCIES.md) · [验证](research/VERIFICATION.md) · [继续研究](research/NEXT_TASK.md)
+
+- [五次中间域](research/recurrence-20261214/checkgeo7.md)有一份待审排除稿。单真像从 18 行降至 5 行，顺逆两向独立计算[两个边界](research/recurrence-20261214/link7.md)，再用[交叉形式](research/recurrence-20261214/form7.md)排除。结论依赖前卷几何手证，不适用于仅知五整除的情形。
+- [一元系统](research/recurrence-20261214/checkpivot7.md)在参数 $1\le j\le8$ 有满秩排除证书，含[权 62 的混合单项式](research/recurrence-20261214/mixed7.md)。若采用第六卷已约化且总次数公因数恰为 16 的归约，余下两总次数分别至少为 304、448。另得[素数约化下的次数界](research/recurrence-20261214/strict7.md)及[一般留数检验](research/recurrence-20261214/residue7.md)。
+- 在指定曲线与前卷输入下，[两次平移](research/recurrence-20261214/checkbend7.md)补足四伴随表末余 560 组，另覆盖[五伴随中的 672 组](research/recurrence-20261214/checkbend_extra7.md)。高次数情形仍开放。
+
+[常规复算](research/recurrence-20261214/verify.log) · [前七个参数](research/recurrence-20261214/pivot.log) · [参数八](research/recurrence-20261214/eight.log) · [十六项 Lean 检查](research/recurrence-20261214/lean.log)。主命题没有全部形式化。
+
 ## 第六卷 · 中间覆盖与无穷远的根簇
 
 **一般二维雅可比猜想仍未解决。** [中文论文，共 47 页](research/levels-20261214/book.pdf) · [第六卷推导与源码](research/levels-20261214/) · [状态](research/STATUS.md) · [依赖](research/PROOF_DEPENDENCIES.md) · [验证](research/VERIFICATION.md) · [下一轮起点](research/NEXT_TASK.md)

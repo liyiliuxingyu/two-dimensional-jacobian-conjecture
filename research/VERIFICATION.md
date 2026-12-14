@@ -1,5 +1,37 @@
 # 验证记录 · 2026-12-14
 
+## 第七卷复算 · 2026-12-14 启动
+
+在仓库根运行，保留 Python 断言。此次使用 Python 3.12.16、SymPy 1.14.0、NumPy 2.3.5、OpenBLAS 全精度双精度乘加和 mpmath 1.3.0。已将[第六卷九项](recurrence-20261214/previous.log)及该卷两份 Lean 输出与上轮记录对照。
+
+```sh
+python -B research/recurrence-20261214/verify.py
+python -B research/recurrence-20261214/pivot7.py
+DETAIL=1 python -B research/recurrence-20261214/pivot7.py 8
+lean research/recurrence-20261214/Weights.lean
+```
+
+PowerShell 下第三条先设 `$env:DETAIL='1'`，再运行 `python -B research/recurrence-20261214/pivot7.py 8`。这一步内存开销大，单列执行，建议使用有数十 GB 可用内存的机器。前两条复算无需先生成矩阵或手工输入任何旧表。
+
+| 记录 | 实际覆盖 |
+|---|---|
+| [verify.log](recurrence-20261214/verify.log) | 九个脚本。direct7 直接微分核对八个参数的正次余式，六个小矩阵对照完整消元。abel7、strict7 核对符号恒等式及有限整数界，含模 37 的次数六。 |
+| 同上，几何部分 | checkgeo7、braid7、link7 和 checklink7 重建 18 行、15 行合法递降、5 行传递、17 个轨道。两个方向各自恢复经线和边矩阵，共用 SymPy 的 Smith 标准形。checkbend7 和 checkbend_extra7 验证指定曲线的区间与避让，不验证全局拓扑。 |
+| [pivot.log](recurrence-20261214/pivot.log) | 参数一至七，参数二分别跑两个有理分支。参数六、七的矩阵权为 52、60，列数 13338、51755，所选满阶子式模 311 为 69、22。 |
+| [eight.log](recurrence-20261214/eight.log) | 参数八逐权到 62，133089 行、108456 列，子式为 106。权十七关系的轴系数为 143，未直接消失的变量权为六。日志中的 -1 表示使用混合单项式。 |
+| [Weights.lean](recurrence-20261214/Weights.lean) 及 [lean.log](recurrence-20261214/lean.log) | Lean 4.37.0-rc2，使用配套预编译 Mathlib 和其依赖，十六项声明均通过，打印的依赖限于 propext、Classical.choice、Quot.sound。含混合单项式、若干系数与次数运算和交型推导最后的算术。未形式化几何归约、辫、秩计算或一般猜想。 |
+
+A47 的矩阵内积使用可精确表示的小整数，程序逐次检查内维与素数平方的乘积小于二的 53 次方。运行环境必须使用完整 binary64 普通乘加。参数六至八独立比对的是全部余式系数，只有参数一至五用第二套程序消元整个矩阵。索引摘要用于核对选行选列的次序。
+
+```sh
+cd research/recurrence-20261214
+python -B make_chapters.py
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+```
+
+[第七卷 PDF](recurrence-20261214/book.pdf) 由十四章 Markdown 与 [ctexbook 主文件](recurrence-20261214/book.tex) 生成。TeX Live 2026、Fandol、构建时间参数 SOURCE_DATE_EPOCH=1797260400、FORCE_SOURCE_DATE=1。43 页，第二遍无缺字或越界警告。已提取文本并渲染逐页图像，抽查封面、目录、公式、矩阵和末章。存档 SHA-256 为 `10799be7d6ea854a1398b1bafca1d9d4748ef174c22973bea28cfeca006718b8`。
+
 ## 第六卷复算
 
 在 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0 下，从仓库根运行，不关闭断言。第五卷的七项另已重跑，见 [previous.log](levels-20261214/previous.log)。第六卷九个脚本全部通过，见 [verify.log](levels-20261214/verify.log)。
