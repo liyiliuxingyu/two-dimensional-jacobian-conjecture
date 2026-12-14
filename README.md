@@ -2,6 +2,18 @@
 
 本仓库汇集二维雅可比猜想的三路研究材料，包括论文、计算源码、核验记录和续作工程。
 
+## 最新续稿 · 接近方程与局部切片
+
+**二维雅可比猜想仍未解决。** 本轮从 2026-12-14 原卷出发，保留原稿及全部历史。
+
+[24 页中文续卷](research/contact-20261214/book.pdf) · [TeX 与证书](research/contact-20261214/) · [当前结论](research/STATUS.md) · [下一轮起点](research/NEXT_TASK.md)
+
+- 复核比较引理及接近阶界，证明固定完整截断及横次数后，归一化本原参数只有有限多组，包括非浸入情形。
+- 对指定曲线的十二次接近方程，以区间证书构造至少 352 条十三阶曲线。十一阶的非零首系数固定在一般值时，至少有 704 条。这些是代数候选，尚未证明它们能出现在 Keller 映射中。
+- 给出多条六次伴随分量的条件排除论证，并建立不指定目标曲线的局部 Milnor 数限制。给出秩一情形下一族有限解析芽的多项式实现。拓扑与局部输入的复核范围见[依赖表](research/PROOF_DEPENDENCIES.md)。
+
+用下文环境执行 `python -B research/contact-20261214/verify.py`。另见[验证记录](research/VERIFICATION.md)、[进展](research/PROGRESS.md)、[未决问题](research/OPEN_PROBLEMS.md)和[失败记录](research/FAILED_APPROACHES.md)。
+
 ## 2026 年 12 月 14 日续卷
 
 [阅读 32 页中文研究稿](baseline/JC-plane-contact-20261214.pdf) · [查看可编辑原稿和核验程序](baseline/) · [查看续研记录](research/STATUS.md)

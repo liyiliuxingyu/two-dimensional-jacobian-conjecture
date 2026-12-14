@@ -9,6 +9,9 @@ Lower bound on |c13| in units of 10^-80: 119205106090151803584125992067989365802
 Running general.py
 Local model verified: orders 2+6, index 3, exponents (4;6,7).
 Partial-fraction sample checks: 492
+Running realize.py
+C7 model: h=5 d=2 j=5 e=8, V(0)=1, Jacobian identity exact
+target coefficients at 10, 11, 12, 13: [-8/75, 0, 0, 1024/6435]
 Running companions_extra.py
 Verified all crossing signs, degree-15 cutoff, and seven strict negative signs.
 Verified the real ray and mod-11 irreducibility of the degree-seven parameter polynomial.
