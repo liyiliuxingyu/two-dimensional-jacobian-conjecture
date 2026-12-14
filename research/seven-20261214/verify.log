@@ -36,6 +36,28 @@ p,H,b,u,w,start,step: 11 10 2 1 1 33 110
 p,H,b,u,w,start,step: 13 12 8 1 1 45 156
 p,H,b,u,w,start,step: 23 11 3 1 1 103 253
 p,H,b,u,w,start,step: 71 35 19 1 2 69600 176435
+Running binary4.py
+A12: e = 12 M = 36 moving basis rank 3 scale and two residue coefficients verified.
+A12: e = 24 M = 1224 moving basis rank 7 scale and two residue coefficients verified.
+A12: e = 48 M = 11024 moving basis rank 15 scale and two residue coefficients verified.
+Running passport4.py
+A16 vs closed formulas e = 2 to 6 17970 inputs, 418 pass
+A16 vs closed formulas e = 7 to 7 38960 inputs, 533 pass
+A16: 8 (20, 38, 49) 28 first order 1/2 degree 175
+A16: 8 (36, 38, 49) 28 first order 1/2 degree 189
+A16: 16 (40, 60, 69) 21 first order 1/4 degree 255
+A16: 36 (54, 63, 73) 12 first order 1/9 degree 270
+A16: 1224 (1836, 2142, 2295, 2449) 24 first order 1/153 degree 18144
+Alternative tree skips 2142: degree 17920, not 18144.
+A17 cyclic vs C18: 4992 inputs, 245 pass
+Running eight4.py
+A18/A19, e = 7 tested 77000 accepted 368
+A18/A19, e = 8 tested 52500 accepted 172
+Six prescribed-action comparisons passed.
+Running g22check4.py
+G22 compatible block patterns: 494
+G22a commutators: 369556
+G22b diagonal substitutions: 22968
 Running pair4.py
 Verified all crossing signs, degree-15 cutoff, and seven strict negative signs.
 Verified the real ray and mod-11 irreducibility of the degree-seven parameter polynomial.

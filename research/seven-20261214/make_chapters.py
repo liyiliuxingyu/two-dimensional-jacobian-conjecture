@@ -3,7 +3,7 @@ from pathlib import Path
 import re
 
 HERE = Path(__file__).resolve().parent
-FILES = ("tree_audit4", "three4", "high4", "depth4", "four4", "critical", "seven", "transfer", "peripheral", "immersed4", "primitive4", "weights4", "pair4")
+FILES = ('tree_audit4', 'three4', 'high4', 'depth4', 'four4', 'obstruction4', 'binary4', 'indep4', 'arbitrary4', 'critical', 'passport4', 'cyclic4', 'seven', 'eight4', 'transfer', 'peripheral', 'immersed4', 'primitive4', 'weights4', 'root4', 'half4', 'g16check4', 'odd4', 'odd_tree4', 'twists4', 'odd_review4', 'g22check4', 'g22bound4', 'g24check4', 'pair4', 'pair31')
 
 
 def inline(s):

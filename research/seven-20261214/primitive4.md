@@ -63,11 +63,11 @@ $$
 
 仍用同一分量和同一随机不交对。下式无需 G10 的二设计假设，也不要求 $m>7d/18$。记
 $$
- \alpha=\frac md,\quad c_0=\frac{m(m-1)}{d(d-1)},\quad
+ \begin{gathered}\alpha=\frac md,\quad c_0=\frac{m(m-1)}{d(d-1)},\quad
  \beta=\frac{m^2}{d(d-1)},\quad
- \epsilon=\frac{h}{2\delta},\qquad
+ \epsilon=\frac{h}{2\delta},\\
  c_{xy}={\mathbb P}(x,y\in S),\quad
- \ell_{xy}={\mathbb P}(x\in S,\ y\in T).
+ \ell_{xy}={\mathbb P}(x\in S,\ y\in T).\end{gathered}
 $$
 两个矩阵均对称。对任意 $0<\tau\le c_0$，在 $\Omega$ 上将满足 $c_{xy}\ge\tau$ 的相异标号连边，令 $K$ 为所得图的直径。此图必连通，并有
 $$
