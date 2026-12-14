@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第十四卷 · 极线连通与分叉障碍
+
+**二维雅可比猜想仍未解决。** 2026-12-15，分支 research/20261215-triples。阅读[中文论文](research/triples-20261215/book.pdf)、[状态](research/STATUS.md)、[依赖图](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)与[下一轮任务](research/NEXT_TASK.md)。
+
+- [G198](research/triples-20261215/polar14.md) 在 G138 的中间正规化前提下得到特殊圆周总数上界。外片数 $k\ge2$ 时，$k\le\sum n_i\le2K+2$。允许任意横向指数。$K$ 只计内片和回路的亏格贡献。故 $K=0$ 时至多两片。
+- [G202](research/triples-20261215/end14.md) 在 $p>q>1$、$m\ge6$、较高方向一般紧纤维亏格五的条件余表内，将九行二十条缩至六行八条。仍有五条单片和三条双片。余表既不代表一般情形，也不代表已构造的多项式。
+- [G196](research/triples-20261215/graded14.md) 约束 G150 初值，另查[纯奇折点](research/triples-20261215/contact14c.md)与[临界尺度](research/triples-20261215/gap14c.md)。G150 并未覆盖全部潜在反例。
+
 ## 第十三卷 · 双片节点与平面分歧轴
 
 **二维雅可比猜想仍未解决。** 2026-12-15，分支 research/20261215-nodes。阅读[中文论文](research/nodes-20261215/book.pdf)、[本卷余表](research/nodes-20261215/end13.md)、[证明依赖](research/PROOF_DEPENDENCIES.md)、[复算方法](research/VERIFICATION.md)与[下一轮任务](research/NEXT_TASK.md)。

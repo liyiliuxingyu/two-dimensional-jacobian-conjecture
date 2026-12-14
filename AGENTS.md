@@ -1,5 +1,12 @@
 # 二维雅可比猜想研究
 
+## 第十四卷后的研究指令
+
+- 仅从该 GitHub 仓库恢复，先检查全分支、提交链、PR、标签、Release 和旧材料校验。已提交的卷可能仍在开放 PR 内。第十四卷在 research/20261215-triples，沿最新可复核提交另开独立分支。保留原始材料、历史和旧 PR，不自行合并。
+- 并行推进[下一轮任务](research/NEXT_TASK.md)，按[状态](research/STATUS.md)、[依赖图](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)和[失败记录](research/FAILED_APPROACHES.md)接续。先重放 replay14.py --previous，另核 pairs14.py。每轮更新九项入口、中文 ctexbook、证明和可重放源码与日志。
+- 采用 G139b 行号和完整极阶重建 [G202](research/triples-20261215/end14.md)。当前六行八条，Q200、Q201 及其后续差商均待审，不据此扣除。若推翻某个排除，立即恢复依赖它的数据。
+- 复核 G198 应区分核心与尾、极阶与重数、收缩分组与光滑图的局部次数。一般路线的 G196 仍从 G150 出发。勿把纯奇支推广至任意初值，勿将有限秩验证当作一般证明。核查每个 Lean 声明依赖，禁用占位和自设公理。仅一般性完整证明或真实二维反例经严格独立复核后可称解决。
+
 ## 第十三卷后的研究指令
 
 - 只从本仓库恢复。先查远程分支、开放 PR、标签和 Release，沿最新可复核的提交父链另建独立分支。合并须有用户另外明确授权。保留原有历史、旧卷、材料与失败记录。最新起点见[任务](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[验证](research/VERIFICATION.md)。

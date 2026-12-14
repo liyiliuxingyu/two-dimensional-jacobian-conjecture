@@ -1,5 +1,19 @@
 # 验证记录 · 2026-12-14
 
+## 第十四卷 · 2026-12-15
+
+从仓库根运行以下两条命令。环境为 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、Lean 4.37.0-rc2 及对应 Mathlib，沿用第十至十三卷的 LEAN_PATH 和依赖。保留 Python 断言。脚本设置 SymPy 的系数后端为 python，矩阵可直接调用 flint。
+
+~~~sh
+python -B research/triples-20261215/replay14.py --previous
+python -B research/triples-20261215/pairs14.py
+~~~
+
+- [重放入口](triples-20261215/replay14.py) 覆盖[本卷九个程序](triples-20261215/verify.log)、[八条 Lean 声明](triples-20261215/lean.log)及[父卷](triples-20261215/previous.log)，统一行尾后逐字比较。[实际输出](triples-20261215/replay.log) 含三个 SHA-256。第十至十四卷常规入口总计六十一个程序及四十七条声明。未重建未列入常规入口的可选大型矩阵。第二条命令单独比对 [Q201d 输出](triples-20261215/pairs.log)。
+- [Lean 文件](triples-20261215/Triple.lean) 只证配方与界传递、新极阶、抽象尾树代价、自交取整、局部次数差、分叉贡献和总界的代数步骤。尾树的归纳关系显式写出叶、链和分叉的前提。依赖为 propext、Classical.choice、Quot.sound。曲面几何和解析条件均未由 Lean 形式化。
+- 第 16 行重算 80、1965 个带标记中心历史。第 23 行重验有理矩阵秩。第 37 行有两条独立的轴向量约束。G196d 的 228 个矩阵及 G196i 的指定三十一次矩阵均满列秩。这些秩只在列出的次数、方程及支集前提下有排除力。[余表程序](triples-20261215/count14.py) 接受手证删除作为输入，逐条核对并保留全部三条双片。
+- [中文论文源码](triples-20261215/book.tex) 先在本卷目录执行 python -B make_chapters.py，再以 XeLaTeX 禁用 shell escape 编译两次。此轮 SOURCE_DATE_EPOCH 为 1797283800，FORCE_SOURCE_DATE 为 1。[PDF](triples-20261215/book.pdf) 共 49 页，SHA-256 为 5e30282614c498010e707d3fde25baea4eb5249bd6de6bb8dcae93d55317a49c。最终编译无缺字和超宽报告，已抽查渲染页。
+
 ## 第十三卷 · 2026-12-15
 
 在仓库根目录使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0，保留第十至十二卷的依赖，Lean 4.37.0-rc2 及可由 LEAN_PATH 导入的匹配 Mathlib。启用断言，执行
