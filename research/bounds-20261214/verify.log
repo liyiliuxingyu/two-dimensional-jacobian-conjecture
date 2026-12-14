@@ -1,0 +1,69 @@
+Python 3.12.16 SymPy 1.14.0 mpmath 1.3.0
+Running proofchecks5.py
+G25-26, G36-37: two double covers and 24 pairs of equations with constant leading resultant coefficient.
+G30-32: 9926 integer gaps, 10786 terminal triples and one symbolic change of quadratic form.
+A24-25: normalization through order four, interpolation and 48 weighted divergence tests.
+Running self5.py
+G34 local center covers: 960
+G35 Riemann-Hurwitz arithmetic: 5412
+G35b swaps with one residual label: 15016
+G35a polynomial-curve pairs, intersection numbers: [20, 28, 10, 28, 20, 28]
+Running audit5.py
+A20: corrected outside sum 416/51 last order 184/459 degree 17920
+A21: exact Jacobian identity for a^2(1+a)=z^2
+A22: invariant obstruction [z^5 y^-1] = 3*a**5/2
+A22: unrestricted model has [z^7 y^-7] = -27/112 and [z^6 y^0]J = -27/2
+Running top5.py
+A23: rational recurrences, comparisons and both endpoint limits passed
+A23: 4380 strict rational gap checks
+A23a: (M,C,e,ell) = (2, 3, 2, 1) B = 3/8
+A23a: (M,C,e,ell) = (3, 4, 3, 1) B = -4/81
+A23a: (M,C,e,ell) = (4, 6, 3, 2) B = -1/16
+A23a: (M,C,e,ell) = (2, 3, 4, 1) B = 3/128
+A23a: (M,C,e,ell) = (4, 6, 15, 2) B = -1/16
+Running triple5.py
+Verified all crossing signs, degree-15 cutoff, and seven strict negative signs.
+Verified the real ray and mod-11 irreducibility of the degree-seven parameter polynomial.
+Verified one simple crossing, the marked positive ray, and both off-axis collisions.
+Verified the signed gap coefficient 1/72 for the two marked heights.
+K7 norm and local nonsquare verified.
+K7 real-height and orders 7,9 verified.
+Contraction test passed. U lies in (-1,0), V positive, c_7 nonzero.
+Discriminant positive on [0.35,infinity).
+Unique simple positive-ray crossing with t between 0.61 and 0.62.
+Contraction test passed. U lies in (-1,0), V positive, c_7 nonzero.
+K31 crossing precedes W and seventh coefficients are ordered.
+No rotated heights on D* segment, Bezoutian degree bound 28
+No rotated heights on D* segment, Bezoutian degree bound 29
+D* discriminant on positive real axis verified.
+Contraction at a nonreal U with V nonzero, maximum radius 10^-40.
+Conjugate pair, recomputed: 154
+Complex ray avoiding four real-orbit phases and D*: 259
+Positive ray; derivative, avoidance, endpoint: 1 53 1
+Conjugate heights exchange half-planes on [0,1/100].
+Outer D* ray; inner disk, avoidance, endpoint: 1 148 131
+Cumulative counts by number of companions: [1, 139, 9591, 333549, 1662666, 2235276, 1129609, 238111, 5859, 651]
+Running seven5.py
+Verified all crossing signs, degree-15 cutoff, and seven strict negative signs.
+Verified the real ray and mod-11 irreducibility of the degree-seven parameter polynomial.
+Verified one simple crossing, the marked positive ray, and both off-axis collisions.
+Verified the signed gap coefficient 1/72 for the two marked heights.
+K7 norm and local nonsquare verified.
+K7 real-height and orders 7,9 verified.
+Contraction test passed. U lies in (-1,0), V positive, c_7 nonzero.
+Discriminant positive on [0.35,infinity).
+Unique simple positive-ray crossing with t between 0.61 and 0.62.
+Contraction test passed. U lies in (-1,0), V positive, c_7 nonzero.
+K31 crossing precedes W and seventh coefficients are ordered.
+No rotated heights on D* segment, Bezoutian degree bound 28
+No rotated heights on D* segment, Bezoutian degree bound 29
+D* discriminant on positive real axis verified.
+K7 pair ray with both real signs: 64
+D* ray with real K7 signs: 1 217
+Contraction at a nonreal U with V nonzero, maximum radius 10^-40.
+K31 pair ray with negative K7 representative: 201
+Rotated access; K31 avoidance: 12
+Rotated access; K7 root and D* avoidance: 9 1
+D* ray with negative K7 representative: 1 244
+Cumulative counts by number of companions: [1, 139, 9591, 437989, 1802246, 2374786, 1372894, 481186, 155589, 57071, 11935, 1085]
+All calculation scripts passed.
