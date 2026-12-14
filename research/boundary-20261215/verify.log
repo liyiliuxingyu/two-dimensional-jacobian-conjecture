@@ -1,0 +1,251 @@
+Python 3.12.16 SymPy 1.14.0 NumPy 2.3.5
+Running audit8.py
+example (12,-7) {(1, 4): 0, (2, 0): 1, (2, 1): 2, (2, 2): 3, (2, 3): 4, (2, 4): 5, (3, 0): 6, (3, 3): 7}
+[-1, 1, 1, 0, 0, 0, 0, 0]
+[0, 0, 1, 1, 0, 0, 0, 0]
+[1, 0, 0, 1, 1, 0, 0, 0]
+[0, 0, 0, 0, 1, 1, 0, 0]
+[-1, 1, 0, 0, 0, 1, 0, 0]
+[-2, -1, 0, 0, 0, 0, 4, 0]
+[1, 0, -1, 0, 0, 0, 0, 1]
+[0, 0, 0, -1, 0, 0, 0, 1]
+[0, 0, 0, 0, -1, 0, 0, 1]
+[1, 0, 0, 0, 0, -1, 0, 1]
+[0, 0, 0, 0, 0, 0, 1, 1]
+[-2, 3, 4, 4, 4, 4, 0, 0]
+orders: 1 4
+1 6 (9, -7) 4 2 {}
+1 6 (9, -5) 6 0 {}
+1 8 (12, -9) 7 2 {(1, 5): 3}
+invalid 1 8 (12, 2, 5)
+2 6 (8, -7) 10 2 {}
+2 6 (8, -5) 11 0 {}
+2 6 (9, -5) 6 0 {}
+2 6 (9, -4) 7 -1 {}
+2 6 (10, -7) 14 2 {}
+2 6 (15, -7) 13 2 {}
+2 8 (12, -9) 7 2 {(1, 5): 3}
+2 8 (12, -7) 10 0 {(1, 4): 1}
+2 8 (12, -6, -9) 10 2 {(3, 3): 9}
+2 8 (12, -6, -7) 11 0 {}
+2 8 (12, -2, -9) 14 2 {}
+2 10 (15, -11) 11 2 {(3, 15): 1}
+invalid 2 12 (18, 4, 13)
+invalid 2 12 (18, 3, 8)
+G69-71: 15 valid rows, 17 orbits. Both orders checked.
+Running cable8.py
+G78 j 1 exterior, branched filling, framing filling Counter({(1, ((0,), (3,), ())): 5, (2, ((0,), (3,), ())): 5})
+G78 j 2 exterior, branched filling, framing filling Counter({(1, ((0,), (3,), ())): 5, (2, ((0,), (3,), ())): 5})
+G78 j 3 exterior, branched filling, framing filling Counter({(1, ((0,), (3,), ())): 5, (2, ((0,), (3,), ())): 5})
+G78 j 4 exterior, branched filling, framing filling Counter({(1, ((0,), (3,), ())): 5, (2, ((0,), (3,), ())): 5})
+G78 slope and winding formulas checked through j=200
+Running transfer8.py
+G79 cubic, residue and leading differential identity verified.
+G79 a<=400: pole pairs, possible equality 77732 [(3, 2)]
+G80 torus and G80a transfer formulas verified.
+Running bend8.py
+Verified all crossing signs, degree-15 cutoff, and seven strict negative signs.
+Verified the real ray and mod-11 irreducibility of the degree-seven parameter polynomial.
+Verified one simple crossing, the marked positive ray, and both off-axis collisions.
+Verified the signed gap coefficient 1/72 for the two marked heights.
+K7 norm and local nonsquare verified.
+K7 real-height and orders 7,9 verified.
+Contraction test passed. U lies in (-1,0), V positive, c_7 nonzero.
+Discriminant positive on [0.35,infinity).
+Unique simple positive-ray crossing with t between 0.61 and 0.62.
+Contraction test passed. U lies in (-1,0), V positive, c_7 nonzero.
+K31 crossing precedes W and seventh coefficients are ordered.
+No rotated heights on D* segment, Bezoutian degree bound 28
+No rotated heights on D* segment, Bezoutian degree bound 29
+D* discriminant on positive real axis verified.
+Contraction at a nonreal U with V nonzero, maximum radius 10^-40.
+O0 avoiding o1 87
+O0 avoiding o3 47
+F0 avoiding O0 15
+F0 avoiding O2 12
+F0 avoiding o1 15
+F0 avoiding E0 16
+F0 avoiding E1 16
+F0 avoiding f1 14
+O0 avoiding F0 22
+O0 avoiding f1 22
+E0 avoiding O0 12
+E0 avoiding O1 11
+E0 avoiding O2 11
+E0 avoiding O3 12
+E0 avoiding F0 10
+E0 avoiding F1 11
+Inner early 1
+O0 late avoiding E0 42
+O0 late avoiding E1 39
+Distinct center directions and bounds verified.
+Crossing F0 B 1 60 1
+Crossing F0 G0 1 20 1
+Crossing F1 B 1 26 1
+Crossing F1 G0 1 23 1
+Crossing E1 B 1 16 1
+Crossing E1 G0 1 16 1
+Crossing f1 B 1 24 1
+Crossing f1 G0 1 18 1
+Crossing F1 B 1 57 1
+Crossing F1 G1 1 24 1
+Crossing F1 g0 1 24 1
+Crossing f0 B 1 57 1
+Crossing f0 G1 1 24 1
+Crossing f0 g0 1 24 1
+Crossing D B 1 59 64
+Crossing D G1 1 45 63
+Crossing D g0 1 45 63
+Crossing F0 B 1 57 1
+Crossing F0 G0 1 24 1
+Crossing F0 g1 1 24 1
+Crossing f1 B 1 57 1
+Crossing f1 G0 1 24 1
+Crossing f1 g1 1 24 1
+Crossing O0 B 1 47 19
+Crossing O0 G0 1 34 17
+Crossing O0 g1 1 34 17
+Profile ((), 4, 0, 1) 560
+Profile ((), 4, 1, 0) 1120
+Profile ((1,), 4, 0, 0) 69440
+Profile ((1, 1), 2, 1, 0) 624960
+Profile ((1, 1), 3, 0, 0) 2083200
+Profile ((1, 2), 1, 1, 0) 156240
+Profile ((2, 2), 1, 0, 0) 234360
+Profile ((1, 2, 2), 0, 0, 0) 1941840
+Old 396962182 added 5111720 total 402073902
+Running six8.py
+outer (1, 1, 1, 3) {3: 2}
+outer (1, 1, 2, 2) {3: 2}
+-19 18 10 {(3, 1): 6}
+-13 21 4 {(3, 4): 6}
+-7 24 -2 {(3, 7): 6}
+-1 27 -8 {(3, 10): 6}
+5 30 -14 {(3, 13): 6}
+Running two8.py
+G95 slopes after closure and positivity: [-12]
+G96-G97a double = False Smith factors Z, X: ((3,), (2, 2)) T: Matrix([[-4/3, 2/3], [2/3, -4/3]])
+G96-G97a double = True Smith factors Z, X: ((15,), (20,)) T: Matrix([[-2/3, 1/3, 1/3], [1/3, -5/3, 1/3], [1/3, 1/3, -5/3]])
+G97a integer squares give even self-intersection. Arithmetic checks passed.
+Running model8.py
+G99 square completion and Jacobian checked.
+G101 Laurent parametrization and cubic discriminant checked.
+coefficient 6 2*(b + 1)*(3*b**2 + 8*b + 2)
+coefficient 5 6*a*(b + 2)*(3*b + 2)
+coefficient 4 15*a**2*b + 23*a**2 + 30*b**2*c + 76*b*c + 40*c
+coefficient 3 3*a**3 + 42*a*b*c + 62*a*c + 24*b**2*h - 12*b**2 + 48*b*h - 28*b + 24*h - 4
+coefficient 0 6*(2*a*c*h - 4*b*h - c**3 - 4*h - 1)
+G102 coefficient obstruction: unit ideal over Q.
+Running next8.py
+p q h m g_y alpha beta
+3 2 5 7 1 (1, 2, 2, 2) (1, 3, 3)
+3 2 5 6 2 (1, 1, 1, 1, 2) (3, 3)
+4 3 3 6 1 (3, 3) (1, 1, 4)
+4 3 4 9 1 (3, 3, 3) (1, 4, 4)
+4 3 4 8 2 (1, 1, 3, 3) (4, 4)
+6 5 2 6 2 (1, 5) (3, 3)
+6 5 3 12 2 (2, 10) (12,)
+7 5 2 7 2 (1, 1, 5) (7,)
+7 6 2 8 2 (2, 6) (1, 7)
+7 6 2 7 3 (1, 3, 3) (7,)
+7 6 2 7 3 (2, 2, 3) (7,)
+7 6 3 14 2 (2, 6, 6) (7, 7)
+9 8 2 12 2 (4, 8) (3, 9)
+checked 13 numerical rows, m <= 14
+Running weighted8.py
+single piece t=1: row B^2 strict^2 length K.B Hodge bound boundary K^2
+1 7/6 0 3 -2 24/7 24/7
+2 1 -1 4 -1 1 1
+3 1/2 -1 6 -1 2 2
+4 3/4 0 3 -2 16/3 16/3
+5 2/3 0 2 -4/3 8/3 2
+6 1/5 -1 3 -2/5 4/5 -1
+8 1/5 -1 4 -3/5 9/5 1
+9 4/21 -1 7 -2/3 7/3 2
+10 1/6 -1 3 -1/3 2/3 -2
+11 1/6 -1 3 -1/3 2/3 0
+12 1/3 0 1 -5/3 25/3 8
+13 1/6 -1 3 -1 6 6
+Running ninth8.py
+two pieces, row 1 [((((1,), (1,)), ((2, 2, 2), (3, 3))), (0, 1)), ((((1, 2), (3,)), ((2, 2), (1, 3))), (0, 1))]
+two pieces, row 2 [((((1, 2), (3,)), ((1, 1, 1), (3,))), (0, 1))]
+two pieces, row 3 []
+two pieces, row 4 []
+two pieces, row 5 [((((1, 3), (4,)), ((1, 3), (4,))), (0, 0))]
+G109 Jacobian and root difference coefficients: [d3, 2*a*d3, a**2*d3 + c*d2, a*c*d2 + c*d3, c**2*d1]
+Running fourth8.py
+G111: (D^2,K.D,delta) 21 -11 6 Jacobian coefficients checked.
+G111b: integral -2*z**2 + 2/(3*z) + 4/z**4
+Running bridge8.py
+G113-114: row n determinant projected_K^2 K.B*
+1a 1 6 10/3 -2
+1a 2 -5 16/5 -2
+1a 3 4 3 -2
+1a 4 -3 8/3 -2
+1a 5 2 2 -2
+1a 6 -1 0 -2
+1b 1 5 17/5 -2
+1b 2 -3 10/3 -2
+1b 3 1 3 -2
+2 1 -12 2/3 -1
+2 2 8 0 -1
+2 3 -4 -2 -1
+5 1 -5 2 -4/3
+5 2 4 2 -4/3
+5 3 -3 2 -4/3
+5 4 2 2 -4/3
+5 5 -1 2 -4/3
+G115-116: intersections checked, 2H* = [2, 1, 2, 3, 4, 3, 2, 1] f.D' = 2
+Running residual8.py
+6 (4, 5, 6, 7, 8, 10, 19) [(19, 3), (20, 6), (21, 5), (22, 8), (23, 8), (24, 11), (25, 11), (26, 13), (27, 13), (28, 17), (29, 15), (30, 18), (31, 15), (32, 17), (33, 13), (34, 14), (35, 10), (36, 10)] 207
+7 (3, 4, 5, 6, 7, 8, 10, 19) [(19, 11), (20, 15), (21, 16), (22, 20), (23, 21), (24, 27), (25, 29), (26, 35), (27, 38), (28, 45), (29, 49), (30, 56), (31, 58), (32, 65), (33, 63), (34, 66), (35, 62), (36, 64)] 740
+8 (2, 3, 4, 5, 6, 7, 8, 10, 19) [(19, 35), (20, 45), (21, 52), (22, 64), (23, 72), (24, 92), (25, 102), (26, 119), (27, 139), (28, 170), (29, 187), (30, 222), (31, 245), (32, 292), (33, 304), (34, 349), (35, 370), (36, 399)] 3258
+9 (1, 2, 3, 4, 5, 6, 7, 8, 10, 19) [(19, 182), (20, 231), (21, 277), (22, 350), (23, 418), (24, 516), (25, 615), (26, 734), (27, 874), (28, 1034), (29, 1218), (30, 1459), (31, 1700), (32, 2000), (33, 2308), (34, 2686), (35, 3075), (36, 3493)] 23170
+Running reciprocal8.py
+reciprocal match: l 4 s 2 p 13 terms 5
+reciprocal match: l 4 s 3 p 13 terms 36
+reciprocal match: l 5 s 2 p 17 terms 5
+reciprocal match: l 5 s 3 p 17 terms 22
+reciprocal match: l 5 s 4 p 17 terms 143
+reciprocal match: l 8 s 2 p 29 terms 5
+reciprocal match: l 8 s 3 p 29 terms 17
+reciprocal match: l 8 s 4 p 29 terms 41
+reciprocal match: l 8 s 5 p 29 terms 125
+reciprocal match: l 8 s 6 p 29 terms 546
+reciprocal match: l 8 s 7 p 29 terms 3763
+reciprocal match: l 10 s 2 p 37 terms 5
+reciprocal match: l 10 s 3 p 37 terms 17
+reciprocal match: l 10 s 4 p 37 terms 41
+reciprocal match: l 10 s 5 p 37 terms 81
+reciprocal match: l 10 s 6 p 37 terms 207
+reciprocal match: l 10 s 7 p 37 terms 740
+reciprocal match: l 10 s 8 p 37 terms 3258
+reciprocal match: l 10 s 9 p 37 terms 23170
+Running power8.py
+s 6 weights (4, 5, 6, 7, 8, 10, 19) terms 207
+  D=40 rows=84 cols=107 null=24
+  D=44 rows=151 cols=151 null=13
+vanishing power 11 det 8 sha256 15c56195cda3e572129848877aeb8e86930ec86a4a8e84005f7b62f6f8db4114
+s 7 weights (3, 4, 5, 6, 7, 8, 10, 19) terms 740
+  D=42 rows=277 cols=457 null=183
+  D=45 rows=451 cols=613 null=173
+  D=48 rows=708 cols=823 null=144
+  D=51 rows=1082 cols=1077 null=67
+  D=54 rows=1609 cols=1410 null=7
+vanishing power 18 det 7 sha256 ccef73d0da6ce7b9544db291813f3d60dfd7af49227e0e4c69bedd6380f253af
+s 8 weights (2, 3, 4, 5, 6, 7, 8, 10, 19) terms 3258
+  D=40 rows=577 cols=1717 null=1141
+  D=42 rows=854 cols=2174 null=1324
+  D=44 rows=1239 cols=2733 null=1505
+  D=46 rows=1765 cols=3413 null=1674
+  D=48 rows=2473 cols=4236 null=1818
+  D=50 rows=3415 cols=5225 null=1918
+  D=52 rows=4652 cols=6408 null=1956
+  D=54 rows=6261 cols=7818 null=1910
+  D=56 rows=8330 cols=9489 null=1756
+  D=58 rows=10969 cols=11463 null=1470
+  D=60 rows=14305 cols=13785 null=1027
+  D=62 rows=18489 cols=16504 null=403
+  D=64 rows=23698 cols=19679 null=2
+vanishing power 32 det 21 sha256 39e33615af3f14e034414d8aa897dd1b816bd75b0ecd8d5a30bb27d7b5a7a6d3
+Quick checks passed. Run lift8.py separately for native tests.
