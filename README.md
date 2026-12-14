@@ -1,5 +1,16 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第五卷 · 双覆盖、边界树与解析规范形
+
+**一般二维雅可比猜想仍未解决。** [47 页中文论文](research/bounds-20261214/book.pdf) · [手稿和源码](research/bounds-20261214/) · [现状](research/STATUS.md) · [证明依赖](research/PROOF_DEPENDENCIES.md) · [复算](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
+
+- [一般曲线](research/bounds-20261214/singular5.md)。任取两条非平行非固有值分量，其方程给出次数等于仿射交数的有限映射。交数为二时有双覆盖描述，允许奇异支。
+- [两分量界](research/bounds-20261214/uniform5.md)。在完整集合恰有两条非平行浸入分量的假设下，本卷手证给出 $N\le\max(\delta_1,\delta_2)$，其中 $\delta_i$ 为仿射自交数。新末端论证尚需复审。
+- [解析右等价](research/bounds-20261214/normal5.md)与[有限 Laurent 系数](research/bounds-20261214/gap5.md)。前者针对光滑源解析芽。后者给一般 Keller 对的一组可逆充分条件，并说明为何不能反用。
+- [固定曲线](research/bounds-20261214/seven5.md)。在前卷分类、群作用及拼合输入下，六次七阶表的 437,989 组三伴随选择均有条件排除。高次数与四条及以上尚有遗漏。
+
+第四卷 A16 末段有重复且前两份外和错误，见[第五卷 A20 勘误](research/bounds-20261214/audit5.md)。
+
 ## 第四卷 · 漏片权、消失环与根簇分裂
 
 **一般二维雅可比猜想仍未解决。** [87 页中文论文](research/seven-20261214/book.pdf) · [32 章证明与计算](research/seven-20261214/) · [状态](research/STATUS.md) · [依赖](research/PROOF_DEPENDENCIES.md) · [核验](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)

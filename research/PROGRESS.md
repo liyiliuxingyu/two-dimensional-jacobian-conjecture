@@ -1,5 +1,15 @@
 # 研究进展
 
+## 第五轮 · 2026-12-14
+
+从 [第四卷研究头 e507836](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/commit/e5078363d6346c18258be568eca1b67e1c265e84) 派生。启动核对 main 为 1252503，前三份 PR 依次包含上一份历史，第四卷 PR 为 [#3](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/3)，均未合并。远端匹配标签接口列出三项，Releases 列出四项，两份归档的标签拼写不同。未覆盖旧归档或更改默认分支。
+
+1. [G25](bounds-20261214/finite5.md) 先在每条有限纤维上数零极，再以结式首系数证整性。随后 [G36](bounds-20261214/singular5.md) 发现分离间隙只需导数次数，可取消浸入性。
+2. [G27](bounds-20261214/end5.md) 独立推导 G24 所需的精确轨道比例。由参数法坐标得到幂次，结合源边界的点爆破顺序得到 G29。由此把交数计算回退到自身最大首差层，辅以末级互素和小交数分类，得到 [G39](bounds-20261214/uniform5.md)。
+3. [A20](bounds-20261214/audit5.md) 复核根簇判据并独立构造指定作用的否例。A21 取全体非负 Laurent 部分，A24 由此给出规范化的解析流。A23 比较判别式在零和无穷端的阶。[A26–27](bounds-20261214/gap5.md) 另对一般 Keller 对分析首面。
+4. [B6-6](bounds-20261214/triple5.md) 修复接近原点的实射线避让，覆盖 333549 个三伴随选择。[B6-7、8](bounds-20261214/seven5.md) 再覆盖 280 和 104160 个，合计恰为组合数。
+5. [第五卷论文](bounds-20261214/book.pdf) 与[验证记录](VERIFICATION.md) 分别保存论证和复算范围。[下一轮](NEXT_TASK.md) 从复核和未排除的首面继续。
+
 ## 2026-12-14 · 第四轮
 
 复核 main@1252503、两个未合并研究 PR 和历史包，沿 [第三轮头 439cddc](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/commit/439cddc09e7c8ab3114d14c9055c3bc3c44cdecd) 建 research/20261214-seven。核对研究分支、三个标签、四个 Releases，按第二轮的[档案清单](contact-20261214/inventory.log)复用原稿及嵌套工程。预检原卷校验和、重建 5,115 段证书、重跑第三卷脚本。保留此前 PR 的全部祖先，不覆盖基准。

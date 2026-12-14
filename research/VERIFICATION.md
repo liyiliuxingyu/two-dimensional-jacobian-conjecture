@@ -1,5 +1,30 @@
 # 验证记录 · 2026-12-14
 
+## 第五卷复算
+
+Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0。仓库根目录分别运行以下命令，均已检查退出状态。须开启 Python 断言。Lean 沿用第四卷预编译 Mathlib 设置。
+
+```sh
+python -B research/bounds-20261214/verify.py
+lean research/bounds-20261214/Bounds.lean
+```
+
+[复算入口](bounds-20261214/verify.py)及[七个脚本输出](bounds-20261214/verify.log)。程序核对指定身份式、曲线样本及区间条件。没有将有限试验用于推出一般性。旧压缩工程的 5115 项重建采用第四卷的记录，未重新生成原始资料。
+
+| 程序 | 实际核验 |
+|---|---|
+| [proofchecks5](bounds-20261214/proofchecks5.py) | 两个双覆盖和 24 组曲线结式，9926 个末级整数间隙、10786 组末端参数，二次型改变量，四阶消去和 48 组加权散度。 |
+| [self5](bounds-20261214/self5.py) | 960 个中心模型、5412 组 Riemann–Hurwitz 算术、15016 个交换置换和六对曲线。交数依次为 20、28、10、28、20、28。未验证解消或拓扑。 |
+| [audit5](bounds-20261214/audit5.py) | 外和及末阶、严格二次规范例、二阶作用的 $3a^5/2$ 障碍、无作用见证的 $-27/112$ 和 $-27/2$。 |
+| [top5](bounds-20261214/top5.py) | 叶权递推与端点极限、4380 个有理不等式、五组多项式规范对。未检验所有反向树。 |
+| [gap5](bounds-20261214/gap5.py) | 9 个复合自同构各取三条切片，5 个最大公因数例各取两条切片，另对 A27 的角方程和首项做符号化简。 |
+| [triple5](bounds-20261214/triple5.py) | 重算 B6-5 的 154 段。B6-6 复路 259 段，正实路 $1+53+1$ 段，外路 $1+148+131$ 段。 |
+| [seven5](bounds-20261214/seven5.py) | B6-7 的 64 和 $1+217$ 段，B6-8 的 201、12、$9+1$、$1+244$ 段。三伴随分类数 $333549+280+104160=\binom{139}3$，前项由上一程序给出。此为按轨道和选择规则计数，没有逐一构造 437989 个覆盖。 |
+
+**Lean 4.37.0-rc2**，Mathlib f1d23bf8abfec4356d6244d4312d37a6d53bc89a。[源文件](bounds-20261214/Bounds.lean)及[输出](bounds-20261214/lean.log)。normalJet 检查有限截断的阶数，lastGap 检查两个不等整数的乘积，terminal、matched、self 检查 G31–32 的数值推论，largeIntersection、oneTied 检查 G39 的两种乘积估计。七项只引用 propext、Classical.choice 和 Quot.sound。Lean 中的几何不等式均为显式假设，解析、拓扑与曲面证明没有整体形式化。
+
+**中文论文。** 在 research/bounds-20261214 中运行 `python -B make_chapters.py` 后两次运行 `xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex`。沿用 TeX Live 2026 和 Fandol，未见溢出版心或缺字警告。已用 pdftotext、pdftoppm 检查 [47 页 PDF](bounds-20261214/book.pdf)，抽查第 1、2、13、37、47 页。SHA-256 为 a125484fbb9107f16b7accbfcf8e5b0e24015bfe9c3c0d5b42cb145509e3f55b。
+
 ## 第四卷复算
 
 本轮 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0。沿用前卷依赖，须开启断言。以下命令在仓库根运行。已执行并检查退出状态。
