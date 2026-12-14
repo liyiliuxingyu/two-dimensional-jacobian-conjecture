@@ -1,5 +1,29 @@
 # 验证记录 · 2026-12-14
 
+## 第六卷复算
+
+在 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0 下，从仓库根运行，不关闭断言。第五卷的七项另已重跑，见 [previous.log](levels-20261214/previous.log)。第六卷九个脚本全部通过，见 [verify.log](levels-20261214/verify.log)。
+
+```sh
+python -B research/levels-20261214/verify.py
+lean research/levels-20261214/Families.lean
+lean research/levels-20261214/Ends.lean
+```
+
+- [audit6.py](levels-20261214/audit6.py) 测 720 个置换模型、240 个形式根簇和 54,726 项整除。[families6.py](levels-20261214/families6.py) 核对四个次数的参数图及雅可比，另有 173,603 项互素检验和 29,232 组数字条件。均未判定几何可实现性。
+- [lower6.py](levels-20261214/lower6.py) 计 2,848 次转移、59,940 组终端参数和 529 组自同构对照。[section6.py](levels-20261214/section6.py) 核验两张图及除子次数。[jets6.py](levels-20261214/jets6.py) 验证显式基的四个元素、两条逆公式及行列式全部系数，并对照 906,000 行的维数。
+- [eliminate6.py](levels-20261214/eliminate6.py) 在有理数域或二次数域中消元，再在素数 1009 下对齐次系数矩阵作精确行消元。$j=1,\ldots,5$ 用权 $6,20,21,27,33$，列满秩分别为 $2,20,63,277,1060$。第二个参数的两个有理根分别计算，另外四个参数每个取一共轭代表。结论依赖 [A43–44](levels-20261214/rank6.md) 的权、非零斜率与子式提升。
+- [four6.py](levels-20261214/four6.py)、[more6.py](levels-20261214/more6.py)、[block6.py](levels-20261214/block6.py) 使用前卷脚本，近似值只用于寻找区间或逆矩阵。四伴随总数 $\binom{139}4=14891626$。最后一条直弧的 278 段连续追踪通过，但另一支阻挡证书也通过。不得把程序退出成功理解成这条路径可用。
+- Lean 4.37.0-rc2，沿用前卷的 Mathlib 预编译环境。[Families](levels-20261214/lean.log) 九项与 [Ends](levels-20261214/ends.log) 六项的依赖打印均只含 propext、Classical.choice、Quot.sound。它们验证局部算术和行列式，不含 Puiseux 归约、有限覆盖、拓扑、数域消元或整个猜想的形式证明。
+
+论文在 research/levels-20261214 内运行以下命令。已检查 XeLaTeX 输出无缺字及越界警告，用 Poppler 渲染 47 页，抽看封面、目录、秩表及卷末。提交版 [book.pdf](levels-20261214/book.pdf) 的 SHA-256 为 `853d5cd783cd0aec839f9237b5d0a6e706f119d39bc48eafed32f59651474ace`。
+
+```sh
+python -B make_chapters.py
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+```
+
 ## 第五卷复算
 
 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0。仓库根目录分别运行以下命令，均已检查退出状态。须开启 Python 断言。Lean 沿用第四卷预编译 Mathlib 设置。

@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第六卷 · 中间覆盖与无穷远的根簇
+
+**一般二维雅可比猜想仍未解决。** [中文论文，共 47 页](research/levels-20261214/book.pdf) · [第六卷推导与源码](research/levels-20261214/) · [状态](research/STATUS.md) · [依赖](research/PROOF_DEPENDENCIES.md) · [验证](research/VERIFICATION.md) · [下一轮起点](research/NEXT_TASK.md)
+
+- [一般 Keller 对](research/levels-20261214/lower6.md)的根簇按符号分开计算。总次数已约化且最大公因数恰为 16 时，得到[特殊纤维](research/levels-20261214/section6.md)和[四条一元恒等式](research/levels-20261214/basis6.md)。[满秩证书](research/levels-20261214/rank6.md)排除该系统的前五个参数。无界参数仍未解决。
+- [中间覆盖](research/levels-20261214/budget6.md)给出仿射交点限制。[四次情形](research/levels-20261214/quarter6.md)和[两条非平行浸入分量](research/levels-20261214/audit6.md)各有待复审的排除手证，使用的曲面和单值群不同。
+- [指定六次曲线的七阶表](research/levels-20261214/more6.md)在既有分类与拼合假设下累计处理 14,891,066 组四伴随选择。另有 560 组。[失败证书](research/levels-20261214/block6.md)记录了其中一条接入路径的实际阻挡。
+
+[九个计算脚本](research/levels-20261214/verify.log)和十五项 Lean 检查（[第一组](research/levels-20261214/lean.log)、[第二组](research/levels-20261214/ends.log)）只覆盖文中注明的步骤。旧卷、原稿和历史记录保留。
+
 ## 第五卷 · 双覆盖、边界树与解析规范形
 
 **一般二维雅可比猜想仍未解决。** [47 页中文论文](research/bounds-20261214/book.pdf) · [手稿和源码](research/bounds-20261214/) · [现状](research/STATUS.md) · [证明依赖](research/PROOF_DEPENDENCIES.md) · [复算](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
