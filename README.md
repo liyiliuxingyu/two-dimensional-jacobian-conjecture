@@ -1,5 +1,17 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第八卷 · 纵纤维的亏格与六片覆盖
+
+**一般二维雅可比猜想仍未解决。** [中文研究稿，101 页](research/boundary-20261215/book.pdf) · [全部材料](research/boundary-20261215/) · [研究状态](research/STATUS.md) · [依赖](research/PROOF_DEPENDENCIES.md) · [复算](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
+
+本卷研究任意中间函数域，也允许取整个原源函数域。$m$ 为对目标的次数。固定目标坐标 $x$，将配套坐标 $y$ 消项，使 $\deg(y\circ F)/\deg(x\circ F)=q/p$ 为既约非整数。记 $g_x$ 为一般 $x$ 纤维的光滑完备模型的亏格。
+
+- [纵无穷截面](research/boundary-20261215/vertical8.md)、[外部旋转](research/boundary-20261215/outer8.md)与[微分估计](research/boundary-20261215/stable8.md)给出 $m>1$ 时 $g_x\ge1$，若 $q<p$ 则 $g_x\ge2$ 的手证稿。
+- **在前卷和本卷所列几何输入成立时，若 $m\ge6$ 且 $q<p$，则 $g_x\ge4$。** 亏格二只剩的[六片数值行](research/boundary-20261215/model8.md)由三次临界方程排除。亏格三的[十三行](research/boundary-20261215/next8.md)逐项分析了单外片和双外片，见 [G116b 汇总](research/boundary-20261215/third8.md)。尚无对任意亏格的排除。
+- [五片独立复核](research/boundary-20261215/audit8.md)、[多条分歧曲线](research/boundary-20261215/general8.md)、[固定表五伴随](research/boundary-20261215/bend8.md)与[公因数十六分支的参数九](research/boundary-20261215/lift8.md)另有推导和可复算脚本。最大矩阵待独立完整复验。
+
+[十五个常规脚本](research/boundary-20261215/verify.log) · [十九项 Lean 引理](research/boundary-20261215/lean.log) · [整数运算](research/boundary-20261215/native.log) · [参数九最大矩阵](research/boundary-20261215/nine.log)。
+
 ## 第七卷 · 五片覆盖与一元递推
 
 **二维雅可比猜想仍未解决。** [中文论文，43 页](research/recurrence-20261214/book.pdf) · [本卷全部材料](research/recurrence-20261214/) · [状态](research/STATUS.md) · [依赖](research/PROOF_DEPENDENCIES.md) · [验证](research/VERIFICATION.md) · [继续研究](research/NEXT_TASK.md)

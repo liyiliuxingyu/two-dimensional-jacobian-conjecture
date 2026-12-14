@@ -1,5 +1,45 @@
 # 验证记录 · 2026-12-14
 
+## 第八卷 · 2026-12-15
+
+从仓库根目录执行，保留断言。环境为 Python 3.12.16、SymPy 1.14.0、NumPy 2.3.5、Lean 4.37.0-rc2 和配套预编译 Mathlib。上轮 [九个常规程序](boundary-20261215/previous.log)、Weights.lean 和 pivot7.py 参数一至七已重跑。第七卷参数八大消元本轮未重跑。
+
+~~~sh
+python -B research/boundary-20261215/verify.py
+lean research/boundary-20261215/Bounds.lean
+~~~
+
+| 文件 | 实验及其边界 |
+|---|---|
+| [verify.log](boundary-20261215/verify.log) | 15 个脚本。audit8 不用 Smith，复核 15 行及 17 个轨道。cable8 直接检查前四个参数的整数关系，斜率式另检至 200。transfer8 复核微分和转移式。bend8 核对指定表的区间及组合计数。 |
+| 同一日志中的几何计算 | six8、two8 复算端部和二重覆盖。model8 核对临界方程及有理数域单位理想。next8 核对 13 行。weighted8、ninth8、fourth8、bridge8 检查交数、根差、雅可比、留数及双片解消图。均不能独立验证曲面模型或排除范围。 |
+| [Bounds.lean](boundary-20261215/Bounds.lean)、[lean.log](boundary-20261215/lean.log) | 19 项声明，依赖输出仅 propext、Classical.choice、Quot.sound。末三项是 G116 中链系数不等式和两条分歧时的整数矛盾。没有形式化全部解析估计、曲面理论或一般猜想。 |
+| [power.log](boundary-20261215/power.log) 及常规日志 | residual8 与 reciprocal8 的递推在 $l=10,s=9$ 比对 23170 个非零项。power8 使用有界分段内积，要求完整 binary32 乘加，不可混用降低精度的矩阵乘法。$s=6,7,8$ 的目标幂为 11、18、32，零度为 13、7、2。 |
+
+### 独立整数运算与参数九
+
+另用 Zig 0.14.1 的 C 编译器，在支持 AVX512F、BW、VNNI 的 Windows 主机执行。原生库和大矩阵是运行产物。以下命令使用与本轮相同的处理器目标，需要匹配指令集。大例单列，建议预留至少 48 GB 可用内存。
+
+~~~sh
+zig cc -O3 -march=znver5 -shared research/boundary-20261215/fast8.c -o fast8.dll
+python -B research/boundary-20261215/lift8.py fast8.dll test 6 7 8
+python -B research/boundary-20261215/lift8.py fast8.dll 9
+~~~
+
+[小例及内核验证](boundary-20261215/native.log)与第一算法的零度和目标幂一致。两种消元共用方程，方程另由倒置递推验证。[大例](boundary-20261215/nine.log)为权 75 的 $737079\times577227$ 矩阵，保留约束 $74591\times43849$，秩 43844，核维数五，首坐标恒零。此处秩指保留约束矩阵，原矩阵秩为 577222。仅对最大例完成一次整数消元。尚缺可脱离该消元器复验的行组合，详见 [A67–68](boundary-20261215/lift8.md)。
+
+### 论文
+
+在 research/boundary-20261215 目录运行以下命令。使用带 Fandol 字体、ctexbook 和 XeLaTeX 的 TeX 环境。此轮构建设置 SOURCE_DATE_EPOCH=1797264300 和 FORCE_SOURCE_DATE=1。不同 TeX 发行版生成的 PDF 字节可能不同。
+
+~~~sh
+python -B make_chapters.py
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+~~~
+
+[PDF](boundary-20261215/book.pdf) 共 101 页，含 34 章。第二遍日志未见缺字、越栏或警告。抽查目录、表格、七链限制、结论和复算页。此版 SHA-256 为 4f445e04c7f4e53910524abfad33cf828d11a1a9423318133989d9a91ad87138。
+
 ## 第七卷复算 · 2026-12-14 启动
 
 在仓库根运行，保留 Python 断言。此次使用 Python 3.12.16、SymPy 1.14.0、NumPy 2.3.5、OpenBLAS 全精度双精度乘加和 mpmath 1.3.0。已将[第六卷九项](recurrence-20261214/previous.log)及该卷两份 Lean 输出与上轮记录对照。
