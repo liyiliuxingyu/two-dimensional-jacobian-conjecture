@@ -7,7 +7,7 @@
 将使用以下两个外部输入。
 
 1. Grauert–Remmert 有限覆盖延拓定理，采用 [Ghigi–Tamborini 定理 7.4 及推论 7.5](https://research-portal.uu.nl/files/243981114/A_topological_construction_of_families_of_Galois_covers_of_the_line.pdf#page=22) 的版本。连通复流形中闭解析子集的稠密补集上的有限无分歧覆盖具有唯一的正规解析有限延拓。拓扑覆盖在每张局部片上用投影拉回复结构，得到所需的无分歧解析覆盖。
-2. [Mumford 正规曲面光滑判据，原文开头的定理](https://www.dam.brown.edu/people/mumford/alg_geom/papers/1961a--TopSingSurface-NumDam.pdf#page=2)，亦见[复曲面奇点版本，定理 2.11](https://research.tue.nl/files/332924419/2405.03475v1.pdf#page=27)。复维二的正规解析芽若拓扑同胚于开四球的芽，则该点光滑。以下两次使用都先确认正规性。
+2. [Mumford 正规曲面光滑判据，原文开头的定理](https://www.dam.brown.edu/people/mumford/alg_geom/papers/1961a--TopSingSurface-NumDam.pdf#page=2)，亦见[复曲面奇点版本，定理 2.11](https://arxiv.org/pdf/2405.03475#page=26)。复维二的正规解析芽若拓扑同胚于开四球的芽，则该点光滑。以下两次使用都先确认正规性。
 
 ## 目标同胚可保第一坐标
 
