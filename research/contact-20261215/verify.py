@@ -20,6 +20,10 @@ checks = (
     "term12.py",
     "free12.py",
     "quartic12.py",
+    "slope12.py",
+    "rescue12.py",
+    "laurent12.py",
+    "table12.py",
 )
 for name in checks:
     print("Running", name, flush=True)

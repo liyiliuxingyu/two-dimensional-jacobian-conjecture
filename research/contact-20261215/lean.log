@@ -1,0 +1,8 @@
+'ContactAudit.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactAudit.pivot_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactAudit.pivot_two_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactAudit.pivot_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactAudit.pivot_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactAudit.sixth_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactAudit.no_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactAudit.contact_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
