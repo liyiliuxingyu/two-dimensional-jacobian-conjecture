@@ -131,4 +131,25 @@ theorem finalPair {K : Type} [Field K] (b : K)
 
 #print axioms extraJet
 #print axioms finalPair
+/- G116. An effective divisor in |f-H| would give integral chain multiplicities. -/
+theorem chainSeven (a b c d e f g : ℤ)
+    (h1 : b ≤ 2*a) (h2 : a+c ≤ 2*b) (h3 : b+d ≤ 2*c)
+    (h4 : c+e+1 ≤ 2*d) (h5 : d+f ≤ 2*e)
+    (h6 : e+g ≤ 2*f) (h7 : f ≤ 2*g) (hH : d ≤ 2) : False := by
+  have hl : 3*d ≤ 4*c := by omega
+  have hr : 3*d ≤ 4*e := by omega
+  have hd : d = 2 := by omega
+  rw [hd] at hl hr h4
+  omega
+
+theorem branchTwo (I delta : ℤ) (hI : I ≥ 4) (hd : delta ≥ 0)
+    (ha : delta + I = 7) (he : 2 ∣ I) (hs : 14-I+2*delta < 16) :
+    I = 6 ∧ delta = 1 := by omega
+
+theorem mixedTriple (a b I : ℤ) (ha : 3*a+I=6)
+    (hb : 2*b+2*I=6) (ht : 4*a+b+4*I=17) : False := by omega
+
+#print axioms chainSeven
+#print axioms branchTwo
+#print axioms mixedTriple
 end Bounds
