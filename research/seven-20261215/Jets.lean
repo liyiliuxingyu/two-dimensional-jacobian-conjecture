@@ -65,6 +65,27 @@ theorem noLoss (k s u v g : ℤ) (hk : 2 ≤ k) (hs : 1 ≤ s)
   simp only [mul_one] at bound
   omega
 
+/- G140a. The two possible indices in the transverse local chart. -/
+theorem transverse (r d : ℤ) (idx : r = 1 ∨ r = 2)
+    (ordinary : r = 1 → 2*d = 0)
+    (singular : r = 2 → 2*d = -1) : r = 1 ∧ d = 0 := by omega
+
+/- G143. Denominators cleared in the two weight inequalities.
+   a/b is lambda, c/b the pole order L, and r the fiber multiplicity. -/
+theorem growth (a b c r j l : ℤ)
+    (ha : 0 < a) (hb : 0 < b) (hr : 0 < r) (hl : 1 ≤ l)
+    (order : a ≤ c) (ineq : r*a*(j-l) ≥ (r*c+b)*l) :
+    2*l+1 ≤ j := by
+  have p := mul_pos hr ha
+  have q := mul_le_mul_of_nonneg_right (mul_le_mul_of_nonneg_left order hr.le)
+    (show 0 ≤ l by omega)
+  have k := mul_pos hb (show 0 < l by omega)
+  by_contra h
+  have bound := mul_le_mul_of_nonneg_left (show j-l ≤ l by omega) p.le
+  linarith only [q,k,bound,ineq]
+
+#print axioms transverse
+#print axioms growth
 #print axioms firstPair
 #print axioms thirdPair
 #print axioms jointPivot

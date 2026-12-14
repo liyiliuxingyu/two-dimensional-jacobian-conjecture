@@ -42,8 +42,8 @@ $$
 $$
  \begin{aligned}
      s&\mid\gcd\bigl((n_i)_i,(l_j)_j\bigr),\qquad s^2\mid m,\\
-     h&=\sum_i(t_i f_i+n_i)-2s+2sg_0 .                       \tag{138a}
- \end{aligned}
+     h&=\sum_i(t_i f_i+n_i)-2s+2sg_0 .
+ \end{aligned}\tag{138a}
 $$
 这里 $s^2\mid m$ 由 $s\mid t_i,N_i$ 对每片成立及 $m=\sum_i t_i N_i$ 得到。等式的分歧总数为 $h$，因为在该根标记上每条轴贡献 $l_j$ 个参数，每个局部横向指数为 $e_j$。总次数由各边界投影求和为 $\sum_i t_i f_i$。按 G85 取一组代表盘，普通一次盘及其边不改变图的一阶 Betti 数，故
 $$

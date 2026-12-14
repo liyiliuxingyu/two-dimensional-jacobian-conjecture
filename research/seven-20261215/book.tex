@@ -1,0 +1,95 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 七片余表与无穷接入点},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}七片余表与无穷接入点}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第十卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 七片余表与无穷接入点\par}
+\vspace{5mm}
+{\Large 单轴纤维化、分歧交数与多分量截断链\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+设 $F$ 为复平面 Keller 映射，在函数域扩张中取任一中间域，允许取原源函数域。相对目标次数记为 $m$。在目标多项式坐标 $X,Y$ 中取既约次数比
+\[
+      \deg(Y\circ F)/\deg(X\circ F)=q/p<1 .
+\]
+两方向一般紧纤维的亏格记为 $G,H$。
+
+\noindent\textbf{亏格四。}
+复核第九卷的桥、三叉与五次域计算。对第四行三类共六项，分别用平面三次曲线、三条直线和三截面上的有理函数重建临界方程。在所列输入下得到 $m\ge6$ 时 $G\ge5$，并列出下一层的二十九行必要数据。
+
+\medskip
+\noindent\textbf{不限亏格的约束。}
+修正非约化主边界对典范除子的贡献，用交型证明真正分歧轴在加权正规化上共有一个无穷点。由此计算特殊圆周数，再研究一条二重真轴何时给出射影直线纤维化。
+
+\medskip
+\noindent\textbf{多分量。}
+通过二色树和幂差构造不同次数的有限截断链，并在同层加入多条曲线。相应排除依赖固定内组和单支条件。
+
+\medskip
+\noindent\textbf{结论范围。}
+各章注明几何依赖与计算边界，完整证明链仍待独立复核。尚未证明或否定一般二维雅可比猜想。
+
+\tableofcontents
+\mainmatter
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\backmatter
+\chapter*{输入、证书与复核}
+\addcontentsline{toc}{chapter}{输入、证书与复核}
+\section*{外部输入}
+原正规化边界、统一化图与中间曲面下降依第六卷 G44–53。参见
+\href{https://www.math.univ-toulouse.fr/~orevkov/jc86.pdf#page=2}{\textcolor{pine}{Orevkov，引理 2.1 与第 5 节}}。
+非固有值集的参数次数比见
+\href{https://www.impan.pl/shop/en/publication/transaction/download/product/85283#page=2}{\textcolor{pine}{Nguyen Van Chau，定理 1}}。
+曲面 Euler 数与典范自交参见
+\href{https://www.i2m.univ-amu.fr/perso/frederic.mangolte/VAR-ENGLISH-2019-12-11.pdf#page=223}{\textcolor{pine}{Mangolte，定理 4.1.19 和 4.1.24}}，收缩参见
+\href{https://stacks.math.columbia.edu/tag/0C2N}{\textcolor{pine}{Stacks，引理 54.16.9}}。
+
+平面二色图的实现及三价树构造参见
+\href{https://pakovich.github.io/book.pdf#page=22}{\textcolor{pine}{Pakovich 与 Zvonkin，命题 2.9、2.12 和例 2.14}}。
+
+\section*{计算的覆盖范围}
+\texttt{verify.py} 依次调用十三个程序。前卷的独立行组合另有复核记录。几何建模、覆盖与截断的延拓及全局紧化仍依靠手证。\texttt{Jets.lean} 核对九条局部代数与整数结论。
+
+\section*{逐项核查}
+原文链接、逐行依赖、运算环境、风险与续研入口均在仓库中。不同卷的行号不能直接互换。
+\begin{quote}\small\ttfamily research/PROOF\_DEPENDENCIES.md\\research/VERIFICATION.md\\research/FAILED\_APPROACHES.md\\research/NEXT\_TASK.md\end{quote}
+\end{document}
