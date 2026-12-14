@@ -26,8 +26,8 @@ $$
 将 (149) 分别改写为
 $$
 \begin{aligned}
- 0={}&-3S^2+S(2\theta S-2X\theta X+w+6X^2)
-          -X^2\theta S+X^3\theta X-2wX^2-rw^3-3X^4,\\
+ 0={}&-3S^2+S(2\theta S-2X\theta X+w+6X^2)\\
+          &-X^2\theta S+X^3\theta X-2wX^2-rw^3-3X^4,\\
  0=G(U,X)={}&-3U^2+2U\theta U+2UX\theta X-3wU\\
              &+X^3\theta X+X^2\theta U+2wX\theta X+2w\theta U-rw^3 .
 \end{aligned}                                                    \tag{155}
