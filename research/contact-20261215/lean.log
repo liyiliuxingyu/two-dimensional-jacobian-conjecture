@@ -1,3 +1,6 @@
+'ContactAudit.node_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactAudit.relation_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactAudit.two_components' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ContactAudit.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ContactAudit.pivot_one' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ContactAudit.pivot_two_four' depends on axioms: [propext, Classical.choice, Quot.sound]

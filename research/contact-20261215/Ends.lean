@@ -1,5 +1,6 @@
 import Mathlib.Algebra.Field.Basic
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
 
@@ -65,6 +66,28 @@ theorem contact_bound (a : K) (h : 3*a^2-1600 = 0) :
   have bad : (1024000:K) = 0 := by linear_combination 3*a*k - 640*h
   norm_num at bad
 
+-- G171b. Numerical part only, given the two Chern class inequalities.
+theorem relation_degree (n a : ℤ) (hn : 6 ≤ n)
+    (ha : 1 ≤ a) (hs : 2*a ≤ n) (hc : a*(n-a) ≤ n+1) : a = 1 := by
+  by_contra h
+  have h2 : 2 ≤ a := by omega
+  have hn2 : 0 ≤ n-a-2 := by omega
+  have hprod : 0 ≤ (a-2)*(n-a-2) := mul_nonneg (by omega) hn2
+  nlinarith
+
+-- G174a. The two adjunction formulas give different values of one intersection.
+theorem two_components (a b i : ℤ) (hs : a+b=1)
+    (h1 : i=10+8*a) (h2 : i=10+8*b) : False := by
+  omega
+
+-- G176. Compare the sum and squared sum bound with adjunction.
+theorem node_family (q n b : ℤ) (hq : 3 ≤ q) (hb : b ≤ q)
+    (hn : n ≤ 2*q) : 0 < 6*q-2-b-2*n := by
+  omega
+
+#print axioms node_family
+#print axioms relation_degree
+#print axioms two_components
 #print axioms simple
 #print axioms pivot_one
 #print axioms pivot_two_four

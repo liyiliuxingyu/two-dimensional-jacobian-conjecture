@@ -63,6 +63,6 @@ $$
  k+\sigma l={}&-jT-(3cT+h)\sigma A/2,\\
  mT+n={}&-3T d_\sigma^2-(j+3c\sigma A/2)d_\sigma-l\sigma A/2\\
         &-(3cT+h)\sigma((B+a_0T)/2-A^2/8).
-\end{aligned}                                                   \tag{164}
+\end{aligned}                                                   \tag{163a}
 $$
 因此 $k,l,m,n$ 唯一确定。

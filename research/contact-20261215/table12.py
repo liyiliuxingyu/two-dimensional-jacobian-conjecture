@@ -1,4 +1,4 @@
-"""G170-171. Coarse row numbers are fixed by the tenth volume."""
+"""G170-176. Coarse row numbers are fixed by the tenth volume."""
 from collections import Counter
 from sympy import Matrix, diag, zeros
 from fractions import Fraction as Q
@@ -56,7 +56,7 @@ def intersection(b,arms):
     K=Matrix([-2-x for x in mat.diagonal()])
     return (K.T*mat.inv()*K)[0],mat.inv()[0,0]
 
-lost={53,115,120,122,123,125,126,128,129,130}
+lost={53,115,120,121,122,123,125,126,128,129,130}
 old=Counter()
 out=[]
 counts=Counter()
@@ -66,6 +66,12 @@ for k,r in enumerate(sorted(prev.coarse(5)),1):
         counts[(K,len(z))]+=1
         if K:
             assert (k,len(z)) in {(2,1),(2,2),(6,1),(31,1)}
+            continue
+        if k==115 and len(z)==2:
+            p,q,h,m,H,*_=r
+            assert (p,q,h,m,H)==(6,5,3,7,4)
+            assert [(u,v,w[:3]) for u,v,w in z]==[
+                ((1,),(1,),(1,1,1)),((1,5),(6,),(1,1,2))]
             continue
         if k not in lost or len(z)!=1:
             out.append((k,z))
@@ -77,6 +83,18 @@ for k,r in enumerate(sorted(prev.coarse(5)),1):
         assert KB==c+f*f/d and inv==1/d
         assert h==f+(p+q+1)*d
         print(k,"B",b,"arms",arms,"length",l,"KB",KB,"b2 >",9-l-KB)
+        if k==121:
+            assert (p,q,h,m,b,KB)==(8,7,2,7,-2,0)
+            assert arms==[[-2]*n for n in (7,3,1)]
+            # m_i multiplicities in K+H, contact from outside the four lines.
+            choices=[]
+            for m2 in [1,2]:
+                for m3 in range(1,m2+2):
+                    contact=[2-m2,2*m2-1-m3,2*m3-m2]
+                    if min(contact)>=0 and any(y>=x+1 for x,y in zip([1,m2,m3],contact)):
+                        choices.append((m2,m3,contact))
+            assert choices==[(2,3,[0,0,4])]
+            continue
         if k in (115,120,123,129):
             assert h<=5 and KB<=10-m-l+1
             continue
@@ -115,6 +133,25 @@ new=Counter(k for k,z in out)
 print("K,pieces",sorted(counts.items()))
 print("conditional remainder by row",sorted(new.items()))
 print("pieces",sorted(Counter(len(z) for k,z in out).items()))
-assert (len(old),sum(old.values()),len(new),len(out))==(29,60,18,46)
-assert all(old[k]-new[k]==1 for k in lost)
-assert all(len(z)>1 for k,z in out if k==115 or k==53)
+assert (len(old),sum(old.values()),len(new),len(out))==(29,60,16,44)
+assert all(old[k]-new[k]==1+(k==115) for k in lost)
+assert not new[115] and new[53]==1
+assert {k for k,z in out if len(z)==1}=={9,13,16,23,29,34,37,112}
+rows=sorted(prev.coarse(5))
+for k in new:
+    p,q,h,m,H,*_=rows[k-1]
+    assert p==q+1 and 2<=q<=4 and 4<=h<=9 and 6<=m<=15 and 2<=H<=3
+    assert (p==5)==(m==15)==(k==112)
+    assert (h==4)==(k==29)
+print("G176: slope, intersection and genus formulas")
+from sympy import symbols, cancel
+q,n,b=symbols("q n b")
+ks=7-q-n-b
+u=2*(q+1)
+kB=3-u*(q+2)/(q*(q+1))
+lk=ks+u*kB+2*(q-2)**2/q
+ls=ks+2*u*kB+u**2*(q+2)/(q*(q+1))+2*(q-2)**2/q
+assert cancel(lk-ks-4*q+14)==0 and cancel(ls-ks-10*q+8)==0
+assert cancel(1+(ls+lk-(2*n-2))/2-(6*q-2-b-2*n))==0
+assert ((q+1)**2-(n+1)-q*(q-1)-(3*q-n)).expand()==0
+print("G175-176 conditional counts and identities passed")

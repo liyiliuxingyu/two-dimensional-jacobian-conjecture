@@ -100,9 +100,11 @@ $$
 
 从 $v_c$ 继续下降，置 $\beta=z+p$。初值满足 $0<\beta_c\le v_c$，而且 $\beta_c<1/4$。确实若 $v_c\ge1/4$ 则用 (164b) 的 $p\le1/8$，否则用 (164m)。由 (164n)，紧接着的开线性段上 $\beta'=j-d\ge3$，这里又用 $j,d$ 记各段内的最低下标。只要 $\beta'\ge3$ 持续成立，$v$ 下降时 $\beta$ 严格下降，$p$ 增加，所以 $0<\beta<2p/3$ 直至 $\beta=0$。在这段范围内及右述终点
 $$
- 3z<-p,\qquad y=3z,\qquad S=4z<0,\qquad
+ \begin{gathered}
+ 3z<-p,\qquad y=3z,\qquad S=4z<0,\\
   0\le\beta\le\beta_c-3(v_c-v)\le v,\qquad
        v\ge2v_c/3\ge2q/5 .
+ \end{gathered}
 $$
 因此 $S+4p=4\beta<1$。又 $S/2+4p=2\beta+2p<1$；当 $v>2q/5$ 时由 (164b) 可见，在 $v=2q/5$ 时直接由 (164a) 有 $2p+2v\le1$，且因 $v<v_c$，有 $\beta<v$。故 (164g) 仍适用。
 

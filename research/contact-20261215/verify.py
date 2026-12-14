@@ -23,6 +23,7 @@ checks = (
     "slope12.py",
     "rescue12.py",
     "laurent12.py",
+    "last12.py",
     "table12.py",
 )
 for name in checks:

@@ -1,0 +1,103 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 尖点、接触阶与边界收缩},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}尖点、接触阶与边界收缩}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第十二卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 尖点、接触阶与边界收缩\par}
+\vspace{5mm}
+{\Large 亏格五的分歧轴与 Abel 方程的二进约束\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+设 $F$ 为复平面 Keller 映射。固定目标多项式坐标 $X,Y$，令 $q/p=\deg(Y\circ F)/\deg(X\circ F)<1$ 既约。记目标与源之间的中间正规化对目标次数为 $m$。本卷的几何筛选从第十卷 G139b 出发，取 $m\ge6$、$q>1$，且较高方向一般紧纤维亏格为五。
+
+\medskip
+\noindent\textbf{内片。}
+在外片表的六十条记录中，四条的内片和回路共贡献一个亏格。第六行复核第十一卷已有的排除。第三十一行从尖点截面环得到平面图，按行列式的无穷端分四种情况。第二行分开处理单支、平面相切双支和非平面双支。最后一种给出两条不同的排除路径。
+
+\medskip
+\noindent\textbf{单片。}
+转到内片和回路亏格为零的记录。用完整边界投影、光滑有理曲线收缩及截面构造继续筛选。对一端有简单极点、另一端两个正极阶相差二的 Laurent 多项式对，从射影闭包的偏导关系推出线性对称的障碍。依本卷手证，只剩十六行、四十四条分配，均有 $p=q+1$ 和 $2\le q\le4$。
+
+\medskip
+\noindent\textbf{无次数上界的必要条件。}
+在第十卷 G150 的全部初值下研究二进赋值。分别考察零常数项和常数项可被二整除的情形，追踪奇偶首式的支集与重数。部分负赋值仍允许存在。
+
+\medskip
+\noindent\textbf{研究状态。}
+以上应用依赖前卷的几何与代数输入。正文区分手证、符号计算和 Lean 核验，尚无完整的一般证明或真实反例。
+
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.85}\selectfont\tableofcontents\endgroup
+\mainmatter
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\backmatter
+\chapter*{输入、证书与复核}
+\addcontentsline{toc}{chapter}{输入、证书与复核}
+\section*{外部输入}
+原正规化边界、统一化图与中间曲面下降依第六卷 G44–53。参见
+\href{https://www.math.univ-toulouse.fr/~orevkov/jc86.pdf#page=2}{\textcolor{pine}{Orevkov，引理 2.1 与第 5 节}}。
+非固有值集的参数次数比见
+\href{https://www.impan.pl/shop/en/publication/transaction/download/product/85283#page=2}{\textcolor{pine}{Nguyen Van Chau，定理 1}}。
+曲面 Euler 数与典范自交参见
+\href{https://www.i2m.univ-amu.fr/perso/frederic.mangolte/VAR-ENGLISH-2019-12-11.pdf#page=223}{\textcolor{pine}{Mangolte，定理 4.1.19 和 4.1.24}}，收缩参见
+\href{https://stacks.math.columbia.edu/tag/0C2N}{\textcolor{pine}{Stacks，引理 54.16.9}}。
+
+加性纤维的分量数和极小方程见
+\href{https://arxiv.org/pdf/0907.0298#page=14}{\textcolor{pine}{Schütt 与 Shioda，第 4 节表 1}}。
+充足线丛的截面环见
+\href{https://stacks.math.columbia.edu/tag/01PR}{\textcolor{pine}{Stacks，28.27.11}}。形式函数定理见 \href{https://stacks.math.columbia.edu/tag/02OC}{\textcolor{pine}{Stacks，30.20.5}}。关系次数与整体 Tjurina 数的背景见
+\href{https://arxiv.org/pdf/1508.04954#page=1}{\textcolor{pine}{Dimca}}。G171 给出本卷所需的直接推导。单尖点分布的独立核对使用
+\href{https://arxiv.org/pdf/1304.1062#page=14}{\textcolor{pine}{Borodzik 与 Livingston，定理 6.5 及命题 6.7}}。
+
+Abel 方程的初值对照见
+\href{https://arxiv.org/pdf/1310.8249v3#page=7}{\textcolor{pine}{Valqui、Guccione 与 Guccione，式 (3.8)–(3.9)}}。本卷算术论证从前卷 G150 的系统出发，不增加未经推导的初值。
+
+\section*{复核入口}
+目录为 \texttt{research/contact-20261215}。用 \texttt{python -B replay12.py} 重跑计算并核对日志，增加 \texttt{--previous} 核对第十、十一卷常规输出。各程序以有理数、整数或注明关系的代数数为系数。第十卷枚举的接续程序为 \texttt{table12.py}。其中的余表取决于正文的手证。
+
+Lean 声明及其公理依赖见 \texttt{Ends.lean} 和 \texttt{lean.log}，范围是 G162d、G163g、G163i、G166c、G171b、G174a 和 G176 的部分代数步骤。几何构造、解析局部论证和赋值归纳尚未形式化。研究目录另有依赖表、失败记录及验证说明。
+
+各章由同目录中文原稿生成。修改原稿后运行 \texttt{make\_chapters.py}，再用 XeLaTeX 编译两遍。旧卷命题可按仓库依赖表定位。
+\end{document}
