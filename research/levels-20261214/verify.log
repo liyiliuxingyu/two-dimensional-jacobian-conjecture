@@ -73,4 +73,49 @@ Divided difference for k = 3 18
 D* 1 244
 New by degree: [0, 0, 0, 0, 16740, 39060, 35340, 16740, 3720, 0, 0, 0]
 Cumulative by degree: [1, 139, 9591, 437989, 14891066, 396961510, 1898533338, 2469975286, 1189597069, 235666991, 11935, 1085]
+Running jets6.py
+A39-41: polynomiality of four basis elements, inverse and nonpolynomial control.
+A42: two reconstructions and all five determinant coefficients verified symbolically.
+A41: independent numerical dimensions through j=300, rows: 906000
+Running block6.py
+Verified all crossing signs, degree-15 cutoff, and seven strict negative signs.
+Verified the real ray and mod-11 irreducibility of the degree-seven parameter polynomial.
+Verified one simple crossing, the marked positive ray, and both off-axis collisions.
+Verified the signed gap coefficient 1/72 for the two marked heights.
+K7 norm and local nonsquare verified.
+K7 real-height and orders 7,9 verified.
+Contraction test passed. U lies in (-1,0), V positive, c_7 nonzero.
+Discriminant positive on [0.35,infinity).
+Unique simple positive-ray crossing with t between 0.61 and 0.62.
+Contraction test passed. U lies in (-1,0), V positive, c_7 nonzero.
+K31 crossing precedes W and seventh coefficients are ordered.
+No rotated heights on D* segment, Bezoutian degree bound 28
+No rotated heights on D* segment, Bezoutian degree bound 29
+D* discriminant on positive real axis verified.
+3/5 0.000165666-5.57687e-05i +/- 1e-11 9
+4/5 0.000216496-8.27531e-05i +/- 1.3e-08 42
+93/100 0.000305065+0.000451994i +/- 1.6e-08 165
+947/1000 0.000118244+0.000395133i +/- 1.2e-08 7
+237/250 0.000109642+0.000389303i +/- 9.9e-09 1
+1 -3.40124e-11+2.52076e-11i +/- 2.7e-09 54
+real part of blocker ratio 0.32316+0.00179431i +/- 0.06
+end ratio 0.324454-0.00545363i +/- 4.6e-05
+end ratio 0.321514+0.00879223i +/- 4.3e-05
+Verified interior obstruction by another B height.
+Running eliminate6.py
+j = 1 D = 6 prime = 1009 leading 5*q**2/3 - 16*q/3 + 25/6
+  reduction of primitive element 19
+  8/5 - sqrt(6)/10 rank 2 columns 2
+j = 2 D = 20 prime = 1009 leading 3*q**2 - 7*q + 4
+  1 rank 20 columns 20
+  4/3 rank 20 columns 20
+j = 3 D = 21 prime = 1009 leading 13*q**2/3 - 80*q/9 + 121/27
+  reduction of primitive element 507
+  40/39 - sqrt(3)/13 rank 63 columns 63
+j = 4 D = 27 prime = 1009 leading 17*q**2/3 - 65*q/6 + 245/48
+  reduction of primitive element 460
+  65/68 - sqrt(15)/34 rank 277 columns 277
+j = 5 D = 33 prime = 1009 leading 7*q**2 - 64*q/5 + 289/50
+  reduction of primitive element 162
+  32/35 - sqrt(2)/14 rank 1060 columns 1060
 All calculation scripts passed.
