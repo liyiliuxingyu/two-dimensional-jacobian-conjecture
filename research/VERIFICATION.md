@@ -1,5 +1,40 @@
 # 验证记录 · 2026-12-14
 
+## 第十一卷 · 2026-12-15
+
+在仓库根目录启用断言。环境为 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0，Lean 4.37.0-rc2 及其匹配 Mathlib。Lean 需能直接导入 Mathlib。最短的模 41 复核只需要 Python 标准库。
+
+~~~sh
+python -B research/abel-20261215/verify_rows11.py
+python -B research/abel-20261215/replay11.py --previous
+python -B research/abel-20261215/estimate11.py
+~~~
+
+[比对脚本](abel-20261215/replay11.py)设置 SYMPY_GROUND_TYPES=python，依次重跑本卷及上卷的常规 Python 和 Lean 入口，对统一行尾后的完整文本逐字比较。见[四个摘要](abel-20261215/replay.log)、[上卷重跑](abel-20261215/previous.log)、[本卷六程序](abel-20261215/verify.log)及[十个声明](abel-20261215/lean.log)。两卷共 22 个常规程序和 21 项 Lean 声明。另加 --direct 可重做下列较大秩计算。单项可分别运行以下命令，PowerShell 下先把 SYMPY_GROUND_TYPES 设为 python。
+
+~~~sh
+python -B research/abel-20261215/verify.py
+lean research/abel-20261215/Abel.lean
+python -B research/abel-20261215/direct11.py
+~~~
+
+- [Abel.lean](abel-20261215/Abel.lean) 逐项列出公理依赖，仅出现 propext、Classical.choice、Quot.sound 或其子集。覆盖行列式分解、代数消元、恢复、原点系数、主元和逆图恒等式。未形式化全部局部环、几何或覆盖论证。
+- [direct.log](abel-20261215/direct.log) 对 $n=8$ 独立以模 1151 的首项根 455 运算。权 50 的秩 16576，按纯幂置零后权 48 的秩 65。大矩阵单独运行并保存结果。A71 的模 37 证书另见[第十卷的复算日志](seven-20261215/previous.log)。
+- [verify_rows11.py](abel-20261215/verify_rows11.py) 以倒序递推重新求方程和原行倍数，分别累加 4541、146182、9172715 个单项式乘积，得到 $b_7^{14},b_8^{22},b_9^{38}$，无须消元程序、矩阵转储或本机动态库。行次序、字母及伸缩见 [G154](abel-20261215/power11.md)。
+- [phase11.py](abel-20261215/phase11.py) 复核 44 对有序互素参数及混合六种次数的计数。[adic11.py](abel-20261215/adic11.py) 复核赋值证明中的代数恒等式。[end11.py](abel-20261215/end11.py)、[dual11.py](abel-20261215/dual11.py) 分别核对临界系数及独立三阶行列式、立方和轴上二次系数。[polar11.py](abel-20261215/polar11.py) 核对首层有理数表、四次转三次、判别式、基阶和负二图。几何输入及 G159j 的对偶化层推理仍为手证。
+- [estimate11.py](abel-20261215/estimate11.py) 和[结果](abel-20261215/estimate.log)单列。带符号级数只选试算权，不能用作实际秩。
+
+**可选重建行组合。** 已在支持 AVX-512 VNNI 的 x86-64 环境以 Zig 0.14.1 和 NumPy 2.3.5 运行下列流程。请在工作副本使用，生成器会重新写入三份同名系数文件。中间消元层默认位于临时目录。若自行设置 JC_TAPE，使用空目录。无需保存中间层即可独立复核。[生成日志](abel-20261215/trace.log)记录回代和最终摘要。分块字节内积的每段内维至多 1024，$40+1024\cdot40^2$ 小于有符号 32 位界，模运算后再进下一段。任何生成错误最终都由原行求和直接检出。
+
+~~~sh
+zig cc -O3 -march=znver5 -shared research/abel-20261215/mod41.c -o mod41.dll
+python -B research/abel-20261215/native11.py ./mod41.dll
+python -B research/abel-20261215/trace11.py ./mod41.dll 7 8 9
+python -B research/abel-20261215/verify_rows11.py
+~~~
+
+**论文。** 在 [本卷目录](abel-20261215) 运行 python -B make_chapters.py，再运行两次 xelatex -no-shell-escape -halt-on-error book.tex。本次以 Fandol 和 SOURCE_DATE_EPOCH=1797276000、FORCE_SOURCE_DATE=1 编译。[PDF](abel-20261215/book.pdf) 共 67 页，SHA-256 为 2fbc28213a62eb31943a7aaa5f97f5560adf2bb50d44904b069531e7e93d260c。抽看封面、目录、长公式、表格、共轭差与复核页，末次无溢出或缺字报告。
+
 ## 第十卷 · 2026-12-15
 
 [上卷重跑输出](seven-20261215/previous.log)包含第九卷二十个常规程序、最大行组合和六个 Lean 声明的比对。最后一组 $s=9$ 的行组合有 737079 行，使用 280777 行，共重算 204339100 个单项式乘积，得到指定的七十五次幂。

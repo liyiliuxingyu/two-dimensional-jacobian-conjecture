@@ -1,5 +1,17 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第十一卷 · 临界轨道与 Abel 方程
+
+[中文论文 PDF](research/abel-20261215/book.pdf) · [ctexbook](research/abel-20261215/book.tex) · [源码与证书](research/abel-20261215) · [状态](research/STATUS.md) · [下一轮](research/NEXT_TASK.md)
+
+**一般二维雅可比猜想仍未解决。** 本卷有三项可单独核查的进展。
+
+- [第六行的节点](research/abel-20261215/loop11.md)经立方障碍及三次曲面两种末端推导，在 G73、G137–139 等输入下排除。亏格五粗筛相应余 28 行、59 条记录。另在[横向一次的记录](research/abel-20261215/nef11.md)中排除两种首层，第三十一行剩余情形有[精确的共轭差阶](research/abel-20261215/contact11.md)。
+- [次数换元](research/abel-20261215/bridge11.md)把已有排除转回 G150，要求 $n=\deg E\ge11$。在 $n=11$，三份[模 41 证书](research/abel-20261215/power11.md)把临界约化次数限制为十。[二进](research/abel-20261215/adic11.md)及[三进](research/abel-20261215/three11.md)论证给出不限次数的必要条件。没有得到实际解。
+- [多种子变形](research/abel-20261215/mixed11.md)可同时使用不同横次数。以[完整标签连通性](research/abel-20261215/labels11.md)处理指数一的漏片，保留共同标记盘及共同接入条件。
+
+以下为历史各卷。依赖条件和检验范围以[命题表](research/PROOF_DEPENDENCIES.md)和[复算记录](research/VERIFICATION.md)为准。
+
 ## 第十卷 · 七片余表与无穷接入点
 
 [中文论文 PDF](research/seven-20261215/book.pdf) · [ctexbook 主文件](research/seven-20261215/book.tex) · [本卷目录](research/seven-20261215) · [当前状态](research/STATUS.md) · [下一轮](research/NEXT_TASK.md)
