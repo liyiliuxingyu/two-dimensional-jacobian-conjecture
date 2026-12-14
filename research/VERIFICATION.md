@@ -1,5 +1,33 @@
 # 验证记录 · 2026-12-14
 
+## 第四卷复算
+
+本轮 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0。沿用前卷依赖，须开启断言。以下命令在仓库根运行。已执行并检查退出状态。
+
+```sh
+python -B baseline/verify_project.py --rebuild-braids
+python -B research/slices-20261214/verify.py
+python -B research/seven-20261214/verify.py
+lean research/seven-20261214/Rigidity.lean
+lean research/seven-20261214/Blocks.lean
+```
+
+[历史重建](seven-20261214/rebuild.log)重新匹配 5,115 段全部字段。Windows 初次嵌套解包遇到 WinError 267，缩短当前进程临时目录并重跑成功。无改动原稿。[第三卷六项](seven-20261214/previous.log)及[第四卷十二项](seven-20261214/verify.log)均通过。
+
+| 程序 | 核验范围 |
+|---|---|
+| [seven](seven-20261214/seven.py) | 核对两个七阶局部模型的完整雅可比。对照 C13 必要筛的 38,960 个输入有 533 个通过。 |
+| [tree_audit4](seven-20261214/tree_audit4.py)、[high4](seven-20261214/high4.py)、[four4](seven-20261214/four4.py) | 八片两例的第二坐标分别有 873 和 854 个单项式，完整雅可比按有理数复核。三层等号样本第十二项的极点阶为 35。四层最小模型验证三个权、七列行列式、差分和常数解微分。 |
+| [obstruction4](seven-20261214/obstruction4.py)、[binary4](seven-20261214/binary4.py) | 素数障碍五行与第五层增量。横向指数 12、24、48 三例的检验基秩为 3、7、15，检查尺度、两项留数比。 |
+| [passport4](seven-20261214/passport4.py) | A16 对照 C14–C16 的 17,970 组中 418 组通过，对照 C17 的 38,960 组中 533 组通过，与 seven.py 的七阶网格重复，不累加计数。4,992 个单特征对指定作用输入与 C18 相符，其中 245 个通过。另验五个全深度次数及 1224 片例的跳标号解。 |
+| [eight4](seven-20261214/eight4.py) | 横向指数七的 77,000 组中 368 组通过，八的 52,500 组中 172 组通过，并核对六组指定作用正反例。与 A16 共享部分数学推导，并非独立存在证明。 |
+| [immersed4](seven-20261214/immersed4.py)、[g22check4](seven-20261214/g22check4.py) | 四标号平均式 25 个对角、85 个不交尺寸，五边形的误用反例。494 个分块计数、369,556 对交换子及 22,968 个对角项代换。未验证交数几何。 |
+| [pair4](seven-20261214/pair4.py)、[pair31](seven-20261214/pair31.py) | 两类共轭对的有限域分解及相位，复盘包围。先验 17 段、326 段、32 个符号、12 和 5 段四相位条件，再验三十一次轨道 154 段。群作用推论、极阶和经线同痕另见手证。 |
+
+**Lean。** 使用 Lean 4.37.0-rc2 与 Mathlib f1d23bf8abfec4356d6244d4312d37a6d53bc89a，沿用下文的 LEAN_PATH 方法。[Rigidity.lean](seven-20261214/Rigidity.lean) 的 lowMultiple、kernel、passportBound、zeroCluster 验证 C18 微分核中的多项式唯一性、次数界和 C17 的零子簇算术。[Blocks.lean](seven-20261214/Blocks.lean) 的 flip、opposite、movesHalf 证明传递族同时保持两个不同二分时，将一个二分送到另一个至少移动一半片。见[输出一](seven-20261214/lean.log)、[输出二](seven-20261214/blocks.log)。七项只引用 propext、Classical.choice、Quot.sound 的子集。尚未形式化解析、曲面交数或拓扑拼合。
+
+**排版。** [第四卷](seven-20261214/book.pdf) 87 页、32 章及文献索引。进入 research/seven-20261214 后，运行 `python -B make_chapters.py`，再两次运行 `xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex`。使用前卷本地 TeX Live 2026 及 Fandol 格式。已用 pdftotext 检查分页，用 pdftoppm 渲染全书并抽查封面、目录、积分、表格、扭转、等号章与索引。最终无溢出版心或缺字警告。存档 PDF 的 SHA-256 为 79960dee340eabc48da565b92bfadebe1ee92dbbb484cd6de0f4090636acfd05。
+
 ## 第三卷复算
 
 与第二卷相同的 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、NumPy 2.3.5 环境。从仓库根运行，不能使用 -O。

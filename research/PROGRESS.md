@@ -1,5 +1,15 @@
 # 研究进展
 
+## 2026-12-14 · 第四轮
+
+复核 main@1252503、两个未合并研究 PR 和历史包，沿 [第三轮头 439cddc](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/commit/439cddc09e7c8ab3114d14c9055c3bc3c44cdecd) 建 research/20261214-seven。核对研究分支、三个标签、四个 Releases，按第二轮的[档案清单](contact-20261214/inventory.log)复用原稿及嵌套工程。预检原卷校验和、重建 5,115 段证书、重跑第三卷脚本。保留此前 PR 的全部祖先，不覆盖基准。
+
+- A 路线以双重次数锥重写 C11 换底步骤。三层路径在最小八片时要 $e\ge28$，不限片数只要 $e\ge12$。A8 和 A10 给出三、四层等号族。A9 的一般下界不总能取等，A11 展示无限列算术障碍。A12 以留数检验基替代逐项消去，A13 允许早期分数换底。
+- A14 在原 $y$ 坐标的固定小圆积分，将每一目标单项移至它第一次越过标号的簇。A15 用带旋转的有理函数恢复每个面，A16 递归选择孩子轨道，A17 给额外循环作用的下降。相同的 $(1224;1836,2142,2295,2449),e=24,m=1$ 在选择不同树时局部次数为 17920 或 18144。这个差异在复算时暴露了错误的唯一性预期。
+- C 路线独立从 C10 的整除条件得到 C18 的临界实现，C17 处理七阶严格面。C19、C20 沿同胚和正规延拓考察任意目标支的可实现性。G9–G15 从 Galois 闭包上按标签分组的除子求交，G16 和 G21 再用 Stein 核排除半权。G17–G20 通过两组消失环的共同残片讨论奇数次数平行纤维。G22 起处理块系、三轮换和新的次数上界。
+- B 路线由模素数分解与剩余域相位选出共轭对，在平方高度和标记高度的复射线上用整数盘证明避让。B6-4 新增 84 对，B6-5 新增 7,440 对。保留严格界和拓扑输入之间的区别。
+- 已将[局部与审计首批材料](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/commit/efbb913a38d017083d1f261ed1eb89b55bc514f7)和[半权初稿、双伴随证书](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/commit/51f7f264cc6b935773033b39a7af2ab3d3d6ec07)分次保存。前两份是本轮中间稿，当前证据范围以本轮最新记录为准。
+
 ## 2026-12-14 · 第三轮
 
 启动时复查默认分支 main@1252503、远端分支、标签、Releases 及未合并 PR。[第二轮头 aa25217](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/commit/aa2521799b064236659649ea555da2a36a63c035) 包含第一轮全部历史，据此开 research/20261214-slices。基准目录、历史论文和五层嵌套档案仍可按[原清单](contact-20261214/inventory.log)定位。原卷校验和及五层脚本已重跑，5,115 段辫证书逐字段一致。对比上一研究头时只看本轮差异，向 main 的 PR 包含前一未合并稿。
