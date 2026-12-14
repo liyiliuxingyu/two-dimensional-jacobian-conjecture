@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第十二卷 · 尖点、接触阶与边界收缩
+
+[中文论文 PDF](research/contact-20261215/book.pdf) · [ctexbook 源码](research/contact-20261215/book.tex) · [推导与计算](research/contact-20261215) · [条件余表](research/contact-20261215/final12.md) · [复算](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
+
+**二维雅可比猜想仍未解决。** 取中间正规化对目标次数 $m\ge6$，固定目标坐标使复合次数比 $q/p<1$ 既约。若较高方向一般紧纤维亏格为五，在第十卷 G139 及本卷手证等输入成立时，60 条必要分配剩 41 条，均有 $(p,q)=(3,2)$ 或 $(4,3)$，且 $m\le12$。这不说明余下数据可实现，也不对任意亏格给出上界。
+
+- [第一百二十一行](research/contact-20261215/last12.md) 中，单支要求接触阶 27，至第九阶已矛盾。[双片节点族](research/contact-20261215/next12.md) 的排除对所述分组下任意 $q\ge3$ 成立。
+- [两种极阶](research/contact-20261215/syzygy12.md) 给出一类 Laurent 多项式对的嵌入障碍。另在 [Abel 初值系统](research/seven-20261215/lift10.md) 中得到[偶下标系数](research/contact-20261215/free12.md)和[正奇次项](research/contact-20261215/rescue12.md)的二进必要条件。
+- 复算入口为 [replay12.py](research/contact-20261215/replay12.py)。本卷十三项计算、十一条 Lean 声明只覆盖明列的步骤。[依赖表](research/PROOF_DEPENDENCIES.md)标明各项手证与外部输入。
+
 ## 第十一卷 · 临界轨道与 Abel 方程
 
 [中文论文 PDF](research/abel-20261215/book.pdf) · [ctexbook](research/abel-20261215/book.tex) · [源码与证书](research/abel-20261215) · [状态](research/STATUS.md) · [下一轮](research/NEXT_TASK.md)

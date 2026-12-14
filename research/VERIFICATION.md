@@ -1,5 +1,33 @@
 # 验证记录 · 2026-12-14
 
+## 第十二卷 · 2026-12-15
+
+使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、Lean 4.37.0-rc2 及匹配的 Mathlib。启用断言，确保 lean 可导入 Mathlib，保留前卷依赖。仓库根目录执行
+
+~~~sh
+python -B research/contact-20261215/replay12.py --previous
+~~~
+
+[入口](contact-20261215/replay12.py) 使用纯 Python 的 SymPy 系数后端。它重跑本卷十三个程序及十一条 Lean 声明，逐字比对统一行尾后的标准输出。--previous 另调第十一卷的常规复核，包含第十卷，未重建其可选的大矩阵。三卷共 35 个常规计算入口、32 条 Lean 声明。见[本轮重跑](contact-20261215/replay.log)、[前两卷](contact-20261215/previous.log)、[程序明细](contact-20261215/verify.log)和[公理输出](contact-20261215/lean.log)。本卷 Lean 仅涉及 [Ends.lean](contact-20261215/Ends.lean) 中若干代数非零性、整数不等式和矛盾。逐条输出仅含 propext、Classical.choice、Quot.sound。没有将几何、赋值或猜想全篇形式化。
+
+| 来源 | 精确检查 | 限制 |
+|---|---|---|
+| review12、ends12 | 差商、迹、行列式、端点缩放与半群缺口 | 输入局部环与收缩模型 |
+| multiple12、plane12、term12 | 满秩格、二重平面、四次数域前六项与端点 | 未替代临界位置的唯一性证明 |
+| quartic12、slope12 | 顶层、两个线性系统与消元，非平面两树的重数 | 任意长路径见手证 |
+| free12、rescue12 | 赋值层多项式与不等式恒等式 | 折点归纳、临界层选择依赖正文 |
+| laurent12、last12 | 齐次结式及第 121 行临界中心前九阶 | 仅限所述极阶与图 |
+| table12、fan12 | 重新调用 G139b，核对自交、收缩、扇形和两次计数 | 删除条件来自几何手证。先 16 行 44 条，再 13 行 41 条 |
+
+在 [本卷目录](contact-20261215) 中由 make_chapters.py 将 26 个中文章节生成临时 TeX 片段，再两次运行 XeLaTeX。复建环境设置 SOURCE_DATE_EPOCH=1797278400、FORCE_SOURCE_DATE=1。已检查日志及关键页渲染，未见缺字或越界提示。[最终 PDF](contact-20261215/book.pdf) 共 67 页，672366 字节，SHA-256 为 `2084399a1ce5138fda0797aecaa9fb62ebf24825ce85f3e84445a0f8ba18048e`。跨机器重编译可能因字体或发行版产生不同摘要。两份 Q 草稿位于单独的 Markdown 中，未作为论文结论。
+
+~~~sh
+cd research/contact-20261215
+python -B make_chapters.py
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+~~~
+
 ## 第十一卷 · 2026-12-15
 
 在仓库根目录启用断言。环境为 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0，Lean 4.37.0-rc2 及其匹配 Mathlib。Lean 需能直接导入 Mathlib。最短的模 41 复核只需要 Python 标准库。
