@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第十五卷 · 双片排除与主线消元
+
+**一般二维雅可比猜想仍未解决。** 2026-12-16，分支 research/20261215-forks。参阅[中文论文](research/forks-20261215/book.pdf)、[源文件](research/forks-20261215/book.tex)、[完整余表](research/forks-20261215/end15.md)和[下一轮任务](research/NEXT_TASK.md)。
+
+从第十四卷的六行八条极阶分配出发。在复平面 Keller 映射、复合次数既约比 $q/p<1$、$q>1$、中间正规化对目标次数 $m\ge6$、较高方向的一般紧纤维亏格为五及前卷几何输入下，排除三条双片和第 16 行单片。剩第 9、13、29、34 行各一条单片。未断言这些数据可实现。
+
+- [第 1 行](research/forks-20261215/first15.md)按桥长与有限解消秩分别归约。[第 13 行双片](research/forks-20261215/conic15.md)化到平面二次曲线。[第 16 行单片](research/forks-20261215/grid15.md)借三截面归约到[六次数域](research/forks-20261215/second15.md)及[满秩证书](research/forks-20261215/quarter15.md)。
+- [圆周数界](research/forks-20261215/scale15.md)不固定亏格。另有[一般初值](research/forks-20261215/initial15.md)及两类临界约化的待审推导。
+- 见[状态与证据边界](research/STATUS.md)、[命题依赖](research/PROOF_DEPENDENCIES.md)、[验证方式](research/VERIFICATION.md)和[失败记录](research/FAILED_APPROACHES.md)。以下旧卷记录保留当时的余表。
+
 ## 第十四卷 · 极线连通与分叉障碍
 
 **二维雅可比猜想仍未解决。** 2026-12-15，分支 research/20261215-triples。阅读[中文论文](research/triples-20261215/book.pdf)、[状态](research/STATUS.md)、[依赖图](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)与[下一轮任务](research/NEXT_TASK.md)。

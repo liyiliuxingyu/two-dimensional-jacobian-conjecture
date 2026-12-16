@@ -125,9 +125,10 @@ $$
 
 假设 $\deg b=n$，故 $n\equiv3\bmod8$。置 $Z=\theta B-nB$，则 $\deg Z<n$，$\nu(Z)>2$。因为第三类以外各下标已在 G183a 受 $\nu((\theta-3)B)>2$ 控制，且 $\nu(n-3)\ge3$。把 [式 (160a)](../abel-20261215/general11.md) 写成
 $$
-  F=(2S-X^2)(\theta S-X\theta X)-3S^2+
-    S(\delta w+6X^2-3X)-2\delta wX^2-R\delta w^3
-                              -3X^4+3X^3-Rw^2X=0 .
+ \begin{aligned}
+  F={}&(2S-X^2)(\theta S-X\theta X)-3S^2+S(\delta w+6X^2-3X)\\
+     &-2\delta wX^2-R\delta w^3-3X^4+3X^3-Rw^2X=0 .
+ \end{aligned}
 $$
 令 $q=[w^{2n}]S/([w^n]B)^2$。最高次数给 $n(2q-1)^2=3(q-1)^2$，$\nu(q)\ge1$，$q/2$ 的约化为零或一，分别对应上文两种 $S/2$ 约化。定义
 $$

@@ -1,5 +1,20 @@
 # 验证记录 · 2026-12-14
 
+## 第十五卷 · 2026-12-16
+
+从仓库根运行。沿用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、Lean 4.37.0-rc2 和匹配的 Mathlib。保留断言并将 Mathlib 及依赖的构建路径加入 LEAN_PATH。第二条与 [direct.log](forks-20261215/direct.log) 比对，两条均使用 SymPy 的 python 系数后端。
+
+~~~sh
+python -B research/forks-20261215/replay15.py --previous
+python -B research/forks-20261215/direct15.py
+~~~
+
+- [重放入口](forks-20261215/replay15.py) 逐字核对[十八个程序](forks-20261215/verify.log)、[十一项声明](forks-20261215/lean.log)、[父卷](forks-20261215/previous.log)及第十四卷差商程序的输出，统一行尾。见[实测的四个 SHA-256](forks-20261215/replay.log)。前卷常规入口沿用，未重建旧卷中未登记的可选大型计算。
+- [G204](forks-20261215/first15.md) 的秩四差商得结式公因式 $h^6$，秩三临界值两式有整数 Bézout 证书。另一双片桥长一的配置分别用三阶、五阶或七阶展开。[G206](forks-20261215/conic15.py) 的七个有理方程生成单位理想。[G207g](forks-20261215/field15.py) 在六次域直接核对两次增广秩。[G207k](forks-20261215/quarter15.py) 的模秩提升另以[直接特征零计算](forks-20261215/direct15.py) 重核，$18\times15$ 和 $24\times21$ 两矩阵列秩为 15 和 21。
+- [G205](forks-20261215/initial15.py) 的两次三十一次矩阵验证使用不同素数。Q205 各程序仅核对代数式及所列赋值界，不能代替一般性的推导。[余表核对](forks-20261215/count15.py) 把几何排除作为输入。
+- [Forks.lean](forks-20261215/Forks.lean) 验证 G203h 的算术、G204b 的链跳跃、G204f 的整数恒等式与无共同根、G206d 的三次重根与平方零截断、G207c 的斜率算术以及 G207i 的中点及阶界。公理依赖均为 propext、Classical.choice、Quot.sound 的子集。未形式化几何归约和全部符号消元。
+- 在本卷目录先执行 python -B make_chapters.py，再以 xelatex -no-shell-escape -halt-on-error book.tex 编译两次。SOURCE_DATE_EPOCH 为 1797433200，FORCE_SOURCE_DATE 为 1。[中文 ctexbook](forks-20261215/book.tex) 生成的 [PDF](forks-20261215/book.pdf) 共 61 页，SHA-256 为 5df0e15fdeb62430abafeb54e3249b124ffeb4ab69023f976d57373cae3c8e53。修正初编时的超宽及缺字，终编无相关警告，已抽查渲染页。
+
 ## 第十四卷 · 2026-12-15
 
 从仓库根运行以下两条命令。环境为 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、Lean 4.37.0-rc2 及对应 Mathlib，沿用第十至十三卷的 LEAN_PATH 和依赖。保留 Python 断言。脚本设置 SymPy 的系数后端为 python，矩阵可直接调用 flint。
