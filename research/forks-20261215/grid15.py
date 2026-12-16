@@ -1,4 +1,4 @@
-"""Q207. Enumerate row 16 in the three-section model.
+"""G207. Enumerate row 16 in the three-section model.
 A class is (U-degree, t-degree, multiplicities in total-transform basis).
 The order 999 denotes the constant section U=P, hence infinite order.
 The test is a filter only. The geometry is assumed, not proved here.
@@ -49,7 +49,7 @@ def projected(lst):
     return all(A[:j,:j].det()>0 for j in range(1,len(lst)+1))
 
 
-def axes(rank):
+def axes(rank,raw=False):
     assert rank in (3,4)
     J={3:(6,8,4,2,4,2,3,3),4:(4,8,2,2,2,2,1,3,1)}[rank]
     assert dot(J,J)==41-rank and K(J)==-7-rank
@@ -110,6 +110,8 @@ def axes(rank):
     records=set()
     for lst,R in search(8,1,J,[]):
         records.add((tuple(sorted(lst)),R))
+    if raw:
+        return records
     counts=Counter()
     for lst,R in sorted(records):
         key=tuple(sorted((s,Z[1],Z[0],de,r) for s,Z,de,r in lst))

@@ -68,6 +68,28 @@ theorem truncated (A B C D : R) (sq : D^2=0)
 theorem small_slope (a d : ℤ) (ha : 2*a ≤ d) (hd : d ≤ 8) :
     d ≤ 5*d - 9*a + 1 ∨ (a ≥ 2 ∧ d = 2*a) := by omega
 
+-- G207i. A square-zero correction to the midpoint can be omitted.
+theorem midpoint (w t m q R₀ L : R) (u : IsUnit w)
+    (h : w*(m*(w-t)^2 + R₀) + q*L = 0)
+    (e : (w-t)^2=0) (d : (w-t)*q=0) :
+    t*R₀ + q*L = 0 := by
+  rw [e, mul_zero, zero_add] at h
+  have aux : w*((w-t)*R₀) = 0 := by linear_combination (w-t)*h - L*d
+  have ar := u.mul_left_cancel (show w*((w-t)*R₀) = w*0 by rw [aux,mul_zero])
+  linear_combination h - ar
+
+theorem quarter_order (δ : ℤ) (h : 14 ≤ δ) :
+    8 ≤ (2*δ+1)-8 := by omega
+
+-- G204b. Rechecking the cancellation identity without any geometric assumption.
+theorem bridge_jump (a c n j : ℤ) (p : (a+c)*j ≤ c*n)
+    (q : c*n ≤ (a+c)*(j+1)) :
+    (a*(j+1) - min (a*(j+1)) (c*(n-j-1))) +
+    (c*(n-j)-min (a*j) (c*(n-j))) = a+c := by
+  rw [min_eq_right (by linarith : c*(n-j-1) ≤ a*(j+1)),
+      min_eq_left (by linarith : a*j ≤ c*(n-j))]
+  ring
+
 end Forks
 #print axioms Forks.scaled
 #print axioms Forks.integral_fork
@@ -77,3 +99,6 @@ end Forks
 #print axioms Forks.split
 #print axioms Forks.truncated
 #print axioms Forks.small_slope
+#print axioms Forks.midpoint
+#print axioms Forks.quarter_order
+#print axioms Forks.bridge_jump

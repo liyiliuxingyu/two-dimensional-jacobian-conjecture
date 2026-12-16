@@ -1,4 +1,4 @@
-"""Q204h-i. The two leading terms at the opposite corner, bridge length one."""
+"""G204h-i. The two leading terms at the opposite corner, bridge length one."""
 from sympy import Rational, symbols, Poly, expand, diff, limit, cancel
 
 s,V,u,z = symbols('s V u z')

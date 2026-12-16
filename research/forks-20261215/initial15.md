@@ -85,9 +85,9 @@ $$
 $$
 
 实际上还有
-$
+$$
              [w^i]b\ne0\quad\Longrightarrow\quad i\equiv3\pmod{128}.
-$
+$$
 因为 $L=\rho+3>6$，且 $\nu(Z_3)>L$，而 $[w^i]B$ 为单位。特别在 $27\le n\le131$ 时，若 $\overline{S/2}=0$，则必有 $2\deg b\le n$。否则 $i=\deg b>n/2$ 至少为一百三十一，而 $i+2\le n$，矛盾。
 
 ## G205d　六项排除与三十一次的另核

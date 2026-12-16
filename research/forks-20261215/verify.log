@@ -132,14 +132,72 @@ total 34 profiles 11
 ((1, 8, 4, 14, 2),) 1
 ((1, 8, 4, 14, 4),) 1
 ((4, 2, 1, 0, 1),) 4
+Running three15.py
+sigma, degrees, gcd degree -1 2 3 0
+sigma, degrees, gcd degree 0 2 3 0
+Running rankfour15.py
+pivot b -5/2 - sqrt(2)*I/2
+pivot d 4
+pivot i 5/2
+pivot w 81*sqrt(3)/40 - 27*sqrt(6)*I/40
+pivot r 729*sqrt(3)/704 + 243*sqrt(6)*I/704
+pivot f 27/16
+pivot e -81/64 - 81*sqrt(6)*I/128 + 81*sqrt(2)*I/64
+G204n resultant degrees [8, 9, 10] monic gcd 1
+Running oddreview15.py
+Q205j a21, a02-a01 and linear factorization checked
+Q205j f cutoff 3 terms 112 at lower bound 9
+Q205j f cutoff 4 terms 112 at lower bound 13
+Q205j M cutoff 4 terms 250 at lower bound 21
+Q205j M cutoff 5 terms 250 at lower bound 26
+Running second15.py
+rank 3 individual candidates by l [4, 5, 10, 16, 24, 60, 24, 64]
+rank 3 by test [('characteristic', 2), ('coefficient', 2), ('contact', 5), ('retain', 6)]
+retained profile ((1, 4, 4, 3, 2), (2, 2, 1, 0, 1)) 2
+retained profile ((1, 8, 6, 15, 2),) 1
+retained profile ((1, 8, 6, 15, 4),) 1
+retained profile ((2, 4, 3, 3, 2),) 2
+rank 4 individual candidates by l [11, 14, 30, 52, 75, 183, 100, 234]
+rank 4 by test [('coefficient', 9), ('contact', 14), ('retain', 11)]
+retained profile ((1, 2, 1, 0, 1), (1, 6, 3, 7, 3)) 4
+retained profile ((1, 4, 2, 2, 2), (1, 4, 2, 3, 2)) 1
+retained profile ((1, 8, 4, 14, 2),) 1
+retained profile ((1, 8, 4, 14, 4),) 1
+retained profile ((4, 2, 1, 0, 1),) 4
+Running field15.py
+59049*i**6 + 610173*i**5 + 2762910*i**4 + 7024752*i**3 + 10524600*i**2 + 8730000*i + 3100000 True
+leading map degrees 4 3 2
+nonzero leading coefficients
+rank, rows, unknowns, augmented pivots 3 9 7 [0, 1, 2, 3, 4, 5, 6, 7]
+rank, rows, unknowns, augmented pivots 4 7 6 [0, 1, 2, 3, 4, 5, 6]
+Running zero15.py
+Q205l shifted coefficients beyond min(a+2,2*rho) 32
+Q205l mixed terms exceeding nu(n-3) 89
+Running quarter15.py
+59049*i**6 + 610173*i**5 + 2762910*i**4 + 7024752*i**3 + 10524600*i**2 + 8730000*i + 3100000 True
+reduction 103 39
+3 [0, 1, 2, 3, 4]
+[28*H**2 + 8*H*U + 37*H + 22*U**2 - 8*U + 36, -24*H**3 + 37*H**2*U + 8*H**2 - 36*H*U**2 - 8*H*U + 42*H - 5*U**3 + 29*U**2 + 10*U + 36, 21*H**3 + 16*H**2*U - 29*H**2 - 40*H*U**2 - 7*H*U + 40*H - 23*U**3 + 42*U**2 - 26*U + 16, -32*H**3 + 2*H**2*U - 44*H**2 - 24*H*U**2 + 20*H*U - 25*H - 46*U**3 - 11*U**2 + 50*U + 38, -16*H**3 - H**2*U - 42*H*U**2 + 30*H*U + 18*H - 45*U**3 - 5*U**2 - 20*U + 2]
+level, shape and rank 3 7 10 7
+level, shape and rank 4 18 15 15
+4 [0, 1, 2, 3, 4, 5]
+[11*H**3 - 20*H**2*U + 27*H**2 - 40*H*U**2 + 19*H*U - 44*H - 18*U**3 - 19*U**2 + 27*U - 44, 45*H**3 - 4*H**2*U + 7*H**2 + 25*H*U**2 + 40*H*U + 2*H - 34*U**3 + 40*U**2 + 42*U + 48, 50*H**3 + 15*H**2*U + 37*H**2 - 46*H*U**2 + 5*H*U + 2*H - 32*U**3 + 42*U**2 - 29*U - 31, 11*H**3 + 43*H**2*U - H**2 - 16*H*U**2 + 37*H*U + 50*H - 29*U**3 + 29*U**2 + 12*U - 24]
+level, shape and rank 3 4 10 4
+level, shape and rank 4 12 15 12
+level, shape and rank 5 24 21 21
+Running rankthree15.py
+AB sigma, degrees, gcd -1 (0, 4, 0) (0, 5, 0) 1
+AB sigma, degrees, gcd 0 (0, 4, 0) (0, 5, 0) 1
+BC sigma, degrees, gcd -1 (4, 0, 0) (5, 0, 0) 1
+BC sigma, degrees, gcd 0 (4, 0, 0) (5, 0, 0) 1
 Running count15.py
-G204 removed 1 (1, 5)
-retained 1 (3, 2, 6, 6, 2) (4, 2) [((1, 1, 2), (1, 3)), ((2,), (1, 1))]
+G204d-f removed 1 (1, 5)
+G204g-q removed 1 (4, 2)
 retained 9 (3, 2, 7, 8, 2) (8,) [((1, 1, 2, 2, 2), (1, 1, 3, 3))]
 retained 13 (3, 2, 8, 9, 3) (9,) [((1, 1, 1, 1, 1, 2, 2), (3, 3, 3))]
 G206 removed 13 (6, 2)
-retained 16 (3, 2, 8, 10, 2) (9,) [((1, 1, 2, 2, 2, 2), (1, 3, 3, 3))]
+G207 removed 16 (9,)
 retained 29 (4, 3, 4, 6, 2) (5,) [((3, 3), (1, 1, 2, 2))]
 retained 34 (4, 3, 5, 8, 3) (6,) [((1, 1, 3, 3), (2, 2, 4))]
-G208: remaining 6 single 5
-Passed 10 programs.
+G208: remaining 4 single 4
+Passed 18 programs.

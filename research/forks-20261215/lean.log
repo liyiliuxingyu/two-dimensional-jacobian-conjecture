@@ -6,3 +6,6 @@
 'Forks.split' depends on axioms: [propext, Quot.sound]
 'Forks.truncated' depends on axioms: [propext, Quot.sound]
 'Forks.small_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forks.midpoint' depends on axioms: [propext, Quot.sound]
+'Forks.quarter_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forks.bridge_jump' depends on axioms: [propext, Classical.choice, Quot.sound]

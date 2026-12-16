@@ -23,6 +23,14 @@ checks = (
     "extra15.py",
     "conic15.py",
     "grid15.py",
+    "three15.py",
+    "rankfour15.py",
+    "oddreview15.py",
+    "second15.py",
+    "field15.py",
+    "zero15.py",
+    "quarter15.py",
+    "rankthree15.py",
     "count15.py",
 )
 for name in checks:
