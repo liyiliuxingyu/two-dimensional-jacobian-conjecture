@@ -1,0 +1,8 @@
+'Forks.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forks.integral_fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forks.bezout' depends on axioms: [propext, Quot.sound]
+'Forks.incompatible' depends on axioms: [propext, Quot.sound]
+'Forks.multiple' depends on axioms: [propext, Quot.sound]
+'Forks.split' depends on axioms: [propext, Quot.sound]
+'Forks.truncated' depends on axioms: [propext, Quot.sound]
+'Forks.small_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
