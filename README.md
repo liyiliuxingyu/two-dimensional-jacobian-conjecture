@@ -1,6 +1,196 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第十九卷 · 接触阶与一元多项式系统
+
+[中文论文，96 页](research/square-20261219/book.pdf) · [排版源](research/square-20261219/book.tex) · [结论与复核范围](research/square-20261219/end19.md) · [验证说明](research/VERIFICATION.md) · [下一轮起点](research/NEXT_TASK.md)
+
+**二维雅可比猜想仍未解决。** 在第十八卷矩形归约及本卷所列手证下，记两顶点为 $p(A,B),q(A,B)$，其中 $A>B>0$、$p>q>1$ 互素。
+
+- 短边指数五的两行平方系统归约到给定首项及一个多项式的逐层判定。[特征零秩检验](research/square-20261219/ranks19.md) 排除十组整数参数，两行均须 $r\ge8$，低向一般纤维亏格至少二十四。
+- 短边六经[多分量审查](research/square-20261219/strict19.md)后只余 $A=15$ 或三十，均只有一个高重根。十五可化为[一条标量恒等式](research/square-20261219/scalar19.md)，前七个整数参数[不相容](research/square-20261219/fifteen19.md)。三十有[四行方程](research/square-20261219/systems19.md)及[直接反向构造](research/square-20261219/residue19.md)。未取得满足全部条件的解。
+- 任意短边可用[分组投影](research/square-20261219/discs19.md)、[余式估计](research/square-20261219/valuation19.md)、[取等条件](research/square-20261219/equal19.md)和[最优局部插值](research/square-20261219/best19.md)。高重根上各组的极阶仍须另查。
+
+历史卷、原始材料、早期试算和失败记录均保留。
+
+## 第十八卷 · 2026-12-19
+
+**二维雅可比猜想仍未解决。** 本卷沿 research/20261219-rulings 续研。[中文论文 PDF](research/rulings-20261219/book.pdf) · [ctexbook 源码](research/rulings-20261219/book.tex) · [验证记录](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)。
+
+以常数非零雅可比多项式对的两个矩形顶点 $(pA,pB),(qA,qB)$ 为记号，$A>B>0$，$p>q>1$ 且 $p,q$ 互素。第十八卷的手证给出以下分层结论。
+
+| 范围 | 所得结果 |
+|---|---|
+| 光滑仿射曲面 | [G241](research/rulings-20261219/ruling18.md) 在平面支配及无零正合二形式下给出到底仿射直线的纤维化 |
+| 一般归约 | [G250](research/rulings-20261219/cost18.md) 给函数域次数界，[G254](research/rulings-20261219/count18.md) 按长短轨道分摊端点和片数 |
+| 短边 $B=4$ | [G257](research/rulings-20261219/four18.md) 接回 G150 的 Abel 方程 |
+| 短边 $B=5$ | [G259](research/rulings-20261219/approx18.md)、[G260](research/rulings-20261219/quadratic18.md) 排查全部多根分拆，[G261](research/rulings-20261219/square18.md) 留下两组平方行列式系统 |
+| 独立检查 | [G262](research/rulings-20261219/independent18.md) 从一般纤维重新构造坐标图。[G263](research/rulings-20261219/audit18.md) 说明审查边界 |
+
+尚无满足所有条件的多项式解。五个 Python 验证程序和 46 条 Lean 局部引理只核验各自列明的命题。
+
+## 第十七卷 · 边界极阶与亏格六
+
+**一般二维雅可比猜想仍未解决。** 2026-12-19，分支 research/20261219-tails。[中文论文](research/tails-20261219/book.pdf) · [ctexbook 源文件](research/tails-20261219/book.tex) · [结论与前提](research/tails-20261219/end17.md) · [验证](research/VERIFICATION.md) · [继续研究](research/NEXT_TASK.md)
+
+对复平面 Keller 映射及其对目标次数 $m\ge6$ 的中间正规化，在所列几何输入和逐项排除成立时，复合次数较高的目标坐标的一般紧纤维亏格至少为七。等次时两方都适用。没有给出统一上界。新证明链从亏格二至六逐表检查，并以加权射影闭包比较整幂消项前后的亏格。
+
+[全负自交边界](research/tails-20261219/negative17.md)、[多接点判据](research/tails-20261219/many17.md)、[交叉重算](research/tails-20261219/audit17.md)和[不固定曲线的极点障碍](research/tails-20261219/cycle17.md)可分开核对。另有[二进初值](research/tails-20261219/local17.md)，只适用于 G150 特殊恒等式的指定分支。
+
+## 第十六卷 · 相切截面与亏格五的余表
+
+**一般二维雅可比猜想仍未解决。** 2026-12-19，分支 research/20261219-pencils。[中文论文](research/pencils-20261219/book.pdf) · [ctexbook 源文件](research/pencils-20261219/book.tex) · [结论与范围](research/pencils-20261219/end16.md) · [复算](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
+
+在复平面 Keller 映射、复合次数比 $q/p$ 既约且 $1<q<p$、中间正规化对目标次数 $m\ge6$ 及 G208 的全部前提下，给出亏格五最后四条单片的排除论证。若依赖链成立，结合 G139a 可将较高方向一般紧纤维的亏格下界提高到六。该结果仍需全链独立复审，未给出一般性的亏格上界。
+
+亏格六初筛输出 183 条记录，应用多分量条件后保留 71 条单片、80 条双片。[尾树草案](research/pencils-20261219/tail16.md)另讨论其中四条，暂未扣除。一般初值路线另有纯奇临界分支的余式草案。
+
+## 第十五卷 · 双片排除与主线消元
+
+**一般二维雅可比猜想仍未解决。** 2026-12-16，分支 research/20261215-forks。参阅[中文论文](research/forks-20261215/book.pdf)、[源文件](research/forks-20261215/book.tex)、[完整余表](research/forks-20261215/end15.md)和[下一轮任务](research/NEXT_TASK.md)。
+
+从第十四卷的六行八条极阶分配出发。在复平面 Keller 映射、复合次数既约比 $q/p<1$、$q>1$、中间正规化对目标次数 $m\ge6$、较高方向的一般紧纤维亏格为五及前卷几何输入下，排除三条双片和第 16 行单片。剩第 9、13、29、34 行各一条单片。未断言这些数据可实现。
+
+- [第 1 行](research/forks-20261215/first15.md)按桥长与有限解消秩分别归约。[第 13 行双片](research/forks-20261215/conic15.md)化到平面二次曲线。[第 16 行单片](research/forks-20261215/grid15.md)借三截面归约到[六次数域](research/forks-20261215/second15.md)及[满秩证书](research/forks-20261215/quarter15.md)。
+- [圆周数界](research/forks-20261215/scale15.md)不固定亏格。另有[一般初值](research/forks-20261215/initial15.md)及两类临界约化的待审推导。
+- 见[状态与证据边界](research/STATUS.md)、[命题依赖](research/PROOF_DEPENDENCIES.md)、[验证方式](research/VERIFICATION.md)和[失败记录](research/FAILED_APPROACHES.md)。以下旧卷记录保留当时的余表。
+
+## 第十四卷 · 极线连通与分叉障碍
+
+**二维雅可比猜想仍未解决。** 2026-12-15，分支 research/20261215-triples。阅读[中文论文](research/triples-20261215/book.pdf)、[状态](research/STATUS.md)、[依赖图](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)与[下一轮任务](research/NEXT_TASK.md)。
+
+- [G198](research/triples-20261215/polar14.md) 在 G138 的中间正规化前提下得到特殊圆周总数上界。外片数 $k\ge2$ 时，$k\le\sum n_i\le2K+2$。允许任意横向指数。$K$ 只计内片和回路的亏格贡献。故 $K=0$ 时至多两片。
+- [G202](research/triples-20261215/end14.md) 在 $p>q>1$、$m\ge6$、较高方向一般紧纤维亏格五的条件余表内，将九行二十条缩至六行八条。仍有五条单片和三条双片。余表既不代表一般情形，也不代表已构造的多项式。
+- [G196](research/triples-20261215/graded14.md) 约束 G150 初值，另查[纯奇折点](research/triples-20261215/contact14c.md)与[临界尺度](research/triples-20261215/gap14c.md)。G150 并未覆盖全部潜在反例。
+
+## 第十三卷 · 双片节点与平面分歧轴
+
+**二维雅可比猜想仍未解决。** 2026-12-15，分支 research/20261215-nodes。阅读[中文论文](research/nodes-20261215/book.pdf)、[本卷余表](research/nodes-20261215/end13.md)、[证明依赖](research/PROOF_DEPENDENCIES.md)、[复算方法](research/VERIFICATION.md)与[下一轮任务](research/NEXT_TASK.md)。
+
+在第十卷 G139b 的亏格五范围和既有几何前提下，上一卷的四十一条片分配中，本卷条件排除二十条双片和一条单片。剩九行二十条，三片十条全部保留。对特定两片分组另有[无亏格上界的必要条件](research/nodes-20261215/plane13.md)。[纯奇多项式](research/nodes-20261215/odd13.md)的次数与支集限制以 G150 初值为前提，一般映射的次数仍无此界。
+
+以下各卷记录保留当时的行号、结论和待审状态。以有父链的最新卷及其明确列出的修正为准。
+
+## 第十二卷 · 尖点、接触阶与边界收缩
+
+[中文论文 PDF](research/contact-20261215/book.pdf) · [ctexbook 源码](research/contact-20261215/book.tex) · [推导与计算](research/contact-20261215) · [条件余表](research/contact-20261215/final12.md) · [复算](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
+
+**二维雅可比猜想仍未解决。** 取中间正规化对目标次数 $m\ge6$，固定目标坐标使复合次数比 $q/p<1$ 既约。若较高方向一般紧纤维亏格为五，在第十卷 G139 及本卷手证等输入成立时，60 条必要分配剩 41 条，均有 $(p,q)=(3,2)$ 或 $(4,3)$，且 $m\le12$。这不说明余下数据可实现，也不对任意亏格给出上界。
+
+- [第一百二十一行](research/contact-20261215/last12.md) 中，单支要求接触阶 27，至第九阶已矛盾。[双片节点族](research/contact-20261215/next12.md) 的排除对所述分组下任意 $q\ge3$ 成立。
+- [两种极阶](research/contact-20261215/syzygy12.md) 给出一类 Laurent 多项式对的嵌入障碍。另在 [Abel 初值系统](research/seven-20261215/lift10.md) 中得到[偶下标系数](research/contact-20261215/free12.md)和[正奇次项](research/contact-20261215/rescue12.md)的二进必要条件。
+- 复算入口为 [replay12.py](research/contact-20261215/replay12.py)。本卷十三项计算、十一条 Lean 声明只覆盖明列的步骤。[依赖表](research/PROOF_DEPENDENCIES.md)标明各项手证与外部输入。
+
+## 第十一卷 · 临界轨道与 Abel 方程
+
+[中文论文 PDF](research/abel-20261215/book.pdf) · [ctexbook](research/abel-20261215/book.tex) · [源码与证书](research/abel-20261215) · [状态](research/STATUS.md) · [下一轮](research/NEXT_TASK.md)
+
+**一般二维雅可比猜想仍未解决。** 本卷有三项可单独核查的进展。
+
+- [第六行的节点](research/abel-20261215/loop11.md)经立方障碍及三次曲面两种末端推导，在 G73、G137–139 等输入下排除。亏格五粗筛相应余 28 行、59 条记录。另在[横向一次的记录](research/abel-20261215/nef11.md)中排除两种首层，第三十一行剩余情形有[精确的共轭差阶](research/abel-20261215/contact11.md)。
+- [次数换元](research/abel-20261215/bridge11.md)把已有排除转回 G150，要求 $n=\deg E\ge11$。在 $n=11$，三份[模 41 证书](research/abel-20261215/power11.md)把临界约化次数限制为十。[二进](research/abel-20261215/adic11.md)及[三进](research/abel-20261215/three11.md)论证给出不限次数的必要条件。没有得到实际解。
+- [多种子变形](research/abel-20261215/mixed11.md)可同时使用不同横次数。以[完整标签连通性](research/abel-20261215/labels11.md)处理指数一的漏片，保留共同标记盘及共同接入条件。
+
+以下为历史各卷。依赖条件和检验范围以[命题表](research/PROOF_DEPENDENCIES.md)和[复算记录](research/VERIFICATION.md)为准。
+
+## 第十卷 · 七片余表与无穷接入点
+
+[中文论文 PDF](research/seven-20261215/book.pdf) · [ctexbook 主文件](research/seven-20261215/book.tex) · [本卷目录](research/seven-20261215) · [当前状态](research/STATUS.md) · [下一轮](research/NEXT_TASK.md)
+
+**二维雅可比猜想仍未解决。** 本卷从第九卷的六项数值出发，在所列前置结论下逐项得到矛盾。对相对目标次数 $m\ge6$ 的中间域，在指定互素次数比 $q/p<1$ 下，较高次数坐标的一般紧纤维亏格条件下界提高到五。完整证明链仍待独立审查。亏格五有二十九行初筛数据，见 [G139](research/seven-20261215/fifth10.md)。
+
+- **可独立复查的代数问题。** [单个 Abel 方程](research/seven-20261215/completed10.md)若有满足 [G150](research/seven-20261215/lift10.md) 全部初值的复多项式解，即可按 [G148](research/seven-20261215/reverse10.md) 得到二维反例。[初值及文献核对](research/seven-20261215/abel10.md)解释了为何保留较弱的局部条件。[结式](research/seven-20261215/b2root10.md)和[齐次矩阵](research/seven-20261215/ranks10.md)排除了 $\deg E\le7$。尚无实际解，未证明所有潜在反例都能化成这一方程。
+- 对不限亏格的情形，研究[真分歧轴的唯一无穷接点](research/seven-20261215/point10.md)及[特殊圆周数](research/seven-20261215/circle10.md)。单条二重真轴另见[本原截断和纤维化](research/seven-20261215/pencil10.md)及[增长限制](research/seven-20261215/growth10.md)。
+- 对固定曲线，构造[不同次数的有限截断链](research/seven-20261215/tube10.md)和[同层多分量](research/seven-20261215/split10.md)。排除须保留单支、共同生成和固定内组条件。
+- [十六个程序的日志](research/seven-20261215/verify.log)、[十一条 Lean 引理](research/seven-20261215/Jets.lean)及[复算说明](research/VERIFICATION.md)分别标明核验范围。
+
+## 第九卷 · 亏格四的分歧与边界
+
+**尚无一般证明或真实反例。** [第九卷中文研究稿，101 页](research/fibers-20261215/book.pdf) · [手证与计算](research/fibers-20261215/) · [六组未决数据](research/fibers-20261215/remaining9.md) · [依赖表](research/PROOF_DEPENDENCIES.md) · [复算](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
+
+取 Keller 映射函数域扩张的任一中间域，包括原源函数域。相对目标次数记为 $m$。在目标坐标 $X,Y$ 下，假设消项后的次数比 $\deg(Y\circ F)/\deg(X\circ F)=q/p<1$，且 $p,q$ 互素。记一般 $X$ 纤维光滑完备模型的亏格为 $G$。
+
+- [G118–119](research/fibers-20261215/genus9.md) 在 $m\ge6,G=4$ 时给三十七行必要数据，分片后余二十行。[G126](research/fibers-20261215/mass9.md) 从解消后的交数限制每个分歧组。[G132](research/fibers-20261215/remaining9.md) 汇合各条手证与计算，在所列输入成立时只剩 $m=7,(p,q)=(3,2)$ 的三种双片、六组数值。尚待复核，未构造相应映射。尤其要再查 [G120n–p](research/fibers-20261215/crown9.md) 和 [G121h–p](research/fibers-20261215/pair9.md)。
+- [A69–71](research/fibers-20261215/trace9.md) 给出参数九的原方程行组合。[标准库验证器](research/fibers-20261215/verify_rows9.py) 在模三十七下重建 $b_9^{75}$，独立于原消元算法。特征零提升另有前提。
+- [B6-20–28](research/fibers-20261215/even9.md) 处理固定六次曲线及共用截断的若干无限族，区分种子认证、变形、共同生成和整组删除。[G131](research/fibers-20261215/graphs9.md) 用有理函数复合限制两条图像的局部交数。
+
+[常规复算日志](research/fibers-20261215/verify.log) · [最大恒等式](research/fibers-20261215/large.log) · [六条 Lean 引理](research/fibers-20261215/lean.log) · [研究状态](research/STATUS.md) · [风险记录](research/FAILED_APPROACHES.md)。
+
+## 第八卷 · 纵纤维的亏格与六片覆盖
+
+**一般二维雅可比猜想仍未解决。** [中文研究稿，101 页](research/boundary-20261215/book.pdf) · [全部材料](research/boundary-20261215/) · [研究状态](research/STATUS.md) · [依赖](research/PROOF_DEPENDENCIES.md) · [复算](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
+
+本卷研究任意中间函数域，也允许取整个原源函数域。$m$ 为对目标的次数。固定目标坐标 $x$，将配套坐标 $y$ 消项，使 $\deg(y\circ F)/\deg(x\circ F)=q/p$ 为既约非整数。记 $g_x$ 为一般 $x$ 纤维的光滑完备模型的亏格。
+
+- [纵无穷截面](research/boundary-20261215/vertical8.md)、[外部旋转](research/boundary-20261215/outer8.md)与[微分估计](research/boundary-20261215/stable8.md)给出 $m>1$ 时 $g_x\ge1$，若 $q<p$ 则 $g_x\ge2$ 的手证稿。
+- **在前卷和本卷所列几何输入成立时，若 $m\ge6$ 且 $q<p$，则 $g_x\ge4$。** 亏格二只剩的[六片数值行](research/boundary-20261215/model8.md)由三次临界方程排除。亏格三的[十三行](research/boundary-20261215/next8.md)逐项分析了单外片和双外片，见 [G116b 汇总](research/boundary-20261215/third8.md)。尚无对任意亏格的排除。
+- [五片独立复核](research/boundary-20261215/audit8.md)、[多条分歧曲线](research/boundary-20261215/general8.md)、[固定表五伴随](research/boundary-20261215/bend8.md)与[公因数十六分支的参数九](research/boundary-20261215/lift8.md)另有推导和可复算脚本。最大矩阵待独立完整复验。
+
+[十五个常规脚本](research/boundary-20261215/verify.log) · [十九项 Lean 引理](research/boundary-20261215/lean.log) · [整数运算](research/boundary-20261215/native.log) · [参数九最大矩阵](research/boundary-20261215/nine.log)。
+
+## 第七卷 · 五片覆盖与一元递推
+
+**二维雅可比猜想仍未解决。** [中文论文，43 页](research/recurrence-20261214/book.pdf) · [本卷全部材料](research/recurrence-20261214/) · [状态](research/STATUS.md) · [依赖](research/PROOF_DEPENDENCIES.md) · [验证](research/VERIFICATION.md) · [继续研究](research/NEXT_TASK.md)
+
+- [五次中间域](research/recurrence-20261214/checkgeo7.md)有一份待审排除稿。单真像从 18 行降至 5 行，顺逆两向独立计算[两个边界](research/recurrence-20261214/link7.md)，再用[交叉形式](research/recurrence-20261214/form7.md)排除。结论依赖前卷几何手证，不适用于仅知五整除的情形。
+- [一元系统](research/recurrence-20261214/checkpivot7.md)在参数 $1\le j\le8$ 有满秩排除证书，含[权 62 的混合单项式](research/recurrence-20261214/mixed7.md)。若采用第六卷已约化且总次数公因数恰为 16 的归约，余下两总次数分别至少为 304、448。另得[素数约化下的次数界](research/recurrence-20261214/strict7.md)及[一般留数检验](research/recurrence-20261214/residue7.md)。
+- 在指定曲线与前卷输入下，[两次平移](research/recurrence-20261214/checkbend7.md)补足四伴随表末余 560 组，另覆盖[五伴随中的 672 组](research/recurrence-20261214/checkbend_extra7.md)。高次数情形仍开放。
+
+[常规复算](research/recurrence-20261214/verify.log) · [前七个参数](research/recurrence-20261214/pivot.log) · [参数八](research/recurrence-20261214/eight.log) · [十六项 Lean 检查](research/recurrence-20261214/lean.log)。主命题没有全部形式化。
+
+## 第六卷 · 中间覆盖与无穷远的根簇
+
+**一般二维雅可比猜想仍未解决。** [中文论文，共 47 页](research/levels-20261214/book.pdf) · [第六卷推导与源码](research/levels-20261214/) · [状态](research/STATUS.md) · [依赖](research/PROOF_DEPENDENCIES.md) · [验证](research/VERIFICATION.md) · [下一轮起点](research/NEXT_TASK.md)
+
+- [一般 Keller 对](research/levels-20261214/lower6.md)的根簇按符号分开计算。总次数已约化且最大公因数恰为 16 时，得到[特殊纤维](research/levels-20261214/section6.md)和[四条一元恒等式](research/levels-20261214/basis6.md)。[满秩证书](research/levels-20261214/rank6.md)排除该系统的前五个参数。无界参数仍未解决。
+- [中间覆盖](research/levels-20261214/budget6.md)给出仿射交点限制。[四次情形](research/levels-20261214/quarter6.md)和[两条非平行浸入分量](research/levels-20261214/audit6.md)各有待复审的排除手证，使用的曲面和单值群不同。
+- [指定六次曲线的七阶表](research/levels-20261214/more6.md)在既有分类与拼合假设下累计处理 14,891,066 组四伴随选择。另有 560 组。[失败证书](research/levels-20261214/block6.md)记录了其中一条接入路径的实际阻挡。
+
+[九个计算脚本](research/levels-20261214/verify.log)和十五项 Lean 检查（[第一组](research/levels-20261214/lean.log)、[第二组](research/levels-20261214/ends.log)）只覆盖文中注明的步骤。旧卷、原稿和历史记录保留。
+
+## 第五卷 · 双覆盖、边界树与解析规范形
+
+**一般二维雅可比猜想仍未解决。** [47 页中文论文](research/bounds-20261214/book.pdf) · [手稿和源码](research/bounds-20261214/) · [现状](research/STATUS.md) · [证明依赖](research/PROOF_DEPENDENCIES.md) · [复算](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
+
+- [一般曲线](research/bounds-20261214/singular5.md)。任取两条非平行非固有值分量，其方程给出次数等于仿射交数的有限映射。交数为二时有双覆盖描述，允许奇异支。
+- [两分量界](research/bounds-20261214/uniform5.md)。在完整集合恰有两条非平行浸入分量的假设下，本卷手证给出 $N\le\max(\delta_1,\delta_2)$，其中 $\delta_i$ 为仿射自交数。新末端论证尚需复审。
+- [解析右等价](research/bounds-20261214/normal5.md)与[有限 Laurent 系数](research/bounds-20261214/gap5.md)。前者针对光滑源解析芽。后者给一般 Keller 对的一组可逆充分条件，并说明为何不能反用。
+- [固定曲线](research/bounds-20261214/seven5.md)。在前卷分类、群作用及拼合输入下，六次七阶表的 437,989 组三伴随选择均有条件排除。高次数与四条及以上尚有遗漏。
+
+第四卷 A16 末段有重复且前两份外和错误，见[第五卷 A20 勘误](research/bounds-20261214/audit5.md)。
+
+## 第四卷 · 漏片权、消失环与根簇分裂
+
+**一般二维雅可比猜想仍未解决。** [87 页中文论文](research/seven-20261214/book.pdf) · [32 章证明与计算](research/seven-20261214/) · [状态](research/STATUS.md) · [依赖](research/PROOF_DEPENDENCIES.md) · [核验](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
+
+- 对有限处正规化浸入的非固有值分量，本卷给出漏片权严格小于几何次数一半的手证。若完整集合恰有两条浸入分量，证明稿推出次数为奇数，单值群含交错群。进一步研究平行纤维的消失环与非平行时的次数上界。
+- 在光滑解析芽上提出任意根簇树的实现判据。用分裂面、留数积分和整数分拆处理指定循环作用，闭式分类到横向指数八。局部实现到全局多项式映射的推理仍有缺口。
+- 固定曲线的六次七阶表中，全部 9,591 个双伴随选择已给出条件性排除。原分类和有限区域拼合仍是输入。程序只认证部分代数与路径条件。
+
+从仓库根运行 `python -B research/seven-20261214/verify.py`。本卷包含独立手审、有限核验和局部 Lean 证明，均按命题分别记录。
+
 本仓库汇集二维雅可比猜想的三路研究材料，包括论文、计算源码、核验记录和续作工程。
+
+## 第三卷 · 分歧支的局部实现与根分裂
+
+**一般二维雅可比猜想仍未解决。** [37 页中文论文](research/slices-20261214/book.pdf) · [分章证明、TeX 和程序](research/slices-20261214/) · [研究状态](research/STATUS.md) · [下一轮起点](research/NEXT_TASK.md)
+
+- 在给定局部解析条件下，提取有限个 Laurent 系数即可判定第二坐标是否存在。给出两类秩一切片的逐支实现和横向指数不超过六的局部分类。
+- 手写证明将每个根簇的分裂与目标的特征指数联系起来。固定目标重数及横向指数后，即使未知边界标记次数，也得到有限上界。应用到全局次数另需前卷的边界几何与求和输入。
+- 独立复核十二次解证书，处理同轨道四个相位的共同经线。指定曲线及完整分量表等条件见[依赖表](research/PROOF_DEPENDENCIES.md)。拓扑论证仍需要独立复核。
+
+按[验证说明](research/VERIFICATION.md)在根目录运行 `python -B research/slices-20261214/verify.py`。原卷、第二卷和第三卷的证据分别保留。
+
+## 第二卷 · 接近方程与局部切片
+
+**二维雅可比猜想仍未解决。** 本轮从 2026-12-14 原卷出发，保留原稿及全部历史。
+
+[24 页中文续卷](research/contact-20261214/book.pdf) · [TeX 与证书](research/contact-20261214/) · [当前结论](research/STATUS.md) · [下一轮起点](research/NEXT_TASK.md)
+
+- 复核比较引理及接近阶界，证明固定完整截断及横次数后，归一化本原参数只有有限多组，包括非浸入情形。
+- 对指定曲线的十二次接近方程，以区间证书构造至少 352 条十三阶曲线。十一阶的非零首系数固定在一般值时，至少有 704 条。这些是代数候选，尚未证明它们能出现在 Keller 映射中。
+- 给出多条六次伴随分量的条件排除论证，并建立不指定目标曲线的局部 Milnor 数限制。给出秩一情形下一族有限解析芽的多项式实现。拓扑与局部输入的复核范围见[依赖表](research/PROOF_DEPENDENCIES.md)。
+
+用下文环境执行 `python -B research/contact-20261214/verify.py`。另见[验证记录](research/VERIFICATION.md)、[进展](research/PROGRESS.md)、[未决问题](research/OPEN_PROBLEMS.md)和[失败记录](research/FAILED_APPROACHES.md)。
 
 ## 2026 年 12 月 14 日续卷
 
