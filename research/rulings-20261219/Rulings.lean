@@ -225,6 +225,73 @@ theorem indexAtInfinity (l e n : ℤ) (he : 2 ≤ e) (hn : 0 < n)
   have h₁ : l ≤ e+1 := by nlinarith
   omega
 
+-- G250. Keep the original line and eliminate the excess in two orders.
+theorem endInequalities (B C D S k t Z W : ℚ)
+    (h₁ : C*(k+S*t+Z) ≤ W) (h₂ : B*(k+S*t+Z)-(B+D)*k ≤ W)
+    (h₃ : W ≤ t+(B-C)*Z) :
+    C*k+(S*C-1)*t ≤ (B-2*C)*Z ∧ (S*B-1)*t+C*Z ≤ D*k :=
+  ⟨by linarith, by linarith⟩
+
+theorem endEliminate (B C D S k t Z : ℚ) (hC : 0 ≤ C) (hB : 0 ≤ B-2*C)
+    (h₁ : C*k+(S*C-1)*t ≤ (B-2*C)*Z) (h₂ : (S*B-1)*t+C*Z ≤ D*k) :
+    (B-C)*(S*(B-C)-1)*t ≤ (D*(B-2*C)-C^2)*k := by
+  linarith only [mul_le_mul_of_nonneg_left h₁ hC, mul_le_mul_of_nonneg_left h₂ hB]
+
+theorem sumEliminate (B C D T F E M L : ℚ) (hC : 0 ≤ C) (hB : 0 ≤ B-2*C)
+    (h₁ : E*M ≤ L*((B-2*C)*(D+T-F)-C*(B-T)))
+    (h₂ : E*M ≤ L*(D*(B-T-C)+C*(F-T))) :
+    (B-C)*E*M ≤ L*(D*(B-2*C)-C^2)*(B-T) := by
+  linarith only [mul_le_mul_of_nonneg_left h₁ hC, mul_le_mul_of_nonneg_left h₂ hB]
+
+theorem monotoneCost (B C S : ℚ) :
+    (B-2)*(S*(B-C)-1)-(B-2*C)*(S*(B-1)-1) = (C-1)*(S*B-2) := by
+  ring
+
+-- G251. The two endpoint coordinates use one and the same weight.
+theorem inverseVertex (a b D L W K R l : ℚ) (hK : K ≠ 0) (hl : l ≠ 0)
+    (h₁ : W=R*D-K*a) (h₂ : W=R*L-K*b) (h₃ : l*W=D*(R-K)) :
+    (a-D)*(l*L-D)=(b-L)*D*(l-1) := by
+  apply mul_left_cancel₀ hK
+  have f : K*(a-D)*l = (R-K)*D*(l-1) := by
+    linarith only [congrArg (fun t : ℚ => l*t) h₁, h₃]
+  have g : K*(b-L)*l = (R-K)*(l*L-D) := by
+    linarith only [congrArg (fun t : ℚ => l*t) h₂, h₃]
+  apply mul_left_cancel₀ hl
+  linarith only [congrArg (fun t : ℚ => t*(l*L-D)) f, congrArg (fun t : ℚ => t*D*(l-1)) g]
+
+-- G253. Denominator changes multiply the new degree only.
+theorem dropFormula (a b f N d E : ℚ) :
+    N*(a*(1-d)-E)-f*N*(b*(1-d)-E) =
+      (a-f*b)*N*(1-d)+(f-1)*N*E := by ring
+
+theorem chargeStrict (a b f N d E : ℚ) (hN : 0 < N) (hE : 0 < E)
+    (hd : d < 1) (hf : 1 ≤ f) (hab : f*b ≤ a) (hlt : b < a) :
+    f*N*(b*(1-d)-E) < N*(a*(1-d)-E) := by
+  apply sub_pos.mp
+  rw [dropFormula]
+  rcases hf.eq_or_lt with he | he
+  · subst f
+    simp only [one_mul, sub_self, zero_mul, add_zero]
+    exact mul_pos (mul_pos (sub_pos.mpr hlt) hN) (sub_pos.mpr hd)
+  · exact add_pos_of_nonneg_of_pos
+      (mul_nonneg (mul_nonneg (sub_nonneg.mpr hab) hN.le) (sub_nonneg.mpr hd.le))
+      (mul_pos (mul_pos (sub_pos.mpr he) hN) hE)
+
+theorem lastCharge (p q v m s J : ℤ) (hq : 2 ≤ q) (hv : 1 ≤ v) (hm : 1 ≤ m)
+    (hs : 1 ≤ s) (hsp : s ≤ p) (h : s*J=((p+q)*m-1)*v) :
+    m < J := by
+  have e : s*m < (p+q)*m-1 := by
+    nlinarith [mul_le_mul_of_nonneg_right hsp (show 0 ≤ m by omega)]
+  have e' : 0 ≤ (p+q)*m-1 := by
+    have z : 0 ≤ s*m := mul_nonneg (by omega) (by omega)
+    omega
+  by_contra! le
+  nlinarith only [e, h, mul_le_mul_of_nonneg_left hv e',
+    mul_le_mul_of_nonneg_left le (show 0 ≤ s by omega)]
+
+theorem firstCharge (μ m J j : ℤ) (hμ : 2 ≤ μ) (hm : 1 ≤ m)
+    (hlast : m < j) (h : j ≤ J) (hd : m < μ → j < J) : 3 ≤ J := by omega
+
 #print axioms orderProd
 #print axioms orderRatio
 #print axioms leadingBound
@@ -251,5 +318,14 @@ theorem indexAtInfinity (l e n : ℤ) (he : 2 ≤ e) (hn : 0 < n)
 #print axioms allConjugates
 #print axioms excess
 #print axioms indexAtInfinity
+#print axioms endInequalities
+#print axioms endEliminate
+#print axioms sumEliminate
+#print axioms monotoneCost
+#print axioms inverseVertex
+#print axioms dropFormula
+#print axioms chargeStrict
+#print axioms lastCharge
+#print axioms firstCharge
 
 end Rulings
