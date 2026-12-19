@@ -1,5 +1,15 @@
 # 下一轮起点
 
+## 第十六卷后的起点 · 2026-12-19
+
+从 research/20261219-pencils 的最新可复核提交接续，核对远程分支、PR 和父链，再另开分支。先读 [AGENTS](../AGENTS.md)、[状态](STATUS.md)、[依赖图](PROOF_DEPENDENCIES.md)、[失败记录](FAILED_APPROACHES.md)和[验证](VERIFICATION.md)，从仓库根运行 python -B research/pencils-20261219/replay16.py --previous。
+
+1. **路线 A。** 先从 [G208](forks-20261215/end15.md) 的完整四组重建 [G215](pencils-20261219/end16.md)。独立复核 G213e 换臂时部分吹起的前置中心，G211a 是否遗漏被收的末线，G212d 在无限近中心上的留数整除性，以及 G214b 的直纹面论证。再倒查 G139b 到 G208 的穷尽性。若有失败，恢复对应行。
+2. **路线 B。** 先重算[亏格六初筛](pencils-20261219/six16.py)。按新行号 5、9、24 的四条 $K=1$ 双片起步，列 $s,g_0,n_i$、端部接入、主线自交与两侧亏格，检验 G203 的附加约束。其余六条 $K=1$ 是单片。将 $K=0$ 的 141 条按极阶而非行号归类。审查粗表的次数界、Clifford 条件和特殊圆周条件能否在该亏格原样使用。
+3. **路线 C。** 从 [Q210h–k](pencils-20261219/more16.md) 独立重做 $Q=1+B^2$ 的带精度消元，单查 $m=3$。再从 [Q210l](pencils-20261219/zero16.md) 第四阶余式推进零支，记录正偶项何时首次影响误差。保留一般曲线及高次数伴随分量，不预设全部初值纯奇。
+
+本轮的低亏格条件结论不构成对一般猜想的解决。
+
 ## 第十五卷后的起点 · 2026-12-16
 
 从分支 research/20261215-forks 的最新可复核提交接续，核对开放 PR 和上游父链。读 [AGENTS](../AGENTS.md)、[状态](STATUS.md)、[依赖图](PROOF_DEPENDENCIES.md)、[验证](VERIFICATION.md)和[失败记录](FAILED_APPROACHES.md)。不需外部续研包。先按验证记录重放，另开独立分支。

@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第十六卷 · 相切截面与亏格五的余表
+
+**一般二维雅可比猜想仍未解决。** 2026-12-19，分支 research/20261219-pencils。[中文论文](research/pencils-20261219/book.pdf) · [ctexbook 源文件](research/pencils-20261219/book.tex) · [结论与范围](research/pencils-20261219/end16.md) · [复算](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
+
+在复平面 Keller 映射、复合次数既约比 $1<q<p$（比值为 $q/p$）、中间正规化对目标次数 $m\ge6$ 及 G208 的全部前提下，给出亏格五最后四条单片的排除论证。若依赖链成立，结合 G139a 可将较高方向一般紧纤维的亏格下界提高到六。该结果仍需全链独立复审，未给出一般性的亏格上界。
+
+亏格六初筛输出 183 条记录，应用多分量条件后保留 71 条单片、80 条双片。一般初值路线另有纯奇临界分支的余式草案。
+
 ## 第十五卷 · 双片排除与主线消元
 
 **一般二维雅可比猜想仍未解决。** 2026-12-16，分支 research/20261215-forks。参阅[中文论文](research/forks-20261215/book.pdf)、[源文件](research/forks-20261215/book.tex)、[完整余表](research/forks-20261215/end15.md)和[下一轮任务](research/NEXT_TASK.md)。

@@ -1,5 +1,18 @@
 # 验证记录 · 2026-12-14
 
+## 第十六卷 · 2026-12-19
+
+从仓库根运行。已用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、Lean 4.37.1 与对应 Mathlib。保留断言，令 LEAN_PATH 包含 Mathlib 和其依赖构建路径，使用 SymPy 的 python 系数后端。入口统一行尾后逐字比较。
+
+~~~sh
+python -B research/pencils-20261219/replay16.py --previous
+~~~
+
+- [复算入口](pencils-20261219/replay16.py) 核对[本卷十七个程序](pencils-20261219/verify.log)、[Lean 输出](pencils-20261219/lean.log)、[十至十五卷](pencils-20261219/previous.log)和第十五卷六次数域[直接重算](forks-20261215/direct.log)，见[输出散列](pencils-20261219/replay.log)。未重建历卷所有可选大型试算。
+- [第 9 行](pencils-20261219/linear16.py) 在有理复数域上对三个行列式作单位理想检验，另有[模 73 直接微分](pencils-20261219/sixpairs16.py)。[第 13 行](pencils-20261219/jets16.py) 在模 181 的二十种有序标记上查满列秩，另以[模 97 的多元环](pencils-20261219/secondcheck16.py)核查秩五、六。提升依赖先证的次数及好约化，未将模素数无解当作特征零无解。
+- [第 29 行](pencils-20261219/other16.py) 共用中心的行列式另用 [Hermite 插值](pencils-20261219/hermite16.py)重算，秩四相异中心修正后以[精确计算](pencils-20261219/b4sixteen.py)核验。第 34 行重数计数及判别式算术见[程序](pencils-20261219/last16.py)。
+- [Pencils.lean](pencils-20261219/Pencils.lean) 核对十三条独立代数和算术命题，含四阶条件的恒等式及修正后的中心系数。依赖为 propext、Classical.choice、Quot.sound 的子集。未形式化完整几何归约。重建论文在本卷目录运行 python -B make_chapters.py，再连续两次以 XeLaTeX 编译 book.tex。
+
 ## 第十五卷 · 2026-12-16
 
 从仓库根运行。沿用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、Lean 4.37.0-rc2 和匹配的 Mathlib。保留断言并将 Mathlib 及依赖的构建路径加入 LEAN_PATH。第二条与 [direct.log](forks-20261215/direct.log) 比对，两条均使用 SymPy 的 python 系数后端。

@@ -47,9 +47,11 @@ $$
 
 取 $\nu\pi=L$。记 $z=\overline{Z/\pi},\ H_*=\overline{2H/\pi},\ \alpha=\overline{2^iA/\pi}$。$C$ 次数至多 $2n$ 且 $\overline{2C/\pi}=bH_*$，故 $\deg H_*\le n$。将 (210a) 除 $\pi$ 约化，用下标表示模四幂次类。左侧移项后有因子 $\bar Q$，右侧为
 $$
- b(P_0+bP_1+b^2P_2+b^3P_3),\qquad
- P_0=c_{01}+c_{21}w^2+c_{40}w^4,\quad P_1=c_{12}w+c_{31}w^3,\quad
- P_2=c_{02}+c_{22}w^2,\quad P_3=c_{13}w ,
+ \begin{gathered}
+ b(P_0+bP_1+b^2P_2+b^3P_3),\\
+ P_0=c_{01}+c_{21}w^2+c_{40}w^4,\quad P_1=c_{12}w+c_{31}w^3,\\
+ P_2=c_{02}+c_{22}w^2,\quad P_3=c_{13}w .
+ \end{gathered}
 $$
 其中 $c_{ij}=\overline{a_{ij}/\pi}$。$\bar Q$ 与 $b$ 互素，故整除 $P_0+P_2+b(P_1+P_3)$。其次数至多 $n+3<2n$，再用 $n>4$，得 $P_0=P_2,\ P_1=P_3$。约去 $\bar Q$ 后得到
 $$
