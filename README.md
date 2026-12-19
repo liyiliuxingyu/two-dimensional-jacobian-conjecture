@@ -1,5 +1,21 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第十八卷 · 2026-12-19
+
+**二维雅可比猜想仍未解决。** 本卷沿 research/20261219-rulings 续研。[中文论文 PDF](research/rulings-20261219/book.pdf) · [ctexbook 源码](research/rulings-20261219/book.tex) · [验证记录](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)。
+
+以常数非零雅可比多项式对的两个矩形顶点 $(pA,pB),(qA,qB)$ 为记号，$A>B>0$，$p>q>1$ 且 $p,q$ 互素。第十八卷的手证给出以下分层结论。
+
+| 范围 | 所得结果 |
+|---|---|
+| 光滑仿射曲面 | [G241](research/rulings-20261219/ruling18.md) 在平面支配及无零正合二形式下给出到底仿射直线的纤维化 |
+| 一般归约 | [G250](research/rulings-20261219/cost18.md) 给函数域次数界，[G254](research/rulings-20261219/count18.md) 按长短轨道分摊端点和片数 |
+| 短边 $B=4$ | [G257](research/rulings-20261219/four18.md) 接回 G150 的 Abel 方程 |
+| 短边 $B=5$ | [G259](research/rulings-20261219/approx18.md)、[G260](research/rulings-20261219/quadratic18.md) 排查全部多根分拆，[G261](research/rulings-20261219/square18.md) 留下两组平方行列式系统 |
+| 独立检查 | [G262](research/rulings-20261219/independent18.md) 从一般纤维重新构造坐标图。[G263](research/rulings-20261219/audit18.md) 说明审查边界 |
+
+尚无满足所有条件的多项式解。五个 Python 验证程序和 46 条 Lean 局部引理只核验各自列明的命题。
+
 ## 第十七卷 · 边界极阶与亏格六
 
 **一般二维雅可比猜想仍未解决。** 2026-12-19，分支 research/20261219-tails。[中文论文](research/tails-20261219/book.pdf) · [ctexbook 源文件](research/tails-20261219/book.tex) · [结论与前提](research/tails-20261219/end17.md) · [验证](research/VERIFICATION.md) · [继续研究](research/NEXT_TASK.md)

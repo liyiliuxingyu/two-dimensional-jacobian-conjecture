@@ -1,5 +1,19 @@
 # 验证记录 · 2026-12-14
 
+## 第十八卷 · 2026-12-19
+
+在仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、Lean 4.37.1 和匹配的 Mathlib，将依赖加入 LEAN_PATH。保留 Python 断言。
+
+~~~sh
+python -B research/rulings-20261219/replay18.py --previous
+~~~
+
+- [入口](./rulings-20261219/replay18.py) 逐字比较[五个程序的输出摘要](./rulings-20261219/verify.log)、[形式化依赖](./rulings-20261219/lean.log)和[上卷输出](./rulings-20261219/previous.log)，实测见 [replay.log](./rulings-20261219/replay.log)。递归范围是第十至十八卷各入口登记的检查。
+- [separation](./rulings-20261219/separation18.py) 复核估值插值及循环例子。[norm](./rulings-20261219/norm18.py) 核对范数及首个变系数。[edges](./rulings-20261219/edges18.py) 从两种消元次序和两种枚举方向交叉核对。[approx](./rulings-20261219/approx18.py) 取 115 个 Laurent 代入样本并符号核对二次方程。[square](./rulings-20261219/square18.py) 符号核对坐标代换及两组各十一项行列式系数。样本没有假定为 Keller 映射。
+- [Lean](./rulings-20261219/Rulings.lean) 46 个子命题，查看每项实际依赖。不能据此声称全体几何证明已经形式化。
+- 在本卷目录运行 python -B make_chapters.py 后连续两次运行 xelatex -interaction=nonstopmode -halt-on-error book.tex。实测 [PDF](./rulings-20261219/book.pdf) 61 页，已抽查封面、目录、次数表及系统页。
+- 第十八卷 PDF 的 SHA-256 为 `5d8e0136ec834d710e33c4dc76b00b55c991ca8ef40c31646ad869ef98d96baa`，对应已保存文件。
+
 ## 第十七卷 · 2026-12-19
 
 使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、Lean 4.37.1 与对应 Mathlib，保留断言。配置 LEAN_PATH 和 Mathlib 依赖路径。从仓库根执行以下命令。

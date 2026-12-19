@@ -1,5 +1,12 @@
 # 二维雅可比猜想研究
 
+## 第十八卷后的研究指令
+
+- 唯一持久化工作区为本 GitHub 仓库。第十八卷在 research/20261219-rulings，基点为第十七卷 5785e2e。检查最新分支、提交父链、PR、标签、Releases 和历史压缩包。从最新可核实的进度提交续建独立分支，向 main 提累计 PR。未获明确授权不合并、不改写历史、不覆盖旧材料。
+- 先读[下一轮入口](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[命题依赖](research/PROOF_DEPENDENCIES.md)、[失败记录](research/FAILED_APPROACHES.md)和[验证](research/VERIFICATION.md)。从仓库根执行 python -B research/rulings-20261219/replay18.py --previous。每轮更新九项入口、中文 ctexbook 论文、逐项推导、精确源码和实测输出。
+- 并行推进独立审查、多分量几何、一般证明或真实反例。复核 [G262](research/rulings-20261219/independent18.md) 的正反换坐标、[G259](research/rulings-20261219/approx18.md) 的全组截断及 [G260](research/rulings-20261219/quadratic18.md) 的二次临界曲线。若投影阶数或某组完整性被推翻，恢复对应的次数族。
+- [G261](research/rulings-20261219/square18.md) 和 [G150](research/seven-20261215/lift10.md) 是可反向构造的两类判据。平方系统须保留三项负幂检查、逆变换参数关系及两行不同的最高系数。短边四和五均未解，不限制之后对任意短边的工作。禁止以计算截断、局部型、候选表、形式化片段或带占位的证明宣布完成。一般性解答须严格独立复核。
+
 ## 第十七卷后的研究指令
 
 - 唯一持久化工作区为本 GitHub 仓库。第十七卷分支为 research/20261219-tails。检查所有分支、PR、提交父链、标签、Releases、历史压缩档及验证记录。未合并时从最新可复核提交续建独立分支，向 main 提累计 PR，保留原始材料和完整历史，不擅自合并。
