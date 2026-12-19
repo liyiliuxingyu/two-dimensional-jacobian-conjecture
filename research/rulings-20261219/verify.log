@@ -1,0 +1,7 @@
+Python 3.12.16 SymPy 1.14.0 mpmath 1.3.0 python-flint 0.9.0
+separation.log eddd8b270ef039a6e7d97168722adba7437f886b927b98e59ef233faa70faa14
+norm.log ada4bc7d99ed55a949ffe0fdadeca055888392170bb510c13961440b2c5228d3
+edges.log 30884349f9378ddfa7565f3d87410fb7a19eddef6c8cf020cc3db544c73fbaec
+approx.log d8f616822c2ee09e5b75eec1b425a891fbac41fdd1e28e7a0b8369c460ada3dd
+square.log 640e0d1b8939de91570ef1e9fc073c99ba977d6f24c2815c1812aa0145f62d09
+Passed 5 programs.

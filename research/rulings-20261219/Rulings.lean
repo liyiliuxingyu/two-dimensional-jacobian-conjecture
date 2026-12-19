@@ -292,6 +292,87 @@ theorem lastCharge (p q v m s J : ℤ) (hq : 2 ≤ q) (hv : 1 ≤ v) (hm : 1 ≤
 theorem firstCharge (μ m J j : ℤ) (hμ : 2 ≤ μ) (hm : 1 ≤ m)
     (hlast : m < j) (h : j ≤ J) (hd : m < μ → j < J) : 3 ≤ J := by omega
 
+-- G256. An internal split forces a common factor.
+theorem cannotSplit (m J l : ℕ) (hc : Nat.Coprime m J)
+    (hd : m ∣ l*J) (hn : ¬ m ∣ l) : False :=
+  hn (hc.dvd_of_dvd_mul_right hd)
+
+theorem splitComparison (a b D T S : ℚ) (hab : b ≤ a) (ht : D ≤ S*T) :
+    (b*D-T)*(S*a-1) ≤ (a*D-T)*(S*b-1) := by
+  linarith only [mul_nonneg (sub_nonneg.mpr hab) (sub_nonneg.mpr ht)]
+
+theorem splitLoss (m f D T : ℚ) (hD : 0 < D) (hT : 0 < T)
+    (hm : 0 ≤ m) (hf : 1 ≤ f) (hs : 0 < m ∨ 1 < f) :
+    0 < m*D+(f-1)*T := by
+  rcases hs with h | h
+  · exact add_pos_of_pos_of_nonneg (mul_pos h hD) (mul_nonneg (sub_nonneg.mpr hf) hT.le)
+  · exact add_pos_of_nonneg_of_pos (mul_nonneg hm hD.le) (mul_pos (sub_pos.mpr h) hT)
+
+-- G257–258. A small divisor above the halfway point.
+theorem divisorAboveHalf (a s : ℕ) (hd : s ∣ a) (ha : 0 < a) (hs : a < 2*s) : a=s := by
+  rcases hd with ⟨k,h⟩
+  rcases k with _ | _ | k
+  · simp_all
+  · simpa using h
+  · nlinarith
+
+theorem shortFour (p q s v : ℤ) (hp : q < p) (hq : 2 ≤ q) (hv : 1 ≤ v)
+    (ht : s ≤ p) (eq : 5*s=(3*(p+q)-1)*v) :
+    v=1 ∧ p < 2*s := by
+  have h : v=1 := by
+    by_contra! h
+    have h' : 2 ≤ v := by omega
+    nlinarith
+  subst v
+  omega
+
+-- G259. Projection of an off-diagonal term and the double-cover count.
+theorem discardedTerm (m k d e : ℚ) (hm : 0 < m) (hk : m+1 ≤ k)
+    (he : (m+1)*e < 5) (hd : m*(1+d) = 5-e) :
+    5-k*(1+d) < 0 := by
+  have h : 0 < 1+d := by
+    by_contra! hn
+    have hm' := mul_nonpos_of_nonneg_of_nonpos hm.le hn
+    have h' : 0 ≤ e := by linarith
+    nlinarith [mul_nonneg hm.le h']
+  have he' : e < 1+d := by
+    by_contra! hn
+    nlinarith [mul_le_mul_of_nonneg_left hn hm.le]
+  linarith [mul_le_mul_of_nonneg_right hk h.le]
+
+theorem boundedCluster (m k d L : ℚ)
+    (h : 0 ≤ L) (hd : 0 ≤ 1+d) :
+    -(k*d) - (m-k)*d + (5-m) - L*(1+d) ≤ 5-m*(1+d) := by
+  linarith only [mul_nonneg h hd]
+
+theorem fixedPointCount (q p b a : ℤ) (hq : 2 ≤ q) (h : p=2*q-1)
+    (hz : 6*q-b ≤ a) (hp : a ≤ 2*p+4-b) : False := by omega
+
+-- G260. Even a term with weight exactly equal to p must be checked.
+theorem quadraticWeight (s r i k : ℤ) (hs : 2 ≤ s) (hr : 3*r=2*s-1)
+    (hi : 0 ≤ i) (ht : i+k ≤ 5) (h : s*k-r*i ≤ 1) (hk : 2 ≤ k) :
+    i=3 ∧ k=2 := by
+  have h₀ : 0 < r := by omega
+  have h₁ : s*2 ≤ s*k := mul_le_mul_of_nonneg_left hk (by omega)
+  have h₂ : 3 ≤ i := by
+    by_contra! h₂
+    nlinarith [mul_le_mul_of_nonneg_left h₂.le h₀.le]
+  omega
+
+theorem oddObstruction {K : Type*} [Field K] [CharZero K] (e : K)
+    (h : ∀ x : K, (e+x)^2 = -x^2) : False := by
+  have he : e=0 := by
+    have h₀ := h 0
+    simp only [add_zero, ne_eq, OfNat.ofNat_ne_zero, not_false_eq_true, zero_pow, neg_zero] at h₀
+    exact sq_eq_zero_iff.mp h₀
+  have h₁ := h 1
+  rw [he] at h₁
+  norm_num at h₁
+
+-- G261. The condition involving eta is precisely the third inverse coefficient.
+theorem inverseThird (a b c d e : ℚ) :
+    c*a*(b^2+a*c)+d*a^2*(2*b)+e*a^3 = a*(c*(b^2+a*c)+2*a*b*d+a^2*e) := by ring
+
 #print axioms orderProd
 #print axioms orderRatio
 #print axioms leadingBound
@@ -327,5 +408,16 @@ theorem firstCharge (μ m J j : ℤ) (hμ : 2 ≤ μ) (hm : 1 ≤ m)
 #print axioms chargeStrict
 #print axioms lastCharge
 #print axioms firstCharge
+#print axioms cannotSplit
+#print axioms splitComparison
+#print axioms splitLoss
+#print axioms divisorAboveHalf
+#print axioms shortFour
+#print axioms discardedTerm
+#print axioms boundedCluster
+#print axioms fixedPointCount
+#print axioms quadraticWeight
+#print axioms oddObstruction
+#print axioms inverseThird
 
 end Rulings
