@@ -30,16 +30,16 @@ $$
      a_U^{(*)}&=(pm_0-\epsilon_U)/s+\epsilon_U,\\
      a_V^{(*)}&=(qm_0-\epsilon_V)/s+\epsilon_V,\\
      M^{(*)}&=pq m_0 v/s
-               =pq\,\frac{m_0 J_{\rm last}}{S m_0-1}.       \tag{254}
- \end{aligned}
+               =pq\,\frac{m_0 J_{\rm last}}{S m_0-1}.
+ \end{aligned} \tag{254}
 $$
 最后一式也可直接对 $Npm_0$ 个根的 $q\lambda$ 求和。以 $c$ 标记首常数，$d_0=K/R$ 标记首个非常数幂次，则
 $$
  \begin{aligned}
          M_c&=\sum_{*\to c}M^{(*)},\\
          A_c-S_c&=\sum_{*\to c}N m_0,\qquad
-         B-T_c=\sum_{*\to c}d_0 N m_0.                     \tag{254a}
- \end{aligned}
+         B-T_c=\sum_{*\to c}d_0 N m_0.
+ \end{aligned} \tag{254a}
 $$
 第二行按 G249c 计 $r,k$，并除以 $p$。各项均为整数。特别 $A_c-S_c$ 在每一个首边组中用去 $R$ 的正整数倍，$B-T_c$ 用去对应的 $K$ 倍。这个等式比逐片估计多保留了前缀的共轭数。
 

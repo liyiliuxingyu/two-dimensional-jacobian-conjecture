@@ -19,8 +19,7 @@ $$
           s=p,\qquad m=3q=2p+1,\\
           a_U=a_V=3,\qquad
           (\beta_U)=(q,q,q),\qquad(\beta_V)=(p,p,1).
-                                                               \tag{257}
- \end{gathered}
+ \end{gathered} \tag{257}
 $$
 $\beta_U$ 指固定一般 $U$ 时 $V$ 的极阶表。$A-S_0=Nm_0=12$ 给 $S_0=0$，故不存在 $y$ 极轴。$x$ 极轴上 $U,V$ 次数为 $4p,4q$，由 (254b) 得 $g_U=3b,\ g_V=b$。这些结果与 [Guccione 等第 25 页 F1](https://arxiv.org/pdf/1708.07936#page=25) 的次数族及 [G153e](../abel-20261215/torse11.md) 的逆构造相符。这里不依赖第十七卷的小亏格筛选。
 

@@ -29,8 +29,8 @@ $$
 $$
  \begin{aligned}
    (B-2C)Z &\ge Ck+(SC-1)\theta,\\
-   \Delta k &\ge (SB-1)\theta+CZ .                            \tag{250b}
- \end{aligned}
+   \Delta k &\ge (SB-1)\theta+CZ .
+ \end{aligned} \tag{250b}
 $$
 于是 $B>2C\ge2$，并且
 $$
@@ -67,8 +67,8 @@ $$
        \frac{(B-2)(A-B b_+)-b_+}{(p+q)(B-1)-1},\\
   \boxed{\quad m\le pq\,
        \frac{(B-2)(A-B)-1}{(p+q)(B-1)-1},
-        \qquad B\ge3 .\quad}                                \tag{250f}
- \end{aligned}
+        \qquad B\ge3 .\quad}
+ \end{aligned} \tag{250f}
 $$
 第一行用到 $\sum_{\rm high}\Delta\le A-B b_+$，每个低重根还可以再扣其 $A_c$。推导中不要求 $Z$ 的有限部分只有一条真分歧轴，不限制各像的参数次数，也没有忽略原源曲线上未落在非固有值集的点。
 

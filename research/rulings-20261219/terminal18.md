@@ -53,7 +53,7 @@ $$
 $$
  \begin{gathered}
        \deg\Phi=pm_0,\quad\deg\Psi=qm_0,\qquad
-       \lambda(p\Phi\Psi'-q\Psi\Phi')=-1 .                  \tag{252d}
- \end{gathered}
+       \lambda(p\Phi\Psi'-q\Psi\Phi')=-1 .
+ \end{gathered} \tag{252d}
 $$
 特别两个多项式无公共根，各自无重根。一般地在严格段的每个换斜率或换截断的点，令 $m_-$ 和 $m_+$ 分别为两侧归一化的斜率绝对值，则 $\deg H_d=m_-$，选定的系数是 $H_d$ 的 $m_+$ 重根。确实在严格段 $E(d)>(1-d)/S>\lambda$，故必有首项消失。每次都有 $1\le m_+\le m_-$。这些结论也适用于只有单项式、系数为零且不换斜率的中间步。

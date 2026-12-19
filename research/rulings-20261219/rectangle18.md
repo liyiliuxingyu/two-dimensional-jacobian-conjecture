@@ -39,8 +39,8 @@ $V$ 的最高齐次项与 $U$ 的最高齐次项外积为零，故两者的正�
 $$
  \begin{gathered}
        (a,b)=(p A,p B),\qquad (a',b')=(q A,q B),\\
-                A>B>0,\qquad p>q>1,\quad (p,q)=1 .           \tag{247b}
- \end{gathered}
+                A>B>0,\qquad p>q>1,\quad (p,q)=1 .
+ \end{gathered} \tag{247b}
 $$
 这里 $A,B$ 不一定互素。分量记号重新按目标总次数从高到低排序。所有坐标变换保留函数域次数。将非零常数重新吸收到一个目标坐标即可保留行列式一。
 

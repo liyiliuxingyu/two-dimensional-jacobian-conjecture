@@ -18,8 +18,8 @@ $$
  \begin{gathered}
        D=\frac{lJ}{m_1(l-1)},\qquad T=\frac{J}{l-1},\qquad
        m_1\mid lJ,\qquad (l-1)/f\mid J,\\
-           2\le l< S m_1,\qquad f\le m_1,\qquad l\le 1+m_1J .  \tag{256a}
- \end{gathered}
+           2\le l< S m_1,\qquad f\le m_1,\qquad l\le 1+m_1J .
+ \end{gathered} \tag{256a}
 $$
 $f\le m_1$ 用到至少一个非零根及其完整轨道，严格上界 $l<Sm_1$ 用 (252b)。特别当 $\gcd(m_1,J)=1$ 时，不可能再降重。最后两条不排除只有一个不同根的平移，它保持 $m_1,N,J$。
 

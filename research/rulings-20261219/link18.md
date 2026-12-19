@@ -12,8 +12,8 @@ $$
  \begin{gathered}
          v_{l-n}\ne0,\qquad
          h\mid l,\qquad
-         h=\gcd(n,\{j>1-n:v_j\ne0\})\mid B .                \tag{255}
- \end{gathered}
+         h=\gcd(n,\{j>1-n:v_j\ne0\})\mid B .
+ \end{gathered} \tag{255}
 $$
 此处 $h$ 仍为 G245b 的数。它还满足 $B\mid h A_c$，由 $P^{h/n}$ 为多项式得到。
 

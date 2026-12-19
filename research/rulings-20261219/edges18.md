@@ -29,8 +29,8 @@ $$
  \begin{gathered}
           l=\deg F=\frac{D\delta}{W}\in\mathbb Z,\qquad
           2\le1+Kb\le l<D/C,\qquad l\equiv1\bmod K,\\
-                    L\ne D/l,\qquad \mu_j\ne D/l .           \tag{251a}
- \end{gathered}
+                    L\ne D/l,\qquad \mu_j\ne D/l .
+ \end{gathered} \tag{251a}
 $$
 同余可由对每个 $\zeta^K=1$ 平均 $\zeta^{-1}F(\zeta z)$ 得到。平均仍是解，仍有至少两个不同根，故次数仍是 $l$，其全部幂次均与一模 $K$ 同余。
 

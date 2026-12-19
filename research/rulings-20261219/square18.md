@@ -41,8 +41,8 @@ $$
 $$
   \begin{gathered}
     X(1/T,-\Phi(T)),\qquad Y(1/T,-\Phi(T)),\\
-                    T^4 X_w(1/T,-\Phi(T)).                  \tag{261d}
-  \end{gathered}
+                    T^4 X_w(1/T,-\Phi(T)).
+  \end{gathered} \tag{261d}
 $$
 因此 (261c) 的十条多项式恒等式之外只需检查有限个低阶系数，不能无条件丢掉第三式。
 

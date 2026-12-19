@@ -65,8 +65,7 @@ $$
        A_c>B\ \Longrightarrow\
             1\le T_c<B,\qquad
        M_c\le p(A_c-B)(B-T_c)/B .
-                                                               \tag{248c}
- \end{gathered}
+ \end{gathered} \tag{248c}
 $$
 第一行关于低重根的断言只用于 $A_c>0$。零重数处 $x=c$ 的原仿射直线已占全部次数，没有补轴。存在高重根，故 $B\ge2$。采用 (246b) 得更细的限额 $p(B-T_c)\ge h$。所有这些轴数和阶数都来自完整源平面，不将 $X$ 上的原直线视作漏片。
 
