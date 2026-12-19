@@ -1,0 +1,6 @@
+(5, 2) [('allpos', 85), ('graph', 436), ('graphs_kept', 171), ('loads', 2564), ('rank', 414)]
+(9, 3) [('allpos', 76), ('graph', 335), ('graphs_kept', 112), ('loads', 1325), ('rank', 298)]
+(16, 1) [('allpos', 173), ('graph', 265), ('graphs_kept', 66), ('loads', 598), ('rank', 232)]
+(24, 2) [('allpos', 93), ('graph', 337), ('graphs_kept', 120), ('loads', 1492), ('rank', 317)]
+(131, 1) [('allpos', 228), ('graph', 284), ('graphs_kept', 77), ('loads', 560), ('rank', 236)]
+(458, 1) [('allpos', 342), ('graph', 411), ('graphs_kept', 116), ('loads', 490), ('rank', 336)]

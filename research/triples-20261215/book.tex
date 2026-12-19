@@ -1,0 +1,91 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 极线连通与分叉障碍},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}极线连通与分叉障碍}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第十四卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 极线连通与分叉障碍\par}
+\vspace{5mm}
+{\Large 特殊圆周数、双片临界轨道与初值权\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+设 $F$ 为复平面 Keller 映射。固定目标多项式坐标 $X,Y$，令 $q/p=\deg(Y\circ F)/\deg(X\circ F)<1$ 既约。记源与目标之间的中间正规化对目标次数为 $m$，允许取整个源函数域。
+
+\medskip
+\noindent\textbf{外片数与亏格。}
+在第十卷 G138 的几何前提下，设 $p>q>1$，外片数 $k\ge2$。各片的特殊圆周数为 $n_i$，内片和回路给出的亏格贡献为 $K$。本卷由极线连通、尾树重数与单点接入推出
+\[
+                         k\le\sum_i n_i\le 2K+2.
+\]
+特别地，$K=0$ 时只能有两片。这里允许各片横向指数不同。取等时核心树至多有两个分叉点。横向一次的平面内片双片还有唯一临界轨道的限制。
+
+\medskip
+\noindent\textbf{亏格五。}
+在 G193 的限定范围内，从九行二十条极阶分配出发。十条三片由树上论证排除。第十六行最后一条双片由十次曲线的平方余项处理。第三十七行单片由直线铅笔及雅可比行列式的高次项处理。余六行八条，保留五条单片和三条双片。末两份分行推导 Q200、Q201 供继续复核。
+
+\medskip
+\noindent\textbf{一般初值。}
+从 G150 的方程出发，按权检验一般初值及零常数项。在纯奇分支中，追踪不同二进尺度上的重根和非零系数。一般多项式对能否化到该方程仍有缺口。
+
+\medskip
+\noindent\textbf{状态。}
+本卷包含带前提的证明、待审草案与精确计算。二维雅可比猜想的一般情形仍未解决。
+
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.97}\selectfont\tableofcontents\endgroup
+\mainmatter
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\backmatter
+\chapter*{输入、证书与复核}
+\addcontentsline{toc}{chapter}{输入、证书与复核}
+\section*{外部输入}
+原正规化边界、统一化图与中间曲面下降依第六卷 G44–53。参见
+\href{https://www.math.univ-toulouse.fr/~orevkov/jc86.pdf#page=2}{\textcolor{pine}{Orevkov，引理 2.1 与第 5 节}}。
+非固有值集的参数次数比见
+\href{https://www.impan.pl/shop/en/publication/transaction/download/product/85283#page=2}{\textcolor{pine}{Nguyen Van Chau，定理 1}}。
+曲面 Euler 数与典范自交参见
+\href{https://www.i2m.univ-amu.fr/perso/frederic.mangolte/VAR-ENGLISH-2019-12-11.pdf#page=223}{\textcolor{pine}{Mangolte，定理 4.1.19 和 4.1.24}}，收缩参见
+\href{https://stacks.math.columbia.edu/tag/0C2N}{\textcolor{pine}{Stacks，引理 54.16.9}}。
+
+
+\section*{怎样复核}
+本卷目录为仓库中的 \texttt{research/triples-20261215}。
+前置几何涉及第六卷 G50、G53 的有限正规化及循环图，第八卷 G72、G73、G106 至 G114 的边界、交型和收缩，第十卷 G137 至 G139 的接入点、特殊商边与原始枚举，以及第十二卷 G178、G179 的中央换底和余表及第十三卷 G185 至 G193 的双片和分歧轴计算。一般路线从第十卷 G149、G150 及第十一卷 G154、G160 出发。各章对应推导、脚本和原始输出均随本卷保存。
+
+\medskip
+先按仓库的 \texttt{research/VERIFICATION.md} 配置精确计算环境，再运行 \texttt{replay14.py --previous}。它重放第十至十四卷已登记的程序并比较日志。二十三次的齐次消元直接用保存的行组合重验。Q201d 的有理消元另运行 \texttt{pairs14.py} 并与 \texttt{pairs.log} 比较。
+\texttt{Triple.lean} 核验八条代数及算术结论，声明各自给出前提。几何归约、无穷局部图和从猜想至这些必要条件的推导仍需人工审查。
+\end{document}
