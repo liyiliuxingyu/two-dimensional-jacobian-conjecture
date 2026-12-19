@@ -108,4 +108,94 @@ theorem firstOrder (d z v t u : R) :
 #print axioms zeroResidual
 #print axioms firstOrder
 
+
+-- G227b. A Euclidean block records final gcd, sum and sum of squares.
+inductive Block : ℤ → ℤ → ℤ → ℤ → ℤ → Prop where
+  | finish (a : ℤ) (ha : 0 < a) : Block a a a a (a*a)
+  | left {a b d s q : ℤ} (h : Block a b d s q) : Block (a+b) b d (s+b) (q+b*b)
+  | right {a b d s q : ℤ} (h : Block a b d s q) : Block a (a+b) d (s+a) (q+a*a)
+
+theorem euclidean {a b d s q : ℤ} (h : Block a b d s q) :
+    0 < d ∧ d ≤ a ∧ d ≤ b ∧ s = a+b-d ∧ q = a*b := by
+  induction h with
+  | finish a ha => exact ⟨ha,le_rfl,le_rfl,by ring,rfl⟩
+  | left h ih =>
+    rcases ih with ⟨h1,h2,h3,h4,h5⟩
+    exact ⟨h1,by omega,h3,by omega,by rw [h5]; ring⟩
+  | right h ih =>
+    rcases ih with ⟨h1,h2,h3,h4,h5⟩
+    exact ⟨h1,h2,by omega,by omega,by rw [h5]; ring⟩
+
+inductive Resolution : ℤ → ℤ → ℤ → Prop where
+  | done : Resolution 1 0 0
+  | step {a b d s q S Q : ℤ} (first : Block a b d s q) (rest : Resolution d S Q) :
+      Resolution a (s+S) (q+Q)
+
+theorem totalCost {a S Q : ℤ} (h : Resolution a S Q) (v : ℤ) (hv : a ≤ v) :
+    v*S-Q ≥ v*(a-1) := by
+  induction h with
+  | done => simp
+  | @step a b d s q S Q first rest ih =>
+    rcases euclidean first with ⟨h1,h2,h3,h4,h5⟩
+    have hh := ih (h2.trans hv)
+    have positive := mul_nonneg (sub_nonneg.mpr hv) (show 0 ≤ b by omega)
+    rw [h4,h5]
+    linarith
+
+theorem costBound {v S Q : ℤ} (h : Resolution v S Q) (δ : ℤ)
+    (hd : 2*δ = Q-S) : (v-1)*(S-v) ≥ 2*δ := by
+  have := totalCost h v le_rfl
+  linarith
+
+-- G231. The change of denominator for negative coefficients is essential.
+theorem chargeMajorant (c s d : ℚ)
+    (h : (c ≥ 2 ∧ d ≤ s+1) ∨ (c ≤ 2 ∧ s+1 ≤ d)) :
+    (c+2*s)*d ≤ (2*d+c-2)*(s+1) := by
+  rcases h with ⟨hc,he⟩ | ⟨hc,he⟩
+  · linarith [mul_nonneg (sub_nonneg.mpr hc) (sub_nonneg.mpr he)]
+  · linarith [mul_nonneg (sub_nonneg.mpr hc) (sub_nonneg.mpr he)]
+
+theorem share (s x j a p δ w : R)
+    (h1 : w=s*x+j+a) (h2 : w=p-2+2*δ-x) :
+    (s+1)*(s*w)=s^2*(p-2+2*δ)+s*j+s*a := by
+  linear_combination s*h1 + s^2*h2
+
+-- A node contribution to the congruence transform in (231c).
+theorem edge (u v m n : R) :
+    m*n*(u^2+v^2)-m*n*(u-v)^2 = 2*(m*u)*(n*v) := by ring
+
+-- G233c. At three distinct marks a quadratic with nonzero leading
+-- coefficient cannot vanish. With one zero mark the constant term matters.
+section Residues
+variable {F : Type*} [Field F] [CharZero F]
+
+theorem threeRoots (a b c p q : F) (ab : a ≠ b) (bc : b ≠ c) (ac : a ≠ c)
+    (ha : -3*a^2+2*p*a+3*q=0) (hb : -3*b^2+2*p*b+3*q=0)
+    (hc : -3*c^2+2*p*c+3*q=0) : False := by
+  have first : (a-b)*(-3*(a+b)+2*p) = 0 := by linear_combination ha-hb
+  have second : (b-c)*(-3*(b+c)+2*p) = 0 := by linear_combination hb-hc
+  have h := (mul_eq_zero.mp first).resolve_left (sub_ne_zero.mpr ab)
+  have k := (mul_eq_zero.mp second).resolve_left (sub_ne_zero.mpr bc)
+  apply ac
+  linear_combination (-1/3 : F)*h+(1/3 : F)*k
+
+theorem zeroMark (a b p q : F) (ab : a ≠ b) (nz : q ≠ 0)
+    (ha : -3*a^2+2*p*a+3*q=0) (hb : -3*b^2+2*p*b+3*q=0)
+    (fa : a^2+p*a+q=0) (fb : b^2+p*b+q=0) : False := by
+  have e : (a-b)*(5*p)=0 := by linear_combination ha+3*fa-hb-3*fb
+  have z := (mul_eq_zero.mp e).resolve_left (sub_ne_zero.mpr ab)
+  apply nz
+  linear_combination (1/6 : F)*ha+(1/2 : F)*fa-(a/6)*z
+
+end Residues
+
+#print axioms euclidean
+#print axioms totalCost
+#print axioms costBound
+#print axioms chargeMajorant
+#print axioms share
+#print axioms edge
+#print axioms threeRoots
+#print axioms zeroMark
+
 end Tails

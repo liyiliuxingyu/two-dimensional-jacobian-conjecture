@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第十七卷 · 边界极阶与亏格六
+
+**一般二维雅可比猜想仍未解决。** 2026-12-19，分支 research/20261219-tails。[中文论文](research/tails-20261219/book.pdf) · [ctexbook 源文件](research/tails-20261219/book.tex) · [结论与前提](research/tails-20261219/end17.md) · [验证](research/VERIFICATION.md) · [继续研究](research/NEXT_TASK.md)
+
+对复平面 Keller 映射及其对目标次数 $m\ge6$ 的中间正规化，在所列几何输入和逐项排除成立时，复合次数较高的目标坐标的一般紧纤维亏格至少为七。等次时两方都适用。没有给出统一上界。新证明链从亏格二至六逐表检查，并以加权射影闭包比较整幂消项前后的亏格。
+
+[全负自交边界](research/tails-20261219/negative17.md)、[多接点判据](research/tails-20261219/many17.md)、[交叉重算](research/tails-20261219/audit17.md)和[不固定曲线的极点障碍](research/tails-20261219/cycle17.md)可分开核对。另有[二进初值](research/tails-20261219/local17.md)，只适用于 G150 特殊恒等式的指定分支。
+
 ## 第十六卷 · 相切截面与亏格五的余表
 
 **一般二维雅可比猜想仍未解决。** 2026-12-19，分支 research/20261219-pencils。[中文论文](research/pencils-20261219/book.pdf) · [ctexbook 源文件](research/pencils-20261219/book.tex) · [结论与范围](research/pencils-20261219/end16.md) · [复算](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)

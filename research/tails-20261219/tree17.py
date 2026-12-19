@@ -77,7 +77,7 @@ def build(row,piece,shape,reps=0,bridge=0):
         G.euler[j]+=G.euler[i]
         G.adjK[j]+=G.adjK[i]
         assert G.adjK[i]==G.euler[i]+G.mass[j]-G.mass[i]
-    assert G.euler[1]==1 and h==piece[2][0]*piece[2][2]+1
+    assert G.euler[1] in (0,1) and h==piece[2][0]*piece[2][2]+G.euler[1]
     base=10-G.n+sum(c*k for c,k in zip(G.base,G.K))
     for i in range(1,G.u):
         j=G.parent[i]

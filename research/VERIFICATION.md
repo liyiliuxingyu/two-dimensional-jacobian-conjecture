@@ -1,5 +1,18 @@
 # 验证记录 · 2026-12-14
 
+## 第十七卷 · 2026-12-19
+
+使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、Lean 4.37.1 与对应 Mathlib，保留断言。配置 LEAN_PATH 和 Mathlib 依赖路径。从仓库根执行以下命令。
+
+~~~sh
+python -B research/tails-20261219/replay17.py --previous
+~~~
+
+- [入口](tails-20261219/replay17.py) 比较[十八个独立进程输出的散列](tails-20261219/verify.log)、[Lean 文本](tails-20261219/lean.log)和[上卷输出](tails-20261219/previous.log)。完整运行的结果见 [replay.log](tails-20261219/replay.log)。上卷入口只覆盖其登记检查，未重跑历卷全部试探。
+- [交图重算](tails-20261219/cross17.py) 检查行列式和见证。[第二套腿与整数矩阵](tails-20261219/inverse17.py) 核对 7029 组。[按伴随等式反解](tails-20261219/energy17.py) 核对 1125 组和 12 组。两份 .rows 表均按 ASCII 与 LF 保存，默认只读，完整程序重建后逐字节核对。
+- [Tails.lean](tails-20261219/Tails.lean) 的 20 个子命题经内核检查。依赖仅为 Lean 标准的 propext、Classical.choice、Quot.sound 的子集。程序和形式化均未证明所有几何输入。
+- 论文由本卷目录的 make_chapters.py 从中文 Markdown 生成章节，随后 XeLaTeX 对 book.tex 连续编译两次。保留源文件和 PDF，生成的 part 数字章节已忽略。 PDF 共 56 页，SHA-256 为 5ec607a981c1dffde5c6c436254a113421d0136f62a3ed2bb374a4bbb7b8cae4。
+
 ## 第十六卷 · 2026-12-19
 
 从仓库根运行。已用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、Lean 4.37.1 与对应 Mathlib。保留断言，令 LEAN_PATH 包含 Mathlib 和其依赖构建路径，使用 SymPy 的 python 系数后端。入口统一行尾后逐字比较。

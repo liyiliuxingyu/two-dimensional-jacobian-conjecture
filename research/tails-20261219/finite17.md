@@ -21,8 +21,10 @@ $$
 $$
 则有
 $$
- \boxed{\quad B_i\ge e_i(d_i-1)+L(e_i),\qquad
-        1\le u+\sum c_i\le b_R=m-1-\sum B_i\le m-1-u\le m-2 .\quad} \tag{219}
+ \boxed{\begin{gathered}
+        B_i\ge e_i(d_i-1)+L(e_i),\\
+        1\le u+\sum c_i\le b_R=m-1-\sum B_i\le m-1-u\le m-2 .
+        \end{gathered}} \tag{219}
 $$
 特别，$b_R=m-2$ 必为唯一二重轴，$d_1=1,E_1=c_1=0$。这里的秩包括有限例外。并未证明任意 $e_i$ 时逐点都有 $c_i\le E_i$。
 

@@ -1,5 +1,13 @@
 # 下一轮起点
 
+## 第十七卷后的起点 · 2026-12-19
+
+从 research/20261219-tails 的最新可复核提交另开独立分支。核对 GitHub 所有分支、PR、提交父链、标签、Releases 及历史压缩档。先读 [AGENTS](../AGENTS.md)、[状态](STATUS.md)、[依赖图](PROOF_DEPENDENCIES.md)、[失败记录](FAILED_APPROACHES.md)与[验证](VERIFICATION.md)。在仓库根执行 python -B research/tails-20261219/replay17.py --previous。
+
+1. **路线 A。** 独立核对 [G227](tails-20261219/negative17.md) 的纤维化输入、旧竖直负一线和自交负定性。检查 G219 统一化提升、G234 整幂消项及 G236 的两圆情形。优先排查会同时影响亏格二至六多项排除的共用输入。
+2. **路线 B。** 取删去所有真轴后的光滑仿射面，沿 G227 极小化。对每根可约纤维求出非边界分量及重数，逐个确认是否只能是遇一阶极线的负一叶。继续研究多支、多个接入点、一般 Newton 边与高次数伴随分量。
+3. **路线 C。** 假如每根纤维都有重数一的仿射分量，试保留这些分量并收至直纹面。研究精确二形式对两图过渡平移项的留数限制，查是否迫使完整截面。没有重数一时检验分歧换底和未覆盖的底值。另从 [G221](tails-20261219/local17.md) 的零支 $a>4,\rho=2a-2$ 查下一层。禁止将其特定方程当成所有反例的等价刻画。
+
 ## 第十六卷后的起点 · 2026-12-19
 
 从 research/20261219-pencils 的最新可复核提交接续，核对远程分支、PR 和父链，再另开分支。先读 [AGENTS](../AGENTS.md)、[状态](STATUS.md)、[依赖图](PROOF_DEPENDENCIES.md)、[失败记录](FAILED_APPROACHES.md)和[验证](VERIFICATION.md)，从仓库根运行 python -B research/pencils-20261219/replay16.py --previous。
