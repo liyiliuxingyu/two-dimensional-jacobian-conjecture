@@ -1,5 +1,20 @@
 # 验证记录 · 2026-12-14
 
+## 第十九卷 · 2026-12-19
+
+在仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、Lean 4.37.1 和匹配的 Mathlib。配置 LEAN_PATH，保持断言开启。完整命令如下。
+
+~~~sh
+python -B research/square-20261219/replay19.py --previous --large
+~~~
+
+- [复算入口](./square-20261219/replay19.py) 对十份常规程序的[输出摘要](./square-20261219/verify.log)和 [Lean 输出](./square-20261219/lean.log)逐字比较。--previous 调用[第十至十八卷的既有入口](./square-20261219/previous.log)。--large 单独复算[最大矩阵](./square-20261219/large19.py)，预留约 11 GiB 以上可用内存。各项原始输出与程序同目录。本卷各项输出已经单独取得，合并复算的完成状态另以实际日志为准。
+- [cubic](./square-20261219/cubic19.py) 按次数界在 $658\times76$ 个点精确重构，另查两行。[determinant](./square-20261219/determinant19.py) 以不同方阵复核第二行的本原式，另算第一行。[late](./square-20261219/late19.py) 和 [delta](./square-20261219/delta19.py) 检验后段系数及参数唯一性。
+- [fixed](./square-20261219/fixed19.py) 和 [large](./square-20261219/large.log) 处理平方系统的十个整数参数。I 行 $r=7$ 的首矩阵在两个素数下均得 24001 行、22122 列、秩 22122，后续三步依次消去其余变量。[surface](./square-20261219/surface19.py) 检查双中心换元和标量式。[quintic](./square-20261219/quintic19.py) 处理十五重根的七个参数，并直接比较原行列式。特征零依据见 G274c–d。
+- [projection](./square-20261219/projection19.py) 检验部分接触、局部式及有限表。[terminal](./square-20261219/terminal19.py) 核对分裂表、偶部、留数、坐标外积和丙行展开。[contact](./square-20261219/contact19.py) 检查 7152 项树与次数数据、12 个局部投影及 5448 项最优值。样本不承担一般归纳证明。
+- [Squares.lean](./square-20261219/Squares.lean) 的 58 项声明均打印公理依赖，限于标准逻辑与商类型所需依赖，详见实测输出。覆盖线性化、秩传递、局部式、若干非零主元、插值容量、偶部和代换等片段。未覆盖整个几何归约。
+- 在本卷目录运行 python -B make_chapters.py 后用 XeLaTeX 连续编译 book.tex。实测 96 页，核对目录、主表、逆换元、取等和文献页，最终日志无越界、未定义引用或缺字。
+
 ## 第十八卷 · 2026-12-19
 
 在仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、Lean 4.37.1 和匹配的 Mathlib，将依赖加入 LEAN_PATH。保留 Python 断言。

@@ -1,5 +1,17 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第十九卷 · 接触阶与一元多项式系统
+
+[中文论文，96 页](research/square-20261219/book.pdf) · [排版源](research/square-20261219/book.tex) · [结论与复核范围](research/square-20261219/end19.md) · [验证说明](research/VERIFICATION.md) · [下一轮起点](research/NEXT_TASK.md)
+
+**二维雅可比猜想仍未解决。** 在第十八卷矩形归约及本卷所列手证下，记两顶点为 $p(A,B),q(A,B)$，其中 $A>B>0$、$p>q>1$ 互素。
+
+- 短边指数五的两行平方系统归约到给定首项及一个多项式的逐层判定。[特征零秩检验](research/square-20261219/ranks19.md) 排除十组整数参数，两行均须 $r\ge8$，低向一般纤维亏格至少二十四。
+- 短边六经[多分量审查](research/square-20261219/strict19.md)后只余 $A=15$ 或三十，均只有一个高重根。十五可化为[一条标量恒等式](research/square-20261219/scalar19.md)，前七个整数参数[不相容](research/square-20261219/fifteen19.md)。三十有[四行方程](research/square-20261219/systems19.md)及[直接反向构造](research/square-20261219/residue19.md)。未取得满足全部条件的解。
+- 任意短边可用[分组投影](research/square-20261219/discs19.md)、[余式估计](research/square-20261219/valuation19.md)、[取等条件](research/square-20261219/equal19.md)和[最优局部插值](research/square-20261219/best19.md)。高重根上各组的极阶仍须另查。
+
+历史卷、原始材料、早期试算和失败记录均保留。
+
 ## 第十八卷 · 2026-12-19
 
 **二维雅可比猜想仍未解决。** 本卷沿 research/20261219-rulings 续研。[中文论文 PDF](research/rulings-20261219/book.pdf) · [ctexbook 源码](research/rulings-20261219/book.tex) · [验证记录](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)。

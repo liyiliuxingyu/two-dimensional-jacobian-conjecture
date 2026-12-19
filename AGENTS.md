@@ -1,5 +1,12 @@
 # 二维雅可比猜想研究
 
+## 第十九卷后的研究指令
+
+- 此 GitHub 仓库是唯一持久化工作区。第十九卷在 research/20261219-square，从第十八卷 6b29b28 续建。续研先核对远端分支、提交父链、PR、标签、Releases 及历史压缩档。在最新可复核提交上另开独立分支，向 main 提累计 PR。未经授权不合并、不改写历史、不覆盖旧材料。
+- 先读[下一轮起点](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[命题依赖](research/PROOF_DEPENDENCIES.md)、[失败记录](research/FAILED_APPROACHES.md)和[验证](research/VERIFICATION.md)。在仓库根运行 python -B research/square-20261219/replay19.py --previous。用 --large 另算 G275 第一行最大矩阵，预留足够内存。每轮更新九项入口、中文 ctexbook、证明、源码和实测日志。
+- 平行推进独立审查、多分量无穷几何、一般证明或真实反例。复核 [G297–298](research/square-20261219/rows19.md) 的根组投影、[G304–305](research/square-20261219/even19.md) 的权比较和 [G307–308](research/square-20261219/onecheck19.md) 正反两张图。发现错误要明示、更正并恢复对应候选。
+- 优先精确计算，标明手证、外部输入、特征零排除、有限样本及未决命题。不得以占位证明或自设未证公理冒充完整证明。未得到严格独立复核的一般证明或真实二维多项式反例，不得宣布解决。
+
 ## 第十八卷后的研究指令
 
 - 唯一持久化工作区为本 GitHub 仓库。第十八卷在 research/20261219-rulings，基点为第十七卷 5785e2e。检查最新分支、提交父链、PR、标签、Releases 和历史压缩包。从最新可核实的进度提交续建独立分支，向 main 提累计 PR。未获明确授权不合并、不改写历史、不覆盖旧材料。
