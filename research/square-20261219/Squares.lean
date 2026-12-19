@@ -328,6 +328,107 @@ theorem degreeLow (r k j : ℤ) (hr : 0 < r) (hk : 0 ≤ k)
 
 end More
 
+
+section Terminal
+variable {K : Type*} [CommRing K]
+
+-- Capacity argument at each nontrivial split, over any finite set of children.
+theorem totalCapacity {ι : Type*} (I : Finset ι) (m c : ι → ℕ)
+    (B d : ℕ) (hs : ∑ i ∈ I, m i = B)
+    (h : ∀ i ∈ I, d*m i ≤ B*c i)
+    (hn : ∃ i ∈ I, d*m i < B*c i) : d+1 ≤ ∑ i ∈ I, c i := by
+  have ht : d*B < B*(∑ i ∈ I, c i) := by
+    calc
+      d*B = ∑ i ∈ I, d*m i := by rw [← Finset.mul_sum, hs]
+      _ < ∑ i ∈ I, B*c i := Finset.sum_lt_sum h hn
+      _ = _ := by rw [Finset.mul_sum]
+  by_contra! hbad
+  have hu : ∑ i ∈ I, c i ≤ d := by omega
+  have hv := Nat.mul_le_mul_left B hu
+  rw [Nat.mul_comm B d] at hv
+  exact (not_le_of_gt ht) hv
+
+theorem oneCapacity (B d m : ℕ) (hd : d < B) (hm : 0 < m) :
+    1+d*m/B ≤ m ∧ d*m < B*(1+d*m/B) := by
+  have hb : 0 < B := Nat.zero_lt_of_lt hd
+  have hu : d*m/B < m := by
+    rw [Nat.div_lt_iff_lt_mul hb, Nat.mul_comm m B]
+    exact Nat.mul_lt_mul_of_pos_right hd hm
+  have hv : d*m/B < 1+d*m/B := by omega
+  rw [Nat.div_lt_iff_lt_mul hb, Nat.mul_comm _ B] at hv
+  exact ⟨by omega, hv⟩
+
+theorem contactIncrement (B a d m e s : ℚ) (hB : 0 < B) (hm : 0 < m)
+    (ha : a ≤ B*s) (he : B*e ≤ d*m) :
+    d*a/B ≤ (d-e)*s+e*((a-(B-m)*s)/m) := by
+  have h := mul_nonneg (sub_nonneg.mpr ha) (sub_nonneg.mpr he)
+  field_simp
+  nlinarith only [h]
+
+theorem contactStrict (B a d m e s : ℚ) (hB : 0 < B) (hm : 0 < m)
+    (ha : a < B*s) (he : B*e < d*m) :
+    d*a/B < (d-e)*s+e*((a-(B-m)*s)/m) := by
+  have h := mul_pos (sub_pos.mpr ha) (sub_pos.mpr he)
+  field_simp
+  nlinarith only [h]
+
+theorem firstOrbit (S t p q : ℤ) (hS : S=p+q) (hq : 2 ≤ q) (hp : q < p)
+    (h : 3*t=S-1) (hd : p=t ∨ p=2*t ∨ q=t) :
+    (p=2*q+1 ∧ t=q) ∨ (p=2*q-2 ∧ t=q-1) := by omega
+
+theorem finalOrbit (S t p q r : ℤ) (hS : S=p+q) (hq : 2 ≤ q) (hp : q < p)
+    (h : 19*t=5*S-1) (ht : t=5*r+1)
+    (hd : p=t ∨ p=2*t ∨ p=3*t ∨ q=t ∨ q=2*t ∨ q=3*t) :
+    1 ≤ r ∧ ((p=14*r+3 ∧ q=5*r+1) ∨ (p=10*r+2 ∧ q=9*r+2) ∨
+      (p=15*r+3 ∧ q=4*r+1)) := by omega
+
+theorem fourNoSplit (S t p q : ℤ) (hS : S=p+q) (hq : 2 ≤ q) (hp : q < p)
+    (h : 7*t=4*S-1) (hd : p=t ∨ q=t) :
+    p=t ∧ 3*p=4*q-1 ∧ 5 ≤ p := by omega
+
+theorem evenPart (z h cl cw al aw bl bw hl hw b c : K) :
+    let G := fun x =>
+      2*x*((al+x*bl)*cw-(aw+x*bw)*cl)+b*(hl*cw-hw*cl)+
+      c*((al+x*bl)*hw-(aw+x*bw)*hl)
+    G z+G (-z) = 2*(2*z^2*(bl*cw-bw*cl)+b*(hl*cw-hw*cl)+c*(al*hw-aw*hl)) ∧
+      (z-h)^3+(-z-h)^3=2*(-3*h*z^2-h^3) := by
+  dsimp
+  constructor <;> ring
+
+theorem leadingEven (b k a ap d dp u v : K) :
+    let p := 4*b+1
+    let q := 3*b+1
+    2*k*(v*(q*d-b*k*dp)-b*u*dp)+(u+v*k)*(6*(q*d-b*k*dp)-k*dp)
+        +k*ap-6*(p*a-b*k*ap) =
+      (6*b+1)*k*ap-6*p*a+u*(6*q*d-(8*b+1)*k*dp)+v*k*(8*q*d-(8*b+1)*k*dp) := by
+  dsimp
+  ring
+
+theorem substitution (l t w r z e : K) (h : l*t=1) :
+    r+l^6*(t^4*z^2-t^6*r)=(l*z)^2 ∧
+    -(l^2)*(2*t^4*z)*(l*z)^2*e=-(2*e)*z^3 ∧
+    r+l^6*(t^5*z-t^6*r)=l*z ∧
+    -(l^2)*t^5*(l*z)^3*e= -e*z^3 ∧
+    r+l^6*(w-t^6*r)=l^6*w := by
+  have h4 : l^4*t^4=1 := by rw [← mul_pow, h, one_pow]
+  have h5 : l^5*t^5=1 := by rw [← mul_pow, h, one_pow]
+  have h6 : l^6*t^6=1 := by rw [← mul_pow, h, one_pow]
+  refine ⟨?_,?_,?_,?_,?_⟩
+  · linear_combination l^2*z^2*h4 - r*h6
+  · linear_combination -2*e*z^3*h4
+  · linear_combination l*z*h5 - r*h6
+  · linear_combination -e*z^3*h5
+  · linear_combination -r*h6
+
+theorem thirdLaurent (h k p p' y y' b b' f f' v : K) :
+    3*p*v*k+2*(p'*y+p*y')*b+f'*y-p*y*b'-2*f*y'-3*h*v =
+      3*(p*k-h)*v+2*p'*y*b+y*(f'-p*b')-2*(f-p*b)*y' := by ring
+
+theorem poleBarrier (k l b : ℤ) (hk : 0 < k) (hl : 0 < l)
+    (hb : k+1+2*l ≤ b) (hc : b ≤ max 0 (k-1)) : False := by omega
+
+end Terminal
+
 #print axioms linearized
 #print axioms changeOfFrame
 #print axioms numeratorRelation
@@ -374,5 +475,17 @@ end More
 #print axioms genusExcludes
 #print axioms degreeFive
 #print axioms degreeLow
+#print axioms totalCapacity
+#print axioms oneCapacity
+#print axioms contactIncrement
+#print axioms contactStrict
+#print axioms firstOrbit
+#print axioms finalOrbit
+#print axioms fourNoSplit
+#print axioms evenPart
+#print axioms leadingEven
+#print axioms substitution
+#print axioms thirdLaurent
+#print axioms poleBarrier
 
 end Squares

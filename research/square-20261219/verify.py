@@ -15,7 +15,7 @@ if not __debug__:
 base=Path(__file__).resolve().parent
 os.environ["PYTHONUTF8"]="1"
 os.environ["SYMPY_GROUND_TYPES"]="python"
-checks=("cubic","determinant","late","delta","fixed","surface","quintic","projection","terminal")
+checks=("cubic","determinant","late","delta","fixed","surface","quintic","projection","terminal","contact")
 print("Python",platform.python_version(),"SymPy",sympy.__version__,
       "mpmath",mpmath.__version__,"python-flint",flint.__version__,flush=True)
 for name in checks:

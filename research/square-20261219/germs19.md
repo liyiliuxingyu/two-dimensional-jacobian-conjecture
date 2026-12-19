@@ -2,7 +2,7 @@
 
 ## G268a　统一的参数
 
-本节独立于两组权次数计算。设 $n\ge1$，在原点取两个收敛复幂级数 $X(T,Z),Y(T,Z)$，满足
+本节不用权次数表。设 $n\ge1$，在原点取两个收敛复幂级数 $X(T,Z),Y(T,Z)$，满足
 $$
      \frac{\partial(X,Y)}{\partial(T,Z)}=c Z^n,\qquad
      c\ne0,\quad Y=T^\ell G(T,Z),\quad

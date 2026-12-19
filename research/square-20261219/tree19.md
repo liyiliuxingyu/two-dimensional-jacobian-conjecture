@@ -4,9 +4,11 @@
 
 以下结论不限定 $A,B,p,q$ 中任何一个的上界。取 [G247](../rulings-20261219/rectangle18.md) 的矩形 Keller 对，
 $$
+ \begin{gathered}
    \deg_x U=pA,\quad\deg_y U=pB,\qquad
-   \deg_x V=qA,\quad\deg_y V=qB,\qquad
+   \deg_x V=qA,\quad\deg_y V=qB,\\
            A>B>0,\quad p>q>1,\quad (p,q)=1 .
+ \end{gathered}
 $$
 用 G247d 的平移和常数伸缩，设 $[x^{qA}]V=y^{qB}$，$[x^{pA}]U=y^{pB}$。行列式为非零常数。取 $S=p+q$ 和超越一般值 $v$。分别在 $y=z^\epsilon$，$\epsilon=1,-1$ 两端取 $z\to\infty$，令
 $$
