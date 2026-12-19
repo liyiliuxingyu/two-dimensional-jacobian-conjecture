@@ -1,0 +1,255 @@
+import Mathlib.LinearAlgebra.Lagrange
+import Mathlib.RingTheory.Valuation.Basic
+import Mathlib.Algebra.Order.GroupWithZero.WithZero
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.NormNum
+
+open Polynomial
+
+namespace Rulings
+
+section Interpolation
+
+variable {K ι : Type*} [Field K] [DecidableEq ι]
+    (v : AddValuation K (WithTop ℤ))
+
+theorem orderProd (s : Finset ι) (g : ι → K) :
+    v (∏ j ∈ s, g j) = ∑ j ∈ s, v (g j) := by
+  induction s using Finset.induction_on with
+  | empty => simp
+  | insert i s hi ih =>
+    rw [Finset.prod_insert hi, v.map_mul, ih, Finset.sum_insert hi]
+
+theorem orderRatio {a b : K} {B D : ℤ} (ha : ↑B ≤ v a) (hb : v b ≤ ↑D) :
+    ↑(B-D) ≤ v (a/b) := by
+  have hn : b ≠ 0 := fun h => by
+    rw [h, v.map_zero] at hb
+    exact WithTop.coe_ne_top (top_le_iff.mp hb)
+  apply (WithTop.add_le_add_iff_right (v.ne_top_iff.mpr hn)).mp
+  rw [← v.map_mul, div_mul_cancel₀ a hn]
+  refine (add_le_add_right hb _).trans ?_
+  rw [← WithTop.coe_add, sub_add_cancel]
+  exact ha
+
+variable {s : Finset ι} {z : ι → K} {P : K[X]} {B D : ℤ}
+
+theorem leadingBound (hz : Set.InjOn z ↑s) (hdeg : (s.card : WithBot ℕ) = P.degree + 1)
+    (hv : ∀ i ∈ s, ↑B ≤ v (P.eval (z i)))
+    (hd : ∀ i ∈ s, ∑ j ∈ s.erase i, v (z i-z j) ≤ ↑D) :
+    ↑(B-D) ≤ v P.leadingCoeff := by
+  rw [Lagrange.leadingCoeff_eq_sum hz hdeg]
+  apply v.map_le_sum
+  intro i hi
+  apply orderRatio v (hv i hi)
+  rw [orderProd]
+  exact hd i hi
+
+theorem valueBound (hz : Set.InjOn z ↑s) (hdeg : P.degree < s.card)
+    (hv : ∀ i ∈ s, ↑B ≤ v (P.eval (z i)))
+    (hd : ∀ i ∈ s, ∑ j ∈ s.erase i, v (z i-z j) ≤ ↑D)
+    (y : K) (hy : ∀ i ∈ s, 0 ≤ v (y - z i)) :
+    ↑(B-D) ≤ v (P.eval y) := by
+  conv_rhs => rw [Lagrange.eq_interpolate hz hdeg, Lagrange.interpolate_apply, eval_finsetSum]
+  apply v.map_le_sum
+  intro i hi
+  rw [eval_mul, eval_C, Lagrange.basis, eval_prod]
+  simp only [Lagrange.basisDivisor, eval_mul, eval_sub, eval_X, eval_C,
+    Finset.prod_mul_distrib, Finset.prod_inv_distrib]
+  rw [← mul_assoc, ← div_eq_mul_inv, v.map_mul]
+  refine le_add_of_le_of_nonneg (orderRatio v (hv i hi) ?_) ?_
+  · rw [orderProd]
+    exact hd i hi
+  · rw [orderProd]
+    exact Finset.sum_nonneg fun j hj => hy j (Finset.mem_of_mem_erase hj)
+
+omit [DecidableEq ι] in
+theorem groupBound {u : Finset ι} {g : ι → K} {same : ι → Prop}
+    [DecidablePred same] {A C : ℤ}
+    (hs : ∀ j ∈ u, same j → v (g j) ≤ ↑A)
+    (ho : ∀ j ∈ u, ¬ same j → v (g j) ≤ ↑C) :
+    ∑ j ∈ u, v (g j) ≤
+      ↑((u.card : ℤ)*C + ((u.filter same).card : ℤ)*(A-C)) := by
+  have h : ∀ j ∈ u, v (g j) ≤ (↑C : WithTop ℤ) +
+        (if same j then ↑(A-C) else 0) := by
+    intro j hj
+    split
+    · rename_i h
+      rw [← WithTop.coe_add, add_sub_cancel]
+      exact hs j hj h
+    · rename_i h
+      rw [add_zero]
+      exact ho j hj h
+  refine (Finset.sum_le_sum h).trans ?_
+  rw [Finset.sum_add_distrib, ← Finset.sum_filter, Finset.sum_const, Finset.sum_const]
+  have smulCast (n : ℕ) (x : ℤ) : n • (↑x : WithTop ℤ) = ↑((n:ℤ)*x) := by
+    induction n with
+    | zero => simp
+    | succ n h =>
+      rw [succ_nsmul, h, ← WithTop.coe_add, Nat.cast_succ, add_mul, one_mul]
+  rw [smulCast, smulCast, ← WithTop.coe_add]
+
+end Interpolation
+
+-- The denominator exponent with n other points and u in the same group.
+theorem balanceTwo (n u : ℤ) (h : 2*u ≤ n) :
+    n*(-1) + u*(1-(-1)) ≤ 0 := by omega
+
+theorem reducedRatio (r q g : ℤ) (h : 2 ≤ q) (hq : q < r) (hg : 1 ≤ g) :
+    g*r + 1 ≤ (r-1)*(g*q) := by
+  have h0 : r+1 ≤ (r-1)*q := by nlinarith
+  nlinarith [mul_le_mul_of_nonneg_left h0 (show 0 ≤ g by omega)]
+
+theorem twoPoles (a b r n u : ℤ) (h : a+1 ≤ (r-1)*b)
+    (h₁ : r*u ≤ n) (hu : 0 ≤ u) (hb : 0 ≤ b) :
+    n*(-b)+u*(a+1-(-b)) ≤ 0 := by
+  nlinarith [mul_le_mul_of_nonneg_left h hu, mul_le_mul_of_nonneg_right h₁ hb]
+
+theorem zeroAndPole (a b g n u : ℤ) (hb : 1 ≤ b) (h : g ≤ a-b)
+    (hn : 0 ≤ n) (hu : 0 ≤ u) (h₁ : a*u ≤ g*n) :
+    n*b+u*(a+1-b) ≤ a*n := by
+  nlinarith [mul_le_mul_of_nonneg_right h hn]
+
+theorem strictDegree (dx dy a : ℤ) (ha : 1 ≤ a) (h : 1-a*dy ≤ -a*dx) : dx < dy := by
+  by_contra! h'
+  nlinarith
+
+theorem conjugateOrder (n u e : ℤ) :
+    n*(-e-1)+u*((1-e)-(-e-1)) = -(e+1)*n+2*u := by ring
+
+theorem conjugateSupport (n u e b p : ℤ) (h : b+(e+1)*n-2*u ≤ e*p) :
+    b+2*(n-u) ≤ e*p + (1-e)*n := by linarith
+
+-- Strict growth propagates along a shortest chain of coordinate pencils.
+theorem convexChain (d : ℕ → ℤ) (k : ℕ) (first : d 0 < d 1)
+    (step : ∀ i, i < k → 2*d (i+1) ≤ d i + d (i+2)) :
+    d k < d (k+1) := by
+  induction k with
+  | zero => exact first
+  | succ k ih =>
+    have h := ih (fun i hi => step i (by omega))
+    have b := step k (by omega)
+    change d (k+1) < d (k+2)
+    omega
+
+theorem uniqueMinimum (d : ℕ → ℤ) (k : ℕ) (first : d 0 < d 1)
+    (last : d (k+1) < d k)
+    (step : ∀ i, i < k → 2*d (i+1) ≤ d i + d (i+2)) : False :=
+  (not_lt_of_ge (convexChain d k first step).le) last
+
+theorem leaf (z h r : ℤ) (neg : z < 0) (adj : z = -2+2*h+r)
+    (hh : 0 ≤ h) (hr : 0 ≤ r) (touch : 1 ≤ h+r) :
+    z = -1 ∧ h = 0 ∧ r = 1 := by omega
+
+theorem oneException (a b n : ℤ) (ha : n ≤ 2*a) (hb : n ≤ 2*b)
+    (h : a+b ≤ n-1) : False := by omega
+
+theorem minimalDegree (e l m : ℤ) (hm : 0 < m) (h : l*m ≤ e*m) : l ≤ e := by
+  nlinarith
+
+
+-- Two groups in G239, including the equality case when the degree is even.
+theorem atDegenerateEnd {K ι : Type*} [Field K] [DecidableEq ι]
+    (v : AddValuation K (WithTop ℤ)) {s : Finset ι}
+    {z : ι → K} {P : K[X]} {B : ℤ} (same : ι → ι → Prop)
+    [∀ i, DecidablePred (same i)] (hz : Set.InjOn z ↑s)
+    (hdeg : (s.card : WithBot ℕ) = P.degree + 1)
+    (hv : ∀ i ∈ s, ↑B ≤ v (P.eval (z i)))
+    (hs : ∀ i ∈ s, ∀ j ∈ s.erase i, same i j → v (z i-z j) ≤ ↑(1 : ℤ))
+    (ho : ∀ i ∈ s, ∀ j ∈ s.erase i, ¬same i j → v (z i-z j) ≤ ↑(-1 : ℤ))
+    (hc : ∀ i ∈ s, 2*((s.erase i).filter (same i)).card ≤ (s.erase i).card) :
+    ↑B ≤ v P.leadingCoeff := by
+  have H : ∀ i ∈ s, ∑ j ∈ s.erase i, v (z i - z j) ≤ (↑(0:ℤ) : WithTop ℤ) := by
+    intro i hi
+    refine (groupBound v (same := same i) (g := fun j => z i - z j)
+              (hs i hi) (ho i hi)).trans ?_
+    apply WithTop.coe_le_coe.mpr
+    apply balanceTwo
+    exact_mod_cast hc i hi
+  simpa only [sub_zero] using leadingBound v hz hdeg hv H
+
+
+-- G243b. Iterating in a second affine fiber coordinate.
+theorem drift (w : ℕ → ℤ) (a : ℤ) (n : ℕ)
+    (h : ∀ i, i < n → w (i+1) ≤ w i + a) :
+    w n ≤ w 0 + n*a := by
+  induction n with
+  | zero => simp
+  | succ n ih =>
+    have h₀ := ih fun i hi => h i (by omega)
+    have h₁ := h n (by omega)
+    push_cast
+    linarith
+
+theorem uniqueness (n : ℕ) (w : ℕ → ℤ) (d : ℤ) (hn : 0 < (n:ℤ))
+    (hd : (n:ℤ) ≤ d) (hw : w 0 = 0) (last : w n = n*d)
+    (h : ∀ i, i < n → w (i+1) ≤ w i + ((n:ℤ)-1)) : False := by
+  have H := drift w ((n:ℤ)-1) n h
+  nlinarith
+
+-- G244c–d. No upper end with a pole of t once d ≥ n.
+theorem noPole (q c n d : ℤ) (hq : 0 < q) (hc : 1 < c)
+    (hn : 0 < n) (hd : n ≤ d) (h : d*q ≤ n*(q+1-c)) : False := by
+  nlinarith [mul_le_mul_of_nonneg_right hd (show 0 ≤ q by omega),
+    mul_pos hn (show 0 < c-1 by omega)]
+
+theorem forcedRoot (q c n a : ℤ) (hq : 0 < q) (hc : 1 < c)
+    (hn : 0 < n) (h : -a*q ≤ n*(-q+1-c)) :
+    n < a ∧ n*(c-1) ≤ (a-n)*q := by
+  have h₀ : n*(c-1) ≤ (a-n)*q := by linarith
+  constructor
+  · by_contra! h₁
+    have h₂ := mul_nonpos_of_nonpos_of_nonneg (show a-n ≤ 0 by omega) hq.le
+    nlinarith [mul_pos hn (show 0 < c-1 by omega)]
+  · exact h₀
+
+theorem axisCost (r e n d : ℤ) (hr : 0 < r) (hd : n < d)
+    (h : d*r ≤ n*(r+e)) : 0 < (d-n)*r ∧ (d-n)*r ≤ n*e :=
+  ⟨mul_pos (by omega) hr, by linarith⟩
+
+-- G245–246. A nonzero leading coefficient at exponent 1-n kills all rotations.
+theorem allConjugates {K : Type*} [Field K] (u c : K) (n : ℕ)
+    (hc : c ≠ 0) (h : u^n = 1) (h₁ : c*u = c*u^n) : u = 1 := by
+  rw [h] at h₁
+  exact mul_left_cancel₀ hc h₁
+
+theorem excess (n N M h a : ℤ) (h₀ : h < a)
+    (hp : 0 < h) (lo : a-h ≤ M) (hi : M*h ≤ (a-h)*(n-N)) :
+    N ≤ n-h := by
+  by_contra! h₁
+  nlinarith [mul_le_mul_of_nonneg_right lo hp.le,
+    mul_pos (show 0 < a-h by omega) (show 0 < h-(n-N) by omega)]
+
+theorem indexAtInfinity (l e n : ℤ) (he : 2 ≤ e) (hn : 0 < n)
+    (h : n*l-n ≤ n*e) (flat : e ≤ l-1) : l=e+1 ∧ 3 ≤ l := by
+  have h₁ : l ≤ e+1 := by nlinarith
+  omega
+
+#print axioms orderProd
+#print axioms orderRatio
+#print axioms leadingBound
+#print axioms valueBound
+#print axioms groupBound
+#print axioms balanceTwo
+#print axioms reducedRatio
+#print axioms twoPoles
+#print axioms zeroAndPole
+#print axioms strictDegree
+#print axioms conjugateOrder
+#print axioms conjugateSupport
+#print axioms convexChain
+#print axioms uniqueMinimum
+#print axioms leaf
+#print axioms oneException
+#print axioms minimalDegree
+#print axioms atDegenerateEnd
+#print axioms drift
+#print axioms uniqueness
+#print axioms noPole
+#print axioms forcedRoot
+#print axioms axisCost
+#print axioms allConjugates
+#print axioms excess
+#print axioms indexAtInfinity
+
+end Rulings
