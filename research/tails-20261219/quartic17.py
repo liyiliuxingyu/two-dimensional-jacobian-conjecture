@@ -33,9 +33,9 @@ def leading():
     return K,[K.one]+[sol[x] for x in a],[K.one]+[sol[x] for x in b]
 
 
-def trial(K,ap,bq,u):
-    P={0:dict(enumerate(reversed(ap))),1:{3:u},2:{3:-K.one}}
-    Q={0:dict(enumerate(reversed(bq))),1:{},2:{2:-K.one}}
+def trial(K,ap,bq,u,e):
+    P={0:dict(enumerate(reversed(ap))),1:{3:u},2:{3:-e}}
+    Q={0:dict(enumerate(reversed(bq))),1:{},2:{2:-e}}
     logs=[]
     for i in range(1,5):
         p=P.setdefault(i,{})
@@ -53,7 +53,7 @@ def trial(K,ap,bq,u):
                         if 0<=r<len(eq):
                             eq[r]+=a*b*((5-h)*l-(4-i+h)*j)
             if i==3:
-                eq.append(u+p.get(2,K.zero)-q.get(1,K.zero))
+                eq.append(e*u+p.get(2,K.zero)-q.get(1,K.zero))
             return eq
 
         rhs=coefficients()
@@ -81,6 +81,10 @@ def trial(K,ap,bq,u):
             assert q[2]==K.zero
         if i==4:
             y,=[v for h,v in enumerate(out) if h not in ys]
+            if e==K.zero:
+                assert P[1]=={j:u*v for j,v in Q[0].items()}
+                assert all(t==K.zero for row in (P,Q) for n,row_n in row.items()
+                           for t in row_n.values() if n>=2 or (row is Q and n==1))
             return logs,y
 
 
@@ -88,8 +92,12 @@ if __name__=='__main__':
     if not __debug__:
         raise RuntimeError('Enable assertions')
     K,P,Q=leading()
-    samples=[trial(K,P,Q,K.convert(i)) for i in range(5)]
+    samples=[trial(K,P,Q,K.convert(i),K.one) for i in range(5)]
     print("pivot rows",samples[0][0])
     print("first sample",K.to_sympy(samples[0][1]))
-    assert len({str(i) for i in samples})==1 and samples[0][1]!=K.zero
+    assert all(r==samples[0] for r in samples) and samples[0][1]!=K.zero
     print("five identical nonzero values for a polynomial of degree at most four")
+    for i in range(5):
+        logs,value=trial(K,P,Q,K.convert(i),K.zero)
+        assert value==K.zero and logs==samples[0][0]
+    print("b1=0 leaves only the top forms and a multiple of Y added to X")
