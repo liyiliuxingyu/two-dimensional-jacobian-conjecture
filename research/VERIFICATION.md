@@ -12,6 +12,7 @@ python -B research/pencils-20261219/replay16.py --previous
 - [第 9 行](pencils-20261219/linear16.py) 在有理复数域上对三个行列式作单位理想检验，另有[模 73 直接微分](pencils-20261219/sixpairs16.py)。[第 13 行](pencils-20261219/jets16.py) 在模 181 的二十种有序标记上查满列秩，另以[模 97 的多元环](pencils-20261219/secondcheck16.py)核查秩五、六。提升依赖先证的次数及好约化，未将模素数无解当作特征零无解。
 - [第 29 行](pencils-20261219/other16.py) 共用中心的行列式另用 [Hermite 插值](pencils-20261219/hermite16.py)重算，秩四相异中心修正后以[精确计算](pencils-20261219/b4sixteen.py)核验。第 34 行重数计数及判别式算术见[程序](pencils-20261219/last16.py)。
 - [Pencils.lean](pencils-20261219/Pencils.lean) 核对十三条独立代数和算术命题，含四阶条件的恒等式及修正后的中心系数。依赖为 propext、Classical.choice、Quot.sound 的子集。未形式化完整几何归约。重建论文在本卷目录运行 python -B make_chapters.py，再连续两次以 XeLaTeX 编译 book.tex。
+- [最终论文](pencils-20261219/book.pdf) 共 57 页，XeLaTeX 两遍编译并渲染抽查。Q217 是另附的几何草案，未纳入程序扣除。
 
 ## 第十五卷 · 2026-12-16
 
