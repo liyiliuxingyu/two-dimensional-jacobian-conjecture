@@ -1,0 +1,14 @@
+order 4 pivots 219 free 30 total degree 256 z degree 180
+leading 4 7 degree 30 irreducible at 109 51425e6f166804fd4fd46bf395d5f173482b4f32a95261dffd5b1cd4564f5742
+field 1013 root 507 top ([580, 7, 338, 367, 738, 536, 653, 1], [917, 917, 965, 797, 1])
+(1, 2, 3, 4, 5, 6, 7, 8) weight 47 matrix 24001 22122 rank 22122
+(2, 3, 4, 5, 6, 7, 8) weight 42 matrix 1715 1432 rank 1432
+(4, 5, 8) weight 24 matrix 6 5 rank 5
+(5,) weight 20 matrix 1 1 rank 1
+field 1021 root 916 top ([282, 848, 848, 851, 882, 760, 357, 1], [464, 464, 288, 10, 1])
+direct determinant comparison 534670 terms
+(1, 2, 3, 4, 5, 6, 7, 8) weight 47 matrix 24001 22122 rank 22122
+(2, 3, 4, 5, 6, 7, 8) weight 42 matrix 1715 1432 rank 1432
+(4, 5, 8) weight 24 matrix 6 5 rank 5
+(5,) weight 20 matrix 1 1 rank 1
+excluded 4 7

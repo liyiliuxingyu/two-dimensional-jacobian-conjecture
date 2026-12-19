@@ -1,3 +1,4 @@
+import Mathlib.Tactic.LinearCombination
 import Mathlib.LinearAlgebra.Lagrange
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 import Mathlib.Tactic.Linarith
@@ -166,6 +167,167 @@ theorem positiveQuadratic (q : ℤ) (hq : 5 ≤ q) :
     0 < 1894*(7*q+1)^2-11933*(7*q+1)*(4*q)+16878*(4*q)^2 := by
   nlinarith [sq_nonneg (q-5)]
 
+
+section Pivot
+
+theorem quadraticDiscNeg (n i : ℤ) (hn : 2 ≤ n) (hi : 0 ≤ i) (he : i ≤ 2*n) :
+    (15*((2*i-3)+(4*n-3)))^2 -
+      180*((2*i-3)*(4*n+2*i-5)+(8*n-5)*((2*i-3)+(4*n-3))) < 0 := by
+  have hx : 0 < n*(12*n-20) := mul_pos (by omega) (by omega)
+  have hy : 0 ≤ i*(4*n-i) := mul_nonneg hi (by omega)
+  nlinarith
+
+theorem remainderSlope (n i : ℤ) (hn : 2 ≤ n) (hi : 0 ≤ i) :
+    4*i^2+(14*n-1)*i+4*n*(3*n-10) ≠ 0 := by
+  by_cases h2 : n=2
+  · subst n
+    by_cases h0 : i=0
+    · subst i; norm_num
+    by_cases h1 : i=1
+    · subst i; norm_num
+    have : 2 ≤ i := by omega
+    nlinarith [sq_nonneg (i-2)]
+  by_cases h3 : n=3
+  · subst n
+    by_cases h0 : i=0
+    · subst i; norm_num
+    have : 1 ≤ i := by omega
+    nlinarith [sq_nonneg i]
+  have : 0 < n*(3*n-10) := mul_pos (by omega) (by omega)
+  nlinarith [mul_nonneg (show 0 ≤ 14*n-1 by omega) hi, sq_nonneg i]
+
+variable {K : Type*} [Field K] [CharZero K]
+
+theorem noLinearCommon (a b t c : ℤ) (z : K) (hd : a^2-180*b < 0) (ht : t≠0)
+    (hq : (b:K)+(a:K)*z+45*z^2=0) (hl : (c:K)+(t:K)*z=0) : False := by
+  have he : b*t^2-a*c*t+45*c^2 = 0 := by
+    exact_mod_cast quadraticEval (b:K) (a:K) 45 z (c:K) (t:K) hq hl
+  have heq : (a^2-180*b)*t^2=(a*t-90*c)^2 := by
+    calc
+      _ = (a*t-90*c)^2-180*(b*t^2-a*c*t+45*c^2) := by ring
+      _ = _ := by rw [he]; ring
+  have hneg := mul_neg_of_neg_of_pos hd (sq_pos_of_ne_zero ht)
+  exact (not_lt_of_ge (sq_nonneg (a*t-90*c))) (heq ▸ hneg)
+
+omit [CharZero K] in
+theorem pivotDivision (n i z : K) :
+    let d := 4*n-3
+    let e := 2*i-3
+    let f := 4*n+2*i-5
+    let b := e*f+(8*n-5)*(e+d)
+    9*(15*z^3-45*z^2-15*d*z-(8*n-5)*d) -
+       (3*z-9-e-d)*(b+15*(e+d)*z+45*z^2) =
+    ((9+e+d)*b-9*(8*n-5)*d)+12*(4*i^2+(14*n-1)*i+4*n*(3*n-10))*z := by
+  dsimp
+  ring
+
+theorem pivotNonzero (n i : ℤ) (z : K) (hn : 2 ≤ n) (hi : 0 ≤ i)
+    (hle : i ≤ 2*n)
+    (hp : 15*z^3-45*z^2-15*(4*(n:K)-3)*z-(8*(n:K)-5)*(4*(n:K)-3)=0) :
+    let d := 4*(n:K)-3
+    let e := 2*(i:K)-3
+    let f := 4*(n:K)+2*(i:K)-5
+    e*f+(8*(n:K)-5)*(e+d)+15*(e+d)*z+45*z^2 ≠ 0 := by
+  dsimp
+  intro hq
+  have hx := pivotDivision (n:K) (i:K) z
+  dsimp at hx
+  rw [hp,hq,mul_zero,mul_zero,sub_zero] at hx
+  let d := 4*n-3
+  let e := 2*i-3
+  let f := 4*n+2*i-5
+  let b := e*f+(8*n-5)*(e+d)
+  apply noLinearCommon (15*(e+d)) b (12*(4*i^2+(14*n-1)*i+4*n*(3*n-10)))
+    ((9+e+d)*b-9*(8*n-5)*d) z
+  · exact quadraticDiscNeg n i hn hi hle
+  · exact mul_ne_zero (by norm_num) (remainderSlope n i hn hi)
+  · dsimp [b,e,d,f]
+    push_cast
+    exact hq
+  · dsimp [b,e,d,f]
+    push_cast
+    exact hx.symm
+
+end Pivot
+
+
+section More
+variable {K : Type*} [Field K]
+
+theorem linearizedInverse (a t tp y yp b c z s k r : K)
+    (h : a*y-t*y*b = -k*r) (hy : y ≠ 0)
+    (h1 : 2*a*z+(tp*y+t*yp)*y-2*c*b-t*y*yp=s*r) :
+    tp*y^2=s*r+2*(c-t*z)*b+2*k*z*r/y := by
+  field_simp
+  linear_combination y*h1 - 2*z*h
+
+theorem cubicReduction (n i g : K) :
+    let d := 4*n-3
+    let e := 2*i-3
+    let f := 4*n+2*i-5
+    let P := 15*g^3-45*g^2-15*d*g-(8*n-5)*d
+    let R := e*f+(8*n-5)*(e+d)+15*(e+d)*g+45*g^2
+    d*e*f+3*g^2*((5*g-15)*e+5*g*d)=d*R+(e+d)*P := by
+  dsimp
+  ring
+
+theorem sigmaPivot (d g : K) :
+    15*(g*(12*g-24)-4*d)=4*(45*g^2-90*g-15*d) := by ring
+
+theorem shiftedProduct (w a b t p z : K) :
+    (z-4*a*w*t)*(z-4*b*w*t)+p =
+    z^2-4*(a+b)*w*t*z+16*a*b*w^2*t^2+p := by ring
+
+theorem shiftCoefficient (u e k h w f : K) :
+    let d := 3*e^2-4*k*e
+    (4*u*w+d)*(4*h*w+d)+(2*k-3*e)*(2*f-4*(u+h)*w*e) =
+    d^2+16*(u*h)*w^2+24*(u+h)*w*(e^2-k*e)+2*(2*k-3*e)*f := by
+  dsimp
+  ring
+
+theorem linearGerm (S M l m : ℚ) :
+    (S+l)*(S*m-1)-l*(S*M-1) = S*((S+l)*m-1-l*M) := by ring
+
+theorem crossCriterion (a b l s x y : ℚ) (ha : 0 < a) (hl : 0 < l)
+    (hy : 0 ≤ y) (h1 : a*x ≤ b*y) (h2 : l*b ≤ (s+l)*a) :
+    l*x ≤ (s+l)*y := by
+  apply le_of_mul_le_mul_left _ ha
+  calc
+    _ = l*(a*x) := by ring
+    _ ≤ l*(b*y) := mul_le_mul_of_nonneg_left h1 hl.le
+    _ = l*b*y := by ring
+    _ ≤ (s+l)*a*y := mul_le_mul_of_nonneg_right h2 hy
+    _ = _ := by ring
+
+theorem lowBound (B A b C s r : ℤ) (h1 : B=C+r) (h2 : A=s)
+    (h3 : r ≥ s+b) (h4 : C ≥ b) (h5 : A ≥ b) :
+    A ≤ B-2*b ∧ 3*b ≤ B := by omega
+
+theorem splitThree (l : ℕ) (ha : 2 ≤ l) (hb : l-1 ≤ 3) (hc : ¬3 ∣ l) :
+    l=2 ∨ l=4 := by omega
+
+theorem contactSeparation (k : ℤ) (h1 : 2 < k) (h2 : k < 5) :
+    k=3 ∨ k=4 := by omega
+
+theorem ramificationLower (e n : ℤ) (h : 3*n ≤ 2*e) (hn : 1 ≤ n) :
+    n ≤ e-1 := by omega
+
+theorem genusExcludes (n q p G : ℤ) (hq : 2 ≤ q) (hn : n=3 ∨ n=5)
+    (h1 : n*q=2*p+1) (h2 : 7*q+1 ≤ G) (h3 : G ≤ 2*p+2) : False := by
+  rcases hn with e | e <;> subst n <;> omega
+
+theorem degreeFive (n : ℤ) :
+    5*(2*n-1)-2*(5*n-3)=1 ∧ 2*(2*n-1)-(5*n-3)=1-n := by omega
+
+theorem degreeLow (r k j : ℤ) (hr : 0 < r) (hk : 0 ≤ k)
+    (hj : r*(2*j-k)+j ≤ 5*r+2) : 2*j-k < 5 := by
+  by_contra he
+  have ha : 3 ≤ j := by omega
+  have h : 5*r ≤ (2*j-k)*r := mul_le_mul_of_nonneg_right (by omega) (by omega)
+  nlinarith
+
+end More
+
 #print axioms linearized
 #print axioms changeOfFrame
 #print axioms numeratorRelation
@@ -193,5 +355,24 @@ theorem positiveQuadratic (q : ℤ) (hq : 5 ≤ q) :
 #print axioms lowerWindow
 #print axioms rationalInterval
 #print axioms positiveQuadratic
+#print axioms quadraticDiscNeg
+#print axioms remainderSlope
+#print axioms noLinearCommon
+#print axioms pivotDivision
+#print axioms pivotNonzero
+#print axioms linearizedInverse
+#print axioms cubicReduction
+#print axioms sigmaPivot
+#print axioms shiftedProduct
+#print axioms shiftCoefficient
+#print axioms linearGerm
+#print axioms crossCriterion
+#print axioms lowBound
+#print axioms splitThree
+#print axioms contactSeparation
+#print axioms ramificationLower
+#print axioms genusExcludes
+#print axioms degreeFive
+#print axioms degreeLow
 
 end Squares
