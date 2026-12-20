@@ -39,5 +39,6 @@ if args.large:
 if args.previous:
     check(here, "previous.log", python + [prev / "replay19.py","--previous"])
 check(here, "verify.log", python + [here / "verify.py"])
+check(here, "symmetry.log", python + [here / "symmetry20.py"])
 check(here, "lean.log", ["lean",here / "Contacts.lean"])
 print("Exact transcript checks passed.")

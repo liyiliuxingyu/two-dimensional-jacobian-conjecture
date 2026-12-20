@@ -558,6 +558,90 @@ theorem fibre_degree (u v : K) (h : u ≠ 0) :
 
 end Quotient
 
+section Rectangle
+noncomputable section
+variable {R : Type*} [CommRing R]
+
+def partialX (f : R[X][X]) : R[X][X] :=
+  ∑ i ∈ f.support, monomial i (derivative (f.coeff i))
+
+def hamilton (T f : R[X][X]) :=
+  partialX T * derivative f - derivative T * partialX f
+
+theorem partialX_degree (f : R[X][X]) :
+    (partialX f).natDegree ≤ f.natDegree := by
+  apply natDegree_sum_le_of_forall_le
+  intro i hi
+  exact (natDegree_monomial_le _).trans (le_natDegree_of_ne_zero (mem_support_iff.mp hi))
+
+theorem hamilton_degree {T : R[X][X]} (hT : 0 < T.natDegree) (f : R[X][X]) :
+    (hamilton T f).natDegree ≤ f.natDegree + (T.natDegree-1) := by
+  refine (natDegree_sub_le _ _).trans (max_le ?_ ?_)
+  · by_cases hf : f.natDegree=0
+    · rw [derivative_of_natDegree_zero hf, mul_zero, natDegree_zero]
+      exact Nat.zero_le _
+    refine natDegree_mul_le.trans ?_
+    have h1 := partialX_degree T
+    have h2 := natDegree_derivative_le f
+    omega
+  · refine natDegree_mul_le.trans ?_
+    have h1 := partialX_degree f
+    have h2 := natDegree_derivative_le T
+    omega
+
+theorem iterate_hamilton_degree {T : R[X][X]} (hT : 0 < T.natDegree)
+    (f : R[X][X]) (k : ℕ) :
+    ((hamilton T)^[k] f).natDegree ≤ f.natDegree + k*(T.natDegree-1) := by
+  induction k with
+  | zero => simp
+  | succ k ih =>
+    rw [Function.iterate_succ_apply',Nat.succ_mul,← add_assoc]
+    exact (hamilton_degree hT _).trans (Nat.add_le_add_right ih _)
+
+theorem rectangular_bound [IsDomain R] {T U P : R[X][X]} {a : R[X]}
+    {p B B₀ A₀ : ℕ} (hp : 0 < p) (hle : B₀ ≤ A₀) (hT : 0 < T.natDegree)
+    (hU : U.natDegree=p*B) (hP : P.natDegree=p*A₀) (ha : a ≠ 0)
+    (heq : (hamilton T)^[p*B₀] U=C a * P.comp T) :
+    B₀ + T.natDegree * (A₀-B₀) ≤ B := by
+  have h := iterate_hamilton_degree hT U (p*B₀)
+  rw [heq, natDegree_C_mul ha, natDegree_comp,hU,hP] at h
+  apply Nat.le_of_mul_le_mul_left _ hp
+  have ht := Nat.sub_add_cancel hT
+  have he : p*A₀*T.natDegree =
+      p*(B₀+T.natDegree*(A₀-B₀))+p*B₀*(T.natDegree-1) := by
+    conv => lhs; rw [← Nat.sub_add_cancel hle, ← ht]
+    conv => rhs; arg 1; arg 2; arg 2; arg 1; rw [← ht]
+    ring
+  rw [he] at h
+  exact Nat.le_of_add_le_add_right h
+
+theorem strict_shrink {A B A₀ B₀ m k : ℕ}
+    (hAB : B < A) (h0 : B₀ < A₀) (hk : 0<k) (hkm : k≤m)
+    (h : B₀+m*(A₀-B₀)≤B) :
+    B₀ < B₀+k*(A₀-B₀) ∧ B₀+k*(A₀-B₀)≤B ∧
+    B₀+k*(A₀-B₀)+B₀<A+B := by
+  have hp := Nat.mul_pos hk (Nat.sub_pos_of_lt h0)
+  have hl := Nat.mul_le_mul_right (A₀-B₀) hkm
+  omega
+
+theorem vertical_shrink {b k A B A₀ : ℕ}
+    (he : A=B+b*(A₀-B)) (h0 : B<A₀) (hk : k<b) :
+    B+k*(A₀-B)+B<A+B := by
+  have hl := Nat.mul_lt_mul_of_pos_right hk (Nat.sub_pos_of_lt h0)
+  omega
+
+theorem cyclic_bound {b B Bc Ac A' : ℕ}
+    (hc : 0 < Bc) (h : b*Bc < B)
+    (he : Ac-B=b*(A'-B)) (hA : B<Ac) :
+    b < B ∧ b ∣ Ac-B ∧ b≤Ac-B := by
+  have hd : b ∣ Ac-B := ⟨A'-B,he⟩
+  have hl := Nat.mul_le_mul_left b (show 1≤Bc from hc)
+  rw [mul_one] at hl
+  exact ⟨lt_of_le_of_lt hl h,hd,Nat.le_of_dvd (Nat.sub_pos_of_lt hA) hd⟩
+
+end
+end Rectangle
+
 #print axioms den_pos
 #print axioms prim_zero
 #print axioms prim_derivative
@@ -630,5 +714,12 @@ end Quotient
 #print axioms quotient_eq
 #print axioms quotient_jacobian
 #print axioms fibre_degree
+#print axioms partialX_degree
+#print axioms hamilton_degree
+#print axioms iterate_hamilton_degree
+#print axioms rectangular_bound
+#print axioms strict_shrink
+#print axioms vertical_shrink
+#print axioms cyclic_bound
 
 end Contacts

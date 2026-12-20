@@ -8,8 +8,7 @@ $$
        \mathbb C(x,y)=\mathbb C(W)(x),\qquad
        \mathbb C(W)=\mathbb C(t,z),\\
        T=t\circ g=\lambda(x-c)^b,\qquad \lambda\ne0 .
-                                                               \tag{345}
- \end{gathered}
+ \end{gathered} \tag{345}
 $$
 这里底坐标已按 G344b 平移。特别地，**从原源向下的扩张为循环 Galois 扩张**。任意中间域都能用 [G343](base20.md) 取到这一形式。并未先作最小函数域次数的假定。
 
