@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第二十四卷 · 极轴分层与临界轴的参数次数
+
+[中文论文，57 页](research/layers-20261220/book.pdf) · [排版源](research/layers-20261220/book.tex) · [复算](research/VERIFICATION.md) · [未决问题](research/OPEN_PROBLEMS.md)
+
+- 二重极轴按极阶逐层求首差，在独根及无序片对传递等条件下给出[分层交矩阵](research/layers-20261220/integral24.md)。高惯性时保留[循环同余类](research/layers-20261220/kernel24.md)。
+- 允许首系数有多个根，计算[外盘连通部分与亏格](research/layers-20261220/genus24.md)，建立[逐节点的循环曲线](research/layers-20261220/kummer24.md)。当极轴全部真分歧且外盘次数至多三，得到[五行必要数据](research/layers-20261220/small24.md)。
+- 对横截指数二至五的全局光滑轴图，推出[多项式参数的幂形](research/layers-20261220/limit24.md)。指数六时给出[局部芽](research/layers-20261220/later24.md)与[全轴形式解](research/layers-20261220/formal24.md)，说明仅靠局部条件不能作同样推广。
+
+一般二维雅可比猜想仍未解决。
+
 ## 第二十三卷 · 无穷远截断与多条分歧像
 
 [中文论文，48 页](research/packets-20261220/book.pdf) · [排版源](research/packets-20261220/book.tex) · [证据范围](research/packets-20261220/end23.md) · [复算](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)

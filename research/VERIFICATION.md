@@ -1,5 +1,19 @@
 # 验证记录 · 2026-12-14
 
+## 第二十四卷 · 2026-12-20
+
+根目录使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 和匹配 Mathlib。配置 LEAN_PATH，保持 Python 断言开启。
+
+~~~sh
+python -B research/layers-20261220/replay24.py
+python -B research/layers-20261220/replay24.py --previous
+python -B research/layers-20261220/replay24.py --large
+~~~
+
+- [常规重放](./layers-20261220/replay.log)与[五项摘要](./layers-20261220/verify.log)已实跑。包括[分层和 704 项投影](./layers-20261220/layers.log)、[51855 处节点](./layers-20261220/cycles.log)、[小次数极轴](./layers-20261220/small.log)、[42861 组参数](./layers-20261220/indices.log)、[局部芽和沿轴校正](./layers-20261220/germs.log)。代码及范围见[卷末](./layers-20261220/end24.md)。
+- [Layers.lean](./layers-20261220/Layers.lean) 的 [60 条输出](./layers-20261220/lean.log) 无新增公理。包括 G455 取等的归纳步骤、G457 两种唯一性、G458 多项式微分方程排除整幂及 G459 的整数障碍。分析、几何和全局拼合未全部形式化。
+- [前卷日志](./layers-20261220/previous.log) 按第二十三卷 previous.log 的 SHA-256 和本轮实跑 replay23.py 的两项摘要构成。旧卷分段核对范围见下方第二十三卷。另启的递归复算在本条记录写入时尚未结束，不计作已通过。第二十卷大矩阵沿用[以往实测](./contact-20261220/large.log)，本轮未重复。
+
 ## 第二十三卷 · 2026-12-20
 
 仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 和配套 Mathlib。保留断言，配置 LEAN_PATH。
