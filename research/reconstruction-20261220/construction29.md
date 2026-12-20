@@ -4,8 +4,8 @@
 
 [第二十八卷 G569](../vertical-20261220/power28.md) 在特定几何假设下推得一个行列式。现在从这个行列式出发，不要求存在原来的曲面、分歧、轴或次数数据。以下全在复数域。取整数 $a\ge1$，置 $m=2a+1$。给定多项式
 $$
-  R\in\mathbb C[z],\qquad B,F\in\mathbb C[w],\qquad
-  P(\eta)=\eta^{a-1}R(\eta^a),\qquad
+  R\in\mathbb C[z],\quad B,F\in\mathbb C[w],\quad
+  P(\eta)=\eta^{a-1}R(\eta^a),\quad
   b=(-1)^{a-1}R(0),\qquad 2B(0)=-b .
 $$
 先允许 $P$ 为常数。两个独立变量用 $w,Q$ 表示，记

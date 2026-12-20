@@ -447,6 +447,131 @@ theorem critical_scale (p a : K[X]) (b c t : K)
 
 end EndpointComplete
 
+section Defect
+variable {K : Type*} [CommRing K]
+
+theorem reverse_coefficients (w Q b A B C da db dc de df : K)
+    (h3 : 2*A+6*w*db-2*w*da-2*B = -b)
+    (h2 : C+4*A*db+3*w*df-2*w*dc-2*B*da = -1)
+    (h1 : 2*C*db+2*A*df-2*w*de-2*B*dc = b) :
+    (Q^2+2*db*Q+df)*(3*w*Q^2+2*A*Q+C)
+       - (2*w*Q+2*B)*(Q^3+da*Q^2+dc*Q+de)
+       - (w*Q^4-b*Q^3-Q^2+b*Q-1) = df*C-2*B*de+1 := by
+  linear_combination Q^3*h3 + Q^2*h2 + Q*h1
+
+theorem critical_error (w b B D d G E : K)
+    (hg : 3*w^2*G = 6*B^2+3*b*B-w-3*D+2*d)
+    (he : E = 3*D^2 - 2*D*d - (6*B^2+3*b*B-w)*D
+       +3*(B^4+b*B^3-w*B^2-b*w^2*B-w^3)) :
+    3*w^2*G*D + E = 3*(B^4+b*B^3-w*B^2-b*w^2*B-w^3) := by
+  linear_combination D*hg + he
+
+theorem valuation_square (C T S w d Z : K) (hz : 2*Z=T-2*C) :
+    12*C^2 - 8*C*d - 4*(3*T-3*S-1)*C
+      +3*(T^2-2*S*T-2*T+4*S*w-4*w) =
+    4*(3*(Z^2-Z-w-S*(Z-w)) - (T-2*Z)*(d+1)) := by
+  linear_combination (-6*Z-3*T+6*C+2+6*S-4*d)*hz
+
+
+end Defect
+
+section Sums
+theorem contact_zero (b m r s : ℤ) (hr : 0<r) (hs : 0<s)
+    (hb : b=m*r) (k : ℤ) (hk : 0≤k) (hm : 0<m)
+    (h : (b+2)*k = r*(m-s)) : k=0 ∧ s=m := by
+  have hb' : 0 < b := hb.symm ▸ mul_pos hm hr
+  have hz : k=0 := by
+    by_contra hn
+    have h1 : 1≤k := by omega
+    nlinarith [mul_nonneg (show 0 ≤ b+2 by omega) (show 0 ≤ k-1 by omega),
+      mul_pos hr hs]
+  have : r*(m-s)=0 := by rw [← h,hz,mul_zero]
+  exact ⟨hz, by have h' := (mul_eq_zero.mp this).resolve_left hr.ne'; omega⟩
+
+theorem indiv_square (u : ℤ) : u ≤ u^2 := by
+  by_cases h : 1 ≤ u
+  · nlinarith
+  · have : u ≤ 0 := by omega
+    nlinarith [sq_nonneg u]
+
+theorem sum_squares {ι : Type*} (s : Finset ι) (u : ι → ℤ) :
+    (∑ i ∈ s, u i) ≤ ∑ i ∈ s, (u i)^2 := by
+  exact Finset.sum_le_sum (fun i _ => indiv_square (u i))
+
+theorem square_distance {ι : Type*} (s : Finset ι) (u : ι → ℤ) :
+    (∑ i ∈ s, ∑ j ∈ s, (u i-u j)^2) =
+    2*(s.card:ℤ)*(∑ i ∈ s,(u i)^2) - 2*(∑ i ∈ s, u i)^2 := by
+  simp only [sub_sq, sum_add_distrib, sum_sub_distrib, sum_const, nsmul_eq_mul,
+    ← Finset.mul_sum, ← Finset.sum_mul]
+  ring
+
+theorem variance_identity (a B N v : ℤ) :
+    (2*a+1)*(a*(B-2*N)^2-2*(B-2*N)*N+v)-2*(a*B-(2*a+1)*N)^2 =
+    (2*a+1)*(v-2*(B-N)*N)+a*B^2 := by ring
+
+theorem degree_lower (B b p delta : ℤ) (hd : 0 < delta)
+    (hp : delta ≤ p) (hb : 0 ≤ b)
+    (h : (b+1)*p ≤ B*delta) : b+1 ≤ B := by
+  nlinarith [mul_nonneg (show 0 ≤ b+1 by omega) (sub_nonneg.mpr hp)]
+
+theorem axis_count (B b K r : ℕ) (hl : b+1 ≤ B)
+    (h : r*B+K=b+1) (hr : 1≤r) :
+    B=b+1 ∧ K=0 ∧ r=1 := by
+  have : B ≤ r*B := by nlinarith
+  have h1 : B=b+1 := by omega
+  have h2 : K=0 := by omega
+  refine ⟨h1,h2,?_⟩
+  nlinarith
+
+theorem contact_gap (a h H : ℤ) (ha : 0<a) (hh : 2 ≤ h)
+    (he : h*(H+a+1)=a) : 2*(-H) ≥ a+2 := by
+  have : H+a+1>0 := by nlinarith
+  nlinarith
+
+end Sums
+
+section NewCoordinates
+variable {K : Type*} [CommRing K]
+
+theorem quadratic_residue (c z A O S T I J e s : K)
+    (h2 : (2:K) = 0) (ha : A=e+z*O) (hs : c*T=S*A) (ht : T*z=A^2)
+    (he : (I+A*O)^2+(I+A*O)+s^2*z^2+S*(I+A*O) =
+      T*(A*O+(J+e*O)+c*O)) :
+    I^2+I+s^2*z^2+A*O=S*I+T*J := by
+  linear_combination he + O*hs - O^2*ht - T*O*ha +
+    (-I*A*O+T*A*O-A^2*O^2-I*S)*h2
+
+theorem plane_second_order (x b c v : K) :
+   ((-b*x+x^2*c)*(1+x*v)+b*x)*(1+x*v) =
+   x^2*((1+x*v)*(c*(1+x*v)-b*v)) := by ring
+
+theorem auxiliary_det (b w Q D d : K) :
+    Q^2*(D+Q*d*(2*w*Q-b))-(2*w*Q-b)*(Q*d*Q^2)=Q^2*D := by ring
+
+theorem source_det (x y D d p : K) :
+    (2*x*y+p*(D+x*d*(2*x*y)))*(x*d*x^2)
+       - (x^2+p*(x*d*x^2))*(D+x*d*(2*x*y)) = -x^2*D := by ring
+
+theorem leading_pole (l k d n : ℤ)
+    (hl : 0<l) (hk : 0<k) (hd : 0≤d) (hn : 0<n) :
+    0 < l*n+k*d := by nlinarith
+
+theorem degree_obstruction (l k d n a b : ℤ)
+    (hl : l=k+1) (hk : 0<k) (hn : 0<n)
+    (he : d+n-1=a*b-2) (hc : l=1 ∨ a*b-2<d) : False := by
+  rcases hc with h | h <;> omega
+
+theorem degree_balance (a B N m h s H w t : ℤ)
+    (hw : h*w=B*(s+1)) (ht : h*t=(N+1)*(s+1)-1) (hh : H=a*w-m*t) :
+    h*H=(s+1)*(a*B-m*N)-m*s := by
+  rw [hh]
+  linear_combination a*hw - m*ht
+
+theorem normal_form (a h H : ℤ) (he : h*(H+a+1)=a) (hu : H= -a) :
+    h=a := by rw [hu] at he; linear_combination he
+
+end NewCoordinates
+
 #print axioms degree_pair
 #print axioms root_three
 #print axioms terminal
@@ -484,5 +609,24 @@ end EndpointComplete
 #print axioms all_exponents
 #print axioms critical_product
 #print axioms critical_scale
+#print axioms reverse_coefficients
+#print axioms critical_error
+#print axioms valuation_square
+#print axioms contact_zero
+#print axioms indiv_square
+#print axioms sum_squares
+#print axioms square_distance
+#print axioms variance_identity
+#print axioms degree_lower
+#print axioms axis_count
+#print axioms contact_gap
+#print axioms quadratic_residue
+#print axioms plane_second_order
+#print axioms auxiliary_det
+#print axioms source_det
+#print axioms leading_pole
+#print axioms degree_obstruction
+#print axioms degree_balance
+#print axioms normal_form
 
 end Reconstruction
