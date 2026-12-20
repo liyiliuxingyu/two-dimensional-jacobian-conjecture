@@ -40,7 +40,7 @@ section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,after
 
 \medskip
 \noindent\textbf{条件排除。}
-若最小矩形的本原循环商只有一个真分歧像且经线为若干换位及不动点，推导该像的有限参数中至少需要两单位的切向消失。该结论尚需独立复审，仍允许较复杂的奇点。
+固定目标比使矩形两边之和最小，再除去函数域的自同构群。若所得覆盖只有一个真分歧像且经线为若干换位及不动点，推导该像在有限参数处的切向消失总阶至少为三。此推导尚需独立复审。
 
 \medskip
 \noindent\textbf{证据范围。}
@@ -74,6 +74,13 @@ G 表示文中列明条件并给出推导，包含手证。Q 表示待解决的�
 \input{part23}
 \input{part24}
 \input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
 \backmatter
 \chapter*{外部输入与复算}
 \addcontentsline{toc}{chapter}{外部输入与复算}
@@ -95,5 +102,5 @@ G 表示文中列明条件并给出推导，包含手证。Q 表示待解决的�
 在仓库根运行 \texttt{python -B research/ramification-20261220/replay22.py}，按验证说明配置 Python、FLINT、NumPy、Lean 与 Mathlib。附加 \texttt{--large} 复算第二十卷大矩阵，附加 \texttt{--previous} 递归核验第十至第二十一卷的常规输出。程序和实测记录保存在本卷目录。中文推导源中另有往卷相对链接。
 
 \medskip
-\texttt{Ramification.lean} 逐一列出命题的公理依赖。形式化部分包括关于规范化临界纤维的任意阶系数归纳、半正定形式、阶数与不等式。没有形式化全部曲面几何及覆盖理论。
+\texttt{Ramification.lean} 列出 58 条命题的公理依赖，另有六项 Python 复算。形式化部分包括关于规范化临界纤维的任意阶系数归纳、半正定形式、阶数与不等式。没有形式化全部曲面几何及覆盖理论。
 \end{document}

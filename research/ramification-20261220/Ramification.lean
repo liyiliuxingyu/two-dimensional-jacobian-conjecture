@@ -482,6 +482,97 @@ theorem two_fibres_q2 {p M B T : ℚ} (hp : 0 < p) (hb : 1 < B)
 
 end Cusp
 
+section Two
+
+theorem block_loss (R ν t : ℚ) (hr : 0 < R) :
+    (ν+1)*(t+1)*(t-2*R)/(R+1)+ν*(ν+1)-(t-R+1)*(t-R)
+      = (ν-R)*((t+1)*(t-2*R)/(R+1)+ν+R+1) := by
+  have : 0 < R+1 := by positivity
+  field_simp
+  ring
+
+theorem block_square (t R : ℤ) (h : R-1 ≤ t) :
+    -R*(R+1) ≤ (t+1)*(t-2*R) := by
+  have e : 0 ≤ (t-R)*(t-R+1) := by
+    by_cases s : t < R
+    · have q : t=R-1 := by omega
+      rw [q]
+      ring_nf
+      exact le_rfl
+    · exact mul_nonneg (by omega) (by omega)
+  nlinarith
+
+theorem lower_nu {R ν K : ℤ} (hr : R ≤ ν) (hk : 2*ν ≤ K) :
+    R*(K-R-1) ≤ ν*(K-ν-1) := by
+  rcases hr.eq_or_lt with r|r
+  · rw [r]
+  nlinarith [mul_nonneg (show 0 ≤ ν-R by omega) (show 0 ≤ K-ν-R-1 by omega)]
+
+theorem one_shift {K R t : ℚ}
+    (h : K^2+R*(K-R-1)+2 ≤ 3*t^2+t-(t-R+1)*(t-R)) :
+    K^2+R*(K-2)+2 ≤ 2*t*(t+R) := by linarith
+
+theorem orbit_weight {T : ℤ} (h : 1 ≤ T) :
+    4*T-2 ≤ max (3*T) (6*(T-1)) := by omega
+
+theorem orbit_end {B t : ℚ} (hb : 3 ≤ B) (ht : 1 ≤ t)
+    (h : (9*B-1)*t ≤ 6*B^2-2*B+2)
+    (d : B^2+B ≤ 2*t*(t+1)) : False := by
+  have w : t < 2*B/3 := by
+    by_contra! r
+    nlinarith [mul_le_mul_of_nonneg_left r (show 0 ≤ 9*B-1 by linarith)]
+  nlinarith [mul_pos (show 0 < 2*B/3-t by linarith)
+                     (show 0 < 2*B/3+t+1 by linarith)]
+
+def Ftwo (x : ℚ) : ℚ := 2*(x-2)^2/3+8*x^2/9
+def Ffive (x : ℚ) : ℚ := 5*(x-2)^2/9+50*x^2/81
+
+theorem multi_three {K : ℚ} (hk : 4 ≤ K) :
+    Ftwo (K+4) < 5*K^2+K := by
+  unfold Ftwo
+  nlinarith [sq_nonneg (K-4)]
+
+theorem multi_other {K : ℚ} (hk : 4 ≤ K) :
+    Ftwo (3*(K+9/2)/4) < 3*K^2+K := by
+  unfold Ftwo
+  nlinarith [sq_nonneg (K-4)]
+
+theorem multi_five {K : ℚ} (hk : 4 ≤ K) :
+    Ffive (96*(K+21/5)/161) < K*(K+1) := by
+  unfold Ffive
+  nlinarith [sq_nonneg (K-4)]
+
+theorem multi_two {K : ℚ} (hk : 12 ≤ K) :
+    Ftwo (24*(K+9/2)/37) < K*(K+1) := by
+  unfold Ftwo
+  nlinarith [sq_nonneg (K-12)]
+
+theorem multi_max {K : ℚ} (hk : 4 ≤ K) :
+    3*(K+3)^2+(K+3) < 10*K^2+K := by
+  nlinarith [sq_nonneg (K-4)]
+
+theorem multi_mid {K : ℚ} (hk : 11 ≤ K) :
+    3*(3*K/4+5/2)^2+3*K/4+5/2 < 3*K^2+K := by
+  nlinarith [sq_nonneg (K-11)]
+
+theorem two_poles {K : ℚ} (hk : 38 ≤ K) :
+    2*((24*K+70)/37)*((24*K+70)/37+2) < K^2+2*(K-2)+2 := by
+  nlinarith [sq_nonneg (K-38)]
+
+theorem many_poles {K : ℚ} (hk : 62 ≤ K) :
+    2*((96*K+266)/155)^2+K*(2*((96*K+266)/155)-K+2)/2 < K^2+2 := by
+  nlinarith [sq_nonneg (K-62)]
+
+theorem single_large {B : ℚ} (hb : 4 ≤ B) :
+    3*(B+1)^2+5*(B+1) < 2*(3*B^2+2*B-1) := by
+  nlinarith [sq_nonneg (B-4)]
+
+theorem single_small {B : ℚ} (hb : 15 ≤ B) :
+    3*(48*(B+4)/67-2)^2+5*(48*(B+4)/67-2) < 2*(B^2+2*B-1) := by
+  nlinarith [sq_nonneg (B-15)]
+
+end Two
+
 #print axioms one_stabilizer
 #print axioms only_stabilizer
 #print axioms residual_length
@@ -524,5 +615,21 @@ end Cusp
 #print axioms single_early
 #print axioms two_fibres
 #print axioms two_fibres_q2
+#print axioms block_loss
+#print axioms block_square
+#print axioms lower_nu
+#print axioms one_shift
+#print axioms orbit_weight
+#print axioms orbit_end
+#print axioms multi_three
+#print axioms multi_other
+#print axioms multi_five
+#print axioms multi_two
+#print axioms multi_max
+#print axioms multi_mid
+#print axioms two_poles
+#print axioms many_poles
+#print axioms single_large
+#print axioms single_small
 
 end Ramification
