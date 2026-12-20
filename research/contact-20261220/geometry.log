@@ -1,0 +1,7 @@
+G324 non-diagonal lower bound m*(m - 1)*(3*m**2*r**2 - 7*m*r**2 - 2*m*r + 4*r**2 + 5*r - 1)
+G317 G319 both degree cases and two resultant identities
+G319 exact binomial/product samples 209
+G320 intersecting cycle commutator samples 153
+G323 second repeated-line coefficient -s*(2*s - 1)**2/(2*(s + 1)**2*(2*s + 1))
+G323 direct Jacobian checks, first type 20 second type 10
+G323 distinct tangents, k=1 and 3..13

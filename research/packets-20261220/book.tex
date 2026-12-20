@@ -1,0 +1,99 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 无穷远截断与多条分歧像},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}无穷远截断与多条分歧像}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第二十三卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 无穷远截断与多条分歧像\par}
+\vspace{5mm}
+{\Large 共同标号、旋转轨道与零纤维\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+取复仿射平面上的多项式对 $F=(U,V)$，假定雅可比行列式为非零常数。本卷研究一般纤维上的无穷远展开及不同分歧轴之间的联系。使用矩形归约时，顶点为 $p(A,B),q(A,B)$，其中 $A>B>0$，$p>q>1$ 互素。
+
+\medskip
+\noindent\textbf{一般纤维。}
+沿 $U$ 的一般纤维上 $V$ 的每一个极点比较两目标的极阶，重建终点计数。首系数有唯一根时，用移动圆确定仍有相同截断的片数，并求各分歧轴对这些片的作用。
+
+\medskip
+\noindent\textbf{多条像。}
+允许各轴在不同的高度分离，以同一套片标号计算交矩阵。在无序片对传递、商上恰有二至四条二重长边极轴且其余方向无真分歧时，推导至少一个有限像支不光滑。轴的极阶和像可以不同。
+
+\medskip
+\noindent\textbf{零端。}
+在独根柱面上，当零端无分歧时，低重根轨道对应零线。由整数递推取得整除障碍。另用首面微分方程给出有理函数的约分次数检验。
+
+\medskip
+\noindent\textbf{证据范围。}
+G 为在文中假设下给出推导的命题，包含几何手证和有界枚举。Q 为待证问题。程序和形式化只涉及所列环节。没有获得二维雅可比猜想的一般证明或反例。
+
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.93}\selectfont\tableofcontents\endgroup
+\mainmatter
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\backmatter
+\chapter*{外部输入与复算}
+\addcontentsline{toc}{chapter}{外部输入与复算}
+\section*{外部输入及对照}
+边界的局部循环图与单支性，参阅
+\href{https://www.math.univ-toulouse.fr/~orevkov/jc86.pdf#page=2}{\textcolor{pine}{Orevkov，引理 2.1 与第 5 节}}。目标参数次数比见
+\href{https://www.impan.pl/shop/en/publication/transaction/download/product/85283#page=2}{\textcolor{pine}{Nguyen Van Chau，定理 1}}。仿射平面中可缩曲线的分类见
+\href{https://arxiv.org/pdf/1405.5391#page=1}{\textcolor{pine}{Palka，定理 A 所述的 Lin–Zaidenberg 定理}}。
+
+本原置换群含单轮换的判据见
+\href{https://arxiv.org/pdf/1209.5169#page=2}{\textcolor{pine}{Jones，推论 1.3}}，含两个不交支撑的非恒等置换时的分类见
+\href{https://arxiv.org/pdf/math/0503015#page=10}{\textcolor{pine}{Guralnick 与 Perkinson，定理 2.17}}。指标定理可对照
+\href{https://www.math.ucsd.edu/~jmckerna/Teaching/20-21/Spring/206A/l_7.pdf#page=8}{\textcolor{pine}{McKernan，曲面讲义}}。
+
+正规曲面上数值拉回及交数的定义见
+\href{https://chenjiangfudan.github.io/home/pdf/kawamata-book-final-2023-8.pdf#page=80}{\textcolor{pine}{Kawamata，第一章}}。本卷同一解消下使用这些交数，局部有 Cartier 倍数时另用支参数的阶计算。
+
+关于仿射曲线补集的基本群，参阅
+\href{https://www.math.univ-toulouse.fr/~orevkov/fg.pdf#page=2}{\textcolor{pine}{Orevkov，定理 A 与第二页增注}}。此处仅说明该方法的限制。
+
+\section*{如何核验}
+在仓库根运行 \texttt{python -B research/packets-20261220/replay23.py}，按验证说明配置 Python、FLINT、NumPy、Lean 与 Mathlib。附加 \texttt{--large} 复算第二十卷大矩阵，附加 \texttt{--previous} 递归核验第十至第二十二卷的常规输出。程序和实测记录保存在本卷目录。中文推导源中另有往卷相对链接。
+
+\medskip
+\texttt{Packets.lean} 输出 52 条命题的公理依赖，另有五项 Python 复算。包括折线余项、递推的互素性、部分不等式、低重数的转移以及抽象链上的整除障碍。几何归约和枚举完备性尚未全部形式化。
+\end{document}
