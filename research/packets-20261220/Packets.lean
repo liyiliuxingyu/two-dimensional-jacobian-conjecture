@@ -291,6 +291,118 @@ theorem content_step (Q P a b w : ℤ)
 
 end Bounds
 
+section Split
+
+theorem ratio_increase {m x y J : ℚ} (h : 0 < J) (lt : x < y)
+    (he : 0 < m*x-J) (hf : 0 < m*y-J) :
+    y/(m*y-J) < x/(m*x-J) := by
+  rw [div_lt_div_iff₀ hf he]
+  linarith [mul_lt_mul_of_pos_right lt h]
+
+theorem no_low_split {D m E : ℚ} (h : m*D < E) (he : 0 < E) :
+    ¬ 2 ≤ m*D/E := by
+  rw [le_div_iff₀ he]
+  linarith
+
+theorem low_equalities {μ W j f : ℤ} :
+    (μ*j-W = -μ ↔ W = (j+1)*μ) ∧
+    (μ*j-W = -f*μ ↔ W = (j+f)*μ) := by
+  constructor <;> constructor <;> intro <;> linarith
+
+theorem rotate_parameter {m J j f W l : ℤ}
+    (h0 : 0 < f) (h1 : W=m*j-f*J) (h2 : l*W=m*j)
+    (h3 : f ∣ l-1) : m ∣ l*J := by
+  obtain ⟨k,hk⟩ := h3
+  refine ⟨j*k, mul_left_cancel₀ h0.ne' ?_⟩
+  linear_combination -h2 + l*h1 + m*j*hk
+
+theorem split_ratio {r n d v f G u j W : ℤ}
+    (hr : r=G*u) (hj : j=u*v) (hf : n*v-1=f*G) (hw : W=u*d) :
+    d*n*j-f*(d*r)=W ∧ n*v*W=d*n*j := by
+  rw [hr, hj, hw]
+  constructor
+  · linear_combination d*u*hf
+  · ring
+
+theorem low_divisor {u j μ d : ℤ} (hu : u ∣ j)
+    (h : u*d=(j+1)*μ) : j+1 ∣ d := by
+  obtain ⟨a,ha⟩ := hu
+  refine ⟨d-a*μ, ?_⟩
+  linear_combination -a*h - d*ha
+
+theorem single_orbit (r n d v : ℤ) :
+    (d*n)*(r*v)-r*((n*v-1)*d)=d*r := by ring
+
+theorem nonzero_low (r n d v : ℤ) :
+    d*(n+r)+(n*v-1)*(d*r)=(r*v+1)*d*n ∧
+    (d*(n+r))*(r*v)-r*((r*v+1)*d)=(n*v-1)*(d*r) := by
+  constructor <;> ring
+
+theorem zero_low (r n d v : ℤ) :
+    d*r+(n*v-1)*(d*(n+r))=((n+r)*v-1)*d*n ∧
+    (d*(n+r))*(r*v)-r*(((n+r)*v-1)*d)=d*r := by
+  constructor <;> ring
+
+theorem terminal_content {d r S n w v : ℤ}
+    (h : w ∣ S*(d*n)-1) (t : d*r=w*v) : d ∣ v := by
+  obtain ⟨s,hs⟩ := h
+  refine ⟨S*n*v-s*r,?_⟩
+  linear_combination -v*hs+s*t
+
+theorem terminal_gap {w d r n v : ℤ} (h : d*r=w*v) (hd : 0 < d)
+    (hg : d*n < w) (hw : 0 < w) (hv : 0 < v) (dvd : d ∣ v) :
+    d*n < r := by
+  have h₁ : d ≤ v := Int.le_of_dvd hv dvd
+  exact lt_of_mul_lt_mul_left
+    (by nlinarith [mul_lt_mul_of_pos_left hg hd, mul_le_mul_of_nonneg_left h₁ hw.le] :
+      d*(d*n) < d*r) hd.le
+
+-- The abstract chain records exactly the only two primitive transitions at G=1.
+inductive Chain : ℕ → ℕ → Prop where
+  | terminal {n r : ℕ} (h : n < r) : Chain n r
+  | branch {n r v G : ℕ} (h : 1 < G) (h₁ : G ∣ r) (h₂ : G ∣ n*v-1) : Chain n r
+  | keep {n r : ℕ} (h : Chain n r) : Chain n r
+  | shift {n r : ℕ} (h : Chain (n+r) r) : Chain n r
+
+theorem first_large_gcd {n r : ℕ} (h : Chain n r) (hr : r ≤ n) :
+    ∃ b v G : ℕ, 1 < G ∧ G ∣ r ∧ G ∣ (n+b*r)*v-1 := by
+  induction h with
+  | terminal h => omega
+  | @branch n r v G h h₁ h₂ =>
+    exact ⟨0,v,G,h,h₁,by simpa using h₂⟩
+  | keep _ ih => exact ih hr
+  | @shift n r _ ih =>
+    obtain ⟨b,v,G,h,h₁,h₂⟩ := ih (by omega)
+    exact ⟨b+1,v,G,h,h₁,by rwa [show n+(b+1)*r=n+r+b*r by ring]⟩
+
+theorem unit_impossible {n : ℕ} (hn : 1 ≤ n) (h : Chain n 1) : False := by
+  obtain ⟨_,_,G,hg,h₁,_⟩ := first_large_gcd h hn
+  exact (not_le_of_gt hg) (Nat.le_of_dvd (by decide) h₁)
+
+end Split
+
+section Weight
+
+theorem weighted_zero {m j f W l G μ z J : ℤ} (hf : 0 < f) (h : W=m*j-f*J)
+    (hm : m=μ+f*z) (hl : l=1+f*G) (hw : l*W=m*j) :
+    (j*μ-W)=f*(G*W-j*z) ∧ J=G*W := by
+  constructor
+  · linear_combination -j*hm - hw + W*hl
+  · apply mul_left_cancel₀ hf.ne'
+    linear_combination h - hw + W*hl
+
+theorem weight_factor {u v d G μ z j W f : ℤ} (hj : j=u*v) (hw : W=u*d)
+    (h : j*μ-W=f*(G*W-j*z)) :
+    j*μ-W=f*u*(d*G-v*z) := by rw [h, hw, hj]; ring
+
+theorem primitive_bound {A G u L r w : ℤ} (hg : 0 ≤ G) (ha : 0 < A)
+    (hw : u*w ∣ A) (hl : A*G ≤ L) (hr : r=u*G) : r*w ≤ L := by
+  have h := Int.le_of_dvd ha hw
+  rw [hr]
+  linarith [mul_le_mul_of_nonneg_right h hg]
+
+end Weight
+
 #print axioms defect_increment
 #print axioms defect_nonneg
 #print axioms cap_cost
@@ -327,5 +439,21 @@ end Bounds
 #print axioms real_tail
 #print axioms finite_difference
 #print axioms content_step
+#print axioms ratio_increase
+#print axioms no_low_split
+#print axioms low_equalities
+#print axioms rotate_parameter
+#print axioms split_ratio
+#print axioms low_divisor
+#print axioms single_orbit
+#print axioms nonzero_low
+#print axioms zero_low
+#print axioms terminal_content
+#print axioms terminal_gap
+#print axioms first_large_gcd
+#print axioms unit_impossible
+#print axioms weighted_zero
+#print axioms weight_factor
+#print axioms primitive_bound
 
 end Packets
