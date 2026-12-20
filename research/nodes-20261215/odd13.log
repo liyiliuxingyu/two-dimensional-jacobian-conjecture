@@ -1,0 +1,15 @@
+n 15 p 101 lambda 40 eta**2 pivot 78
+weights (6, 5, 4, 3, 2, 1) degree 23 matrix 538 454 rank 454
+weights (6, 5, 4, 3, 2) degree 24 matrix 153 78 rank 78
+weights (5,) degree 25 matrix 5 1 rank 1
+n 19 p 107 lambda 30 eta**2 pivot 55
+weights (8, 7, 6, 5, 4, 3, 2, 1) degree 34 matrix 5363 4417 rank 4417
+weights (8, 7, 6, 5, 4, 3) degree 35 matrix 372 140 rank 140
+weights (8, 6, 4, 3) degree 36 matrix 155 34 rank 34
+weights (8,) degree 40 matrix 4 1 rank 1
+n 23 p 107 lambda 92 eta**2 pivot 64
+n=23 weight 46, rows 46122 used 37685 products 23173761 result e21^46
+weights (10, 9, 8, 7, 6, 5, 4, 3, 2) degree 46 matrix 7621 4646 rank 4646
+weights (10, 9, 8, 7, 6, 5, 4, 3) degree 48 matrix 2834 1177 rank 1177
+weights (10, 9, 7, 5) degree 45 matrix 81 13 rank 13
+weights (10, 7) degree 70 matrix 10 2 rank 2
