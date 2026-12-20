@@ -4,9 +4,9 @@
 
 从此处至另作说明，采用第二十七卷的情形 I。即 $[F:\mathbb C(U,H)]=2<q$，最高权部有一个投影次数二的因子。写
 $$
- m=2a+1\ge3,\qquad
- \delta=(qm-1)/2,\qquad r=p/\delta,\qquad b=mr,
-             \qquad n=qb,\qquad d=(q-1)/2 .
+ m=2a+1\ge3,\quad
+ \delta=(qm-1)/2,\quad r=p/\delta,\quad b=mr,
+             \quad n=qb,\quad d=(q-1)/2 .
 $$
 $q$ 为奇数，$a,d,r$ 均为正整数。此处 $a$ 取代前卷的 $t_*$，$r$ 取代 $r_0$。
 
