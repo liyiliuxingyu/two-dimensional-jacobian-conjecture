@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第二十五卷 · 多孔覆盖与伴随分量的递推
+
+[中文论文，56 页](research/widths-20261220/book.pdf) · [排版源](research/widths-20261220/book.tex) · [复算](research/VERIFICATION.md) · [未决问题](research/OPEN_PROBLEMS.md)
+
+- 从任意无临界点的首坐标出发，用[单条纤维的次数界](research/widths-20261220/interpolate25.md)构造[一次矩阵](research/widths-20261220/pencil25.md)。固定一个满列秩底值，由[常数矩阵递推](research/widths-20261220/iteration25.md)区分无解、只能清分母和存在多项式伴随解。猜想等价于[到达零时是否必在第一步](research/widths-20261220/length25.md)。后者尚未证明。
+- 对多个高重根的补集，按[逐孔连通数与亏格](research/widths-20261220/whole25.md)计片。在无序片对传递时，用[固定陪集](research/widths-20261220/fixed25.md)改进交数估计。
+- 回查 C6–7、C16–17，给出指数六的[七列局部构造](research/widths-20261220/model25.md)及[两项式首坐标的存在判据](research/widths-20261220/testcase25.md)。局部单位条件不足以给出全局反例。
+
+一般二维雅可比猜想仍未解决。
+
 ## 第二十四卷 · 极轴分层与临界轴的参数次数
 
 [中文论文，57 页](research/layers-20261220/book.pdf) · [排版源](research/layers-20261220/book.tex) · [复算](research/VERIFICATION.md) · [未决问题](research/OPEN_PROBLEMS.md)

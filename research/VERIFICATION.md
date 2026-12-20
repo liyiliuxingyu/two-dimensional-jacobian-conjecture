@@ -1,5 +1,21 @@
 # 验证记录 · 2026-12-14
 
+## 第二十五卷 · 2026-12-20
+
+根目录使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 与匹配 Mathlib。保持断言开启并配置 LEAN_PATH。
+
+~~~sh
+python -B research/widths-20261220/replay25.py
+python -B research/widths-20261220/module25.py --inverse
+python -B research/widths-20261220/replay25.py --previous
+python -B research/widths-20261220/replay25.py --large
+~~~
+
+- 本卷[常规重放](./widths-20261220/replay.log)通过，[六项摘要](./widths-20261220/verify.log)逐字比对。[置换](./widths-20261220/holes.log)、[陪集](./widths-20261220/cosets.log)、[七列构造](./widths-20261220/family.log)、[余项与右逆](./widths-20261220/module.log)、[一次矩阵](./widths-20261220/pencil.log)和[固定递推](./widths-20261220/steps.log)均有源码。--inverse 已实跑，另以逆矩阵消元比对克拉默法则，输出相同。
+- [Widths.lean](./widths-20261220/Widths.lean) 的 [78 条声明](./widths-20261220/lean.log)已查依赖。只用 Lean 标准基础，无新增公理。含整数分裂界、循环关系、稀疏行列式、余项算术、子式消失和递推的若干步骤，未形式化全部手证。
+- 上卷记录中尚在运行的 replay23.py --previous 已完成，其输出与[上卷 previous.log](./layers-20261220/previous.log)逐字一致。replay24.py 常规项也已实跑。本卷 [previous.log](./widths-20261220/previous.log) 由上述实测文件的摘要及上一卷常规重放输出组成。另启的整链重放尚未计入。本轮未重复第二十卷大矩阵，保留[此前实测](./contact-20261220/large.log)。
+- 中文书用 make_chapters.py 生成分章，再用 XeLaTeX 编译两遍，共 56 页。已检查缺字和超宽，抽看封面及第 24、36、52 个 PDF 页面。
+
 ## 第二十四卷 · 2026-12-20
 
 根目录使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 和匹配 Mathlib。配置 LEAN_PATH，保持 Python 断言开启。
