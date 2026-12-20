@@ -1,0 +1,286 @@
+import Mathlib.RingTheory.Polynomial.Cyclotomic.Expand
+import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+open Polynomial
+namespace Orbits
+
+section Different
+variable {K : Type*} [Field K]
+
+-- G348. A divided-difference matrix with a nonzero kernel vector.
+theorem divided_kernel (a b c d x y : K) (h : x ≠ 0 ∨ y ≠ 0)
+    (e : a*x + b*y = 0) (f : c*x + d*y = 0) : a*d-b*c = 0 := by
+  rcases h with hx | hy
+  · apply (mul_eq_zero.mp (show (a*d-b*c)*x = 0 by
+      linear_combination d*e - b*f)).resolve_right hx
+  · apply (mul_eq_zero.mp (show (a*d-b*c)*y = 0 by
+      linear_combination a*f - c*e)).resolve_right hy
+
+noncomputable def homogeneous (p : ℕ → ℕ → K) (k : ℕ) : K[X] :=
+  ∑ i ∈ Finset.range (k+1), C (p (k-i) i) * X^i
+
+theorem homogeneous_degree (p : ℕ → ℕ → K) (k : ℕ) :
+    (homogeneous p k).natDegree ≤ k := by
+  apply natDegree_sum_le_of_forall_le
+  intro i hi
+  exact Nat.le_trans (natDegree_C_mul_le _ _) (by
+    rw [natDegree_X_pow]
+    exact Nat.le_of_lt_succ (Finset.mem_range.mp hi))
+
+theorem homogeneous_eval (p : ℕ → ℕ → K) (k : ℕ) (z : K) :
+    (homogeneous p k).eval z =
+      ∑ i ∈ Finset.range (k+1), p (k-i) i * z^i := by
+  simp [homogeneous, eval_finsetSum]
+
+theorem different_coeff {h k : ℕ} {ζ : K} (pr : IsPrimitiveRoot ζ h)
+    (p : ℕ → ℕ → K) (hk : k < h-1)
+    (vanish : ∀ z : K, z^h = 1 → z ≠ 1 →
+      (∑ i ∈ Finset.range (k+1), p (k-i) i * z^i) = 0) :
+    (∑ i ∈ Finset.range (k+1), p (k-i) i) = 0 := by
+  let f : Fin (h-1) → K := fun i => ζ^(i.val+1)
+  have inj : Function.Injective f := by
+    intro i j e
+    have r := pr.pow_inj (i := i.val+1) (j := j.val+1) (by omega) (by omega) e
+    exact Fin.ext (by omega)
+  have roots (i : Fin (h-1)) : (homogeneous p k).eval (f i) = 0 := by
+    rw [homogeneous_eval]
+    apply vanish
+    · change (ζ^(i.val+1))^h = 1
+      rw [← pow_mul, Nat.mul_comm, pow_mul, pr.pow_eq_one, one_pow]
+    · intro e
+      have z : h ∣ i.val + 1 := (pr.pow_eq_one_iff_dvd _).mp e
+      have := Nat.le_of_dvd (by omega : 0 < i.val+1) z
+      omega
+  have nil := (homogeneous p k).eq_zero_of_natDegree_lt_card_of_eval_eq_zero inj roots
+    (by simpa using Nat.lt_of_le_of_lt (homogeneous_degree p k) hk)
+  have t := homogeneous_eval p k 1
+  simpa [nil] using t.symm
+
+-- Coefficients of det D(s,u) are p. Its first nonzero diagonal coefficient
+-- cannot precede h-1 if all nontrivial conjugate substitutions give zero.
+theorem different_bound {h k : ℕ} {ζ : K} (pr : IsPrimitiveRoot ζ h)
+    (p : ℕ → ℕ → K)
+    (vanish : ∀ z : K, z^h = 1 → z ≠ 1 → ∀ l : ℕ,
+      (∑ i ∈ Finset.range (l+1), p (l-i) i * z^i) = 0)
+    (diag : (∑ i ∈ Finset.range (k+1), p (k-i) i) ≠ 0) : h-1 ≤ k := by
+  by_contra! hk
+  exact diag (different_coeff pr p hk (fun z a b => vanish z a b k))
+
+end Different
+
+section Remote
+
+theorem near_only_impossible {d n N u g : ℕ} (hd : 0 < d) (hu : 0 < u)
+    (size : d*(n+1)+2 = N)
+    (rh : (N+1)*u+2*g ≤ n*(d*u)+2) : False := by
+  have eq0 := congrArg (fun v : ℕ => v*u) size
+  have : 1 ≤ d*u := Nat.mul_pos hd hu
+  nlinarith
+
+theorem exceptional_bound {N n r u v a b k : ℕ} (_hN : 0 < N)
+    (hv : 0 < v) (sizes : a+b = N*n+1)
+    (lo : r*v ≤ u) (lam : N*u+1 ≤ k) (co : 3*k+v ≤ a+b) :
+    3*r < n := by
+  have ur : r ≤ u := (Nat.le_mul_of_pos_right r hv).trans lo
+  have := Nat.mul_le_mul_left N ur
+  by_contra! hn
+  have := Nat.mul_le_mul_left N hn
+  nlinarith
+
+end Remote
+
+section Rigidity
+
+theorem hamilton_transfer {m n D n' : ℕ} (hm : 0 < m) (hn : n ≤ D)
+    (he : m*D+n ≤ n'+n*m) : D ≤ n' := by
+  have mm := Nat.mul_le_mul_left m hn
+  have hh := Nat.mul_le_mul_right (D-n) (show 1 ≤ m from hm)
+  rw [one_mul, Nat.mul_sub] at hh
+  rw [Nat.mul_comm n m] at he
+  omega
+
+theorem two_chart_bound {m m' n n' D D' : ℕ} (hm : 0 < m) (hm' : 0 < m')
+    (hn : n < D) (hn' : n' < D')
+    (he : m*D+n ≤ n'+n*m) (he' : m'*D'+n' ≤ n+n'*m') : False := by
+  have h := hamilton_transfer hm hn.le he
+  have h' := hamilton_transfer hm' hn'.le he'
+  omega
+
+theorem principal_transport {K : Type*} [Field K] (H₁ H₂ H₃ l r : K) :
+    H₃ - l*r*H₁ = l*(H₂-r*H₁)+(H₃-l*H₂) := by ring
+
+theorem rotation_average {K : Type*} [Field K] {d : ℕ} (hd : (d : K) ≠ 0)
+    (v : K) (a : Fin d → K) :
+    (∑ i, (v + a i)) / (d:K) = v + (∑ i, a i) / (d:K) := by
+  rw [Finset.sum_add_distrib, Finset.sum_const]
+  simp only [Finset.card_univ, Fintype.card_fin, nsmul_eq_mul]
+  field_simp
+
+theorem reverse_strict {d A B c l : ℕ} (hd : d > 0)
+    (hc : c > B) (eq1 : A = (d+1)*B) (eq2 : d*l+c = A) :
+    l+B < 2*B ∧ 2*B < A+B := by
+  have h : l < B := by
+    by_contra! hh
+    have := Nat.mul_le_mul_left d hh
+    nlinarith
+  have := Nat.mul_pos hd (show 0 < B by omega)
+  constructor <;> nlinarith
+
+theorem double_axis_budget {B T b x : ℕ} (hb : B = 2*b)
+    (ht : T < B) (hx : 0 < x) (h : x+b+b ≤ T) : False := by omega
+
+end Rigidity
+
+section Local
+
+theorem det_tangent {K : Type*} [Field K] (a b c f g t z : K) :
+    (f*z)*(b*t+2*c*z)-(f*t+2*g*z)*(2*a*t+b*z) =
+      -2*a*f*t^2 - 4*a*g*t*z + (2*c*f-2*b*g)*z^2 := by ring
+
+theorem no_transverse {K : Type*} [Field K] [CharZero K]
+    (a f : K) (ha : a ≠ 0) (h : -2*a*f = 0) : f = 0 := by
+  exact (mul_eq_zero.mp h).resolve_left (mul_ne_zero (by norm_num) ha)
+
+theorem fixed_blocks {M E d l : ℕ} (he : 3 ≤ E)
+    (count : M = 1+E+d+l) (skip : d = 0 ∨ 2 ≤ d)
+    (distinct : d = 0 → 2*E ≤ M) : E+3 ≤ M := by omega
+
+theorem binary_blocks {M d l : ℕ}
+    (count : M = 1+2+d+l) (distinct : d = 0 → 4 ≤ M) : 4 ≤ M := by omega
+
+end Local
+
+section Corner
+variable {K : Type*} [Field K] [CharZero K]
+
+omit [CharZero K] in
+theorem corner_det (a b j r : K) :
+    b*(r*a)-a*(r*b+j) = -a*j := by ring
+
+theorem corner_gap {P R h j : ℤ} (p : P > 0) (r : R ≤ P)
+    (t : h > 0) (u : j > 0) : R*(P+h) < P*(R+h+j) := by
+  nlinarith [mul_le_mul_of_nonneg_right r t.le]
+
+theorem corner_parent {P R h j i l : ℤ} (p : P > 0) (w : R ≤ P)
+    (t : h > 0) (u : j > 0) (le : l ≤ P+h)
+    (supp : P*i ≠ R*l → R+h+j ≤ i ∧ P+h ≤ l) :
+    P*i = R*l ∨ (l = P+h ∧ R*l < P*i) := by
+  by_cases d : P*i = R*l
+  · exact Or.inl d
+  · have a := supp d
+    have eq := le_antisymm le a.2
+    right
+    refine ⟨eq, ?_⟩
+    rw [eq]
+    exact lt_of_lt_of_le (corner_gap p w t u) (mul_le_mul_of_nonneg_left a.1 p.le)
+
+theorem corner_child {P R h j i l : ℤ} (p : P > 0) (w : R ≤ P)
+    (t : h > 0) (u : j > 0) (le : P*i ≤ R*(P+h))
+    (supp : P*i ≠ R*l → R+h+j ≤ i ∧ P+h ≤ l) : P*i = R*l := by
+  by_contra d
+  exact (not_lt.mpr le)
+    (lt_of_lt_of_le (corner_gap p w t u) (mul_le_mul_of_nonneg_left (supp d).1 p.le))
+
+-- A polynomial primitive of x^n(1-x)^m with zero constant coefficient.
+noncomputable def betaPoly (K : Type*) [Field K] : ℕ → ℕ → K[X]
+  | n, 0 => C ((n+1:K)⁻¹) * X^(n+1)
+  | n, m+1 => betaPoly K n m - betaPoly K (n+1) m
+
+theorem betaPoly_deriv (n m : ℕ) :
+    derivative (betaPoly K n m) = X^n*(1-X)^m := by
+  induction m generalizing n with
+  | zero =>
+    have unit : (n+1:K) ≠ 0 := by exact_mod_cast (Nat.succ_ne_zero n)
+    simp only [betaPoly, derivative_C_mul, derivative_X_pow, Nat.add_sub_cancel,
+      Nat.cast_add, Nat.cast_one, pow_zero, mul_one]
+    rw [← mul_assoc, ← map_mul, inv_mul_cancel₀ unit, map_one, one_mul]
+  | succ m ih =>
+    rw [betaPoly, map_sub, ih, ih, pow_succ X, pow_succ (1-X)]
+    ring
+
+omit [CharZero K] in
+theorem betaPoly_zero (n m : ℕ) :
+    (betaPoly K n m).eval 0 = 0 := by
+  induction m generalizing n with
+  | zero => simp [betaPoly]
+  | succ m ih => simp [betaPoly, ih]
+
+theorem betaPoly_one (n m : ℕ) :
+    (betaPoly K n m).eval 1 = (n.factorial : K)*m.factorial/(n+m+1).factorial := by
+  induction m generalizing n with
+  | zero =>
+    have fact : (n.factorial : K) ≠ 0 := by exact_mod_cast Nat.factorial_ne_zero n
+    have unit : (n+1:K) ≠ 0 := by exact_mod_cast (Nat.succ_ne_zero n)
+    simp [betaPoly, Nat.factorial_succ]
+    field_simp
+  | succ m ih =>
+    rw [betaPoly, eval_sub, ih, ih, show n+1+m+1 = n+m+1+1 by omega,
+        show n+(m+1)+1 = n+m+1+1 by omega,
+        Nat.factorial_succ n, Nat.factorial_succ m, Nat.factorial_succ (n+m+1)]
+    have hf : ((n+m+1).factorial : K) ≠ 0 := by exact_mod_cast Nat.factorial_ne_zero _
+    have u : (n+m+1+1:K) ≠ 0 := by exact_mod_cast (Nat.succ_ne_zero (n+m+1))
+    push_cast
+    field_simp
+    ring
+
+theorem betaPoly_ne (n m : ℕ) :
+    (betaPoly K n m).eval 1 ≠ (betaPoly K n m).eval 0 := by
+  rw [betaPoly_one, betaPoly_zero]
+  exact div_ne_zero (mul_ne_zero (by exact_mod_cast Nat.factorial_ne_zero n)
+    (by exact_mod_cast Nat.factorial_ne_zero m)) (by exact_mod_cast Nat.factorial_ne_zero _)
+
+end Corner
+
+section Splits
+theorem twin_scale {v L e : ℚ} {m k : ℕ}
+    (q : 2*e + v = (m:ℚ)) (p : 2*e = (k:ℚ))
+    (h : L = v) : L = (m:ℚ) - k := by linarith
+theorem twin_group_scale {d e a t k : ℕ} (ht : 0 < t)
+    (hk : 0 < k) (s : a = k*t) (f : e = a+t) (da : d ∣ a) (de : d ∣ e) :
+    d ∣ t ∧ 2*d ≤ e := by
+  have dt := (Nat.dvd_add_iff_right da).mpr (f ▸ de : d ∣ a+t)
+  have m := Nat.le_of_dvd ht dt
+  have n := Nat.le_of_dvd (show 0 < a by rw [s]; exact Nat.mul_pos hk ht) da
+  exact ⟨dt, by omega⟩
+theorem twin_fixed {E M : ℕ} (he : 2 ≤ E) (h : 1+2*E ≤ M) : E+3 ≤ M := by omega
+theorem ramification_ratio {a b : ℕ}
+    (c : 2*a ≤ a+b) (d : 2*b ≤ a+b) : a = b := by omega
+end Splits
+
+#print axioms divided_kernel
+#print axioms homogeneous_degree
+#print axioms homogeneous_eval
+#print axioms different_coeff
+#print axioms different_bound
+#print axioms near_only_impossible
+#print axioms exceptional_bound
+#print axioms hamilton_transfer
+#print axioms two_chart_bound
+#print axioms principal_transport
+#print axioms rotation_average
+#print axioms reverse_strict
+#print axioms double_axis_budget
+#print axioms det_tangent
+#print axioms no_transverse
+#print axioms fixed_blocks
+#print axioms binary_blocks
+#print axioms corner_det
+#print axioms corner_gap
+#print axioms corner_parent
+#print axioms corner_child
+#print axioms betaPoly_deriv
+#print axioms betaPoly_zero
+#print axioms betaPoly_one
+#print axioms betaPoly_ne
+#print axioms twin_scale
+#print axioms twin_group_scale
+#print axioms twin_fixed
+#print axioms ramification_ratio
+
+end Orbits
