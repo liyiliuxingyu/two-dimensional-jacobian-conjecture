@@ -1,5 +1,20 @@
 # 验证记录 · 2026-12-14
 
+## 第二十六卷 · 2026-12-20
+
+根目录使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 与匹配 Mathlib。保持断言开启并配置 LEAN_PATH。
+
+~~~sh
+python -B research/remainders-20261220/replay26.py
+python -B research/remainders-20261220/replay26.py --previous
+python -B research/remainders-20261220/replay26.py --large
+~~~
+
+- 本卷[常规重放](./remainders-20261220/replay.log)和[六项核对](./remainders-20261220/verify.log)通过。[首一链](./remainders-20261220/basis.log)、[梯形链](./remainders-20261220/triangle.log)、[独立矩阵](./remainders-20261220/recursion.log)、[角点与投影](./remainders-20261220/corner.log)、[分组测试](./remainders-20261220/packets.log)、[横向求导](./remainders-20261220/transverse.log)均有实测记录。取阶程序曾误用变量，已显式传入局部参数并全量复查。
+- [59 条 Lean 声明](./remainders-20261220/Remainders.lean)及[依赖日志](./remainders-20261220/lean.log)均通过，未引入新公理。主要核对留数、三角系统、分裂宽度、横向微分及参数不等式。几何与整个域论论证仍按正文审查。
+- replay25.py --previous 递归核对第十至第二十五卷常规项已实跑，[previous.log](./remainders-20261220/previous.log) 是其实测输出。另启的 replay26.py --previous 仍待单独记录。未重算第二十卷大矩阵，保留[此前实测](./contact-20261220/large.log)。
+- 以 make_chapters.py 生成各章，XeLaTeX 两遍编译共 51 页，检查缺字和超宽并抽看 PDF 第 1、13、34、45 页。
+
 ## 第二十五卷 · 2026-12-20
 
 根目录使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 与匹配 Mathlib。保持断言开启并配置 LEAN_PATH。

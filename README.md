@@ -1,5 +1,14 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第二十六卷 · 矩形余式与辅助多项式
+
+[中文论文，51 页](research/remainders-20261220/book.pdf) · [排版源](research/remainders-20261220/book.tex) · [核验](research/VERIFICATION.md) · [未决问题](research/OPEN_PROBLEMS.md)
+
+- G490–501 复核首次归零判据。假设有归约矩形对，低次坐标为 U，顶点为 q(A,B)，高次坐标 V 的顶点为 p(A,B)。证明[每层余式的梯形支撑](research/remainders-20261220/edges26.md)，加入[逐根主部和逐行维数限制](research/remainders-20261220/flags26.md)。
+- G502–511 取 Np−Mq=1，证明 V 的 N 次幂除以 (U−s) 的 M 次幂所得的 [x 多项式部分 H](research/remainders-20261220/power26.md) 无分母，并计算[移动中心的局部商](research/remainders-20261220/quotients26.md)。
+- G512–515 在上述假设下推出 [V 不属于 C(U,H)，U 不属于 C(V,H)](research/remainders-20261220/exclude26.md)。记 h 为源函数域对 C(U,V,H) 的次数，得到 [2h(p+q)<qA 及更强的整数界](research/remainders-20261220/uniform26.md)。若 B≤p+q，再得总映射次数至少 2ph。更高次的代数扩张仍未排除。
+- [一般右端的长链](research/remainders-20261220/limits26.md)和局部商例子均不构成反例。一般猜想未解决。
+
 ## 第二十五卷 · 多孔覆盖与伴随分量的递推
 
 [中文论文，56 页](research/widths-20261220/book.pdf) · [排版源](research/widths-20261220/book.tex) · [复算](research/VERIFICATION.md) · [未决问题](research/OPEN_PROBLEMS.md)

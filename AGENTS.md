@@ -1,5 +1,12 @@
 # 二维雅可比猜想研究
 
+## 第二十六卷后的研究指令
+
+- 唯一持久化研究工作区是本 GitHub 仓库。第二十六卷分支 research/20261220-remainders 从第二十五卷 e5bea3e 接续。每次检查全部目录、提交历史、分支、PR、标签、Releases、跟踪和历史压缩包。选覆盖最新可复核结果的提交另开独立分支，对 main 建累计 PR，保留各卷与全部历史，不自动合并。
+- 开始时阅读[下一轮起点](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[命题依赖](research/PROOF_DEPENDENCIES.md)、[核验](research/VERIFICATION.md)和[失败记录](research/FAILED_APPROACHES.md)。在仓库根执行 python -B research/remainders-20261220/replay26.py。--previous 递归核对第十至第二十五卷常规输出，--large 另算第二十卷大矩阵。按实际范围记录。
+- 继续独立审查、无穷远分量和一般理论三条路线。优先复查 [G512–514](research/remainders-20261220/exclude26.md)。将根组、共轭根和曲线点分开，检查迁移到特殊底值时的单根条件。不把有理表示的排除直接推广到高次代数关系。
+- 每轮保存中文 ctexbook 论文、推导、计算源码、日志和失败分支，更新本文件、README 与七项研究记录。优先精确运算并查形式化声明的依赖。禁用证明占位和未证公理。只有一般证明或真实多项式反例经严格独立复核才算完成。
+
 ## 第二十五卷后的研究指令
 
 - 唯一持久化研究工作区是本 GitHub 仓库。第二十五卷分支 research/20261220-widths，接续第二十四卷 725f1b2。每轮检查目录、历史提交、所有分支和 PR、标签、Releases、跟踪及历史压缩包。从包含全部最新可复核成果的头另开独立分支，对 main 建累计 PR。不擅自合并、改写或删减前卷。
