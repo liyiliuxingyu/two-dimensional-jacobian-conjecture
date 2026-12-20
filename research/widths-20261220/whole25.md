@@ -33,10 +33,10 @@ $$
 $$
 由 G472c 和辐角原理，得
 $$
-  \boxed{\quad
+  \boxed{\begin{gathered}
     \text{每个 }\psi\text{ 上的部分数 }a_0=\beta_0/b,\qquad
-    \text{每部分片数 }r_0=D_0/\beta_0,\qquad
-    2\beta_0 g_0=2\beta_0-F_0-D_0+E_0 .\quad}                \tag{473a}
+    \text{每部分片数 }r_0=D_0/\beta_0,\\
+    2\beta_0 g_0=2\beta_0-F_0-D_0+E_0 .\end{gathered}}                \tag{473a}
 $$
 其中 $g_0$ 是每部分的亏格。前缀的传递性和 $S_0$ 的传递性给第一式。临界点恰为 $\mathcal I$ 中的真轴点，各自贡献 $e_i-1$，由带边界的 Euler 公式得末式。不同孔上的边界次数不必相同。特别有
 $$

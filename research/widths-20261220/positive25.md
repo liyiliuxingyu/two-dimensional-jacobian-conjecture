@@ -4,9 +4,10 @@
 
 在 (466a) 处，$P_-$ 是以 $u$ 为参数的一个固定代表。为免混淆，以下一律写
 $$
-  t=u^a,\qquad w=P_-(u)+z,\qquad
-  U\sim c u^{-pL} z^{pm},\qquad V\sim c' u^{-qL} z^{qm},
-                 \qquad dU\wedge dV=a\,du/u\wedge dz .
+  \begin{gathered}
+  t=u^a,\qquad w=P_-(u)+z,\qquad dU\wedge dV=a\,du/u\wedge dz,\\
+  U\sim c u^{-pL} z^{pm},\qquad V\sim c' u^{-qL} z^{qm} .
+  \end{gathered}
 $$
 把负幂截断属于此轨道的零线称为本组。调整 (465) 中开根的相位后，写
 $$

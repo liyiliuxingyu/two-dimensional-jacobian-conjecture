@@ -4,9 +4,11 @@
 
 设有低重根 $c$，沿用 G464。此章局部只在原层计算。写
 $$
+     \begin{gathered}
       N=pB,\quad s=\eta^{-N},\quad
-       \psi(\eta)=\sum_{j>1-N}v_j\eta^{-j},\qquad
+       \psi(\eta)=\sum_{j>1-N}v_j\eta^{-j},\\
       h=\gcd(N,\{j>1-N:v_j\ne0\}),\qquad b=B/h ,
+     \end{gathered}
 $$
 即 [G245](../rulings-20261219/moving18.md) 的常系数截断和重合数。各 $\psi$ 值共 $pb$ 个。首系数的所有根满足 $b\mid A_c$。令 $L=B-A_c,\ m=A_c$。
 
@@ -23,10 +25,12 @@ $$
 
 再用 $X=x-c$。在 $U=s$ 曲线的光滑完备模型上取 $|X|\le\epsilon$ 的部分。已避开其他特殊纤维。$X=0$ 处原线和各轴按 $T_c=B$ 计满 $N$ 个点的重数，故 $V$ 正则。此处的正规化是沿一般 $U$ 的实际光滑纤维。对固定小的外环带，在每个 $X$ 上有 $N$ 条简单根，可用首系数求出。按 G245a，给定 $\psi$ 的 $h$ 条根满足
 $$
+   \begin{gathered}
    \frac{V-\psi}{\eta^{N-1}}
         =\gamma(X)+O(|\eta|),\qquad
-      \gamma(X)^h=(-1/N)^h Z_0(c+X),\qquad
-     \gamma(X)=\gamma_0 X^{L/B}(1+O(X)),\quad \gamma_0\ne0 .   \tag{471}
+      \gamma(X)^h=(-1/N)^h Z_0(c+X),\\
+     \gamma(X)=\gamma_0 X^{L/B}(1+O(X)),\quad \gamma_0\ne0 .
+   \end{gathered} \tag{471}
 $$
 这里 $\gamma_0$ 随根而变，幂在有限开根上取，误差在闭环带上可求导。由 G469b 的最小距离论证，整个底盘每部分有唯一标号 $\psi$，且左式在其上有界。每部分必有外边界，因为 $X$ 有限。
 
@@ -46,6 +50,6 @@ $$
 $$
 核实整除。若原线与若干轴支配同一条像，固定该像的一个一般高度，按不同点的局部次数相加，有
 $$
-                    1+\sum_{i:\ {\rm 同像}}e_i f_i\le L/b .  \tag{471a}
+                    1+\sum_{i:\ {\text{同像}}}e_i f_i\le L/b .  \tag{471a}
 $$
 原线贡献的一是容量项，它对 (469b) 的分歧总阶贡献为零。

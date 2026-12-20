@@ -75,7 +75,7 @@ def example(A,g,N,tail=1):
     w=Matrix(minors)
     if "--inverse" in sys.argv:
         from sympy import cancel
-        assert (B.inv(method="DM")*b*det).applyfunc(cancel)==w
+        assert all(cancel(h)==0 for h in B.inv(method="DM")*b*det-w)
     assert all(v.is_polynomial(x) for v in w)
     assert (B*w-b*det).applyfunc(expand).is_zero_matrix
     U=u**2+t**N
