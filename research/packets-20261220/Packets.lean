@@ -136,6 +136,161 @@ theorem degree_count {g j h m r s : ℤ} (hh : h = g*r) (hm : m = g*s)
   exact ⟨mul_pos hj h₂, mul_pos hj h₃, by rw [hh,hm]; ring⟩
 end Recursion
 
+section Moments
+
+def two (x : ℚ) : ℚ := x*(x-1)
+
+def gamma (M n : ℚ) : ℚ := two (M-n)/two n
+
+theorem nested_inner {M s n : ℚ} (hm : 2 < M) (hs : 1 < s) (hn : 1 < n) :
+    (two s / 2 - (s-1)*(n-1)*s/(M-2) + two s * two n/(2*(M-1)*(M-2)))
+        * (2*(M-1)*(M-2)) / (two s * two n) = gamma M n := by
+  have h1 : 0 < M-1 := by linarith
+  have h2 : 0 < M-2 := by linarith
+  have h3 : 0 < s-1 := by linarith
+  have h4 : 0 < n-1 := by linarith
+  have hs' : 0 < s := by linarith
+  have hn' : 0 < n := by linarith
+  unfold gamma two
+  field_simp
+  ring
+
+theorem average_groups {M g P : ℚ} (hg : 0 < g) (hp : 1 < P) :
+    1+(gamma M P-1)/g = 1+(M-1)*(M-2*P)/(g*P*(P-1)) := by
+  have h : 0 < P-1 := by linarith
+  have h' : 0 < P := by linarith
+  unfold gamma two
+  field_simp
+  ring
+
+theorem gamma_expansion {n : ℚ} (M : ℚ) (h : 1 < n) :
+    gamma M n = 1 + (M-1)*(M-2)/two n - 2*(M-1)/n := by
+  have u : 0 < n := by linarith
+  have v : 0 < n-1 := by linarith
+  unfold gamma two
+  field_simp
+  ring
+
+theorem gain_groups {M g P : ℚ} (hg : 1 ≤ g) (hp : 1 < P) :
+    1+(gamma M P-1)/g - gamma M (g*P) =
+      (M-1)*(M-2)*(1/(g*two P)-1/two (g*P)) := by
+  have t : 1 < g*P := by nlinarith
+  rw [gamma_expansion M hp, gamma_expansion M t]
+  simp only [div_eq_mul_inv, mul_inv_rev]
+  ring
+
+theorem weighted_diagonal {d s : ℚ} (hd : 0 < d) (hs : 0 < s)
+    (I H Δ Ω c : ℚ) :
+    (I + (d-1)*(I+H-Δ/s)-c*Ω) / d =
+      I-((1/d-1)*(H-Δ/s)+c/d*Ω) := by
+  field_simp
+  ring
+
+theorem min_entry {b n N : ℚ} (hb : 0 < b) (hn : 0 < N) (h : n ≤ N) :
+    b*n*N*(1/(b*N)) = min n N := by
+  rw [min_eq_left h]
+  field_simp
+
+theorem kernel_entry (C Z v L a b Γ : ℚ) :
+    (C*a*b-L)+Γ*((C+v)*a*b-(C*a*b-L))+Z*a*b =
+      (C+Z+Γ*v)*a*b+(Γ-1)*L := by ring
+
+theorem high_coefficient {b v d : ℤ} (hv : 1 ≤ v) (hb : v < b) (hd : d ≤ v) :
+    b-1 ≤ v*(b-d) := by
+  nlinarith [mul_nonneg (show 0 ≤ v-1 by omega) (show 0 ≤ b-v-1 by omega),
+             mul_nonneg (show 0 ≤ v by omega) (show 0 ≤ v-d by omega)]
+
+theorem indicator_ones {M k g b x P ℓ A : ℚ} (hx : 0 < x)
+    (hp : P = x+1) (hg : 0 < g) :
+    k*(M-1)*(M-4) - ((A*b^2+b+(M-1)*(M-2*P)/(g*P*(P-1)))*(g*x)^2
+        +(M-1)*(M-2*P)/(g*P*(P-1))*g*ℓ) =
+    (M-1)*(k*(M-4)-(g*x^2+ℓ)/(P*x)*(M-2*P))-(A*(g*b)^2+g*(g*b))*x^2 := by
+  subst P
+  rw [add_sub_cancel_right]
+  have h : 0 < x+1 := by linarith
+  field_simp
+  ring
+
+theorem change_content {g φ h M P k x ℓ : ℚ}
+    (hg : 1 ≤ g) (hφ : 0 ≤ φ) (hx : 0 < x) (hp : 0 < P)
+    (hm : 1 ≤ M) (hcase : g = 1 ∨ 2*P ≤ M)
+    (bound : (h*φ^2+g*φ)*x^2 ≤
+      (M-1)*(k*(M-4)-(g*x^2+ℓ)/(P*x)*(M-2*P))) :
+    (h*φ^2+φ)*x^2 ≤ (M-1)*(k*(M-4)-(x^2+ℓ)/(P*x)*(M-2*P)) := by
+  rcases hcase with hg1 | hs
+  · simpa [hg1] using bound
+  apply le_trans _ (le_trans bound _)
+  · apply mul_le_mul_of_nonneg_right _ (sq_nonneg _)
+    nlinarith
+  · apply mul_le_mul_of_nonneg_left _ (by linarith : 0 ≤ M-1)
+    apply sub_le_sub_left
+    apply mul_le_mul_of_nonneg_right _ (by linarith : 0 ≤ M-2*P)
+    apply div_le_div_of_nonneg_right _ (by positivity : 0 ≤ P*x)
+    nlinarith [mul_le_mul_of_nonneg_right hg (sq_nonneg x)]
+
+end Moments
+
+section Bounds
+
+theorem pole_face {W D ξ B l : ℚ} (h : 1 < ξ)
+    (hw : 2 ≤ W) (hu : W+(ξ-1)*D ≤ ξ*(B/l)) :
+    D ≤ B/l+(B/l-2)/(ξ-1) := by
+  rw [← sub_le_iff_le_add', le_div_iff₀ (by linarith : 0 < ξ-1)]
+  linarith
+
+theorem layer_coeff {x k L : ℚ} (hx : 0 < x)
+    (hl : x ≤ L) (hu : L ≤ k*x) :
+    1 ≤ (x^2+L)/((x+1)*x) ∧ (x^2+L)/((x+1)*x) ≤ (x+k)/(x+1) := by
+  have h : 0 < x+1 := by linarith
+  constructor
+  · rw [le_div_iff₀ (by positivity : 0 < (x+1)*x)]
+    linarith
+  · rw [div_le_div_iff₀ (by positivity : 0 < (x+1)*x) h]
+    linarith [mul_le_mul_of_nonneg_right hu h.le]
+
+theorem coarse_bound {k a M x : ℚ}
+    (hk : k ≤ 4) (hm : 2 ≤ M) (ha : 1 ≤ a) (hx : a*(x+1) ≤ x+k) :
+    k*(M-4)-a*(M-2*(x+1)) ≤ 3*M+2*x-8 := by
+  nlinarith [mul_le_mul_of_nonneg_right hk (by linarith : 0 ≤ M-2),
+             mul_le_mul_of_nonneg_right ha (by linarith : 0 ≤ M)]
+
+theorem endpoints_positive {k P a : ℚ} (hk : 2 ≤ k) (hp : k < P)
+    (ha : 1 ≤ a) : 0 < (k-a)*(2*k)+2*a*P-4*k := by
+  nlinarith [mul_pos (by linarith : 0 < a) (by linarith : 0 < P-k),
+             mul_nonneg (by linarith : 0 ≤ k) (by linarith : 0 ≤ k-2)]
+
+theorem increasing_product {u v r t : ℚ}
+    (hv : u ≤ v) (hu : 1 ≤ u) (hr : 0 ≤ r) (ht : 0 ≤ r*u+t) :
+    (u-1)*(r*u+t) ≤ (v-1)*(r*v+t) := by
+  exact mul_le_mul (by linarith)
+    (by linarith [mul_le_mul_of_nonneg_left hv hr]) ht (by linarith)
+
+theorem real_tail {u v a b c : ℚ}
+    (ha : 0 < a) (h : 0 ≤ 2*a*u+b) (hu : 0 < a*u^2+b*u+c) (hv : u ≤ v) :
+    0 < a*v^2+b*v+c := by
+  linarith [mul_nonneg (sq_nonneg (v-u)) ha.le, mul_nonneg (sub_nonneg.mpr hv) h]
+
+theorem finite_difference {a b c u : ℤ} (n : ℕ)
+    (h0 : 0 < a*u^2+b*u+c)
+    (h1 : a*u^2+b*u+c < a*(u+1)^2+b*(u+1)+c)
+    (h2 : 2*(a*(u+1)^2+b*(u+1)+c) < a*u^2+b*u+c+(a*(u+2)^2+b*(u+2)+c)) :
+    0 < a*(u+n)^2+b*(u+n)+c := by
+  have ha : 0 < a := by linarith
+  have d : 0 < a*(2*u+1)+b := by linarith
+  have wn : 0 ≤ (n:ℤ)*(n-1:ℤ) := by
+    by_cases z : n=0
+    · simp [z]
+    · exact mul_nonneg (by omega) (by omega)
+  linarith [mul_nonneg ha.le wn, mul_nonneg (show 0 ≤ (n:ℤ) by omega) d.le]
+
+theorem content_step (Q P a b w : ℤ)
+    (h : a*(P*b)=Q*b-1) (hw : w ∣ b) : w ∣ 1 := by
+  rw [show (1:ℤ) = Q*b-a*(P*b) by linarith]
+  exact dvd_sub (dvd_mul_of_dvd_right hw Q)
+    (dvd_mul_of_dvd_right (dvd_mul_of_dvd_right hw P) a)
+
+end Bounds
+
 #print axioms defect_increment
 #print axioms defect_nonneg
 #print axioms cap_cost
@@ -154,5 +309,23 @@ end Recursion
 #print axioms content
 #print axioms disk_count
 #print axioms degree_count
+#print axioms nested_inner
+#print axioms average_groups
+#print axioms gamma_expansion
+#print axioms gain_groups
+#print axioms weighted_diagonal
+#print axioms min_entry
+#print axioms kernel_entry
+#print axioms high_coefficient
+#print axioms indicator_ones
+#print axioms change_content
+#print axioms pole_face
+#print axioms layer_coeff
+#print axioms coarse_bound
+#print axioms endpoints_positive
+#print axioms increasing_product
+#print axioms real_tail
+#print axioms finite_difference
+#print axioms content_step
 
 end Packets
