@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第二十一卷 · 极轴分离与本原单值群
+
+[中文论文，66 页](research/orbits-20261220/book.pdf) · [排版源](research/orbits-20261220/book.tex) · [结论与证据范围](research/orbits-20261220/end21.md) · [复算记录](research/VERIFICATION.md) · [下一轮起点](research/NEXT_TASK.md)
+
+**二维雅可比猜想仍未解决。** 本卷给出一条针对任一本原中间覆盖的手证，推导其单值群应含交错群。关键是找到共同局部标号下两个支撑不交的非恒等经线，结合群分类与指标定理排除例外。见 [G368](research/orbits-20261220/crossing21.md) 至 [G371](research/orbits-20261220/giant21.md)。群的限制仍容许自然交错群和对称群，论证尚待独立复查。
+
+另推导两类无穷方向的边界不会支配同一目标分量，给出二重提升时端点与配对的联合交数检验。见 [G365](research/orbits-20261220/separate21.md)、[G376](research/orbits-20261220/hodge21.md)。[Lean 文件](research/orbits-20261220/Orbits.lean) 核验了部分代数步骤。以下按历史倒序保存各卷入口。
+
 ## 第二十卷 · 中间覆盖与矩形下降
 
 [中文论文，72 页](research/contact-20261220/book.pdf) · [排版源](research/contact-20261220/book.tex) · [本卷结论与审查边界](research/contact-20261220/end20.md) · [验证](research/VERIFICATION.md) · [下一轮起点](research/NEXT_TASK.md)

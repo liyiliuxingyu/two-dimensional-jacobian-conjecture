@@ -1,5 +1,19 @@
 # 验证记录 · 2026-12-14
 
+## 第二十一卷 · 2026-12-20
+
+仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 和相配 Mathlib。保留断言，配置 LEAN_PATH。三个命令依次为常规、历史和前卷大矩阵，可分别运行。
+
+~~~sh
+python -B research/orbits-20261220/replay21.py
+python -B research/orbits-20261220/replay21.py --previous
+python -B research/orbits-20261220/replay21.py --large
+~~~
+
+- [五项程序](./orbits-20261220/verify.log) 核对 [charts](./orbits-20261220/charts.log)、[local](./orbits-20261220/local.log)、[permutation](./orbits-20261220/permutation.log)、[supports](./orbits-20261220/supports.log)、[weight](./orbits-20261220/weight.log)。包括二元域维数 2–5 的仿射检验、3 至 7 根的精确交长样本和 1,790,516 对有序匹配。末项还给出 G379a。
+- [Orbits.lean](./orbits-20261220/Orbits.lean) 的 [48 条依赖输出](./orbits-20261220/lean.log) 只使用内核标准依赖的子集。形式化包括差商、次数比较、首差积分、支撑计数和指标算式等步骤，未覆盖所有几何前提。
+- [本卷常规重放](./orbits-20261220/replay.log) 已通过。第十至二十卷的历史项在重试中由[逐卷程序](./orbits-20261220/segments21.py)完整跑通。使用 python -B research/orbits-20261220/segments21.py，在十一卷递归重放十卷，其后逐卷实际运行并逐一比对上卷记录，另跑 pairs14.py 及 direct15.py。见[逐项记录](./orbits-20261220/segments.log)和[合成历史核对输出](./orbits-20261220/previous.log)。本轮历史结果按上述分段合成，未计为整条递归命令一次通过。第二十卷第八项[大矩阵输出](./contact-20261220/large.log)曾另行复算匹配，SHA-256 为 fe4d1464cd9507a9e4b39a27c724573a7eb0683b526428342a35271165dd6a53。
+
 ## 第二十卷 · 2026-12-20
 
 在仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 与匹配的 Mathlib。配置 LEAN_PATH，保留断言。完整命令如下。

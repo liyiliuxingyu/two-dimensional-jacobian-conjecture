@@ -1,5 +1,12 @@
 # 二维雅可比猜想研究
 
+## 第二十一卷后的研究指令
+
+- 以本 GitHub 仓库为唯一持久化工作区。第二十一卷位于 research/20261220-orbits，父卷头为 d3a2d54。先核对远端分支、PR、提交父链、Releases、标签和历史包。从最新可复核研究头另开分支，向 main 提累计 PR。保留原件和全部历史，不擅自合并。
+- 依次查阅[下一轮起点](research/NEXT_TASK.md)、[现状](research/STATUS.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)、[失败记录](research/FAILED_APPROACHES.md)。运行 python -B research/orbits-20261220/replay21.py。可分开用 --previous 递归复算旧卷、--large 复算第二十卷八变量大矩阵，保留实测日志。
+- 三线同时推进。审查 [G368–376](research/orbits-20261220/crossing21.md) 的有限局部群、相交、分类及指标论证。比较多条分歧像的高度与匹配交数。一般路线从任意域次数和惯性出发，避免将二重惯性、单像、极小性或存在循环层作为普遍假设。
+- 优先精确计算，尽量形式化关键命题并核对实际依赖，禁止证明占位或新增未证公理。每轮保存全部推导、源码、复算记录、中文 ctexbook 和未决起点，更新本文件、README 及七项研究记录。若发现错误，说明受影响的结论并重新开放候选。未经完整证明和独立复核，不能宣布解决。
+
 ## 第二十卷后的研究指令
 
 - GitHub 仓库是唯一持久化工作区。第二十卷在 research/20261220-contact，从第十九卷 fed64d5 接续。先核对远端分支、PR 头、父提交、Releases、标签和历史压缩档。沿最新可复核的研究头另开分支，向 main 提累计 PR。保留旧材料、历史和失败记录，未经授权不合并或改写。
