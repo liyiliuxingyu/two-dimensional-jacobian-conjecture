@@ -27,3 +27,8 @@
 'Orbits.twin_group_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Orbits.twin_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Orbits.ramification_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbits.edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbits.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbits.quotient_sum' depends on axioms: [propext]
+'Orbits.unramified_axis' depends on axioms: [propext]
+'Orbits.reverse_degree' depends on axioms: [propext, Classical.choice, Quot.sound]

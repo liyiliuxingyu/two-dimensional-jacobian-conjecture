@@ -253,6 +253,53 @@ theorem ramification_ratio {a b : ℕ}
     (c : 2*a ≤ a+b) (d : 2*b ≤ a+b) : a = b := by omega
 end Splits
 
+section Axis
+theorem edge_bound {T L B j e r : ℚ} (ht : 0 < T) (hl : 0 < L)
+    (hj : 0 < j) (he : 0 < e) (hr : 0 < r)
+    (h : L*j*(r*T+e) ≤ B*r*T) : L*j < B := by
+  apply lt_of_mul_lt_mul_right _ (show 0 ≤ r*T by positivity)
+  have hp : 0 < L*j*e := by positivity
+  linarith
+
+theorem separated {l h B k j u b : ℕ}
+    (hl : 0 < l) (hd : h ∣ l) (hw : B = h*b)
+    (hv : b ∣ k) (hpos : 0 < k)
+    (a : l*j < B) (c : u ≤ j) : u < k := by
+  have e := Nat.le_of_dvd hl hd
+  have f := Nat.le_of_dvd hpos hv
+  by_contra! hk
+  have d := Nat.mul_le_mul e (f.trans (hk.trans c))
+  omega
+
+theorem quotient_sum {a g m f h k d r R : ℕ} (hk : 0 < k)
+    (s : d = a*(k*m)) (t : k*R = d*r)
+    (u : f = m*h) :
+    R*h = a*(r*f) ∧ R*g = a*(r*(g*m)) := by
+  have hr : R = a*m*r := by
+    apply Nat.eq_of_mul_eq_mul_left hk
+    rw [t,s]
+    ring
+  rw [hr,u]
+  constructor <;> ring
+
+theorem unramified_axis {k m d r R e E : ℕ}
+    (hk : 0 < k) (a : d = k*m) (b : k*R = d*r)
+    (c : e = k*E) (v : E = 1) (w : R = 1) :
+    r = 1 ∧ d = k ∧ e = d := by
+  have f : m*r = 1 := Nat.eq_of_mul_eq_mul_left hk (by
+    rw [← Nat.mul_assoc, ← a, ← b, w])
+  have hm : m = 1 := Nat.dvd_one.mp ⟨r, f.symm⟩
+  have hr : r = 1 := Nat.dvd_one.mp ⟨m, by rw [Nat.mul_comm,f]⟩
+  exact ⟨hr, by simp [a,hm], by simp [a,hm,c,v]⟩
+
+theorem reverse_degree {A B c d D : ℕ} (hc : B < c) (ha : B < A)
+    (f : d*D+c = (d+1)*B) : D < B ∧ B+D < A+B := by
+  have lower : D < B := by
+    by_contra! h
+    nlinarith [Nat.mul_le_mul_left d h]
+  omega
+end Axis
+
 #print axioms divided_kernel
 #print axioms homogeneous_degree
 #print axioms homogeneous_eval
@@ -282,5 +329,10 @@ end Splits
 #print axioms twin_group_scale
 #print axioms twin_fixed
 #print axioms ramification_ratio
+#print axioms edge_bound
+#print axioms separated
+#print axioms quotient_sum
+#print axioms unramified_axis
+#print axioms reverse_degree
 
 end Orbits
