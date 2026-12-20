@@ -1,0 +1,10 @@
+normal form and right inverse checks 800
+(5, 3, 8, '1') degrees(det,W,V) (3, 28, 45)
+  sequence (6, 9, 13) second coefficient 729/2912
+(7, 3, 11, '1') degrees(det,W,V) (10, 150, 184)
+  sequence (6, 9, 19) second coefficient 19683/86944
+(8, 4, 11, '1') degrees(det,W,V) (9, 120, 158)
+  sequence (8, 20, 29) second coefficient -4194304/15862275
+(5, 5, 13, '1') degrees(det,W,V) (3, 72, 99)
+  sequence (10, 15, 21) second coefficient 15625/48048
+(4, 2, 9, '2*t + 1') degrees(det,W,V) (8, 80, 93)
