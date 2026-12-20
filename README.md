@@ -1,5 +1,11 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第二十九卷 · 反向构造与系数估值
+
+[中文论文，50 页](research/reconstruction-20261220/book.pdf) · [排版源](research/reconstruction-20261220/book.tex) · [验证](research/VERIFICATION.md) · [下一轮起点](research/NEXT_TASK.md)
+
+二维雅可比猜想仍未解决。第二十九卷从行列式方程反向恢复平面映射，给出允许多个不同根的[充分条件](research/reconstruction-20261220/general29.md)，尚无满足条件的实例。三次伴随的特定分支排除了所有 [q 模六余一](research/reconstruction-20261220/polygon29.md) 的次数。在不限特殊分量条数的二次关系情形 I 中，[结式与平方和](research/reconstruction-20261220/squares29.md) 给出 B ≥ mr+1，[等号分析](research/reconstruction-20261220/escape29.md) 给出删去真轴后的仿射平面。
+
 ## 第二十八卷 · 两条特殊分量与循环图
 
 [中文论文，40 页](research/vertical-20261220/book.pdf) · [排版源](research/vertical-20261220/book.tex) · [证据范围](research/vertical-20261220/end28.md) · [下一轮起点](research/NEXT_TASK.md)

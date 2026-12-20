@@ -1,5 +1,12 @@
 # 二维雅可比猜想研究
 
+## 第二十九卷后的研究指令
+
+- 以本 GitHub 仓库为唯一持久化研究工作区。第二十九卷在 research/20261220-reconstruction 从 f14c772 接续。新一轮先核对全部跟踪目录、历史、分支、标签、Releases、PR 和压缩包。从最新可复核的累计成果提交新开分支，向 main 提独立 PR，保留全部历史，不自动合并。
+- 先读[下一轮起点](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[命题依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)及[失败记录](research/FAILED_APPROACHES.md)。在根目录运行 python -B research/reconstruction-20261220/replay29.py。--previous 递归重放第十至第二十八卷常规记录，--matrix 单独重算第二十八卷权 47 矩阵，--large 另算第二十卷大矩阵。
+- 同时推进独立审查、无穷远与多分量、一般理论。先复核 G595–607 的接触计数和两端开根。G608–609 是构造反例的充分条件，尚未找到满足条件的实例。保留一般投影次数和其他候选路线。
+- 严格区分书面证明、外部输入、精确计算、猜想和错误。关键步骤尽量形式化，不得用证明占位或未证公理。保存全部新增推导和失败记录、源码与日志、中文 ctexbook 和九份研究入口。只有完整的一般证明或真实反例经独立严格复核后才能宣布解决。
+
 ## 第二十八卷后的研究指令
 
 - 仅以本 GitHub 仓库为持久化工作区。第二十八卷在 research/20261220-vertical 从 42ca3eb 接续。每轮核对全部跟踪目录、历史、分支、标签、Releases、PR 和压缩包。从最新可复核的累计成果提交另开分支，向 main 提交独立 PR，保留全部历史，不自动合并。

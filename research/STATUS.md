@@ -1,5 +1,14 @@
 # 续研记录
 
+## 第二十九卷 · 2026-12-20
+
+基于 f14c772，在 research/20261220-reconstruction 续写[论文](./reconstruction-20261220/book.pdf)。一般猜想未解决。下列结果均保留所在章节的前提。
+
+- [反向构造](./reconstruction-20261220/construction29.md)及[多根推广](./reconstruction-20261220/general29.md)把特定的行列式解变成反例。对二次首坐标，[线性判据](./reconstruction-20261220/criterion29.md)由奇次递推及一个留数组成。无实际解。
+- [单变量方程](./reconstruction-20261220/recover29.md)的二进限制和三进余类证明排除 N 模三余一。由 G569，在情形 I、m=3、r=1 时 q 模六余一都排除。另在奇重型排除 q=15，混合型 q=15 只得到[有前提的估值限制](./reconstruction-20261220/faces29.md)。
+- [两套直线纤维](./reconstruction-20261220/second29.md)给出共同底值、各特殊线的接触阶、无穷旋转与一个高重根。任意条特殊线下由 [G604](./reconstruction-20261220/squares29.md) 有 B ≥ mr+1，等号推出 [G607](./reconstruction-20261220/escape29.md) 的平面。严格不等、真轴数目和其余关系类型仍开放。
+- 证据为书面条件推导、七份精确计算与 56 条 Lean 声明。具体覆盖范围见[验证记录](VERIFICATION.md)。
+
 ## 第二十八卷 · 2026-12-20
 
 从 42ca3eb 接续到 research/20261220-vertical。[论文](./vertical-20261220/book.pdf) · [适用范围](./vertical-20261220/end28.md) · [下一轮](NEXT_TASK.md)

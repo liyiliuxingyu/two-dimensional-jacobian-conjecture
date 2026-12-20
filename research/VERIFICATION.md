@@ -1,5 +1,14 @@
 # 验证记录 · 2026-12-14
 
+## 第二十九卷 · 2026-12-20
+
+在仓库根以 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5 及 Lean 4.37.1 和匹配 Mathlib，运行 python -B research/reconstruction-20261220/replay29.py。设置 LEAN_PATH 并在同一工具链上调用 lean。
+
+- [七个程序](./reconstruction-20261220/verify.py)逐项重算[日志摘要](./reconstruction-20261220/verify.log)。包括[误差](./reconstruction-20261220/reverse.log)、[线性求解器](./reconstruction-20261220/linear.log)、[特征二](./reconstruction-20261220/valuation.log)、[特征三](./reconstruction-20261220/three.log)、[单位理想](./reconstruction-20261220/faces.log)、[根差公式](./reconstruction-20261220/fibers.log)及[多根换图](./reconstruction-20261220/multiple.log)。有限枚举及代换测试未证明一般猜想。
+- [Lean 源码](./reconstruction-20261220/Reconstruction.lean)核验 [56 条声明](./reconstruction-20261220/lean.log)，依赖仅涉及标准基础。包含 G590 的多项式推理及关键恒等式，不覆盖全部估值论、几何分类或计算程序。核对两类日志见[常规重放](./reconstruction-20261220/replay.log)。
+- 补完前卷记录。第十至二十七卷递归常规重放已完成，结果与第二十八卷的 previous.log 相符。再单独复核第二十八卷常规重放，由这两步写入[预期输出](./reconstruction-20261220/previous.log)。大矩阵选项与常规记录分开。
+- 中文 ctexbook 经双遍 XeLaTeX 生成 50 页。缩短首个公式间距后无超宽或缺字报告。抽查第 1、4、32、43、47、49 页。
+
 ## 第二十八卷 · 2026-12-20
 
 在仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 与匹配的 Mathlib，保持断言开启并配置 LEAN_PATH。
