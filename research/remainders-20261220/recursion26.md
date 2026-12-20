@@ -4,9 +4,11 @@
 
 置 $c=a-b\ge2$，对非零多项式记 $\delta(f)=\max\{i-h:x^iy^h\in\operatorname{Supp} f\}$。零多项式的各次数约定为负无穷。定义
 $$
-  E_\triangle=\{f:\deg_y f\le b,\ \delta(f)\le c-1,\ f(0,0)=0\},
-  \qquad
-  W_\triangle=\{w:\deg_y w\le b-1,\ \delta(w)\le c-1\}.
+  \begin{aligned}
+  E_\triangle&=\{f:\deg_y f\le b,\ \delta(f)\le c-1,\ f(0,0)=0\},
+  \\
+  W_\triangle&=\{w:\deg_y w\le b-1,\ \delta(w)\le c-1\}.
+  \end{aligned}
 $$
 则 $E_\triangle$ 中 $\deg_x f\le a-1$，$W_\triangle$ 中 $\deg_x w\le a-2$。用 $s$ 作展开点，将 G493a 的各层改写成 $T-s$ 的幂，再减去各层常数项，仍记为 $F_j$。这只从伴随分量中减去 $U$ 的多项式。令
 $$
