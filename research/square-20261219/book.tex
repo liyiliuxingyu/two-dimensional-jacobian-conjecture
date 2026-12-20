@@ -1,0 +1,123 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 接触阶与一元多项式系统},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}接触阶与一元多项式系统}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第十九卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 接触阶与一元多项式系统\par}
+\vspace{5mm}
+{\Large 多分量插值、短边五与六的方程和特征零检验\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+设 $U,V$ 是复仿射平面上的多项式对，雅可比行列式为非零常数。沿第十八卷的矩形归约，记共同顶点因子为 $(A,B)$，两目标顶点分别为 $p(A,B),q(A,B)$，其中 $A>B>0$，$p>q>1$ 互素。
+
+\medskip
+\noindent\textbf{平方行列式。}
+对 $B=5$ 的两行系统作逐权线性化，固定首项后用一个多项式记录自由系数。另用带权齐次消元和两次非零子式检验，在特征零下排除共十组整数参数。
+
+\medskip
+\noindent\textbf{一般短边。}
+在不同接触尺度上取形式根的多项式部分。对余式的最高系数，证明任意多个有限值组的统一下界、等号时的局部次数条件及给定极阶时的最优插值公式。
+
+\medskip
+\noindent\textbf{短边六。}
+在所列前提下只余 $A=15,30$。前者可化成两多项式的一条恒等式，前七个整数参数不相容。后者由分裂表和一个强制对合，归约到四行方程。另证这些方程的反向构造。
+
+\medskip
+\noindent\textbf{状态。}
+G 表示列明前提下已有推导，含待独立复阅的手证。程序检验与 Lean 引理的覆盖范围分别列出。尚无一般证明或真实反例。
+
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.93}\selectfont\tableofcontents\endgroup
+\mainmatter
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\begingroup\small\input{part11}\clearpage\endgroup
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\begingroup\small\input{part39}\clearpage\endgroup
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\begingroup\small\input{part47}\clearpage\endgroup
+\backmatter
+\chapter*{输入、证书与复核}
+\addcontentsline{toc}{chapter}{输入、证书与复核}
+\section*{外部输入及对照}
+原正规化边界的几何输入见
+\href{https://www.math.univ-toulouse.fr/~orevkov/jc86.pdf#page=2}{\textcolor{pine}{Orevkov，引理 2.1 及第 5 节}}。
+非固有值集的参数次数比见
+\href{https://www.impan.pl/shop/en/publication/transaction/download/product/85283#page=2}{\textcolor{pine}{Nguyen Van Chau，定理 1}}。
+形式展开可参看
+\href{https://homepages.math.uic.edu/~marker/valued_fields.pdf#page=52}{\textcolor{pine}{Marker，第 52 页}}。
+
+矩形归约和完整链的记号对照
+\href{https://arxiv.org/pdf/1401.1784#page=16}{\textcolor{pine}{Guccione、Guccione 与 Valqui，命题 4.7}}、
+\href{https://arxiv.org/pdf/1708.07936#page=25}{\textcolor{pine}{Guccione 等，表 F1 至 F6}}。
+另参见 Makar-Limanov 的
+\href{https://arxiv.org/pdf/2106.06869#page=10}{\textcolor{pine}{函数域次数上界}}和
+\href{https://serdica.math.bas.bg/index.php/serdica/article/download/300/153/862#page=7}{\textcolor{pine}{首面微分方程}}。
+各章源文件保留仓库内依赖和原文链接。本卷未据对照表主张文献优先权。
+
+\section*{怎样复核}
+本卷目录为 \texttt{research/square-20261219}。按仓库验证说明配置依赖。在仓库根用该目录下的 \texttt{replay19.py} 复算十项常规程序和 \texttt{Squares.lean} 的 58 项公理依赖。选项 \texttt{--previous} 递归复算前卷，\texttt{--large} 另算第一行 $r=7$ 的大矩阵。
+
+\medskip
+第 11、12、28 章给出有限参数排除的依据。第 31 至 37 章处理多个根，第 38 至 45 章推导三十重根的四行系统。一般插值可直接读第 13、14、34、35、46、47 章。任何归约被推翻，都应按末章及仓库命题依赖恢复相应候选。
+\end{document}

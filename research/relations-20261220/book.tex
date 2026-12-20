@@ -1,0 +1,93 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 终式曲线与二次关系},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}终式曲线与二次关系}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第二十七卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 终式曲线与二次关系\par}
+\vspace{5mm}
+{\Large 最高权因子、分歧总阶与中间正规化\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+给定复平面多项式 $U,V$，假定 $U_xV_y-U_yV_x=1$。本卷研究一个假想反例所决定的三元不可约关系。一般猜想仍未解决。
+
+\medskip
+\noindent\textbf{从一个根组到全部根组。}
+复核第二十六卷的有理表示障碍。取 $Np-Mq=1$，用 $V^N/(U-s)^M$ 关于 $x$ 的多项式部分 $H$ 作第三个变量。先从一组无穷远首式的特殊分歧点取得整除条件，再用同一个伸缩参数数齐全部原像，恢复关系最高部的各个不可约因子及其重数。
+
+\medskip
+\noindent\textbf{二次关系。}
+当 $V$ 对 $\mathbb C(U,H)$ 为二次且 $q\ge3$，最高部有一个二次因子，或按重数有两个一次因子。将正规化上的分歧计数与判别式的无平方部分核对，逐项排除部分可能性。
+
+\medskip
+\noindent\textbf{收缩纤维。}
+对剩余的单个二次因子，证明所有极组的收缩底值和重数相同，构造整元，显式给出中间正规化。是否存在满足所有条件的原源平面，仍待判定。
+
+\medskip
+\noindent\textbf{证据范围。}
+正文 G 编号对应列明假设的书面推导，另列反向测试、形式化范围与未决问题。
+
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.93}\selectfont\tableofcontents\endgroup
+\mainmatter
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\backmatter
+\chapter*{输入与复算}
+\addcontentsline{toc}{chapter}{输入与复算}
+\section*{主要数学输入}
+矩形归约及平行直线次数见第十八卷 G247--248。第二十六卷 G492、G504--507 给出有限组与极组、分式投影及其常数项的适用范围，G511--515 给出纤维次数与横向系数估计。本文先复查后几条所需要的特殊纤维，随后在同一个 $H$ 上研究关系。
+
+\medskip
+同时使用光滑完备复曲线的 Riemann--Hurwitz 公式、解析隐函数定理、辐角原理、整扩张的素理想提升及循环群不变环的整闭性。计算部分不替代这些几何步骤。
+
+\section*{核验命令}
+在仓库根运行 \texttt{python -B research/relations-20261220/replay27.py}。配置见研究核验记录。附加 \texttt{--previous} 核对第十至第二十六卷常规记录，附加 \texttt{--large} 另算第二十卷大矩阵。五项 Python 源码及其输出在同一目录。
+
+\medskip
+\texttt{Relations.lean} 输出 59 条声明的依赖。形式化仅涵盖指定的代数与算术步骤。全书未声称排除所有二次扩张或给出二维雅可比猜想的完证。
+\end{document}

@@ -1,0 +1,593 @@
+# 验证记录 · 2026-12-14
+
+## 第二十八卷 · 2026-12-20
+
+在仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 与匹配的 Mathlib，保持断言开启并配置 LEAN_PATH。
+
+~~~sh
+python -B research/vertical-20261220/replay28.py
+python -B research/vertical-20261220/replay28.py --matrix
+python -B research/vertical-20261220/replay28.py --previous
+python -B research/vertical-20261220/replay28.py --large
+~~~
+
+- [常规重放](./vertical-20261220/replay.log)及[六项比较](./vertical-20261220/verify.log)通过。见[局部轴](./vertical-20261220/axes.log)、[三次方程](./vertical-20261220/checks.log)、[加权秩](./vertical-20261220/rank.log)、[逐权传递](./vertical-20261220/border.log)、[单变量重算](./vertical-20261220/audit.log)与[一般极阶及五次方程](./vertical-20261220/quintic.log)。
+- [大矩阵](./vertical-20261220/ranklarge.log)与[逐权核对](./vertical-20261220/borderlarge.log)在权 47 分别给 6344 列满秩及商空间维数上界零。两法共用生成元。大算例遇到过可用内存不足，失败运行不计入证明。本轮最终运行 replay28.py --matrix 时，四份日志均按字节规范化后匹配，见[合并核对](./vertical-20261220/matrix.log)。
+- [Lean 源码](./vertical-20261220/Vertical.lean)的 [46 条声明](./vertical-20261220/lean.log)通过，依赖检查只列标准基础。未形式化全部几何推导、程序正确性或完整猜想。中文 ctexbook 双遍 XeLaTeX 生成 40 页，修复一处长公式与一个缺字后抽看第 1、4、24、38、39 页。
+- 从上卷提交的常规重放输出和历史日志摘要生成[递归预期值](./vertical-20261220/previous.log)，本卷另核对上卷常规重放。重跑第十至第二十七卷耗时较长，一次遇到内存错误，另一次未留下可用输出。新一次递归结果在后续研究记录中单列，不在这里计入已通过项。 可选的第二十卷大矩阵本轮未重算。
+
+## 第二十七卷 · 2026-12-20
+
+在仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5，以及 Lean 4.37.1 和匹配的 Mathlib。保持断言开启，配置 LEAN_PATH。
+
+~~~sh
+python -B research/relations-20261220/replay27.py
+python -B research/relations-20261220/replay27.py --previous
+python -B research/relations-20261220/replay27.py --large
+~~~
+
+- 本卷[常规重放](./relations-20261220/replay.log)及[逐项核对](./relations-20261220/verify.log)通过。[算术](./relations-20261220/arithmetic.log)、[截断系数](./relations-20261220/coefficients.log)、[终式模型](./relations-20261220/models.log)、[分歧](./relations-20261220/critical.log)及[正规图](./relations-20261220/normal.log)详见 G543。有限样本只核对指定恒等式和次数计算。
+- [Lean 源码](./relations-20261220/Relations.lean)的 [59 条声明](./relations-20261220/lean.log)通过。涉及代数、次数、循环同余和自交样例。尚未形式化复解析提升、几何分歧与整闭包的完整论证。
+- 本轮实跑第二十六卷 replay26.py --previous，[递归结果](./relations-20261220/previous.log)覆盖第十至第二十六卷常规记录。未重算可选的大矩阵。中文 ctexbook 双遍 XeLaTeX 成功，42 页，抽看封面与正规化章节。
+
+## 第二十六卷 · 2026-12-20
+
+根目录使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 与匹配 Mathlib。保持断言开启并配置 LEAN_PATH。
+
+~~~sh
+python -B research/remainders-20261220/replay26.py
+python -B research/remainders-20261220/replay26.py --previous
+python -B research/remainders-20261220/replay26.py --large
+~~~
+
+- 本卷[常规重放](./remainders-20261220/replay.log)和[六项核对](./remainders-20261220/verify.log)通过。[首一链](./remainders-20261220/basis.log)、[梯形链](./remainders-20261220/triangle.log)、[独立矩阵](./remainders-20261220/recursion.log)、[角点与投影](./remainders-20261220/corner.log)、[分组测试](./remainders-20261220/packets.log)、[横向求导](./remainders-20261220/transverse.log)均有实测记录。取阶程序曾误用变量，已显式传入局部参数并全量复查。
+- [59 条 Lean 声明](./remainders-20261220/Remainders.lean)及[依赖日志](./remainders-20261220/lean.log)均通过，未引入新公理。主要核对留数、三角系统、分裂宽度、横向微分及参数不等式。几何与整个域论论证仍按正文审查。
+- replay25.py --previous 递归核对第十至第二十五卷常规项已实跑，[previous.log](./remainders-20261220/previous.log) 是其实测输出。另启的 replay26.py --previous 仍待单独记录。未重算第二十卷大矩阵，保留[此前实测](./contact-20261220/large.log)。
+- 以 make_chapters.py 生成各章，XeLaTeX 两遍编译共 51 页，检查缺字和超宽并抽看 PDF 第 1、13、34、45 页。
+
+## 第二十五卷 · 2026-12-20
+
+根目录使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 与匹配 Mathlib。保持断言开启并配置 LEAN_PATH。
+
+~~~sh
+python -B research/widths-20261220/replay25.py
+python -B research/widths-20261220/module25.py --inverse
+python -B research/widths-20261220/replay25.py --previous
+python -B research/widths-20261220/replay25.py --large
+~~~
+
+- 本卷[常规重放](./widths-20261220/replay.log)通过，[六项摘要](./widths-20261220/verify.log)逐字比对。[置换](./widths-20261220/holes.log)、[陪集](./widths-20261220/cosets.log)、[七列构造](./widths-20261220/family.log)、[余项与右逆](./widths-20261220/module.log)、[一次矩阵](./widths-20261220/pencil.log)和[固定递推](./widths-20261220/steps.log)均有源码。--inverse 已实跑，另以逆矩阵消元比对克拉默法则，输出相同。
+- [Widths.lean](./widths-20261220/Widths.lean) 的 [78 条声明](./widths-20261220/lean.log)已查依赖。只用 Lean 标准基础，无新增公理。含整数分裂界、循环关系、稀疏行列式、余项算术、子式消失和递推的若干步骤，未形式化全部手证。
+- 上卷记录中尚在运行的 replay23.py --previous 已完成，其输出与[上卷 previous.log](./layers-20261220/previous.log)逐字一致。replay24.py 常规项也已实跑。本卷 [previous.log](./widths-20261220/previous.log) 由上述实测文件的摘要及上一卷常规重放输出组成。另启的整链重放尚未计入。本轮未重复第二十卷大矩阵，保留[此前实测](./contact-20261220/large.log)。
+- 中文书用 make_chapters.py 生成分章，再用 XeLaTeX 编译两遍，共 56 页。已检查缺字和超宽，抽看封面及第 24、36、52 个 PDF 页面。
+
+## 第二十四卷 · 2026-12-20
+
+根目录使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 和匹配 Mathlib。配置 LEAN_PATH，保持 Python 断言开启。
+
+~~~sh
+python -B research/layers-20261220/replay24.py
+python -B research/layers-20261220/replay24.py --previous
+python -B research/layers-20261220/replay24.py --large
+~~~
+
+- [常规重放](./layers-20261220/replay.log)与[五项摘要](./layers-20261220/verify.log)已实跑。包括[分层和 704 项投影](./layers-20261220/layers.log)、[51855 处节点](./layers-20261220/cycles.log)、[小次数极轴](./layers-20261220/small.log)、[42861 组参数](./layers-20261220/indices.log)、[局部芽和沿轴校正](./layers-20261220/germs.log)。代码及范围见[卷末](./layers-20261220/end24.md)。
+- [Layers.lean](./layers-20261220/Layers.lean) 的 [60 条输出](./layers-20261220/lean.log) 无新增公理。包括 G455 取等的归纳步骤、G457 两种唯一性、G458 多项式微分方程排除整幂及 G459 的整数障碍。分析、几何和全局拼合未全部形式化。
+- [前卷日志](./layers-20261220/previous.log) 按第二十三卷 previous.log 的 SHA-256 和本轮实跑 replay23.py 的两项摘要构成。旧卷分段核对范围见下方第二十三卷。另启的递归复算在本条记录写入时尚未结束，不计作已通过。第二十卷大矩阵沿用[以往实测](./contact-20261220/large.log)，本轮未重复。
+
+## 第二十三卷 · 2026-12-20
+
+仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 和配套 Mathlib。保留断言，配置 LEAN_PATH。
+
+~~~sh
+python -B research/packets-20261220/replay23.py
+python -B research/packets-20261220/replay23.py --previous
+python -B research/packets-20261220/replay23.py --large
+~~~
+
+- [常规重放通过](./packets-20261220/replay.log)。[五项程序及摘要](./packets-20261220/verify.log) 含[截断及八行](./packets-20261220/envelope.log)、[另法与换底](./packets-20261220/independent.log)、[柱面](./packets-20261220/cylinder.log)、[按宽度交叉检查](./packets-20261220/fractions.log)、[反向样本](./packets-20261220/samples.log)。50760 次分裂检查只在所列范围核对两份实现。
+- [Packets.lean](./packets-20261220/Packets.lean) 的 [52 条依赖输出](./packets-20261220/lean.log) 只涉及标准依赖的子集。覆盖折线余项、分层互素、部分投影及不等式、低重数转移和抽象链。尚未形式化全部几何、微分方程和枚举。
+- [旧卷日志](./packets-20261220/previous.log) 分段核对。上一轮实跑 replay21.py --previous 的输出与第二十二卷 previous.log 逐字一致，本轮实跑 replay22.py 常规命令并核对两个摘要。两段按 replay22.py --previous 的输出格式合成，未另做一次完整递归。第二十卷大矩阵沿用[以往实测](./contact-20261220/large.log)。
+
+## 第二十二卷 · 2026-12-20
+
+仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 和相配 Mathlib。保留断言，配置 LEAN_PATH。
+
+~~~sh
+python -B research/ramification-20261220/replay22.py
+python -B research/ramification-20261220/replay22.py --previous
+python -B research/ramification-20261220/replay22.py --large
+~~~
+
+- [六项程序](./ramification-20261220/verify.log) 含 [15 条恒等式与局部样本](./ramification-20261220/checks.log)、[8834 组初筛](./ramification-20261220/one.log)、[十个范围界及两类输入](./ramification-20261220/two.log)、[终点递推](./ramification-20261220/polygon.log)、[放宽条件的递推](./ramification-20261220/checkpath.log)与[逐起点交叉检查](./ramification-20261220/cross.log)。35 个起点共 99 行，分别有 42 和 61 对，均无命中。两份程序的数学前提部分相同。
+- [Ramification.lean](./ramification-20261220/Ramification.lean) 的 [58 条依赖输出](./ramification-20261220/lean.log) 只用标准依赖的子集。包括 G397b 的多项式归纳和 G408–409 的十个范围界。未形式化全部推导或枚举。[本卷常规复算](./ramification-20261220/replay.log) 已通过。
+- 本轮实际从上卷入口运行 replay21.py --previous，递归重放第十至二十一卷常规输出通过。见[实测日志](./ramification-20261220/previous.log)。 第二十卷大矩阵为独立可选项，本卷沿用前次已核验的 [large.log](./contact-20261220/large.log)。
+
+## 第二十一卷 · 2026-12-20
+
+仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 和相配 Mathlib。保留断言，配置 LEAN_PATH。三个命令依次为常规、历史和前卷大矩阵，可分别运行。
+
+~~~sh
+python -B research/orbits-20261220/replay21.py
+python -B research/orbits-20261220/replay21.py --previous
+python -B research/orbits-20261220/replay21.py --large
+~~~
+
+- [五项程序](./orbits-20261220/verify.log) 核对 [charts](./orbits-20261220/charts.log)、[local](./orbits-20261220/local.log)、[permutation](./orbits-20261220/permutation.log)、[supports](./orbits-20261220/supports.log)、[weight](./orbits-20261220/weight.log)。包括二元域维数 2–5 的仿射检验、3 至 7 根的精确交长样本和 1,790,516 对有序匹配。末项还给出 G379a。
+- [Orbits.lean](./orbits-20261220/Orbits.lean) 的 [48 条依赖输出](./orbits-20261220/lean.log) 只使用内核标准依赖的子集。形式化包括差商、次数比较、首差积分、支撑计数和指标算式等步骤，未覆盖所有几何前提。
+- [本卷常规重放](./orbits-20261220/replay.log) 已通过。第十至二十卷的历史项在重试中由[逐卷程序](./orbits-20261220/segments21.py)完整跑通。使用 python -B research/orbits-20261220/segments21.py，在十一卷递归重放十卷，其后逐卷实际运行并逐一比对上卷记录，另跑 pairs14.py 及 direct15.py。见[逐项记录](./orbits-20261220/segments.log)和[合成历史核对输出](./orbits-20261220/previous.log)。本轮历史结果按上述分段合成，未计为整条递归命令一次通过。第二十卷第八项[大矩阵输出](./contact-20261220/large.log)曾另行复算匹配，SHA-256 为 fe4d1464cd9507a9e4b39a27c724573a7eb0683b526428342a35271165dd6a53。
+
+## 第二十卷 · 2026-12-20
+
+在仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 与匹配的 Mathlib。配置 LEAN_PATH，保留断言。完整命令如下。
+
+~~~sh
+python -B research/contact-20261220/replay20.py --previous --large
+~~~
+
+- 本卷[常规重放](./contact-20261220/replay.log)已通过。[八项程序](./contact-20261220/verify.py)逐字比较各日志，记录[逐项摘要](./contact-20261220/verify.log)。另查 [symmetry20.py](./contact-20261220/symmetry20.py) 的[构造样本](./contact-20261220/symmetry.log)和 [Lean 实测输出](./contact-20261220/lean.log)。[前卷递归入口](./contact-20261220/previous.log)已单独通过，向前覆盖第十至十九卷的常规重放。
+- [layers](./contact-20261220/layers20.py) 与 [matrix](./contact-20261220/matrix20.py) 对首项与线性结式分别核验。[fixed](./contact-20261220/fixed20.py) 直接比较行列式并排除前七个整数。--large 另用 [blocks](./contact-20261220/blocks20.py) 复算 $r=8$，两个素域的首矩阵均为 $41069\times38684$，秩均为 $38684$。见[实测日志](./contact-20261220/large.log)与 [G315c](./contact-20261220/finite20.md)。分块实测工作集约 3.6 GiB，普通双精度点积仅用于界内整数乘加，秩在有限域计算。另对 80 个矩阵、两种宽度与 FLINT 比较，复现 $r=6$ 的全部结果。
+- [geometry](./contact-20261220/geometry20.py)、[ends](./contact-20261220/ends20.py)、[audit](./contact-20261220/audit20.py)、[transfer](./contact-20261220/transfer20.py) 分别核对局部式及交长、无穷端、逆图和三次商恒等式。样本和符号恒等式不代替几何证明。
+- [Contacts.lean](./contact-20261220/Contacts.lean) 实测 79 项声明均列印依赖，仅出现标准逻辑、商类型依赖及无依赖。覆盖 G328 的单位根结论、G340 四行整除、G341 代数恒等式、G344 多项式 Hamilton 迭代次数界及部分早期计算。未形式化整体曲面归约。
+- 在本卷目录运行 python -B make_chapters.py 后用 XeLaTeX 三次编译 book.tex。成书 72 页，已核对关键公式、目录和末页，无越界、缺字或未定义引用。
+
+## 第十九卷 · 2026-12-19
+
+在仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、Lean 4.37.1 和匹配的 Mathlib。配置 LEAN_PATH，保持断言开启。完整命令如下。
+
+~~~sh
+python -B research/square-20261219/replay19.py --previous --large
+~~~
+
+- [复算入口](./square-20261219/replay19.py) 对十份常规程序的[输出摘要](./square-20261219/verify.log)和 [Lean 输出](./square-20261219/lean.log)逐字比较。--previous 调用[第十至十八卷的既有入口](./square-20261219/previous.log)。--large 单独复算[最大矩阵](./square-20261219/large19.py)，预留约 11 GiB 以上可用内存。各项原始输出与程序同目录。本卷各项输出已经单独取得，合并复算的完成状态另以实际日志为准。
+- [cubic](./square-20261219/cubic19.py) 按次数界在 $658\times76$ 个点精确重构，另查两行。[determinant](./square-20261219/determinant19.py) 以不同方阵复核第二行的本原式，另算第一行。[late](./square-20261219/late19.py) 和 [delta](./square-20261219/delta19.py) 检验后段系数及参数唯一性。
+- [fixed](./square-20261219/fixed19.py) 和 [large](./square-20261219/large.log) 处理平方系统的十个整数参数。I 行 $r=7$ 的首矩阵在两个素数下均得 24001 行、22122 列、秩 22122，后续三步依次消去其余变量。[surface](./square-20261219/surface19.py) 检查双中心换元和标量式。[quintic](./square-20261219/quintic19.py) 处理十五重根的七个参数，并直接比较原行列式。特征零依据见 G274c–d。
+- [projection](./square-20261219/projection19.py) 检验部分接触、局部式及有限表。[terminal](./square-20261219/terminal19.py) 核对分裂表、偶部、留数、坐标外积和丙行展开。[contact](./square-20261219/contact19.py) 检查 7152 项树与次数数据、12 个局部投影及 5448 项最优值。样本不承担一般归纳证明。
+- [Squares.lean](./square-20261219/Squares.lean) 的 58 项声明均打印公理依赖，限于标准逻辑与商类型所需依赖，详见实测输出。覆盖线性化、秩传递、局部式、若干非零主元、插值容量、偶部和代换等片段。未覆盖整个几何归约。
+- 在本卷目录运行 python -B make_chapters.py 后用 XeLaTeX 连续编译 book.tex。实测 96 页，核对目录、主表、逆换元、取等和文献页，最终日志无越界、未定义引用或缺字。
+
+## 第十八卷 · 2026-12-19
+
+在仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、Lean 4.37.1 和匹配的 Mathlib，将依赖加入 LEAN_PATH。保留 Python 断言。
+
+~~~sh
+python -B research/rulings-20261219/replay18.py --previous
+~~~
+
+- [入口](./rulings-20261219/replay18.py) 逐字比较[五个程序的输出摘要](./rulings-20261219/verify.log)、[形式化依赖](./rulings-20261219/lean.log)和[上卷输出](./rulings-20261219/previous.log)，实测见 [replay.log](./rulings-20261219/replay.log)。递归范围是第十至十八卷各入口登记的检查。
+- [separation](./rulings-20261219/separation18.py) 复核估值插值及循环例子。[norm](./rulings-20261219/norm18.py) 核对范数及首个变系数。[edges](./rulings-20261219/edges18.py) 从两种消元次序和两种枚举方向交叉核对。[approx](./rulings-20261219/approx18.py) 取 115 个 Laurent 代入样本并符号核对二次方程。[square](./rulings-20261219/square18.py) 符号核对坐标代换及两组各十一项行列式系数。样本没有假定为 Keller 映射。
+- [Lean](./rulings-20261219/Rulings.lean) 46 个子命题，查看每项实际依赖。不能据此声称全体几何证明已经形式化。
+- 在本卷目录运行 python -B make_chapters.py 后连续两次运行 xelatex -interaction=nonstopmode -halt-on-error book.tex。实测 [PDF](./rulings-20261219/book.pdf) 61 页，已抽查封面、目录、次数表及系统页。
+- 第十八卷 PDF 的 SHA-256 为 `5d8e0136ec834d710e33c4dc76b00b55c991ca8ef40c31646ad869ef98d96baa`，对应已保存文件。
+
+## 第十七卷 · 2026-12-19
+
+使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、Lean 4.37.1 与对应 Mathlib，保留断言。配置 LEAN_PATH 和 Mathlib 依赖路径。从仓库根执行以下命令。
+
+~~~sh
+python -B research/tails-20261219/replay17.py --previous
+~~~
+
+- [入口](tails-20261219/replay17.py) 比较[十八个独立进程输出的散列](tails-20261219/verify.log)、[Lean 文本](tails-20261219/lean.log)和[上卷输出](tails-20261219/previous.log)。完整运行的结果见 [replay.log](tails-20261219/replay.log)。上卷入口只覆盖其登记检查，未重跑历卷全部试探。
+- [交图重算](tails-20261219/cross17.py) 检查行列式和见证。[第二套腿与整数矩阵](tails-20261219/inverse17.py) 核对 7029 组。[按伴随等式反解](tails-20261219/energy17.py) 核对 1125 组和 12 组。两份 .rows 表均按 ASCII 与 LF 保存，默认只读，完整程序重建后逐字节核对。
+- [Tails.lean](tails-20261219/Tails.lean) 的 20 个子命题经内核检查。依赖仅为 Lean 标准的 propext、Classical.choice、Quot.sound 的子集。程序和形式化均未证明所有几何输入。
+- 论文由本卷目录的 make_chapters.py 从中文 Markdown 生成章节，随后 XeLaTeX 对 book.tex 连续编译两次。保留源文件和 PDF，生成的 part 数字章节已忽略。 PDF 共 56 页，SHA-256 为 5ec607a981c1dffde5c6c436254a113421d0136f62a3ed2bb374a4bbb7b8cae4。
+
+## 第十六卷 · 2026-12-19
+
+从仓库根运行。已用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、Lean 4.37.1 与对应 Mathlib。保留断言，令 LEAN_PATH 包含 Mathlib 和其依赖构建路径，使用 SymPy 的 python 系数后端。入口统一行尾后逐字比较。
+
+~~~sh
+python -B research/pencils-20261219/replay16.py --previous
+~~~
+
+- [复算入口](pencils-20261219/replay16.py) 核对[本卷十七个程序](pencils-20261219/verify.log)、[Lean 输出](pencils-20261219/lean.log)、[十至十五卷](pencils-20261219/previous.log)和第十五卷六次数域[直接重算](forks-20261215/direct.log)，见[输出散列](pencils-20261219/replay.log)。未重建历卷所有可选大型试算。
+- [第 9 行](pencils-20261219/linear16.py) 在有理复数域上对三个行列式作单位理想检验，另有[模 73 直接微分](pencils-20261219/sixpairs16.py)。[第 13 行](pencils-20261219/jets16.py) 在模 181 的二十种有序标记上查满列秩，另以[模 97 的多元环](pencils-20261219/secondcheck16.py)核查秩五、六。提升依赖先证的次数及好约化，未将模素数无解当作特征零无解。
+- [第 29 行](pencils-20261219/other16.py) 共用中心的行列式另用 [Hermite 插值](pencils-20261219/hermite16.py)重算，秩四相异中心修正后以[精确计算](pencils-20261219/b4sixteen.py)核验。第 34 行重数计数及判别式算术见[程序](pencils-20261219/last16.py)。
+- [Pencils.lean](pencils-20261219/Pencils.lean) 核对十三条独立代数和算术命题，含四阶条件的恒等式及修正后的中心系数。依赖为 propext、Classical.choice、Quot.sound 的子集。未形式化完整几何归约。重建论文在本卷目录运行 python -B make_chapters.py，再连续两次以 XeLaTeX 编译 book.tex。
+- [最终论文](pencils-20261219/book.pdf) 共 57 页，XeLaTeX 两遍编译并渲染抽查。Q217 是另附的几何草案，未纳入程序扣除。
+
+## 第十五卷 · 2026-12-16
+
+从仓库根运行。沿用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、Lean 4.37.0-rc2 和匹配的 Mathlib。保留断言并将 Mathlib 及依赖的构建路径加入 LEAN_PATH。第二条与 [direct.log](forks-20261215/direct.log) 比对，两条均使用 SymPy 的 python 系数后端。
+
+~~~sh
+python -B research/forks-20261215/replay15.py --previous
+python -B research/forks-20261215/direct15.py
+~~~
+
+- [重放入口](forks-20261215/replay15.py) 逐字核对[十八个程序](forks-20261215/verify.log)、[十一项声明](forks-20261215/lean.log)、[父卷](forks-20261215/previous.log)及第十四卷差商程序的输出，统一行尾。见[实测的四个 SHA-256](forks-20261215/replay.log)。前卷常规入口沿用，未重建旧卷中未登记的可选大型计算。
+- [G204](forks-20261215/first15.md) 的秩四差商得结式公因式 $h^6$，秩三临界值两式有整数 Bézout 证书。另一双片桥长一的配置分别用三阶、五阶或七阶展开。[G206](forks-20261215/conic15.py) 的七个有理方程生成单位理想。[G207g](forks-20261215/field15.py) 在六次域直接核对两次增广秩。[G207k](forks-20261215/quarter15.py) 的模秩提升另以[直接特征零计算](forks-20261215/direct15.py) 重核，$18\times15$ 和 $24\times21$ 两矩阵列秩为 15 和 21。
+- [G205](forks-20261215/initial15.py) 的两次三十一次矩阵验证使用不同素数。Q205 各程序仅核对代数式及所列赋值界，不能代替一般性的推导。[余表核对](forks-20261215/count15.py) 把几何排除作为输入。
+- [Forks.lean](forks-20261215/Forks.lean) 验证 G203h 的算术、G204b 的链跳跃、G204f 的整数恒等式与无共同根、G206d 的三次重根与平方零截断、G207c 的斜率算术以及 G207i 的中点及阶界。公理依赖均为 propext、Classical.choice、Quot.sound 的子集。未形式化几何归约和全部符号消元。
+- 在本卷目录先执行 python -B make_chapters.py，再以 xelatex -no-shell-escape -halt-on-error book.tex 编译两次。SOURCE_DATE_EPOCH 为 1797433200，FORCE_SOURCE_DATE 为 1。[中文 ctexbook](forks-20261215/book.tex) 生成的 [PDF](forks-20261215/book.pdf) 共 61 页，SHA-256 为 5df0e15fdeb62430abafeb54e3249b124ffeb4ab69023f976d57373cae3c8e53。修正初编时的超宽及缺字，终编无相关警告，已抽查渲染页。
+
+## 第十四卷 · 2026-12-15
+
+从仓库根运行以下两条命令。环境为 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、Lean 4.37.0-rc2 及对应 Mathlib，沿用第十至十三卷的 LEAN_PATH 和依赖。保留 Python 断言。脚本设置 SymPy 的系数后端为 python，矩阵可直接调用 flint。
+
+~~~sh
+python -B research/triples-20261215/replay14.py --previous
+python -B research/triples-20261215/pairs14.py
+~~~
+
+- [重放入口](triples-20261215/replay14.py) 覆盖[本卷九个程序](triples-20261215/verify.log)、[八条 Lean 声明](triples-20261215/lean.log)及[父卷](triples-20261215/previous.log)，统一行尾后逐字比较。[实际输出](triples-20261215/replay.log) 含三个 SHA-256。第十至十四卷常规入口总计六十一个程序及四十七条声明。未重建未列入常规入口的可选大型矩阵。第二条命令单独比对 [Q201d 输出](triples-20261215/pairs.log)。
+- [Lean 文件](triples-20261215/Triple.lean) 只证配方与界传递、新极阶、抽象尾树代价、自交取整、局部次数差、分叉贡献和总界的代数步骤。尾树的归纳关系显式写出叶、链和分叉的前提。依赖为 propext、Classical.choice、Quot.sound。曲面几何和解析条件均未由 Lean 形式化。
+- 第 16 行重算 80、1965 个带标记中心历史。第 23 行重验有理矩阵秩。第 37 行有两条独立的轴向量约束。G196d 的 228 个矩阵及 G196i 的指定三十一次矩阵均满列秩。这些秩只在列出的次数、方程及支集前提下有排除力。[余表程序](triples-20261215/count14.py) 接受手证删除作为输入，逐条核对并保留全部三条双片。
+- [中文论文源码](triples-20261215/book.tex) 先在本卷目录执行 python -B make_chapters.py，再以 XeLaTeX 禁用 shell escape 编译两次。此轮 SOURCE_DATE_EPOCH 为 1797283800，FORCE_SOURCE_DATE 为 1。[PDF](triples-20261215/book.pdf) 共 49 页，SHA-256 为 5e30282614c498010e707d3fde25baea4eb5249bd6de6bb8dcae93d55317a49c。最终编译无缺字和超宽报告，已抽查渲染页。
+
+## 第十三卷 · 2026-12-15
+
+在仓库根目录使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0，保留第十至十二卷的依赖，Lean 4.37.0-rc2 及可由 LEAN_PATH 导入的匹配 Mathlib。启用断言，执行
+
+~~~sh
+python -B research/nodes-20261215/replay13.py --previous
+python -B research/nodes-20261215/residual13.py
+~~~
+
+- [常规入口](nodes-20261215/replay13.py) 将 SymPy 系数后端指定为 python，矩阵程序另直接导入 flint。比较统一行尾后的完整标准输出。[本卷十七项](nodes-20261215/verify.log)、[Lean](nodes-20261215/lean.log)、[旧卷重放](nodes-20261215/previous.log) 与[实际哈希](nodes-20261215/replay.log) 均已提交。第十至十三卷共五十二个常规计算入口与三十九条 Lean 声明，未重建旧卷的可选大型矩阵。第二条命令单独核验待审 Q192 的数值部分，见[输出](nodes-20261215/residual13.log)。
+- [Nodes.lean](nodes-20261215/Nodes.lean) 七条声明分别覆盖秩界、亏格矛盾、桥修正、格配对、两种三次或六次轴消元中的代数步骤及折点单根。公理输出只出现 propext、Classical.choice、Quot.sound。未形式化几何归约及一般猜想。
+- [二十三次行组合](nodes-20261215/odd23.rows) SHA-256 为 47d093c64bd017f7f4067ebb70793beeb3499fc141847dc85b4c75c659282801。生成算法见 [trace13.py](nodes-20261215/trace13.py)，常规核验由 [odd13.py](nodes-20261215/odd13.py) 独立重建消元式，检查 23173761 个乘积项。二十七次两根各检验十个小矩阵。
+- 在 research/nodes-20261215 内运行下列命令生成[中文论文](nodes-20261215/book.pdf)。本次用 Fandol 字体，54 页，复查编译日志、目录、正文公式、末表的渲染。所交付 PDF 的 SHA-256 为 6e801b156fe8561679d5371d42b3dac106c7d695278cff4f691b0ff569c8bc32，重新编译的元数据可变。
+
+~~~sh
+python -B make_chapters.py
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+~~~
+
+几何输入和首式降阶仍需独立核对。[计数脚本](nodes-20261215/count13.py) 对比完整极阶和行号，不证明各条排除。
+
+## 第十二卷 · 2026-12-15
+
+使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、Lean 4.37.0-rc2 及匹配的 Mathlib。启用断言，确保 lean 可导入 Mathlib，保留前卷依赖。仓库根目录执行
+
+~~~sh
+python -B research/contact-20261215/replay12.py --previous
+~~~
+
+[入口](contact-20261215/replay12.py) 使用纯 Python 的 SymPy 系数后端。它重跑本卷十三个程序及十一条 Lean 声明，逐字比对统一行尾后的标准输出。--previous 另调第十一卷的常规复核，包含第十卷，未重建其可选的大矩阵。三卷共 35 个常规计算入口、32 条 Lean 声明。见[本轮重跑](contact-20261215/replay.log)、[前两卷](contact-20261215/previous.log)、[程序明细](contact-20261215/verify.log)和[公理输出](contact-20261215/lean.log)。本卷 Lean 仅涉及 [Ends.lean](contact-20261215/Ends.lean) 中若干代数非零性、整数不等式和矛盾。逐条输出仅含 propext、Classical.choice、Quot.sound。没有将几何、赋值或猜想全篇形式化。
+
+| 来源 | 精确检查 | 限制 |
+|---|---|---|
+| review12、ends12 | 差商、迹、行列式、端点缩放与半群缺口 | 输入局部环与收缩模型 |
+| multiple12、plane12、term12 | 满秩格、二重平面、四次数域前六项与端点 | 未替代临界位置的唯一性证明 |
+| quartic12、slope12 | 顶层、两个线性系统与消元，非平面两树的重数 | 任意长路径见手证 |
+| free12、rescue12 | 赋值层多项式与不等式恒等式 | 折点归纳、临界层选择依赖正文 |
+| laurent12、last12 | 齐次结式及第 121 行临界中心前九阶 | 仅限所述极阶与图 |
+| table12、fan12 | 重新调用 G139b，核对自交、收缩、扇形和两次计数 | 删除条件来自几何手证。先 16 行 44 条，再 13 行 41 条 |
+
+在 [本卷目录](contact-20261215) 中由 make_chapters.py 将 26 个中文章节生成临时 TeX 片段，再两次运行 XeLaTeX。复建环境设置 SOURCE_DATE_EPOCH=1797278400、FORCE_SOURCE_DATE=1。已检查日志及关键页渲染，未见缺字或越界提示。[最终 PDF](contact-20261215/book.pdf) 共 67 页，672366 字节，SHA-256 为 `2084399a1ce5138fda0797aecaa9fb62ebf24825ce85f3e84445a0f8ba18048e`。跨机器重编译可能因字体或发行版产生不同摘要。两份 Q 草稿位于单独的 Markdown 中，未作为论文结论。
+
+~~~sh
+cd research/contact-20261215
+python -B make_chapters.py
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+~~~
+
+## 第十一卷 · 2026-12-15
+
+在仓库根目录启用断言。环境为 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0，Lean 4.37.0-rc2 及其匹配 Mathlib。Lean 需能直接导入 Mathlib。最短的模 41 复核只需要 Python 标准库。
+
+~~~sh
+python -B research/abel-20261215/verify_rows11.py
+python -B research/abel-20261215/replay11.py --previous
+python -B research/abel-20261215/estimate11.py
+~~~
+
+[比对脚本](abel-20261215/replay11.py)设置 SYMPY_GROUND_TYPES=python，依次重跑本卷及上卷的常规 Python 和 Lean 入口，对统一行尾后的完整文本逐字比较。见[四个摘要](abel-20261215/replay.log)、[上卷重跑](abel-20261215/previous.log)、[本卷六程序](abel-20261215/verify.log)及[十个声明](abel-20261215/lean.log)。两卷共 22 个常规程序和 21 项 Lean 声明。另加 --direct 可重做下列较大秩计算。单项可分别运行以下命令，PowerShell 下先把 SYMPY_GROUND_TYPES 设为 python。
+
+~~~sh
+python -B research/abel-20261215/verify.py
+lean research/abel-20261215/Abel.lean
+python -B research/abel-20261215/direct11.py
+~~~
+
+- [Abel.lean](abel-20261215/Abel.lean) 逐项列出公理依赖，仅出现 propext、Classical.choice、Quot.sound 或其子集。覆盖行列式分解、代数消元、恢复、原点系数、主元和逆图恒等式。未形式化全部局部环、几何或覆盖论证。
+- [direct.log](abel-20261215/direct.log) 对 $n=8$ 独立以模 1151 的首项根 455 运算。权 50 的秩 16576，按纯幂置零后权 48 的秩 65。大矩阵单独运行并保存结果。A71 的模 37 证书另见[第十卷的复算日志](seven-20261215/previous.log)。
+- [verify_rows11.py](abel-20261215/verify_rows11.py) 以倒序递推重新求方程和原行倍数，分别累加 4541、146182、9172715 个单项式乘积，得到 $b_7^{14},b_8^{22},b_9^{38}$，无须消元程序、矩阵转储或本机动态库。行次序、字母及伸缩见 [G154](abel-20261215/power11.md)。
+- [phase11.py](abel-20261215/phase11.py) 复核 44 对有序互素参数及混合六种次数的计数。[adic11.py](abel-20261215/adic11.py) 复核赋值证明中的代数恒等式。[end11.py](abel-20261215/end11.py)、[dual11.py](abel-20261215/dual11.py) 分别核对临界系数及独立三阶行列式、立方和轴上二次系数。[polar11.py](abel-20261215/polar11.py) 核对首层有理数表、四次转三次、判别式、基阶和负二图。几何输入及 G159j 的对偶化层推理仍为手证。
+- [estimate11.py](abel-20261215/estimate11.py) 和[结果](abel-20261215/estimate.log)单列。带符号级数只选试算权，不能用作实际秩。
+
+**可选重建行组合。** 已在支持 AVX-512 VNNI 的 x86-64 环境以 Zig 0.14.1 和 NumPy 2.3.5 运行下列流程。请在工作副本使用，生成器会重新写入三份同名系数文件。中间消元层默认位于临时目录。若自行设置 JC_TAPE，使用空目录。无需保存中间层即可独立复核。[生成日志](abel-20261215/trace.log)记录回代和最终摘要。分块字节内积的每段内维至多 1024，$40+1024\cdot40^2$ 小于有符号 32 位界，模运算后再进下一段。任何生成错误最终都由原行求和直接检出。
+
+~~~sh
+zig cc -O3 -march=znver5 -shared research/abel-20261215/mod41.c -o mod41.dll
+python -B research/abel-20261215/native11.py ./mod41.dll
+python -B research/abel-20261215/trace11.py ./mod41.dll 7 8 9
+python -B research/abel-20261215/verify_rows11.py
+~~~
+
+**论文。** 在 [本卷目录](abel-20261215) 运行 python -B make_chapters.py，再运行两次 xelatex -no-shell-escape -halt-on-error book.tex。本次以 Fandol 和 SOURCE_DATE_EPOCH=1797276000、FORCE_SOURCE_DATE=1 编译。[PDF](abel-20261215/book.pdf) 共 67 页，SHA-256 为 2fbc28213a62eb31943a7aaa5f97f5560adf2bb50d44904b069531e7e93d260c。抽看封面、目录、长公式、表格、共轭差与复核页，末次无溢出或缺字报告。
+
+## 第十卷 · 2026-12-15
+
+[上卷重跑输出](seven-20261215/previous.log)包含第九卷二十个常规程序、最大行组合和六个 Lean 声明的比对。最后一组 $s=9$ 的行组合有 737079 行，使用 280777 行，共重算 204339100 个单项式乘积，得到指定的七十五次幂。
+
+第十卷采用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0，从仓库根目录执行，启用断言。SymPy 的底层整数选 Python，模矩阵单独由 FLINT 计算。下列为兼容 sh 的复算命令。在 PowerShell 下先将环境变量 SYMPY_GROUND_TYPES 设为 python 后运行相同的 Python 命令。
+
+~~~sh
+SYMPY_GROUND_TYPES=python python -B research/seven-20261215/verify.py
+lean research/seven-20261215/Jets.lean
+~~~
+
+[十六个程序的日志](seven-20261215/verify.log)与 [Lean 日志](seven-20261215/lean.log)已保存。Lean 4.37.0-rc2 配匹配的 Mathlib，需在可导入 Mathlib 的环境中执行。逐声明核对，十一项仅报告 propext、Classical.choice 和 Quot.sound。它们覆盖代数消去及不等式，未形式化整个几何证明。
+
+- G133–136 用五次域、无穷桥、负定矩阵、三次曲线、插值、局部平方、结式与独立参数图。G139 用整数表并核对两种方向。B6 记录相位枚举与种子证书。有限样本只解释相应参数。
+- [abelcheck10.py](seven-20261215/abelcheck10.py) 直接核验四条系数式、消元差、文献式及二进换元。形式解精确算至十二次，递推见 G152。局部两初值算得 $2,-2$。
+- [b2root10.py](seven-20261215/b2root10.py) 用有理运算分别得两个非零整数结式，模七为三、六。[ranks10.py](seven-20261215/ranks10.py) 以素数 1151 验证两个首项根、所有主元、各权齐次矩阵满列秩以及每个变量的纯幂覆盖。最大矩阵 5014 行 4022 列，两个分支秩均为 4022。提升依据和具体次数见 [G151b](seven-20261215/ranks10.md)。
+- 其余几何、形式级数及全局延拓仍依赖手证，核查依据见[依赖表](PROOF_DEPENDENCIES.md)。文献核对不假设其最小反例分类已经复审。
+
+在 [卷目录](seven-20261215) 用 TeX Live 2026、ctexbook、Fandol 编译。先执行下列章节生成器，生成的片段由版本库中的 Markdown 复原。此轮设置 SOURCE_DATE_EPOCH=1797272100 和 FORCE_SOURCE_DATE=1。
+
+~~~sh
+python -B make_chapters.py
+xelatex -no-shell-escape -halt-on-error book.tex
+xelatex -no-shell-escape -halt-on-error book.tex
+~~~
+
+[论文](seven-20261215/book.pdf)共八十页，已抽查目录、公式、初值、矩阵表和末页。该版 SHA-256 为 436f8e48cfc550b306a5708aa528703836e7243c0764030b777ea00342806281。
+
+## 第九卷 · 2026-12-15
+
+从仓库根目录运行，保持断言启用。本轮使用 Python 3.12.16、SymPy 1.14.0、NumPy 2.3.5 和 Lean 4.37.0-rc2，使用匹配的 Mathlib。第八卷十五个常规程序已重跑，见[原始日志](fibers-20261215/previous.log)，第八卷的十九项 Lean 输出亦已比对。
+
+~~~sh
+python -B research/fibers-20261215/verify.py
+python -B research/fibers-20261215/verify_rows9.py 9
+lean research/fibers-20261215/Witness.lean
+~~~
+
+第三条命令需在已能导入 Mathlib 的环境中执行。亦可在相应项目用 lake env lean 和该文件绝对路径。本次各命令完成。
+
+- [常规入口](fibers-20261215/verify.py) 按次序运行二十个脚本，[日志](fibers-20261215/verify.log) 包括旧十三行的恢复、37→20 的整数筛选、三叉图修正后的六个构型、良约化的非零子式、七片六组数值、实种子及三组小行组合。bridge9.py 的中间输出还没有施加后续几何条件。remaining9.py 只重取对应过滤后的数字。negative9.py 在临时副本清零第 2 字节（从零编号）的一个非零系数，验证器按预期拒绝。
+- **大例另跑。** [独立程序](fibers-20261215/verify_rows9.py) 只用标准库与文本行系数。$s=6,7,8,9$ 对应权 $44,54,64,75$，非零行数 $57,681,9456,280777$。最大例有 $737079$ 个系数，逐项合并 $204339100$ 次乘积后仅余系数一的 $b_9^{75}$。见[小例](fibers-20261215/small.log)及[完整大例](fibers-20261215/large.log)末尾。power9.rows 的 SHA-256 为 cf763c7c4ac14fd202bc8d0fec276e4ce3a24aef54ec69694bd4ca9b28eb30b0。
+- 生成器 [trace9.py](fibers-20261215/trace9.py) 沿用[前卷整数库](boundary-20261215/fast8.c)，本次用 Zig cc、优化 O3、znver5 和共享库选项编译。在兼容该指令集的机器上向脚本传入动态库路径和参数 6 7 8 9，会重新生成系数文件。大例保存的临时分层记录约 26.3 GB，可设置 JC_TAPE 为有足够空间的新目录。独立验证不需要这些临时文件。消元返回的约束秩 43844 和核维数五仅属生成器记录。
+- [Witness.lean](fibers-20261215/Witness.lean) 的六项检查为域中行组合的代入、Clifford 算术、双投影预算、模四范数、单轴不等式及九片集中。逐项输出的依赖只有 propext、Classical.choice 和 Quot.sound，见 [Lean 日志](fibers-20261215/lean.log)。没有形式化整套几何、数域提升或七十余万行系数。
+- B6 的 [find9.c](fibers-20261215/find9.c) 只生成候选，不参与认证。even9.py 读取 even9.txt，整数检验 14、17、6 个实种子及其 84、85、84 个不同相位系数。many9.py 另核对十二次的 88 个实中心及 704 个系数。隐函数、覆盖及路径论证仍须手工复核。
+
+**中文稿。** 在 research/fibers-20261215 运行以下命令生成各章和 PDF。需要 XeLaTeX、ctex 与 Fandol 字体。两遍编译通过，无缺字和超宽行警告，抽查标题、行表、消元、总结及末页。交付的 101 页 [PDF](fibers-20261215/book.pdf) 的 SHA-256 为 dbdb4787333712a03d1f774b57c913a850f6c7a9c72ba9496b2175db9c7d5127。重编的元数据可能因环境而异。
+
+~~~sh
+python -B make_chapters.py
+xelatex -no-shell-escape -halt-on-error book.tex
+xelatex -no-shell-escape -halt-on-error book.tex
+~~~
+
+本轮还检查 Git 对象、分支父链、基线 KIT 摘要、相对链接和空白差异。没有将未改动的历史压缩包重复提交。
+
+## 第八卷 · 2026-12-15
+
+从仓库根目录执行，保留断言。环境为 Python 3.12.16、SymPy 1.14.0、NumPy 2.3.5、Lean 4.37.0-rc2 和配套预编译 Mathlib。上轮 [九个常规程序](boundary-20261215/previous.log)、Weights.lean 和 pivot7.py 参数一至七已重跑。第七卷参数八大消元本轮未重跑。
+
+~~~sh
+python -B research/boundary-20261215/verify.py
+lean research/boundary-20261215/Bounds.lean
+~~~
+
+| 文件 | 实验及其边界 |
+|---|---|
+| [verify.log](boundary-20261215/verify.log) | 15 个脚本。audit8 不用 Smith，复核 15 行及 17 个轨道。cable8 直接检查前四个参数的整数关系，斜率式另检至 200。transfer8 复核微分和转移式。bend8 核对指定表的区间及组合计数。 |
+| 同一日志中的几何计算 | six8、two8 复算端部和二重覆盖。model8 核对临界方程及有理数域单位理想。next8 核对 13 行。weighted8、ninth8、fourth8、bridge8 检查交数、根差、雅可比、留数及双片解消图。均不能独立验证曲面模型或排除范围。 |
+| [Bounds.lean](boundary-20261215/Bounds.lean)、[lean.log](boundary-20261215/lean.log) | 19 项声明，依赖输出仅 propext、Classical.choice、Quot.sound。末三项是 G116 中链系数不等式和两条分歧时的整数矛盾。没有形式化全部解析估计、曲面理论或一般猜想。 |
+| [power.log](boundary-20261215/power.log) 及常规日志 | residual8 与 reciprocal8 的递推在 $l=10,s=9$ 比对 23170 个非零项。power8 使用有界分段内积，要求完整 binary32 乘加，不可混用降低精度的矩阵乘法。$s=6,7,8$ 的目标幂为 11、18、32，零度为 13、7、2。 |
+
+### 独立整数运算与参数九
+
+另用 Zig 0.14.1 的 C 编译器，在支持 AVX512F、BW、VNNI 的 Windows 主机执行。原生库和大矩阵是运行产物。以下命令使用与本轮相同的处理器目标，需要匹配指令集。大例单列，建议预留至少 48 GB 可用内存。
+
+~~~sh
+zig cc -O3 -march=znver5 -shared research/boundary-20261215/fast8.c -o fast8.dll
+python -B research/boundary-20261215/lift8.py fast8.dll test 6 7 8
+python -B research/boundary-20261215/lift8.py fast8.dll 9
+~~~
+
+[小例及内核验证](boundary-20261215/native.log)与第一算法的零度和目标幂一致。两种消元共用方程，方程另由倒置递推验证。[大例](boundary-20261215/nine.log)为权 75 的 $737079\times577227$ 矩阵，保留约束 $74591\times43849$，秩 43844，核维数五，首坐标恒零。此处秩指保留约束矩阵，原矩阵秩为 577222。仅对最大例完成一次整数消元。尚缺可脱离该消元器复验的行组合，详见 [A67–68](boundary-20261215/lift8.md)。
+
+### 论文
+
+在 research/boundary-20261215 目录运行以下命令。使用带 Fandol 字体、ctexbook 和 XeLaTeX 的 TeX 环境。此轮构建设置 SOURCE_DATE_EPOCH=1797264300 和 FORCE_SOURCE_DATE=1。不同 TeX 发行版生成的 PDF 字节可能不同。
+
+~~~sh
+python -B make_chapters.py
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+~~~
+
+[PDF](boundary-20261215/book.pdf) 共 101 页，含 34 章。第二遍日志未见缺字、越栏或警告。抽查目录、表格、七链限制、结论和复算页。此版 SHA-256 为 4f445e04c7f4e53910524abfad33cf828d11a1a9423318133989d9a91ad87138。
+
+## 第七卷复算 · 2026-12-14 启动
+
+在仓库根运行，保留 Python 断言。此次使用 Python 3.12.16、SymPy 1.14.0、NumPy 2.3.5、OpenBLAS 全精度双精度乘加和 mpmath 1.3.0。已将[第六卷九项](recurrence-20261214/previous.log)及该卷两份 Lean 输出与上轮记录对照。
+
+```sh
+python -B research/recurrence-20261214/verify.py
+python -B research/recurrence-20261214/pivot7.py
+DETAIL=1 python -B research/recurrence-20261214/pivot7.py 8
+lean research/recurrence-20261214/Weights.lean
+```
+
+PowerShell 下第三条先设 `$env:DETAIL='1'`，再运行 `python -B research/recurrence-20261214/pivot7.py 8`。这一步内存开销大，单列执行，建议使用有数十 GB 可用内存的机器。前两条复算无需先生成矩阵或手工输入任何旧表。
+
+| 记录 | 实际覆盖 |
+|---|---|
+| [verify.log](recurrence-20261214/verify.log) | 九个脚本。direct7 直接微分核对八个参数的正次余式，六个小矩阵对照完整消元。abel7、strict7 核对符号恒等式及有限整数界，含模 37 的次数六。 |
+| 同上，几何部分 | checkgeo7、braid7、link7 和 checklink7 重建 18 行、15 行合法递降、5 行传递、17 个轨道。两个方向各自恢复经线和边矩阵，共用 SymPy 的 Smith 标准形。checkbend7 和 checkbend_extra7 验证指定曲线的区间与避让，不验证全局拓扑。 |
+| [pivot.log](recurrence-20261214/pivot.log) | 参数一至七，参数二分别跑两个有理分支。参数六、七的矩阵权为 52、60，列数 13338、51755，所选满阶子式模 311 为 69、22。 |
+| [eight.log](recurrence-20261214/eight.log) | 参数八逐权到 62，133089 行、108456 列，子式为 106。权十七关系的轴系数为 143，未直接消失的变量权为六。日志中的 -1 表示使用混合单项式。 |
+| [Weights.lean](recurrence-20261214/Weights.lean) 及 [lean.log](recurrence-20261214/lean.log) | Lean 4.37.0-rc2，使用配套预编译 Mathlib 和其依赖，十六项声明均通过，打印的依赖限于 propext、Classical.choice、Quot.sound。含混合单项式、若干系数与次数运算和交型推导最后的算术。未形式化几何归约、辫、秩计算或一般猜想。 |
+
+A47 的矩阵内积使用可精确表示的小整数，程序逐次检查内维与素数平方的乘积小于二的 53 次方。运行环境必须使用完整 binary64 普通乘加。参数六至八独立比对的是全部余式系数，只有参数一至五用第二套程序消元整个矩阵。索引摘要用于核对选行选列的次序。
+
+```sh
+cd research/recurrence-20261214
+python -B make_chapters.py
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+```
+
+[第七卷 PDF](recurrence-20261214/book.pdf) 由十四章 Markdown 与 [ctexbook 主文件](recurrence-20261214/book.tex) 生成。TeX Live 2026、Fandol、构建时间参数 SOURCE_DATE_EPOCH=1797260400、FORCE_SOURCE_DATE=1。43 页，第二遍无缺字或越界警告。已提取文本并渲染逐页图像，抽查封面、目录、公式、矩阵和末章。存档 SHA-256 为 `10799be7d6ea854a1398b1bafca1d9d4748ef174c22973bea28cfeca006718b8`。
+
+## 第六卷复算
+
+在 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0 下，从仓库根运行，不关闭断言。第五卷的七项另已重跑，见 [previous.log](levels-20261214/previous.log)。第六卷九个脚本全部通过，见 [verify.log](levels-20261214/verify.log)。
+
+```sh
+python -B research/levels-20261214/verify.py
+lean research/levels-20261214/Families.lean
+lean research/levels-20261214/Ends.lean
+```
+
+- [audit6.py](levels-20261214/audit6.py) 测 720 个置换模型、240 个形式根簇和 54,726 项整除。[families6.py](levels-20261214/families6.py) 核对四个次数的参数图及雅可比，另有 173,603 项互素检验和 29,232 组数字条件。均未判定几何可实现性。
+- [lower6.py](levels-20261214/lower6.py) 计 2,848 次转移、59,940 组终端参数和 529 组自同构对照。[section6.py](levels-20261214/section6.py) 核验两张图及除子次数。[jets6.py](levels-20261214/jets6.py) 验证显式基的四个元素、两条逆公式及行列式全部系数，并对照 906,000 行的维数。
+- [eliminate6.py](levels-20261214/eliminate6.py) 在有理数域或二次数域中消元，再在素数 1009 下对齐次系数矩阵作精确行消元。$j=1,\ldots,5$ 用权 $6,20,21,27,33$，列满秩分别为 $2,20,63,277,1060$。第二个参数的两个有理根分别计算，另外四个参数每个取一共轭代表。结论依赖 [A43–44](levels-20261214/rank6.md) 的权、非零斜率与子式提升。
+- [four6.py](levels-20261214/four6.py)、[more6.py](levels-20261214/more6.py)、[block6.py](levels-20261214/block6.py) 使用前卷脚本，近似值只用于寻找区间或逆矩阵。四伴随总数 $\binom{139}4=14891626$。最后一条直弧的 278 段连续追踪通过，但另一支阻挡证书也通过。不得把程序退出成功理解成这条路径可用。
+- Lean 4.37.0-rc2，沿用前卷的 Mathlib 预编译环境。[Families](levels-20261214/lean.log) 九项与 [Ends](levels-20261214/ends.log) 六项的依赖打印均只含 propext、Classical.choice、Quot.sound。它们验证局部算术和行列式，不含 Puiseux 归约、有限覆盖、拓扑、数域消元或整个猜想的形式证明。
+
+论文在 research/levels-20261214 内运行以下命令。已检查 XeLaTeX 输出无缺字及越界警告，用 Poppler 渲染 47 页，抽看封面、目录、秩表及卷末。提交版 [book.pdf](levels-20261214/book.pdf) 的 SHA-256 为 `853d5cd783cd0aec839f9237b5d0a6e706f119d39bc48eafed32f59651474ace`。
+
+```sh
+python -B make_chapters.py
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+```
+
+## 第五卷复算
+
+Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0。仓库根目录分别运行以下命令，均已检查退出状态。须开启 Python 断言。Lean 沿用第四卷预编译 Mathlib 设置。
+
+```sh
+python -B research/bounds-20261214/verify.py
+lean research/bounds-20261214/Bounds.lean
+```
+
+[复算入口](bounds-20261214/verify.py)及[七个脚本输出](bounds-20261214/verify.log)。程序核对指定身份式、曲线样本及区间条件。没有将有限试验用于推出一般性。旧压缩工程的 5115 项重建采用第四卷的记录，未重新生成原始资料。
+
+| 程序 | 实际核验 |
+|---|---|
+| [proofchecks5](bounds-20261214/proofchecks5.py) | 两个双覆盖和 24 组曲线结式，9926 个末级整数间隙、10786 组末端参数，二次型改变量，四阶消去和 48 组加权散度。 |
+| [self5](bounds-20261214/self5.py) | 960 个中心模型、5412 组 Riemann–Hurwitz 算术、15016 个交换置换和六对曲线。交数依次为 20、28、10、28、20、28。未验证解消或拓扑。 |
+| [audit5](bounds-20261214/audit5.py) | 外和及末阶、严格二次规范例、二阶作用的 $3a^5/2$ 障碍、无作用见证的 $-27/112$ 和 $-27/2$。 |
+| [top5](bounds-20261214/top5.py) | 叶权递推与端点极限、4380 个有理不等式、五组多项式规范对。未检验所有反向树。 |
+| [gap5](bounds-20261214/gap5.py) | 9 个复合自同构各取三条切片，5 个最大公因数例各取两条切片，另对 A27 的角方程和首项做符号化简。 |
+| [triple5](bounds-20261214/triple5.py) | 重算 B6-5 的 154 段。B6-6 复路 259 段，正实路 $1+53+1$ 段，外路 $1+148+131$ 段。 |
+| [seven5](bounds-20261214/seven5.py) | B6-7 的 64 和 $1+217$ 段，B6-8 的 201、12、$9+1$、$1+244$ 段。三伴随分类数 $333549+280+104160=\binom{139}3$，前项由上一程序给出。此为按轨道和选择规则计数，没有逐一构造 437989 个覆盖。 |
+
+**Lean 4.37.0-rc2**，Mathlib f1d23bf8abfec4356d6244d4312d37a6d53bc89a。[源文件](bounds-20261214/Bounds.lean)及[输出](bounds-20261214/lean.log)。normalJet 检查有限截断的阶数，lastGap 检查两个不等整数的乘积，terminal、matched、self 检查 G31–32 的数值推论，largeIntersection、oneTied 检查 G39 的两种乘积估计。七项只引用 propext、Classical.choice 和 Quot.sound。Lean 中的几何不等式均为显式假设，解析、拓扑与曲面证明没有整体形式化。
+
+**中文论文。** 在 research/bounds-20261214 中运行 `python -B make_chapters.py` 后两次运行 `xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex`。沿用 TeX Live 2026 和 Fandol，未见溢出版心或缺字警告。已用 pdftotext、pdftoppm 检查 [47 页 PDF](bounds-20261214/book.pdf)，抽查第 1、2、13、37、47 页。SHA-256 为 a125484fbb9107f16b7accbfcf8e5b0e24015bfe9c3c0d5b42cb145509e3f55b。
+
+## 第四卷复算
+
+本轮 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0。沿用前卷依赖，须开启断言。以下命令在仓库根运行。已执行并检查退出状态。
+
+```sh
+python -B baseline/verify_project.py --rebuild-braids
+python -B research/slices-20261214/verify.py
+python -B research/seven-20261214/verify.py
+lean research/seven-20261214/Rigidity.lean
+lean research/seven-20261214/Blocks.lean
+```
+
+[历史重建](seven-20261214/rebuild.log)重新匹配 5,115 段全部字段。Windows 初次嵌套解包遇到 WinError 267，缩短当前进程临时目录并重跑成功。无改动原稿。[第三卷六项](seven-20261214/previous.log)及[第四卷十二项](seven-20261214/verify.log)均通过。
+
+| 程序 | 核验范围 |
+|---|---|
+| [seven](seven-20261214/seven.py) | 核对两个七阶局部模型的完整雅可比。对照 C13 必要筛的 38,960 个输入有 533 个通过。 |
+| [tree_audit4](seven-20261214/tree_audit4.py)、[high4](seven-20261214/high4.py)、[four4](seven-20261214/four4.py) | 八片两例的第二坐标分别有 873 和 854 个单项式，完整雅可比按有理数复核。三层等号样本第十二项的极点阶为 35。四层最小模型验证三个权、七列行列式、差分和常数解微分。 |
+| [obstruction4](seven-20261214/obstruction4.py)、[binary4](seven-20261214/binary4.py) | 素数障碍五行与第五层增量。横向指数 12、24、48 三例的检验基秩为 3、7、15，检查尺度、两项留数比。 |
+| [passport4](seven-20261214/passport4.py) | A16 对照 C14–C16 的 17,970 组中 418 组通过，对照 C17 的 38,960 组中 533 组通过，与 seven.py 的七阶网格重复，不累加计数。4,992 个单特征对指定作用输入与 C18 相符，其中 245 个通过。另验五个全深度次数及 1224 片例的跳标号解。 |
+| [eight4](seven-20261214/eight4.py) | 横向指数七的 77,000 组中 368 组通过，八的 52,500 组中 172 组通过，并核对六组指定作用正反例。与 A16 共享部分数学推导，并非独立存在证明。 |
+| [immersed4](seven-20261214/immersed4.py)、[g22check4](seven-20261214/g22check4.py) | 四标号平均式 25 个对角、85 个不交尺寸，五边形的误用反例。494 个分块计数、369,556 对交换子及 22,968 个对角项代换。未验证交数几何。 |
+| [pair4](seven-20261214/pair4.py)、[pair31](seven-20261214/pair31.py) | 两类共轭对的有限域分解及相位，复盘包围。先验 17 段、326 段、32 个符号、12 和 5 段四相位条件，再验三十一次轨道 154 段。群作用推论、极阶和经线同痕另见手证。 |
+
+**Lean。** 使用 Lean 4.37.0-rc2 与 Mathlib f1d23bf8abfec4356d6244d4312d37a6d53bc89a，沿用下文的 LEAN_PATH 方法。[Rigidity.lean](seven-20261214/Rigidity.lean) 的 lowMultiple、kernel、passportBound、zeroCluster 验证 C18 微分核中的多项式唯一性、次数界和 C17 的零子簇算术。[Blocks.lean](seven-20261214/Blocks.lean) 的 flip、opposite、movesHalf 证明传递族同时保持两个不同二分时，将一个二分送到另一个至少移动一半片。见[输出一](seven-20261214/lean.log)、[输出二](seven-20261214/blocks.log)。七项只引用 propext、Classical.choice、Quot.sound 的子集。尚未形式化解析、曲面交数或拓扑拼合。
+
+**排版。** [第四卷](seven-20261214/book.pdf) 87 页、32 章及文献索引。进入 research/seven-20261214 后，运行 `python -B make_chapters.py`，再两次运行 `xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex`。使用前卷本地 TeX Live 2026 及 Fandol 格式。已用 pdftotext 检查分页，用 pdftoppm 渲染全书并抽查封面、目录、积分、表格、扭转、等号章与索引。最终无溢出版心或缺字警告。存档 PDF 的 SHA-256 为 79960dee340eabc48da565b92bfadebe1ee92dbbb484cd6de0f4090636acfd05。
+
+## 第三卷复算
+
+与第二卷相同的 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、NumPy 2.3.5 环境。从仓库根运行，不能使用 -O。
+
+```sh
+python -m pip install -r requirements.txt mpmath==1.3.0
+python -B baseline/verify_project.py --rebuild-braids
+python -B research/contact-20261214/verify.py
+python -B research/slices-20261214/verify.py
+python -B research/slices-20261214/crosscheck.py
+lean research/slices-20261214/Arithmetic.lean
+```
+
+前三组核验均退出 0。[原卷及嵌套证书](slices-20261214/rebuild.log)完成 5,115 段逐字段重建，[第二卷](slices-20261214/previous.log)再次通过，[第三卷](slices-20261214/verify.log)有六项。
+
+| 库内脚本 | 实际复核范围 |
+|---|---|
+| [jets.py](slices-20261214/jets.py) | 在有理数域生成 C8 方程及逆元条件，Gröbner 基检查八个普通、两个等变小例。没有对大输入的时空保证。 |
+| [models.py](slices-20261214/models.py) | 按四次式取余后精确检验整个 $(6;10,13)$ 多项式对的雅可比及单位常项。另有 24 个单根样本、C9b 的 15 个标记根、C11 有理微分方程算例与 C12 的反例。复核 C15 的一般四次系数、判别式与两族各 15 个样本。 |
+| [sieve.py](slices-20261214/sieve.py) | G7 对 $2\le e\le8$ 的筛选结果与手证一致，$e=8$ 仅余 $(m,c)=(1,13)$。复核 G8 的两个约数列表。较晚的标号由 C13 排除，筛的通过本身不证明存在。 |
+| [review12.py](slices-20261214/review12.py) | 从前卷 88 个种子出发，浮点数只提议有理点和矩阵，验收为整数或有理数。复核中心、梯度和二阶导数、压缩界与系数间隙。Cauchy 估计、相位去重及几何推导另由手证。 |
+| [adjacent.py](slices-20261214/adjacent.py) | 调用前卷两个程序，核验旋转相位结式的十一个严格同号系数、从 $7/20$ 开始的正实高度及计数。未认证经线同痕。 |
+| [global.py](slices-20261214/global.py) | 四个有限芽的结式、交数、Milnor 数、共轭差阶及最低权。有限算例不承担 G1–G8 的一般论证。 |
+
+另运行 [crosscheck.py](slices-20261214/crosscheck.py)，[输出](slices-20261214/crosscheck.log)记录 $2\le r\le12,1\le m\le6,2\le e\le6$ 和程序指定的一、二特征对输入，共 17,970 组。分类判为可行的 418 组均未被必要条件筛误杀。对 $(6;9,11)$ 和 $(6;9,13)$ 的 $e=6,m=1$ 结果不同。此为一致性测试，未声称对所有通过筛的组合构造了芽。
+
+**形式化范围。** Lean 4.37.0-rc2 配合 Mathlib 提交 f1d23bf8abfec4356d6244d4312d37a6d53bc89a。沿用下文 LEAN_PATH 设置。[源文件](slices-20261214/Arithmetic.lean)与[内核输出](slices-20261214/lean.log)记录 childStep、strictDrop、lastSplit、reverseStep 四个命题。验证从给定阶等式推出子簇增量、标号严格下降、逐根两侧不等式和不变簇反推分母及界。只报告 propext、Classical.choice、Quot.sound 三项标准依赖。没有形式化 C11 的 Laurent 重排、解析输入、极点计数和全局拼合。
+
+**论文。** 在 research/slices-20261214 运行以下命令，沿用第二卷的 TeX Live 2026、Fandol 和临时重建的格式。
+
+```sh
+python -B make_chapters.py
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+```
+
+[成稿](slices-20261214/book.pdf) 37 页，十章及引用索引，SHA-256 为 324db452cee1dec06bfedb6d9c86cc3eaaa8d2e51d00e9892232db5f818fd3de。已用 pdftotext 核对分页、pdftoppm 渲染并抽查目录、公式、表格与索引。最终无越界盒或缺字报告。目录中的 part0.tex 至 part9.tex 由 Markdown 生成。
+
+## 可复算入口
+
+以下命令以仓库根目录为起点。Python 3.12.16，SymPy 1.14.0，NumPy 2.3.5，mpmath 1.3.0。启用断言，未用 -O。SageMath、Singular、GAP 在本轮命令路径中未找到，未作为证据。
+
+```sh
+python -m pip install -r requirements.txt mpmath==1.3.0
+python -B baseline/verify_project.py --rebuild-braids
+python -B research/contact-20261214/verify.py
+python -B research/contact-20261214/inventory.py
+```
+
+- [原卷和五层前卷日志](contact-20261214/rebuild.log) 对应第一条复算，退出码 0。24 个本卷摘要匹配，K98 模 757、K83 模 227 不可约性和代表射线复算通过，逐层重建 5,115 段标记辫，所有字段一致。脚本还检查了前卷校验清单。日志不能认证拓扑输送。
+- [新增计算日志](contact-20261214/verify.log) 对应第二条复算，退出码 0。audit.py 复算高度和有理模型。verify_m2.py 检查 88 个不同的实中心、复多圆盘上的收缩、非零第十三项及第十一项的统一扰动界。general.py 验证结点模型及 492 个部分分式样本。realize.py 精确构造 C7 首例的全多项式恒等式。companions_extra.py 也运行 companions.py，覆盖域范数、实高、旋转射线和第八、九阶符号。
+- [原树清单](contact-20261214/inventory.log) 的生成另向 inventory.py 传入临时文本目录，需 pdftotext 和历史提交 1252503。无参数时仅输出 Git 清单统计及 ZIP 树摘要、检查全部内部 CRC。公开副本的 KIT-SHA256SUMS 记录原版，修改研究记录后可用 git show 从基准提交取原字节核对。未重写旧摘要。
+- 双精度 [search_real.py](contact-20261214/search_real.py) 只用于发现实起点。搜索输出可能随平台而变，证书使用固定 [seeds.txt](contact-20261214/seeds.txt)。mpmath 仅提议中心和逆矩阵，验收测试 全用整数向外舍入。程序没有枚举全部复解。
+
+## Lean
+
+Lean 4.37.0-rc2，Mathlib 提交 `f1d23bf8abfec4356d6244d4312d37a6d53bc89a`。本轮用预编译库，将 Mathlib 与其依赖的构建目录加入 LEAN_PATH 后执行。也可在相同版本且已构建的 Mathlib 项目中用 lake env lean 后接源文件的绝对路径。
+
+```sh
+lean research/contact-20261214/Audit.lean
+lean research/contact-20261214/Certificate.lean
+```
+
+[Lean 输出](contact-20261214/lean.log) 中两个文件均成功。Audit 只需 Std，证明根重符号和自然数分母增长。Certificate 用 Mathlib，证明在完备赋范加法群中，给定单射、中心位移及 Lipschitz 界后，闭球中方程有唯一根。五条定理的 #print axioms 只列 propext、Classical.choice、Quot.sound。无跳过证明或自设公理。区间程序的正确性、导数界到 Lipschitz 界的桥接、复几何、拓扑和主猜想都没有由 Lean 验证。
+
+## 中文续卷
+
+```sh
+cd research/contact-20261214
+python -B make_chapters.py
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error book.tex
+```
+
+[中文续卷](contact-20261214/book.pdf) 使用 ctexbook、Fandol 字体和 TeX Live 2026。make_chapters.py 从分章 Markdown 生成局部 TeX 文件，另直接输入 degree12.tex。此机旧格式与更新后的宏包版本不一致，首次编译中止。在临时目录用下列命令按现有宏包重建专用格式，将该目录放在 TEXFORMATS 搜索路径前端后编译成功，未改动系统安装。
+
+```sh
+xetex -ini -etex -no-shell-escape -jobname=xelatex -progname=xelatex -interaction=nonstopmode -halt-on-error xelatex.ini
+```
+
+核对了 PDF 文本和渲染页，修正目录标题与长公式换行。环境和字体版本变化会影响 PDF 字节。原卷和本轮数学复算均不依赖本地历史目录。
+
+## 复核边界
+
+查阅 Chau 定理 1 的次数和源坐标假设，Orevkov 引理 2.1 的链端点及引理 5.2 的局部次数相等前提，Favre–Ruggiero §5.1 的循环商描述，链接见[依赖表](PROOF_DEPENDENCIES.md)。保留这些外部依赖。没有重算 Guccione 等人的分类，没有逐篇复证历史 PDF，也没有把局部分支模型识别为真实 Keller 反例。

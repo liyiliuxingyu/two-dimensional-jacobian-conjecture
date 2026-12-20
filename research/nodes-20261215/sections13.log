@@ -1,0 +1,2 @@
+G181 boundary equality K^2=4, conditional allocs [((2, 2), (2, 4)), ((2, 2), (3, 2)), ((2, 6),), ((4, 2),)]
+G181 degree >=8 terms of the residual [(2, 2, 3*k**2/4)]
