@@ -458,6 +458,106 @@ theorem integer_filter (b c v : ℤ) :
 
 end Audit
 
+section Transfer
+variable {R : Type*} [Ring R]
+
+theorem relation_projection (r b : R) (h : r*(b-r)=0) : r*r=r*b := by
+  rw [mul_sub,sub_eq_zero] at h
+  exact h.symm
+
+theorem relation_right (q r b : R) (h : q*(b-r)=0) : q*r=q*b := by
+  rw [mul_sub,sub_eq_zero] at h
+  exact h.symm
+
+theorem cusp_minor (v : ℤ) : (1+v)*(1+v)-v*v≠0 := by
+  rw [show (1+v)*(1+v)-v*v=1+2*v by ring]
+  omega
+
+theorem order_divides_two (m h t v n : ℤ) (hv : v=m*n)
+    (ht : m*t=(1+h)*(1+v)) (hs : h+v=1) : m ∣ 2 := by
+  refine ⟨t-n+m*n^2, ?_⟩
+  rw [show h=1-v by omega,hv] at ht
+  linear_combination -ht
+
+theorem signed_options (m : ℤ) (h : m ∣ 2) :
+    m=1 ∨ m=2 ∨ m= -1 ∨ m= -2 := by
+  have ha := Int.natAbs_dvd_natAbs.mpr h
+  have hb := Nat.le_of_dvd (show 0 < (2:ℤ).natAbs by decide) ha
+  have hn : m ≠ 0 := fun he => by rw [he] at h; norm_num at h
+  omega
+
+theorem positive_one (k h t v : ℤ) (hv : v=k+2)
+    (ht : t=(1+h)*(1+v)) (hs : h+v=1) : t-(k+3)*h=k+3 := by
+  rw [ht,show h=1-v by omega,hv]; ring
+
+theorem positive_two (k h t v : ℤ) (hv : v=2*k)
+    (ht : 2*t=(1+h)*(1+v)) (hs : h+v=1) : t-(k+1)*h=2*k := by
+  rw [show h=1-v by omega,hv] at ht ⊢
+  linarith
+
+theorem negative_one (k h t v : ℤ) (hv : v=6-k)
+    (ht : -t=(1+h)*(1+v)) (hs : h+v=1) : t-(k-7)*h=k-7 := by
+  rw [show h=1-v by omega,hv] at ht ⊢
+  linarith
+
+theorem negative_two (k h t v : ℤ) (hv : v=16-2*k)
+    (ht : -2*t=(1+h)*(1+v)) (hs : h+v=1) : t-(k-9)*h=2*k-16 := by
+  rw [show h=1-v by omega,hv] at ht ⊢
+  linarith
+
+theorem signs_force_last (m k l h t v : ℤ)
+    (hm : m ∣ 2) (hk : 0 < k) (hs : h+v=1) (ht : m*t=(1+h)*(1+v))
+    (p1 : m=1 → v=k+2 ∧ k=2*l ∧ (t>(k+3)*h → 2 ∣ 3*h))
+    (p2 : m=2 → v=2*k ∧ (t>(k+1)*h → 4 ∣ h))
+    (n1 : m= -1 → v=6-k ∧ k=max (2*l) 7 ∧ (t>(k-7)*h → 2 ∣ -7*h))
+    (n2 : m= -2 → v=16-2*k ∧ 9≤k ∧ (t>(k-9)*h → 4 ∣ -9*h)) :
+    m= -1 ∧ k=7 ∧ h=2 ∧ t=0 ∧ v= -1 := by
+  rcases signed_options m hm with e|e|e|e
+  · obtain ⟨hv,hl,he⟩ := p1 e
+    rw [e,one_mul] at ht
+    have hp := positive_one k h t v hv ht hs
+    have he' := he (by omega)
+    omega
+  · obtain ⟨hv,he⟩ := p2 e
+    rw [e] at ht
+    have hp := positive_two k h t v hv ht hs
+    have he' := he (by omega)
+    omega
+  · obtain ⟨hv,hl,he⟩ := n1 e
+    rw [e,neg_one_mul] at ht
+    have hp := negative_one k h t v hv ht hs
+    have h7 : k=7 := by
+      by_contra hh
+      have he' := he (by omega)
+      omega
+    rw [show h=2 by omega, show v= -1 by omega] at ht
+    omega
+  · obtain ⟨hv,hk',he⟩ := n2 e
+    rw [e] at ht
+    have hp := negative_two k h t v hv ht hs
+    have he' := he (by omega)
+    omega
+
+end Transfer
+
+section Quotient
+variable {K : Type*} [Field K]
+
+theorem quotient_eq (u v : K) :
+    v*(9*u-8*v)^2 - (4*v-3*u)^3 = -27*(v-u)*u^2 := by
+  ring
+
+theorem quotient_jacobian (u v : K) :
+    (-3*u-8*v)*(9*u-24*v)-8*24*v^2= -27*u^2 := by
+  ring
+
+theorem fibre_degree (u v : K) (h : u ≠ 0) :
+    u^3 - (u+4*v/u^2)*u^2+4*v=0 := by
+  field_simp
+  ring
+
+end Quotient
+
 #print axioms den_pos
 #print axioms prim_zero
 #print axioms prim_derivative
@@ -517,5 +617,18 @@ end Audit
 #print axioms residue_small
 #print axioms forbidden_remainder
 #print axioms integer_filter
+#print axioms relation_projection
+#print axioms relation_right
+#print axioms cusp_minor
+#print axioms order_divides_two
+#print axioms signed_options
+#print axioms positive_one
+#print axioms positive_two
+#print axioms negative_one
+#print axioms negative_two
+#print axioms signs_force_last
+#print axioms quotient_eq
+#print axioms quotient_jacobian
+#print axioms fibre_degree
 
 end Contacts
