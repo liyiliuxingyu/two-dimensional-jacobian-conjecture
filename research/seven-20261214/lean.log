@@ -1,0 +1,4 @@
+'JCSeven.lowMultiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JCSeven.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JCSeven.passportBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JCSeven.zeroCluster' depends on axioms: [propext, Classical.choice, Quot.sound]
