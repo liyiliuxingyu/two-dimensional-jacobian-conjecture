@@ -1,0 +1,14 @@
+G187 leading equations [a, c, b**2 + 2*b + 10, 2*b + 4*d + 5]
+G187 leading equations [a**4 + 1480*a**2 + 9680, -59*a**2 + 164*b + 620, -21*a**3 + 655*a + 451*c, 215*a**2 + 164*d + 840]
+matrix (9, 9) rank 8 free [4]
+necessary at T^3 H**2 - 6*b/49 - 1/7
+matrix (8, 7) rank 6 free [6]
+T^2 obstruction -1032345*b/1229312 - 3428325/614656 coprime to b**2 + 2*b + 10
+matrix (9, 9) rank 8 free [4]
+(3,3) T^3 obstruction -135*b/7 - 2295/56
+matrix (9, 9) rank 8 free [4]
+necessary at T^3 H**2 + 3*H*a/14 + 15*a**2/8036 + 643/2009
+matrix (8, 7) rank 6 free [6]
+T^2 obstruction 19740779481450523189248000*a**2/4823609 + 129691065684481856381260800/4823609 coprime to a**4 + 1480*a**2 + 9680
+matrix (9, 9) rank 8 free [4]
+(3,3) T^3 obstruction -23895000*a**3/41 + 1116406800*a**2/287 - 156984480*a/41 + 7334400960/287
