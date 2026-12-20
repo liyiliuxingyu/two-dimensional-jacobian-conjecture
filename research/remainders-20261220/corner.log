@@ -1,0 +1,8 @@
+corner 6 2 size 9 pivot rank 1 identities 72
+corner 8 4 size 22 pivot rank 3 identities 320
+corner 9 3 size 21 pivot rank 2 identities 216
+corner 12 6 size 51 pivot rank 5 identities 1008
+corner 15 5 size 60 pivot rank 4 identities 900
+corner 14 4 size 46 pivot rank 1 identities 280
+Divergence identities checked 2796
+binomial power projections 32
