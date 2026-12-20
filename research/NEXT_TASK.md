@@ -1,5 +1,13 @@
 # 下一轮起点
 
+## 第二十七卷之后 · 2026-12-20
+
+从 research/20261220-relations 最新可复核提交另开独立分支。先读 [AGENTS](../AGENTS.md)、[证据范围](./relations-20261220/end27.md)、[复算说明](VERIFICATION.md)，重放 replay27.py。未解决一般猜想。
+
+1. 路线 A 重数先行。逐条复查 [G524](./relations-20261220/scaling27.md) 的 R 重提升、[G528](./relations-20261220/chart27.md) 的解析图、[G536](./relations-20261220/paired27.md) 的边界交换及 [G538](./relations-20261220/profile27.md) 的底值整除。另从函数域直接核验 [G541–542](./relations-20261220/surface27.md)。
+2. 路线 B 在 G542 的循环图计算 U、V 的雅可比因子。用第六卷 G53 和第八卷 G73 的适用条件检查每个轴的统一化。比较对角项消失、特殊纤维交数、真轴数和 H 的一般纤维。先试 q=5、p=7、m=3，再取消数值限制。保留多条像及高次数。
+3. 路线 C 对两个一次因子用 [G537](./relations-20261220/higher27.md) 的两个偏导和约化判别式的有限奇点，另从有限映射和非固有值集推广到更高投影次数。继续独立探索 G489 的常数一首次归零障碍。
+
 ## 第二十六卷之后 · 2026-12-20
 
 从 research/20261220-remainders 最新可复核提交另开独立分支。先读 [AGENTS](../AGENTS.md)、[证据范围](./remainders-20261220/end26.md)、[复算说明](VERIFICATION.md)，重放 replay26.py。一般猜想仍未解决。

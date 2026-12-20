@@ -1,5 +1,19 @@
 # 验证记录 · 2026-12-14
 
+## 第二十七卷 · 2026-12-20
+
+在仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5，以及 Lean 4.37.1 和匹配的 Mathlib。保持断言开启，配置 LEAN_PATH。
+
+~~~sh
+python -B research/relations-20261220/replay27.py
+python -B research/relations-20261220/replay27.py --previous
+python -B research/relations-20261220/replay27.py --large
+~~~
+
+- 本卷[常规重放](./relations-20261220/replay.log)及[逐项核对](./relations-20261220/verify.log)通过。[算术](./relations-20261220/arithmetic.log)、[截断系数](./relations-20261220/coefficients.log)、[终式模型](./relations-20261220/models.log)、[分歧](./relations-20261220/critical.log)及[正规图](./relations-20261220/normal.log)详见 G543。有限样本只核对指定恒等式和次数计算。
+- [Lean 源码](./relations-20261220/Relations.lean)的 [59 条声明](./relations-20261220/lean.log)通过。涉及代数、次数、循环同余和自交样例。尚未形式化复解析提升、几何分歧与整闭包的完整论证。
+- 本轮实跑第二十六卷 replay26.py --previous，[递归结果](./relations-20261220/previous.log)覆盖第十至第二十六卷常规记录。未重算可选的大矩阵。中文 ctexbook 双遍 XeLaTeX 成功，42 页，抽看封面与正规化章节。
+
 ## 第二十六卷 · 2026-12-20
 
 根目录使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 与匹配 Mathlib。保持断言开启并配置 LEAN_PATH。

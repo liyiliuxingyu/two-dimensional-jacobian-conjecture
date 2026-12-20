@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第二十七卷 · 终式曲线与二次关系
+
+[中文论文，42 页](research/relations-20261220/book.pdf) · [排版源](research/relations-20261220/book.tex) · [核验范围](research/relations-20261220/end27.md) · [继续研究](research/NEXT_TASK.md)
+
+- G517–526 对第二十六卷的辅助多项式 H 复查有理表示障碍，得到[全局最高权因子的重数公式](research/relations-20261220/product27.md)。若 V 对 C(U,H) 的次数小于 q 或 U 对 C(V,H) 的次数小于 p，则所有根组上的常数项有界性自动成立，最高部保留两个投影次数。
+- G527–539 在 V 对 C(U,H) 二次且 q≥3 时，分开一个二次因子与两个一次因子。证明[判别式的限制](research/relations-20261220/genus27.md)并[排除常数首系数](research/relations-20261220/higher27.md)。单个二次因子还要求 m 为至少三的奇数，(qm−1)/2 整除 p。
+- G540–544 给单因子剩余情形的[中间正规化](research/relations-20261220/surface27.md)及[局部自交例](research/relations-20261220/collision27.md)。五项精确计算、59 条 Lean 声明。书面论证仍需独立核查。
+
+**一般猜想尚未解决。** 这些条件仍允许部分二次扩张与更高次情形。
+
 ## 第二十六卷 · 矩形余式与辅助多项式
 
 [中文论文，51 页](research/remainders-20261220/book.pdf) · [排版源](research/remainders-20261220/book.tex) · [核验](research/VERIFICATION.md) · [未决问题](research/OPEN_PROBLEMS.md)
