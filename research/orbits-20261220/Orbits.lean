@@ -300,6 +300,66 @@ theorem reverse_degree {A B c d D : ℕ} (hc : B < c) (ha : B < A)
   omega
 end Axis
 
+section Primitive
+-- The two divisibilities obtained by differentiating a nonzero constant
+-- difference P^(a+1) - Q^(b+1).
+theorem no_parallel_cusps {P Q : ℚ[X]} {a b : ℕ} (ha : 0 < a) (hb : 0 < b)
+    (hp : P.natDegree ≠ 0) (hq : Q.natDegree ≠ 0)
+    (u : P^a ∣ derivative Q) (v : Q^b ∣ derivative P) : False := by
+  have hu := natDegree_le_of_dvd u (mt derivative_eq_zero.mp hq)
+  have hv := natDegree_le_of_dvd v (mt derivative_eq_zero.mp hp)
+  rw [natDegree_pow] at hu hv
+  have h₁ := natDegree_derivative_lt hp
+  have h₂ := natDegree_derivative_lt hq
+  have h₃ := Nat.le_mul_of_pos_left P.natDegree ha
+  have h₄ := Nat.le_mul_of_pos_left Q.natDegree hb
+  omega
+
+theorem product_support {m j n : ℕ} (hj : 5 ≤ j) (hn : 0 < n) (sz : m = j*n)
+    (s : ℕ) (moved : m ≤ s+n) : m < 2*s ∧ m < s+2*n := by
+  have z : 5*n ≤ m := by rw [sz];exact Nat.mul_le_mul_right n hj
+  omega
+
+theorem half_budget {m a b : ℕ} (_pos : 0 < m) (h₁ : m ≤ 2*a)
+    (h₂ : m ≤ 2*b) (bd : a+b < m) : False := by omega
+
+theorem cusp_count {r k : ℕ} (_hr : 0 < r) (budget : r*(2+k) < 4*r) :
+    k ≤ 1 := by
+  by_contra! h
+  nlinarith
+
+theorem binary_test : ∀ a b c d : ZMod 2,
+    (a ≠ c ↔ b = d) → (0 ≠ c ↔ 0 = d) → a = b := by decide
+
+theorem complementary_normals {V : Type*} [AddCommGroup V] [Module (ZMod 2) V]
+    (p q : V →ₗ[ZMod 2] ZMod 2) (c d : ZMod 2)
+    (comp : ∀ x, p x ≠ c ↔ q x = d) : p = q := by
+  apply LinearMap.ext
+  intro x
+  have h := comp 0
+  rw [map_zero, map_zero] at h
+  exact binary_test (p x) (q x) c d (comp x) h
+
+theorem complementary_of_budget {V : Type*} [Fintype V] [DecidableEq V]
+    (s t : Finset V)
+    (eq : s.card + t.card = Fintype.card V) (sep : Disjoint s t) :
+    ∀ x, x ∈ s ↔ x ∉ t := by
+  have u : s ∪ t = Finset.univ :=
+    Finset.eq_univ_of_card _ (by rw [Finset.card_union_of_disjoint sep,eq])
+  intro x
+  refine ⟨fun a b => (Finset.disjoint_left.mp sep) a b, ?_⟩
+  intro b
+  have hx : x ∈ s ∪ t := by rw [u]; simp
+  exact (Finset.mem_union.mp hx).resolve_right b
+
+theorem hodge_label {p b : ℚ} (hp : 4 ≤ p) (hb : 6 ≤ b)
+    (index_bound : b*p ≤ b+4*p) : False := by
+  nlinarith
+
+theorem ordered_cusp {g h k : ℕ} (locals : g = 6*h) (one : k ≤ 24*h) :
+    k ≤ 4*g := by omega
+end Primitive
+
 #print axioms divided_kernel
 #print axioms homogeneous_degree
 #print axioms homogeneous_eval
@@ -334,5 +394,14 @@ end Axis
 #print axioms quotient_sum
 #print axioms unramified_axis
 #print axioms reverse_degree
+#print axioms no_parallel_cusps
+#print axioms product_support
+#print axioms half_budget
+#print axioms cusp_count
+#print axioms binary_test
+#print axioms complementary_normals
+#print axioms complementary_of_budget
+#print axioms hodge_label
+#print axioms ordered_cusp
 
 end Orbits
