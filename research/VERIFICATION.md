@@ -1,5 +1,19 @@
 # 验证记录 · 2026-12-14
 
+## 第二十三卷 · 2026-12-20
+
+仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 和配套 Mathlib。保留断言，配置 LEAN_PATH。
+
+~~~sh
+python -B research/packets-20261220/replay23.py
+python -B research/packets-20261220/replay23.py --previous
+python -B research/packets-20261220/replay23.py --large
+~~~
+
+- [常规重放通过](./packets-20261220/replay.log)。[五项程序及摘要](./packets-20261220/verify.log) 含[截断及八行](./packets-20261220/envelope.log)、[另法与换底](./packets-20261220/independent.log)、[柱面](./packets-20261220/cylinder.log)、[按宽度交叉检查](./packets-20261220/fractions.log)、[反向样本](./packets-20261220/samples.log)。50760 次分裂检查只在所列范围核对两份实现。
+- [Packets.lean](./packets-20261220/Packets.lean) 的 [52 条依赖输出](./packets-20261220/lean.log) 只涉及标准依赖的子集。覆盖折线余项、分层互素、部分投影及不等式、低重数转移和抽象链。尚未形式化全部几何、微分方程和枚举。
+- [旧卷日志](./packets-20261220/previous.log) 分段核对。上一轮实跑 replay21.py --previous 的输出与第二十二卷 previous.log 逐字一致，本轮实跑 replay22.py 常规命令并核对两个摘要。两段按 replay22.py --previous 的输出格式合成，未另做一次完整递归。第二十卷大矩阵沿用[以往实测](./contact-20261220/large.log)。
+
 ## 第二十二卷 · 2026-12-20
 
 仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 和相配 Mathlib。保留断言，配置 LEAN_PATH。

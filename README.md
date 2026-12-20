@@ -1,5 +1,14 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第二十三卷 · 无穷远截断与多条分歧像
+
+[中文论文，48 页](research/packets-20261220/book.pdf) · [排版源](research/packets-20261220/book.tex) · [证据范围](research/packets-20261220/end23.md) · [复算](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
+
+**二维雅可比猜想仍未解决。** 本卷沿一般纤维复核无穷端计数。首系数只有一个不同根时，给出[共同截断上的片数](research/packets-20261220/packet23.md)。对多条分歧像，按各轴自己的截断位置计算[交矩阵](research/packets-20261220/contact23.md)。
+
+- 商上有二至四条长边极轴且全为二重、其余方向无真分歧、单值群在无序片对上传递时，推导至少一个有限像支不光滑。极阶和像允许不同。见[条件与初筛](research/packets-20261220/few23.md)及[八行手算](research/packets-20261220/manually23.md)。
+- 在独根、零纤维无分歧的条件下，[低重根与零线对应](research/packets-20261220/low23.md)，进而排除正整数差整除当前归一重数的情形。另从首面微分方程得[有理函数次数限制](research/packets-20261220/weights23.md)。这些手证、程序和局部形式化尚不能排除一般映射。
+
 ## 第二十二卷 · 分歧轴与无穷远交数
 
 [中文论文，69 页](research/ramification-20261220/book.pdf) · [排版源](research/ramification-20261220/book.tex) · [证据范围](research/ramification-20261220/end22.md) · [复算](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)

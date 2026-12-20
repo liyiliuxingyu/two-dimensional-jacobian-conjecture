@@ -4,8 +4,10 @@
 
 采用 [G366](../orbits-20261220/group21.md)，只假设原矩形的 $[y^{pB}]U$ 有唯一不同根 $c_0$，并取相应循环商，允许群阶 $d=1$。记
 $$
-  X=x-c_0,\quad t=X^d,\quad w=X(y-H_0(X))/d,\quad
+  \begin{gathered}
+  X=x-c_0,\quad t=X^d,\quad w=X(y-H_0(X))/d,\\
   \Delta=(A-B)/d,\quad \alpha=\Delta/B,\quad N=pB,\quad Q=qB .
+  \end{gathered}
 $$
 有 $dU\wedge dV=(dt/t)\wedge dw$，两目标属 $\mathbb C[t,t^{-1},w]$。以相反倍数缩放两目标使
 $$

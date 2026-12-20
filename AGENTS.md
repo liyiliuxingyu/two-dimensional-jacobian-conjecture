@@ -1,5 +1,12 @@
 # 二维雅可比猜想研究
 
+## 第二十三卷后的研究指令
+
+- 唯一持久化工作区为此 GitHub 仓库。第二十三卷在 research/20261220-packets，父卷头 694ece8。核对远端各分支、PR、历史、标签、Releases 及压缩包。沿最新可复核头另开分支，不改写前卷，向 main 提累计 PR，不擅自合并。
+- 先读[下一轮起点](research/NEXT_TASK.md)、[现状](research/STATUS.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[复算](research/VERIFICATION.md)、[失效方案](research/FAILED_APPROACHES.md)。从根目录运行 python -B research/packets-20261220/replay23.py。可加 --previous 递归重放旧卷常规输出，或另用 --large 复算第二十卷大矩阵。注明实际覆盖范围。
+- 同时复核[移动圆和片组](research/packets-20261220/packet23.md)、研究多条像及高次数伴随分量、从[正宽度首面](research/packets-20261220/weights23.md)或其他独立方向探索一般论证。分别写明何处需要独根、某一端无分歧、二重惯性、片对传递。每个轴和像的标号、次数和稳定子分别计算。
+- 优先精确计算，尽可能形式化并检查依赖，不使用证明占位或无证公理。每轮将推导、源码、验证日志、中文 ctexbook 和下一步存入仓库，更新本文件、README 和七项研究记录。发现错误明确影响范围，恢复被误排除的情形。完整一般证明或真实反例未经独立严格复核，不能宣布解决。
+
 ## 第二十二卷后的研究指令
 
 - 以此 GitHub 仓库为唯一持久化研究工作区。第二十二卷在 research/20261220-ramification，父提交 1f19ef2。核对远端分支、PR 头、提交、标签、Releases 和历史包。若有较新可复核头，从该头接续。每轮另开分支，向 main 提累计 PR，保留原件和全部历史，不擅自合并。
