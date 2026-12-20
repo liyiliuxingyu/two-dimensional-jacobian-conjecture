@@ -1,0 +1,7 @@
+'Nodes.simple_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nodes.rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nodes.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nodes.correction' depends on axioms: [propext, Quot.sound]
+'Nodes.projected' depends on axioms: [propext, Quot.sound]
+'Nodes.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nodes.even_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
