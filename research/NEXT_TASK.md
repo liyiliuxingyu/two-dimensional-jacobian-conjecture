@@ -1,5 +1,13 @@
 # 下一轮起点
 
+## 第二十八卷之后 · 2026-12-20
+
+从 research/20261220-vertical 最新可复核提交另开独立分支。先读 [AGENTS](../AGENTS.md)、[适用范围](./vertical-20261220/end28.md)、[验证说明](VERIFICATION.md)，重放 replay28.py。一般问题仍未解决。
+
+1. 路线 A 复查 [G551b](./vertical-20261220/plane28.md) 的平面判定与 [G565](./vertical-20261220/poles28.md) 的局部交数，重算 G555 的旋转与 G567 的商图。复核留数行，尤其分清 G569 的偶、奇下标。
+2. 路线 B 对 C>1 的首面在循环图上尝试降次。对多分量比较 [G550](./vertical-20261220/allocation28.md) 与 (551) 的类群、节点接触及真轴上 w 的次数。不预设分量相同或只有一条。
+3. 路线 C 从 [G560](./vertical-20261220/cubic28.md) 的三次伴随多项式微分方程入手，对所有次数研究系数估值及精确微分。对 [G569](./vertical-20261220/power28.md) 的一般 r 区分多项式解与 Laurent 解。保留前卷 Q27.3 及 G489 的一般任务。
+
 ## 第二十七卷之后 · 2026-12-20
 
 从 research/20261220-relations 最新可复核提交另开独立分支。先读 [AGENTS](../AGENTS.md)、[证据范围](./relations-20261220/end27.md)、[复算说明](VERIFICATION.md)，重放 replay27.py。未解决一般猜想。

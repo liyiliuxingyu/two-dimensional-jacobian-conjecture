@@ -1,5 +1,21 @@
 # 验证记录 · 2026-12-14
 
+## 第二十八卷 · 2026-12-20
+
+在仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 与匹配的 Mathlib，保持断言开启并配置 LEAN_PATH。
+
+~~~sh
+python -B research/vertical-20261220/replay28.py
+python -B research/vertical-20261220/replay28.py --matrix
+python -B research/vertical-20261220/replay28.py --previous
+python -B research/vertical-20261220/replay28.py --large
+~~~
+
+- [常规重放](./vertical-20261220/replay.log)及[六项比较](./vertical-20261220/verify.log)通过。见[局部轴](./vertical-20261220/axes.log)、[三次方程](./vertical-20261220/checks.log)、[加权秩](./vertical-20261220/rank.log)、[逐权传递](./vertical-20261220/border.log)、[单变量重算](./vertical-20261220/audit.log)与[一般极阶及五次方程](./vertical-20261220/quintic.log)。
+- [大矩阵](./vertical-20261220/ranklarge.log)与[逐权核对](./vertical-20261220/borderlarge.log)在权 47 分别给 6344 列满秩及商空间维数上界零。两法共用生成元。大算例遇到过可用内存不足，失败运行不计入证明。本轮最终运行 replay28.py --matrix 时，四份日志均按字节规范化后匹配，见[合并核对](./vertical-20261220/matrix.log)。
+- [Lean 源码](./vertical-20261220/Vertical.lean)的 [46 条声明](./vertical-20261220/lean.log)通过，依赖检查只列标准基础。未形式化全部几何推导、程序正确性或完整猜想。中文 ctexbook 双遍 XeLaTeX 生成 40 页，修复一处长公式与一个缺字后抽看第 1、4、24、38、39 页。
+- 从上卷提交的常规重放输出和历史日志摘要生成[递归预期值](./vertical-20261220/previous.log)，本卷另核对上卷常规重放。重跑第十至第二十七卷耗时较长，一次遇到内存错误，另一次未留下可用输出。新一次递归结果在后续研究记录中单列，不在这里计入已通过项。 可选的第二十卷大矩阵本轮未重算。
+
 ## 第二十七卷 · 2026-12-20
 
 在仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5，以及 Lean 4.37.1 和匹配的 Mathlib。保持断言开启，配置 LEAN_PATH。

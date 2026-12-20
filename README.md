@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第二十八卷 · 两条特殊分量与循环图
+
+[中文论文，40 页](research/vertical-20261220/book.pdf) · [排版源](research/vertical-20261220/book.tex) · [证据范围](research/vertical-20261220/end28.md) · [下一轮起点](research/NEXT_TASK.md)
+
+- 复核前卷的伸缩计数与中间正规化。在投影次数为二且小于 q、最高部为一个二次因子的情形，证明[真分歧轴的交数分配](research/vertical-20261220/allocation28.md)和[节点接触阶约束](research/vertical-20261220/nodes28.md)。
+- 若特殊纤维恰有两条分量，证明删去真轴后为平面，给出[新矩形与极阶](research/vertical-20261220/poles28.md)、[首面整除](research/vertical-20261220/divisor28.md)及[循环图特征标限制](research/vertical-20261220/character28.md)。在 C=1 时得到[幂次行列式](research/vertical-20261220/power28.md)和[留数约束](research/vertical-20261220/residue28.md)。
+- 在上述两分量及 r=1 的条件下，只可能 m=3 或 m=5。排除 m=3 且 q 属于 3、5、7、9、11、13 的各行，以及 m=5 且 q=3。[精确秩证书](research/vertical-20261220/rank28.md)仅覆盖列明的次数。
+
+**一般猜想尚未解决。** 六项 Python 核对及 46 条 Lean 声明覆盖部分算术和代数步骤。
+
 ## 第二十七卷 · 终式曲线与二次关系
 
 [中文论文，42 页](research/relations-20261220/book.pdf) · [排版源](research/relations-20261220/book.tex) · [核验范围](research/relations-20261220/end27.md) · [继续研究](research/NEXT_TASK.md)
