@@ -1,0 +1,9 @@
+cusp leading residual -a*(2*t + v)/3
+signed order 1 degree 2 exponent 3 h0 -k - 1 delta k + 3
+signed order 2 degree 4 exponent 1 h0 1 - 2*k delta 2*k
+signed order -1 degree 2 exponent -7 h0 k - 5 delta k - 7
+signed order -2 degree 4 exponent -9 h0 2*k - 15 delta 2*k - 16
+quotient H factor -27 Jacobian -27
+pole coefficient pair -3 -9*r3
+linear coefficient 27*r1
+first varying coefficient derivative 81
