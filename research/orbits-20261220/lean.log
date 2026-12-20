@@ -41,3 +41,8 @@
 'Orbits.complementary_of_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Orbits.hodge_label' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Orbits.ordered_cusp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbits.double_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbits.two_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbits.half_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbits.matching_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbits.hodge_det' depends on axioms: [propext, Classical.choice, Quot.sound]

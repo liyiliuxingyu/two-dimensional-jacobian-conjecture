@@ -360,6 +360,67 @@ theorem ordered_cusp {g h k : ℕ} (locals : g = 6*h) (one : k ≤ 24*h) :
     k ≤ 4*g := by omega
 end Primitive
 
+section Matchings
+variable {K : Type*} [Field K] [CharZero K]
+
+-- G374: two distinct double roots of X^n + a X + b force a=b=0.
+omit [CharZero K] in
+theorem double_root {n : ℕ} (hn : 3 ≤ n) (a b x : K)
+    (f : x^n+a*x+b = 0) (g : (n:K)*x^(n-1)+a = 0) :
+    ((n:K)-1)*a*x+(n:K)*b = 0 := by
+  have e : x^n = x^(n-1)*x := by
+    rw [← pow_succ, Nat.sub_add_cancel (show 1 ≤ n by omega)]
+  rw [e] at f
+  linear_combination (n:K)*f - x*g
+
+theorem two_double {n : ℕ} (hn : 3 ≤ n) {a b x y : K} (hxy : x ≠ y)
+    (f : x^n+a*x+b = 0) (g : (n:K)*x^(n-1)+a = 0)
+    (f' : y^n+a*y+b = 0) (g' : (n:K)*y^(n-1)+a = 0) : a = 0 ∧ b = 0 := by
+  have hx := double_root hn a b x f g
+  have hy := double_root hn a b y f' g'
+  have h : ((n:K)-1)*a*(x-y) = 0 := by linear_combination hx - hy
+  have t : (n:K) ≠ 1 := by exact_mod_cast (show n ≠ 1 by omega)
+  have r := (mul_eq_zero.mp ((mul_eq_zero.mp h).resolve_right (sub_ne_zero.mpr hxy))).resolve_left
+    (sub_ne_zero.mpr t)
+  refine ⟨r, ?_⟩
+  have c : (n:K) ≠ 0 := by exact_mod_cast (show n ≠ 0 by omega)
+  simpa [r,c] using hx
+
+theorem half_obstruction {b c θ : ℚ}
+    (h : 6 ≤ b) (k : 0 ≤ θ) (m : θ < 1) (c1 : c ≤ 1)
+    (bound : b ≤ (4+2*θ)*c) : False := by
+  nlinarith [mul_le_mul_of_nonneg_left c1 k]
+
+theorem matching_mean {w z θ t k r α β : ℚ} (e : r = w-θ*z)
+    (a : α = (1-θ)/4-k/t+β) :
+    (z-w)/4 - k*z/t + β*z = α*z-r/4 := by
+  rw [a,e]
+  ring
+
+-- Positivity of a two-dimensional quadratic form forces its determinant.
+theorem hodge_det {a b v c : ℚ} (hv : 0 < v)
+    (form : ∀ x y : ℚ, 0 ≤ a*x^2 + 2*c*v*x*y + b*v*y^2) :
+    0 ≤ a ∧ 0 ≤ b ∧ c^2*v ≤ a*b := by
+  have a0 : 0 ≤ a := by simpa using form 1 0
+  have b0 : 0 ≤ b*v := by simpa using form 0 1
+  have b1 : 0 ≤ b := nonneg_of_mul_nonneg_left b0 hv
+  refine ⟨a0,b1,?_⟩
+  by_cases hz : a = 0
+  · have ck : c = 0 := by
+      by_contra h
+      have q := form (-(b+1)/(2*c)) 1
+      rw [hz] at q
+      have e : 2*c*v*(-(b+1)/(2*c)) = -(b+1)*v := by
+        field_simp
+      rw [e] at q
+      linarith
+    simp [hz,ck]
+  · have ha := lt_of_le_of_ne a0 (Ne.symm hz)
+    have q := form (c*v) (-a)
+    apply le_of_mul_le_mul_left _ (show 0 < a*v by positivity)
+    linarith
+end Matchings
+
 #print axioms divided_kernel
 #print axioms homogeneous_degree
 #print axioms homogeneous_eval
@@ -403,5 +464,10 @@ end Primitive
 #print axioms complementary_of_budget
 #print axioms hodge_label
 #print axioms ordered_cusp
+#print axioms double_root
+#print axioms two_double
+#print axioms half_obstruction
+#print axioms matching_mean
+#print axioms hodge_det
 
 end Orbits
