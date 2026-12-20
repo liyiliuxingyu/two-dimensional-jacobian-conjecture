@@ -1,0 +1,8 @@
+G312 Wronskian primary degree 5
+G312 first resultant 14400*(z - 2)*(2*z - 3)*(3*z - 4)
+G313 r=h+l+1 j h + 1 negative coefficients 136 constant -72290921472
+G313 r=h+l+1 j 2*h + l + 2 negative coefficients 121 constant -114322752
+G314 Delta degree 30 rational roots [2/3, 1, 8/7, 4/3, 3/2, 2] in range []
+G314 late pair degree 65 rational roots [1/3, 1/2, 2/3, 8/7, 9/7, 4/3, 3/2, 2, 3, 4] in range [9/7]
+G314 exceptional leading ratio 9/7, j=6: gcd degree 0
+G312–314 determinant, inhomogeneous kernel and forcing identities checked
