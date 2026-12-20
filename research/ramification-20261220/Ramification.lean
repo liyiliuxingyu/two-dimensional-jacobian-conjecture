@@ -294,6 +294,194 @@ theorem rotation_coeff [CharZero F] {P Q : ℕ → F[X]} {E : ℕ}
 
 end Pencil
 
+section Bounds
+
+theorem slope_mono {ι : Type*} [Fintype ι] (a : ι → ℚ)
+    (x y : ℚ) (h : x + ∑ i, min x (a i) = y + ∑ i, min y (a i)) :
+    x = y := by
+  have aux : ∀ u v : ℚ, u < v →
+      u + ∑ i, min u (a i) < v + ∑ i, min v (a i) := by
+    intro u v huv
+    refine add_lt_add_of_lt_of_le huv (sum_le_sum ?_)
+    intro i _
+    exact min_le_min huv.le le_rfl
+  exact le_antisymm (le_of_not_gt (fun g => (aux y x g).ne h.symm))
+    (le_of_not_gt (fun g => (aux x y g).ne h))
+
+theorem short_root {n R l v : ℤ} (hr : 2 ≤ R) (h : R ≤ n)
+    (hv : R ≤ v) (hl : n*v ≤ l)
+    (ineq : n*R*(l-1) ≤ (R-1)*(n+1)*l) :
+    n=R ∧ v=R ∧ l=R^2 := by
+  have hn : 0 < n := by omega
+  have hl' : n*R ≤ l := (mul_le_mul_of_nonneg_left hv hn.le).trans hl
+  have lp : 0 < l := lt_of_lt_of_le (mul_pos hn (by omega)) hl'
+  have g : (n-R)*l ≤ 0 := by nlinarith
+  have hn' : n=R := by
+    by_contra H
+    exact (not_lt_of_ge g) (mul_pos (by omega) lp)
+  have hx : l=n*R := by nlinarith [mul_nonneg (sub_nonneg.mpr h) lp.le]
+  have he : v=R := by nlinarith
+  exact ⟨hn', he, by rw [hx,hn',sq]⟩
+
+theorem zero_count {T k K R : ℤ} (hr : 0 < R)
+    (h : R*T-(R-1) < k*R*K) : T ≤ k*K := by
+  by_contra e
+  have w : k*K + 1 ≤ T := by omega
+  nlinarith [mul_le_mul_of_nonneg_left w hr.le]
+
+theorem orbit_count {R T J K S : ℤ} (hr : 2 ≤ R)
+    (h : (R-1)*J ≤ R^2)
+    (l : R*T-J ≤ S) (u : S < R*K) : T ≤ K+1 := by
+  have j : J ≤ 2*R := by
+    by_contra e
+    have g : 2*R < J := by omega
+    nlinarith [mul_lt_mul_of_pos_left g (show 0 < R-1 by omega)]
+  have t : T < K+2 := by
+    by_contra e
+    nlinarith [mul_le_mul_of_nonneg_left (not_lt.mp e) (show 0 ≤ R by omega)]
+  omega
+
+theorem orbit_count_zero {R T J K S : ℤ} (hr : 2 ≤ R)
+    (h : (R-1)*J+1 ≤ R^2)
+    (l : R*T-J-(R-1) ≤ S) (u : S < R*K) : T ≤ K+1 := by
+  have j : J ≤ R+1 := by
+    by_contra e
+    have g : R+1 < J := by omega
+    nlinarith [mul_lt_mul_of_pos_left g (show 0 < R-1 by omega)]
+  by_contra e
+  nlinarith [mul_le_mul_of_nonneg_left (show K+2 ≤ T by omega) (show 0 ≤ R by omega)]
+
+theorem discriminant (p q K v : ℤ) :
+    (p*K-K)*(q*K)-(K-v)*(p*K-v)-(v-1)*(p*K+1)-(p*K-1)
+    = (p*q-p-q)*K^2+v*(K-v-1)+2 := by ring
+
+theorem delta_lower {K v a : ℤ} (ha : 1 ≤ a)
+    (hv : 2 ≤ v) (h : 2*v ≤ K) :
+    K*(K+1) ≤ a*K^2 + v*(K-v-1)+2 := by
+  nlinarith [mul_nonneg (show 0 ≤ v-1 by omega) (show 0 ≤ K-v-2 by omega),
+    mul_le_mul_of_nonneg_right ha (sq_nonneg K)]
+
+theorem delta_equal {K v a : ℤ} (ha : 1 ≤ a)
+    (hv : 2 ≤ v) (h : 2*v ≤ K)
+    (u : a*K^2 + v*(K-v-1)+2 ≤ K*(K+1)) :
+    v = 2 ∧ K = 4 ∧ a = 1 := by
+  have d : (v-1)*(K-v-2) ≤ 0 := by
+    nlinarith [mul_le_mul_of_nonneg_right ha (sq_nonneg K)]
+  have b : K-v-2 ≤ 0 := by
+    by_contra H
+    exact d.not_gt (mul_pos (by omega) (by omega))
+  have he : v=2 := by omega
+  have hk : K=4 := by omega
+  rw [he,hk] at u
+  refine ⟨he,hk,?_⟩
+  norm_num at u
+  omega
+
+theorem ordinary_immersed {K T k : ℤ} (hk : 1 ≤ k) (hK : 1 ≤ K)
+    (ht : 1 ≤ T) (le : T ≤ k*K)
+    (ineq : K*(K+1)*k*(2*k-1) ≤ T*(T-1)) : False := by
+  have m : T*(T-1) ≤ k*K*(k*K-1) :=
+    mul_le_mul le (by omega) (by omega) (by omega)
+  have g : k*K*(k*K-1) < K*(K+1)*k*(2*k-1) := by
+    have d : k*K-1 < (K+1)*(2*k-1) := by
+      nlinarith [mul_nonneg (show 0 ≤ k-1 by omega) (show 0 ≤ K by omega)]
+    have f : 0 < k*K := mul_pos (by omega) (by omega)
+    nlinarith [mul_lt_mul_of_pos_left d f]
+  exact g.not_ge (ineq.trans m)
+
+end Bounds
+
+section Cusp
+
+-- Shift the five real bounds to the edge K=4, leaving positive coefficients.
+def Fmany (x : ℚ) : ℚ := 2*(x-2)^2/3+4*x^2/9
+
+theorem many_other {K : ℚ} (hk : 4 ≤ K) :
+    Fmany (K+7/2) < 3*K^2 := by
+  unfold Fmany
+  nlinarith [sq_nonneg (K-4)]
+
+theorem many_small {K : ℚ} (hk : 4 ≤ K) :
+    Fmany (24/37*(K+7/2)) < K*(K+1) := by
+  unfold Fmany
+  nlinarith [sq_nonneg (K-4)]
+
+theorem one_high {K : ℚ} (hk : 4 ≤ K) : 2*(K+2)^2 < 5*K^2 := by
+  nlinarith [sq_nonneg (K-4)]
+
+theorem one_other {K : ℚ} (hk : 4 ≤ K) :
+    2*(3*(K+5)/4-2)^2 < 3*K^2 := by
+  nlinarith [sq_nonneg (K-4)]
+
+theorem one_small {K : ℚ} (hk : 16 ≤ K) :
+    2*(24*K+46)^2 < 37^2*K*(K+1) := by
+  nlinarith [sq_nonneg (K-16)]
+
+theorem one_ordinary {K : ℚ} (hk : 5 ≤ K) :
+    2*(24*K+22)^2 < 37^2*K*(K+1) := by
+  nlinarith [sq_nonneg (K-5)]
+
+theorem one_large_R {K : ℚ} (hk : 9 ≤ K) :
+    2*(96*K+170)^2 < 155^2*K*(K+1) := by
+  nlinarith [sq_nonneg (K-9)]
+
+theorem remaining_table {K t : ℤ} (ht : 0 ≤ t)
+    (row : K=4 ∨ K=6 ∨ K=8 ∨ K=10 ∨ K=12 ∨ K=14)
+    (ineq : (28*K-1)*t ≤ 18*K^2+34*K+2)
+    (h : K^2+2*K-4 ≤ 2*t^2) : K=6 ∧ t=5 := by
+  rcases row with h4 | h6 | h8 | h10 | h12 | h14 <;> subst K <;> norm_num at ineq h ⊢
+  · nlinarith [show t ≤ 3 by omega]
+  · have g : 5 ≤ t := by
+      by_contra r
+      have u : t ≤ 4 := by omega
+      nlinarith
+    omega
+  · nlinarith [show t ≤ 6 by omega]
+  · nlinarith [show t ≤ 7 by omega]
+  · nlinarith [show t ≤ 8 by omega]
+  · nlinarith [show t ≤ 10 by omega]
+
+theorem final_row (T S : ℤ) (hT : T=4) (hS : S=2*(T-1))
+    (outer : (5*(12-1)-1)*7 ≤ 6*((12-2)*(9+T-S)-(12-T))) : False := by
+  subst T
+  subst S
+  norm_num at outer
+
+theorem truncate_square {n : ℚ} (hp : 0 < n)
+    (L a : ℚ) : -(n*L+a)/n = (-a/n-n+1)-(L+1-n) := by
+  field_simp
+  ring
+
+theorem early_delta (p q B l : ℤ) :
+    (p*B-B)*(q*B)-(B-1)*(p*B-l)-p*B+1 =
+      (p*q-p-q)*B^2+l*(B-1)+1 := by ring
+
+theorem single_early {B M l a : ℤ} (hb : 2 ≤ B) (ha : 1 ≤ a)
+    (hl : 2 ≤ l) (hm : 4 ≤ M) (U : M ≤ B+2)
+    (h : 2*(a*B^2 + l*(B-1)+1) ≤
+        (1-l)*((M-2)*(M-3))+2*(M-1)*(M-2)) : False := by
+  have f : 0 ≤ (M-2)*(M-3) := mul_nonneg (by omega) (by omega)
+  have g : (1-l)*((M-2)*(M-3)) ≤ 0 := mul_nonpos_of_nonpos_of_nonneg (by omega) f
+  have d : (M-1)*(M-2) ≤ (B+1)*B :=
+    mul_le_mul (by omega) (by omega) (by omega) (by omega)
+  nlinarith [mul_le_mul_of_nonneg_right ha (sq_nonneg B),
+    mul_le_mul_of_nonneg_right hl (show 0 ≤ B-1 by omega)]
+
+theorem two_fibres {T S a : ℚ} (h : a*S ≥ a+(T-1)/2)
+    {T' S' b : ℚ} (h' : b*S' ≥ b+(T'-1)/2)
+    (p : a+b=1) : (T+T')/2 ≤ a*S+b*S' := by linarith
+
+theorem two_fibres_q2 {p M B T : ℚ} (hp : 0 < p) (hb : 1 < B)
+    (sum : M=T+2) (h : B ≤ T)
+    (outer : (p+2-1/B)*M ≤ 2*p*(B-T/2)) : False := by
+  have g : 1/B ≤ 1 := by
+    rw [div_le_iff₀ (by linarith : (0:ℚ) < B)]
+    linarith
+  nlinarith [mul_le_mul_of_nonneg_right g (show 0 ≤ M by linarith),
+    mul_le_mul_of_nonneg_left h hp.le, congrArg (fun z : ℚ => p*z) sum]
+
+end Cusp
+
 #print axioms one_stabilizer
 #print axioms only_stabilizer
 #print axioms residual_length
@@ -313,5 +501,28 @@ end Pencil
 #print axioms second_projection
 #print axioms cross_projection
 #print axioms rotation_coeff
+#print axioms slope_mono
+#print axioms short_root
+#print axioms zero_count
+#print axioms orbit_count
+#print axioms orbit_count_zero
+#print axioms discriminant
+#print axioms delta_lower
+#print axioms delta_equal
+#print axioms ordinary_immersed
+#print axioms many_other
+#print axioms many_small
+#print axioms one_high
+#print axioms one_other
+#print axioms one_small
+#print axioms one_ordinary
+#print axioms one_large_R
+#print axioms remaining_table
+#print axioms final_row
+#print axioms truncate_square
+#print axioms early_delta
+#print axioms single_early
+#print axioms two_fibres
+#print axioms two_fibres_q2
 
 end Ramification
