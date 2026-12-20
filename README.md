@@ -1,5 +1,16 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第二十卷 · 中间覆盖与矩形下降
+
+[中文论文，72 页](research/contact-20261220/book.pdf) · [排版源](research/contact-20261220/book.tex) · [本卷结论与审查边界](research/contact-20261220/end20.md) · [验证](research/VERIFICATION.md) · [下一轮起点](research/NEXT_TASK.md)
+
+**二维雅可比猜想仍未解决。** 设矩形归约后两目标的顶点为 $p(A,B),q(A,B)$，$p>q>1$ 互素，$A>B>0$。
+
+- [矩形下降](research/contact-20261220/shrink20.md) 表明，固定 $p,q$ 后选 $A+B$ 最小的假想反例，每个真中间域上方必为[循环扩张](research/contact-20261220/cyclic20.md)。证明依赖第十八卷的纤维化，仍需独立复核。[自同构判据](research/contact-20261220/symmetry20.md) 则不需最小性。
+- 对一般反例，按[中间域的两类边界](research/contact-20261220/intermediate20.md) 建立[整数矩阵与秩公式](research/contact-20261220/transfer20.md)。从源向下次数三的真中间层须有未分歧的第二类原边界，见[尖点商排除](research/contact-20261220/pole20.md)。
+- 对[两图系统](research/contact-20261220/cover20.md)，求出置换群、开根后的中间域和[伴随分量的交数](research/contact-20261220/balance20.md)。[单位根引理](research/contact-20261220/unity20.md) 有 [Lean 验证](research/contact-20261220/Contacts.lean)。
+- 短边六、长边三十的甲行[排除前八个整数参数](research/contact-20261220/finite20.md)。其余无限族仍开放。各章有分立假设，局部反例和有限秩证书均不能单独决定原猜想。
+
 ## 第十九卷 · 接触阶与一元多项式系统
 
 [中文论文，96 页](research/square-20261219/book.pdf) · [排版源](research/square-20261219/book.tex) · [结论与复核范围](research/square-20261219/end19.md) · [验证说明](research/VERIFICATION.md) · [下一轮起点](research/NEXT_TASK.md)

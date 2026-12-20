@@ -1,5 +1,19 @@
 # 验证记录 · 2026-12-14
 
+## 第二十卷 · 2026-12-20
+
+在仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 与匹配的 Mathlib。配置 LEAN_PATH，保留断言。完整命令如下。
+
+~~~sh
+python -B research/contact-20261220/replay20.py --previous --large
+~~~
+
+- 本卷[常规重放](./contact-20261220/replay.log)已通过。[八项程序](./contact-20261220/verify.py)逐字比较各日志，记录[逐项摘要](./contact-20261220/verify.log)。另查 [symmetry20.py](./contact-20261220/symmetry20.py) 的[构造样本](./contact-20261220/symmetry.log)和 [Lean 实测输出](./contact-20261220/lean.log)。[前卷递归入口](./contact-20261220/previous.log)已单独通过，向前覆盖第十至十九卷的常规重放。
+- [layers](./contact-20261220/layers20.py) 与 [matrix](./contact-20261220/matrix20.py) 对首项与线性结式分别核验。[fixed](./contact-20261220/fixed20.py) 直接比较行列式并排除前七个整数。--large 另用 [blocks](./contact-20261220/blocks20.py) 复算 $r=8$，两个素域的首矩阵均为 $41069\times38684$，秩均为 $38684$。见[实测日志](./contact-20261220/large.log)与 [G315c](./contact-20261220/finite20.md)。分块实测工作集约 3.6 GiB，普通双精度点积仅用于界内整数乘加，秩在有限域计算。另对 80 个矩阵、两种宽度与 FLINT 比较，复现 $r=6$ 的全部结果。
+- [geometry](./contact-20261220/geometry20.py)、[ends](./contact-20261220/ends20.py)、[audit](./contact-20261220/audit20.py)、[transfer](./contact-20261220/transfer20.py) 分别核对局部式及交长、无穷端、逆图和三次商恒等式。样本和符号恒等式不代替几何证明。
+- [Contacts.lean](./contact-20261220/Contacts.lean) 实测 79 项声明均列印依赖，仅出现标准逻辑、商类型依赖及无依赖。覆盖 G328 的单位根结论、G340 四行整除、G341 代数恒等式、G344 多项式 Hamilton 迭代次数界及部分早期计算。未形式化整体曲面归约。
+- 在本卷目录运行 python -B make_chapters.py 后用 XeLaTeX 三次编译 book.tex。成书 72 页，已核对关键公式、目录和末页，无越界、缺字或未定义引用。
+
 ## 第十九卷 · 2026-12-19
 
 在仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、Lean 4.37.1 和匹配的 Mathlib。配置 LEAN_PATH，保持断言开启。完整命令如下。

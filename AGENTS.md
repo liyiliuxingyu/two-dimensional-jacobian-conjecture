@@ -1,5 +1,12 @@
 # 二维雅可比猜想研究
 
+## 第二十卷后的研究指令
+
+- GitHub 仓库是唯一持久化工作区。第二十卷在 research/20261220-contact，从第十九卷 fed64d5 接续。先核对远端分支、PR 头、父提交、Releases、标签和历史压缩档。沿最新可复核的研究头另开分支，向 main 提累计 PR。保留旧材料、历史和失败记录，未经授权不合并或改写。
+- 先读[下一轮起点](research/NEXT_TASK.md)、[现状](research/STATUS.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)、[失败方案](research/FAILED_APPROACHES.md)。从仓库根运行 python -B research/contact-20261220/replay20.py --previous。另用 --large 复算八变量矩阵，可分开运行以降低并发内存使用。
+- 同步推进三条路线。独立核查 [G343–345](research/contact-20261220/base20.md) 中间开曲面纤维化、目标次数比、换底与矩形。对高次数伴随分量检查 [G325–328](research/contact-20261220/ends20.md) 及 [G340–342](research/contact-20261220/torus20.md) 的缺点计数。一般方向不预设曲线、次数、边界数或原映射有自同构。
+- 优先用精确计算，检查 Lean 实际依赖，禁止证明占位或新增未证公理。每轮保存推导、源码、实测日志和中文 ctexbook，更新本文件、README 及七项研究入口。指出错误并恢复对应候选。一般证明或真实反例未经严格独立复核，不宣布解决。
+
 ## 第十九卷后的研究指令
 
 - 此 GitHub 仓库是唯一持久化工作区。第十九卷在 research/20261219-square，从第十八卷 6b29b28 续建。续研先核对远端分支、提交父链、PR、标签、Releases 及历史压缩档。在最新可复核提交上另开独立分支，向 main 提累计 PR。未经授权不合并、不改写历史、不覆盖旧材料。
