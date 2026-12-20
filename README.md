@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第二十二卷 · 分歧轴与无穷远交数
+
+[中文论文，69 页](research/ramification-20261220/book.pdf) · [排版源](research/ramification-20261220/book.tex) · [证据范围](research/ramification-20261220/end22.md) · [复算](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
+
+**二维雅可比猜想仍未解决。** 本卷研究有限正规化上分歧轴的交数，按同一套片标号比较多条轴。另给出一个[本原覆盖的临界纤维判据](research/ramification-20261220/pencil22.md)，其证明不要求唯一分歧像。
+
+固定目标次数比使矩形两边之和最小，再除去函数域的自同构群。如果余下的覆盖只有一条真分歧像，且经线只含换位和不动点，则本卷推导其本原参数两个导数的公因子次数至少为三。详见 [G393](research/ramification-20261220/single22.md)、[G405](research/ramification-20261220/unique22.md)、[G412](research/ramification-20261220/polygon22.md)。下界针对有限参数处切向消失的总阶。证明含几何手证和有界枚举，仍须独立复核。多像、高阶惯性及更大切向消失均未排除。
+
 ## 第二十一卷 · 极轴分离与本原单值群
 
 [中文论文，66 页](research/orbits-20261220/book.pdf) · [排版源](research/orbits-20261220/book.tex) · [结论与证据范围](research/orbits-20261220/end21.md) · [复算记录](research/VERIFICATION.md) · [下一轮起点](research/NEXT_TASK.md)

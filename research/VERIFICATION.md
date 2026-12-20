@@ -1,5 +1,19 @@
 # 验证记录 · 2026-12-14
 
+## 第二十二卷 · 2026-12-20
+
+仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 和相配 Mathlib。保留断言，配置 LEAN_PATH。
+
+~~~sh
+python -B research/ramification-20261220/replay22.py
+python -B research/ramification-20261220/replay22.py --previous
+python -B research/ramification-20261220/replay22.py --large
+~~~
+
+- [六项程序](./ramification-20261220/verify.log) 含 [15 条恒等式与局部样本](./ramification-20261220/checks.log)、[8834 组初筛](./ramification-20261220/one.log)、[十个范围界及两类输入](./ramification-20261220/two.log)、[终点递推](./ramification-20261220/polygon.log)、[放宽条件的递推](./ramification-20261220/checkpath.log)与[逐起点交叉检查](./ramification-20261220/cross.log)。35 个起点共 99 行，分别有 42 和 61 对，均无命中。两份程序的数学前提部分相同。
+- [Ramification.lean](./ramification-20261220/Ramification.lean) 的 [58 条依赖输出](./ramification-20261220/lean.log) 只用标准依赖的子集。包括 G397b 的多项式归纳和 G408–409 的十个范围界。未形式化全部推导或枚举。[本卷常规复算](./ramification-20261220/replay.log) 已通过。
+- 本轮实际从上卷入口运行 replay21.py --previous，递归重放第十至二十一卷常规输出通过。见[实测日志](./ramification-20261220/previous.log)。 第二十卷大矩阵为独立可选项，本卷沿用前次已核验的 [large.log](./contact-20261220/large.log)。
+
 ## 第二十一卷 · 2026-12-20
 
 仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 和相配 Mathlib。保留断言，配置 LEAN_PATH。三个命令依次为常规、历史和前卷大矩阵，可分别运行。
