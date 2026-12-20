@@ -71,6 +71,71 @@ theorem strict_step {m a g D T : ℚ} (hd : 0 < D) (ht : 0 < T)
 
 end Outer
 
+section Recursion
+
+def step (r k P Q : ℤ) : ℤ × ℤ :=
+  (P+k*(r*P-Q), Q+k*r*(r*P-Q))
+
+theorem fixed_difference (r k P Q : ℤ) :
+    r*(step r k P Q).1-(step r k P Q).2 = r*P-Q := by
+  unfold step
+  dsimp
+  ring
+
+theorem inverse_step (r k P Q : ℤ) :
+    step r (-k) (step r k P Q).1 (step r k P Q).2 = (P,Q) := by
+  unfold step
+  apply Prod.ext <;> dsimp <;> ring
+
+theorem determinant (r k : ℤ) :
+    (1+k*r)*(1-k*r)+k^2*r^2 = 1 := by ring
+
+theorem next_difference (r s k P Q : ℤ) :
+    s*(step r k P Q).1-(step r k P Q).2 =
+      r*P-Q+(s-r)*(step r k P Q).1 := by
+  linear_combination fixed_difference r k P Q
+
+-- A Bezout certificate is transported at each layer.
+theorem preserve_primitive {P Q : ℤ} (r k : ℤ)
+    (h : ∃ a b : ℤ, a*P + b*Q = 1) :
+    ∃ a b : ℤ, a*(step r k P Q).1+b*(step r k P Q).2=1 := by
+  obtain ⟨a,b,h⟩ := h
+  refine ⟨a*(1-k*r)-b*k*r^2, a*k+b*(1+k*r), ?_⟩
+  unfold step
+  dsimp
+  linear_combination h
+
+def run : List (ℤ × ℤ) → ℤ × ℤ
+  | [] => (1,0)
+  | (r,k)::xs => step r k (run xs).1 (run xs).2
+
+theorem primitive_run (xs : List (ℤ × ℤ)) :
+    ∃ a b : ℤ, a*(run xs).1 + b*(run xs).2 = 1 := by
+  induction xs with
+  | nil => exact ⟨1,0,by norm_num [run]⟩
+  | cons rk xs ih =>
+    rcases rk with ⟨r,k⟩
+    exact preserve_primitive r k ih
+
+theorem content {g P Q : ℤ} (h : ∃ a b : ℤ, a*P+b*Q=1) (c : ℤ) :
+    c ∣ g*P ∧ c ∣ g*Q ↔ c ∣ g := by
+  obtain ⟨a,b,h⟩ := h
+  constructor
+  · rintro ⟨⟨x,hx⟩,⟨y,hy⟩⟩
+    refine ⟨a*x+b*y,?_⟩
+    linear_combination a*hx + b*hy - g*h
+  · intro w
+    exact ⟨dvd_mul_of_dvd_left w P, dvd_mul_of_dvd_left w Q⟩
+
+theorem disk_count (b c u : ℤ) (hc : c ≤ b) (hu : 0 ≤ u)
+    (he : 2*c-2*u-b=b) : c=b ∧ u=0 := by omega
+
+theorem degree_count {g j h m r s : ℤ} (hh : h = g*r) (hm : m = g*s)
+    (h₂ : 0 < r) (h₃ : 0 < s) (hj : 0 < j) :
+    0 < j*r ∧ 0 < j*s ∧ h*(j*s)=m*(j*r) := by
+  exact ⟨mul_pos hj h₂, mul_pos hj h₃, by rw [hh,hm]; ring⟩
+end Recursion
+
 #print axioms defect_increment
 #print axioms defect_nonneg
 #print axioms cap_cost
@@ -80,5 +145,14 @@ end Outer
 #print axioms endpoint_pair
 #print axioms state_drop
 #print axioms strict_step
+#print axioms fixed_difference
+#print axioms inverse_step
+#print axioms determinant
+#print axioms next_difference
+#print axioms preserve_primitive
+#print axioms primitive_run
+#print axioms content
+#print axioms disk_count
+#print axioms degree_count
 
 end Packets
