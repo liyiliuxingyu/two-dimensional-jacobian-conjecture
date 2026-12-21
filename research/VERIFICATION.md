@@ -1,5 +1,13 @@
 # 验证记录 · 2026-12-14
 
+## 第三十六卷 · 2026-12-21
+
+在仓库根运行 python -B research/lines-20261221/replay36.py --isolate。使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 与匹配 Mathlib。保持断言开启。
+
+- [默认十五项](./lines-20261221/verify.log)和 [41 条 Lean 声明](./lines-20261221/lean.log)见[常规重放](./lines-20261221/replay.log)。[G1002](./lines-20261221/audit36.md) 列出计算与手证边界。Lean 证明差分传播等子引理，未形式化全部矩阵和几何输入。
+- G945–946 的[差分](./lines-20261221/weight.log)用 --direct 与[三十五阶多项式行列式](./lines-20261221/direct.log)互核。G974 的[差分](./lines-20261221/forwardcurve.log)用 --eliminate 与[五十五列直接消元](./lines-20261221/curved.log)互核。大例耗时较长。剩余五列另由[截断代入](./lines-20261221/jets.log)处理。
+- G997 需要 --isolate 核对[行消元](./lines-20261221/isolate.log)。[生成](./lines-20261221/ends.log)与[独立重建](./lines-20261221/cross.log)在有理函数域上比较。另运行 python -B research/lines-20261221/isolate36.py --roots，增加对所有整行约分因子的整数求根复核。根界法与直接整数求根均无异常整数。--previous 串联此前常规重放，见[记录](./lines-20261221/previous.log)。G922 另选 --quartic，其第八阶重算已逐字节核对。
+
 ## 第三十五卷 · 2026-12-21
 
 仓库根运行 python -B research/single-20261221/replay35.py。环境为 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 与匹配 Mathlib。见[八项摘要](./single-20261221/verify.log)、[常规重放](./single-20261221/replay.log)、[上游记录](./single-20261221/previous.log)。

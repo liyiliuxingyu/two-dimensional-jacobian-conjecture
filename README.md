@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第三十六卷 · 分离尺度与双端消元
+
+[中文论文，79 页](research/lines-20261221/book.pdf) · [排版源](research/lines-20261221/book.tex) · [独立核查入口](research/lines-20261221/audit36.md) · [复算说明](research/VERIFICATION.md) · [后续问题](research/NEXT_TASK.md)
+
+在 G660、G716 的几何输入下，首系数基式只有一个根，且首次分成一个单根和一个重根时，较小的互素目标次数参数 [q 至少为三](research/lines-20261221/lowerbound36.md)。若有两个高重底值、无低重根、各处同为上述分拆且水平开根阶大于一，也有[相同次数下界](research/lines-20261221/several36.md)。两者均无须预设重根大小的上界。
+
+另得[无穷轴两导数的结式阶](research/lines-20261221/resultant36.md)和[单临界根的整除定理](research/lines-20261221/local36.md)。给出[重根分裂的局部反例](research/lines-20261221/collision36.md)。后者的雅可比有零点。**二维雅可比猜想仍未解决。**
+
 ## 第三十五卷 · 重根中心与三点排除
 
 [中文论文，74 页](research/single-20261221/book.pdf) · [排版源](research/single-20261221/book.tex) · [审查入口](research/single-20261221/review35.md) · [复算范围](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md)

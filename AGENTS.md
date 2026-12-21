@@ -1,5 +1,12 @@
 # 二维雅可比猜想研究
 
+## 第三十六卷后的研究指令
+
+- 研究只持久化到此仓库。本卷在 research/20261221-lines 从 30a1583 接续。核对目录、历史、分支、PR、标签、Releases 及压缩包，从最新可复核的累计提交另开分支，向 main 提交 PR，保留旧分支与历史，不自行合并。
+- 先读[下一步](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[依赖关系](research/PROOF_DEPENDENCIES.md)、[失败记录](research/FAILED_APPROACHES.md)及[复算说明](research/VERIFICATION.md)。本卷在仓库根运行 python -B research/lines-20261221/replay36.py --isolate。--previous 可串联此前常规重放。可独立复核 G980 和 G982 的整除边界。
+- 平行推进独立审查、多分量与一般路线。G975 与 G997 必须分别核对 G861、G899 和 G905 的假设。优先检验公共临界点的多层分离。保留不固定曲线的 G489 与非固有值集、单值群、多条匹配及高次数伴随分量的研究。
+- 每轮保存推导与失败原因、可复算源码、日志、中文 ctexbook 论文，更新本文件、README 和七份研究记录。优先精确算术和关键引理形式化，禁止证明占位与新增未证公理。只有一般情形的完整证明或真实反例经独立严格复核，才能宣告解决。
+
 ## 第三十五卷后的研究指令
 
 - 仅用本 GitHub 仓库持久化。本卷在 research/20261221-single 从 f461aad 接续。核查目录、提交、分支、PR、标签、Releases 及压缩包，从最新可复核的累计提交另开分支，向 main 提 PR，不合并或改写历史。
