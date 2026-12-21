@@ -1,0 +1,7 @@
+Python 3.12.16 SymPy 1.14.0 mpmath 1.3.0 python-flint 0.9.0 numpy 2.3.5
+envelope.log b8ccdd7674bacab56c7043f2704c3a82e61e1307b98a1c3d1a5ba1f322d33596
+independent.log 41d2e6944ee3616939785ebfaae1e505d8daedc133cf0c47aa43253c152ee80a
+cylinder.log d357d83642580373df616bf57c45fc2010bdfe752c9e175d9bef4262eab3a417
+fractions.log d74f85668b492dcb825ad1a9d2f7bbff79897b0772140e1e179218f1b54ec2ae
+samples.log 4ac0271ee61d6a4c799b8f543ea8346334572fbe188ab630b325efb499b2d40f
+Passed 5 programs.

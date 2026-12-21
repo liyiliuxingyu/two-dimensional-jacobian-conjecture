@@ -1,0 +1,8 @@
+'Triple.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple.new_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple.tail_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple.fork_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple.fork_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple.bound' depends on axioms: [propext, Classical.choice, Quot.sound]

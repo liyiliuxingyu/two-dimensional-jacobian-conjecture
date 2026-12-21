@@ -1,0 +1,106 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 判别式与多分量坐标},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}判别式与多分量坐标}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第三十卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 判别式与多分量坐标\par}
+\vspace{5mm}
+{\Large 节点分摊、轴的恢复与反向方程\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+研究复平面上的常数非零雅可比多项式映射。本卷集中处理第二十八卷的情形 I。允许多条真轴、多个特殊分量和有重数的纤维。一般猜想仍未解决。
+
+\medskip
+\noindent\textbf{判别式与坐标。}
+先研究次数达到前卷下界的后果。把同一条轴的根差按交点分摊，确定各条轴的次数，恢复平面上的一组坐标和全部中心。
+
+\medskip
+\noindent\textbf{两种代数检验。}
+特征三消元在一个临界次数上产生单位理想，在更高次数出现剩余域解。另一条路线通过两种坐标变换严格降低次数，得到可单独检验的反向判据。
+
+\medskip
+\noindent\textbf{撤去等号假设。}
+从不预设取等的情形出发，计算有限端和极端的接触矩阵，处理有重分量。最后用带分母的整数平方和排除有限真轴和较大奇重数，从而得到情形 I 的次数取等。
+
+\medskip
+\noindent\textbf{审查路线。}
+末两章给出按逻辑依赖重读的顺序、数值与形式验证的边界，以及未解决的方程。
+
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.93}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{0.955}\selectfont
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\backmatter
+\chapter*{输入与复算}
+\addcontentsline{toc}{chapter}{输入与复算}
+\section*{输入与限制}
+几何论证使用第十八卷的直线纤维化、第二十八卷的局部循环商图及第二十九卷的两组根展开和接触公式。反向判据的充分性从显式环开始，另用第二十九卷的消极点引理。第十至十二章另走特征三路线。没有从特征三的解直接得到复数解。
+
+\section*{核验命令}
+在仓库根运行 \texttt{python -B research/discriminant-20261220/replay30.py}。环境设置见研究核验记录。附加 \texttt{--previous} 核对第十至第二十九卷常规记录，\texttt{--matrix} 单独重算第二十八卷权 47 的两项矩阵检验，\texttt{--large} 另算第二十卷大矩阵。
+
+\medskip
+四个 Python 程序、逐项输出和 \texttt{Discriminant.lean} 在同一目录。Lean 打印 44 条声明的公理依赖。对于接触矩阵、次数下降和奇重原点，须同时检查对应的书面证明。
+\end{document}

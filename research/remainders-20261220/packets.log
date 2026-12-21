@@ -1,0 +1,8 @@
+two clusters 1/s 2 quotient degree 30
+two clusters 1/s 3 quotient degree 30
+two clusters 1/s 5 quotient degree 30
+two clusters 1/s 7 quotient degree 30
+constant pole 1/s, centered limit -z
+constant Wronskians 4 positive-degree controls 20
+pole table comparisons 233280 early 4747 late 41614
+joint terminal counts 101556
