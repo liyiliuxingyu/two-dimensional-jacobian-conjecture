@@ -13,15 +13,22 @@ $$
 
 ## G776b　普通线落在单根上的整形
 
-若 $k=1$，有 $R(\rho+s)=1$。由于 $R s$ 为整数，令 $m=-Rs\ge1$，得
+若 $k=1$，有 $R(\rho+s)=1$。以互素正整数 $\alpha,\beta$ 写 $-R s=\alpha/\beta$。因 $R=rd_i$，有 $\beta=d/d_i$。特别当首根为零时可能 $\beta=d>1$。于是
 $$
-     R\rho=m+1,\quad \eta=m/(m+1),\quad
-            n=(m+1)g,\quad\ell=m g,\quad
-                 J=(m+1)(mg-1)/d_i .                          \tag{776a}
+   R\rho=(\alpha+\beta)/\beta,\quad
+   \eta=\alpha/(\alpha+\beta),\quad
+   n=(\alpha+\beta)g,\quad \ell=\alpha g,\quad
+   J=(\alpha+\beta)(\alpha g-1)/d .                          \tag{776a}
 $$
-当所取首根为零，$R=r$ 立即给 $d=1$。其他情形 $d_i=d$。若另有非零根重数 $k'>1$，则 $\eta k'$ 不能等于一，且必大于一。由 (748a) 它的传入整数为
+若另一个重数 $k'$ 的根满足 $\eta k'>1$，轨道长度为 $d_{i'}$，其传入整数为
 $$
-                 J'=m(k'-1)-1,\qquad
-                     \gcd(J',k')=\gcd(m+1,k') .
+          J'=\frac{d_{i'}}{d}\big(\alpha(k'-1)-\beta\big).
 $$
-对零根若 $d>1$，上式的 $J'$ 要再除以 $d$。只要 $\gcd(m+1,k')=1$，两种情形都由 (774a) 直接进入终点。
+括号与 $k'$ 的最大公因数为 $\gcd(\alpha+\beta,k')$。因为 $d_{i'}=d$ 或一，只要该最大公因数为一，(774a) 就迫使下一图为终点。没有从 $k'>1$ 单独推断 $\eta k'>1$。
+
+早先的整幂写法遗漏了首根为零的情况。以 $n=7,\ell=5,r=1,J=14$ 为例，$\rho=7/2,s=-5/2$。取 $G=z(z^2-1)^3$，有
+$$
+          L=z(z^2-1)(49z^2/16-7/2),\qquad
+                          L'-(5/7)(G'/G)L=1 .
+$$
+零首根 $d_i=1,\ I_i=1$，两非零根轮换，故 $\beta=d=2$，三重后继的 $J'=8$。这说明局部整数条件和原函数方程不足以把 $Rs$ 当成整数。未声称有对应 Keller 对。
