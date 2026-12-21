@@ -1,5 +1,12 @@
 # 二维雅可比猜想研究
 
+## 第三十卷后的研究指令
+
+- 只把本 GitHub 仓库作为持久化研究工作区。第三十卷在 research/20261220-discriminant 从 49809e4 接续。下一轮先核对所有跟踪目录、历史、分支、标签、Releases、PR 和压缩包，选最新可复核的累计成果创建独立分支，向 main 提 PR，保留历史，不自动合并。
+- 从[下一轮起点](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[命题依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)和[失败记录](research/FAILED_APPROACHES.md)进入。在仓库根执行 python -B research/discriminant-20261220/replay30.py，附加 --previous 可递归重放第十至第二十九卷，--matrix 与 --large 对应两类独立大计算。
+- 独立审查、无穷远与多分量、一般理论同时推进。先按 [G648](research/discriminant-20261220/audit30.md) 重读依赖。G647 只在 G593 的情形 I 下使用。G630 的充分性可独立核验，尚无实际解。保留分裂情形、任意投影次数及 G489。
+- 严格区分已证、待核、猜想、反例和失败方案。尽量精确计算并形式化关键引理，禁止证明占位与未经证明的公理。保存新增推导、计算程序和日志、中文 ctexbook 及九份研究入口。仅在一般证明或真实二维多项式反例经独立严格复核后才能宣布解决。
+
 ## 第二十九卷后的研究指令
 
 - 以本 GitHub 仓库为唯一持久化研究工作区。第二十九卷在 research/20261220-reconstruction 从 f14c772 接续。新一轮先核对全部跟踪目录、历史、分支、标签、Releases、PR 和压缩包。从最新可复核的累计成果提交新开分支，向 main 提独立 PR，保留全部历史，不自动合并。

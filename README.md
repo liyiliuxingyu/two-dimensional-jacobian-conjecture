@@ -1,5 +1,11 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第三十卷 · 判别式与多分量坐标
+
+[中文论文，45 页](research/discriminant-20261220/book.pdf) · [排版源](research/discriminant-20261220/book.tex) · [审查顺序](research/discriminant-20261220/audit30.md) · [验证](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
+
+二维雅可比猜想仍未解决。在第二十八卷二次关系的**情形 I** 下，[根差与接触矩阵](research/discriminant-20261220/matrix30.md)及[平移平方和](research/discriminant-20261220/oddend30.md)给出 B=mr+1。[同轴判别式](research/discriminant-20261220/shares30.md)确定每条轴的次数。有限次坐标变换后得到[反向行列式判据](research/discriminant-20261220/criterion30.md)，尚未找到解或证明无解。另有[特征三消元证书](research/discriminant-20261220/certificates30.md)和更高次数的[剩余域解](research/discriminant-20261220/frobenius30.md)。
+
 ## 第二十九卷 · 反向构造与系数估值
 
 [中文论文，50 页](research/reconstruction-20261220/book.pdf) · [排版源](research/reconstruction-20261220/book.tex) · [验证](research/VERIFICATION.md) · [下一轮起点](research/NEXT_TASK.md)

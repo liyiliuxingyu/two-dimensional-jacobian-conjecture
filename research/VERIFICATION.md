@@ -1,5 +1,15 @@
 # 验证记录 · 2026-12-14
 
+## 第三十卷 · 2026-12-21
+
+在仓库根运行 python -B research/discriminant-20261220/replay30.py。环境为 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 及匹配的 Mathlib，按原配置设置 LEAN_PATH。重算[四项日志](./discriminant-20261220/verify.log)和[Lean 输出](./discriminant-20261220/lean.log)，与[常规重放](./discriminant-20261220/replay.log)一致。
+
+- [常数一证书](./discriminant-20261220/ideals30.py)在整数多项式上重新展开后模三验证，另检验 M=9,81 的余式。[坐标串](./discriminant-20261220/words30.py)检查七组往返与三个独立行列式。
+- [接触行枚举](./discriminant-20261220/fibers.log)核对 2≤a≤6 的 540213 组含多重分量的数据。[平方和与矩阵](./discriminant-20261220/norms.log)含一般有理式、8604 次分摊、39050 次范数与 200 次矩阵检验。枚举范围外的推导见各章书面证明。
+- [Lean](./discriminant-20261220/Discriminant.lean) 的 44 条声明只涉及标准基础依赖，含任意有限指标集的平方和、整数差下界、奇重约束下的恒定性与负交叉矩阵的唯一关系。不覆盖整个几何归约。
+- 本轮重放第二十九卷常规记录，利用其 previous.log 及重放结果生成[递归预期输出](./discriminant-20261220/previous.log)。此前记录的第十至二十八卷核查保留，未把分段重放算作重新执行全部大矩阵。
+- 中文 ctexbook 经双遍 XeLaTeX 生成 45 页。已处理三处公式超宽与数学书签警告，无缺字或超宽报告。抽查第 1、4、18、19、25、40–42、44 页。
+
 ## 第二十九卷 · 2026-12-20
 
 在仓库根以 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5 及 Lean 4.37.1 和匹配 Mathlib，运行 python -B research/reconstruction-20261220/replay29.py。设置 LEAN_PATH 并在同一工具链上调用 lean。
