@@ -8,7 +8,7 @@ $$
    \Delta
       &:=\operatorname{ord}_{s=0}
                   \operatorname{Res}_v(\mathcal U_v,\mathcal V_v)\\
-      &=h(N-1)(N'-1)-\deg_t\mathscr R\\
+      &=h(N-1)(N'-1)-\deg_t\mathcal R\\
       &=D-e-1 .
  \end{aligned}                                                 \tag{978}
 $$

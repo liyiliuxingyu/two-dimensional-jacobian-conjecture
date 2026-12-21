@@ -19,7 +19,7 @@ $$
 
 $G=(z+k\beta_b)(z-\beta_b)^k$ 的两个不同根之外，$G'$ 还有一个单根。由 (905b) 得最后一个 $\Phi_z$ 根趋向那里，故在该根上 $\Phi$ 为单位。偏导在固定 $z$ 下取，$U_t$ 的阶为 $-cq-1$。由 $U_z=0$ 和雅可比方程，$V_z$ 的阶为 $cq+1-c$。因而
 $$
-    \operatorname{ord}_b\mathscr R
+    \operatorname{ord}_b\mathcal R
        =c(q-1)(p-1)+(qk-1)(pk-1)\delta+c(S-1)+1 .           \tag{977}
 $$
 三组根数之和为 $N-1$。此处计算中间临界点只用到了 $\Phi$ 的值非零，没有把两个首式的公共临界点当成两条极限曲线的横交点。

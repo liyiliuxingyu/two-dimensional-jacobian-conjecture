@@ -22,4 +22,4 @@ $$
  J_{s,v}(\mathcal U,\mathcal V)
    =-\kappa s^{e-1}\big(s^M F(1/s)\big)^{-c}.                \tag{976}
 $$
-写 $P(v)=\mathcal U(0,v),Q(v)=\mathcal V(0,v)$。欲估计 $\gcd(P',Q')$ 的次数，先在有限底值计算 $\mathscr R(t)=\operatorname{Res}_z(\Phi_z,\Psi_z)$。它在 $F\ne0$ 时无零点，因雅可比非零且两导数首系数为非零常数。
+写 $P(v)=\mathcal U(0,v),Q(v)=\mathcal V(0,v)$。欲估计 $\gcd(P',Q')$ 的次数，先在有限底值计算 $\mathcal R(t)=\operatorname{Res}_z(\Phi_z,\Psi_z)$。它在 $F\ne0$ 时无零点，因雅可比非零且两导数首系数为非零常数。
