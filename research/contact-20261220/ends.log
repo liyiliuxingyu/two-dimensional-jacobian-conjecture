@@ -1,0 +1,13 @@
+G325-326 B all symbolic balances OK
+G325-326 E all symbolic balances OK
+G327 4 1 near degrees 3 4 all gcds one, l=1.. 4
+G327 5 2 near degrees 8 10 all gcds one, l=1.. 5
+G327 6 1 near degrees 5 6 all gcds one, l=1.. 6
+G327 6 3 near degrees 15 18 all gcds one, l=1.. 6
+G327 4 3 2 lambda <= 1
+G327 5 7 4 lambda <= 3
+G327 5 8 3 lambda <= 3
+G327 6 4 3 lambda <= 2
+G327 6 14 5 lambda <= 5
+G327 6 10 9 lambda <= 5
+G327 6 15 4 lambda <= 4
