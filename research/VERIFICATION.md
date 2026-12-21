@@ -1,5 +1,16 @@
 # 验证记录 · 2026-12-14
 
+## 第三十一卷 · 2026-12-21
+
+在仓库根运行 python -B research/split-20261221/replay31.py。使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 及匹配 Mathlib 的 LEAN_PATH。重跑[四项程序](./split-20261221/verify.log)和 [Lean 声明](./split-20261221/lean.log)，与[常规日志](./split-20261221/replay.log)逐字相同。
+
+- [轮廓](./split-20261221/profiles.log) 包含 1944 组奇偶性、3456 项角点、17 项二项式导数、40 项平方差和 24 项雅可比因子检验。[旋转](./split-20261221/orbits.log) 为 2450 个等号及 11830 个严格样本，另用结式直接复算 24 项范数。
+- [三种提升](./split-20261221/lifts31.py) 对 q=3 到 10 的 24 个辅助模型消元。[端点](./split-20261221/periods.log) 检查 64 个多项式原函数，半整数端点另取奇数 1 至 13。均未提供真实 Keller 反例。
+- [SplitOrbit.lean](./split-20261221/SplitOrbit.lean) 的 39 条声明逐条打印公理依赖，限于标准基础。含有限和、整性消分母、外积因子和次数矛盾。未整体形式化曲面、赋值和解析开根。
+- 中文 ctexbook 双遍 XeLaTeX 生成 40 页，无超宽、缺字及未定义引用。已抽查第 1、4、8、17、25、30、33、37、39 页。
+- 整体递归重放未成功。改用 [chain31.py](./split-20261221/chain31.py) 将第十至三十一卷按层拆开。第十一卷含第十卷，另补 pairs14.py 与 direct15.py，逐项核对各程序和 Lean 输出后，按各卷的打印顺序核对递归日志。第十九与二十卷初跑分别在 fixed19.py、fixed20.py 异常退出，Windows 状态 3221226505。第二十卷独立整段重跑通过。第十九卷重跑通过前六项，在 quintic19.py 所用 fixed19.py 第 289 行 FLINT 的矩阵秩运算异常退出，状态 3。再用 [leaf31.py](./split-20261221/leaf31.py) --one-thread 单项运行第十九卷的十个程序和 Lean，仅把 quintic 的 FLINT 线程数从四降为一，不改数学输入、断言和期望日志。按 verify.py 次序重组，核对 verify.log、lean.log 和下一卷 previous.log，见[逐项记录](./split-20261221/leaf.log)。
+- 第二十八卷常规结果相符，递归输出与第二十九卷归档首行不同。原 [29](./split-20261221/archived29.log)、[30](./split-20261221/archived30.log)、[31](./split-20261221/archived31.log) 保留。[独立检查](./split-20261221/archive31.py) 核实仅摘要行变化，[摘要对照](./split-20261221/archive.log)。修正后重跑 28–31 段。[分段汇总](./split-20261221/chain.log) 顺次收录首轮 11–18、单项核对 19、重跑 20、首轮 21–27、重跑 28–31 的成功输出，每个段落的数字是该段末卷。没有在此轮再次运行 --matrix 或 --large。
+
 ## 第三十卷 · 2026-12-21
 
 在仓库根运行 python -B research/discriminant-20261220/replay30.py。环境为 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 及匹配的 Mathlib，按原配置设置 LEAN_PATH。重算[四项日志](./discriminant-20261220/verify.log)和[Lean 输出](./discriminant-20261220/lean.log)，与[常规重放](./discriminant-20261220/replay.log)一致。

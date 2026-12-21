@@ -1,5 +1,12 @@
 # 二维雅可比猜想研究
 
+## 第三十一卷后的研究指令
+
+- 只用本 GitHub 仓库持久化研究。第三十一卷从 832318d 在 research/20261221-split 接续。每轮核对全部目录、历史、分支、标签、Releases、PR 和压缩包，从最新可复核的累计提交创建独立分支，对 main 提 PR，不自动合并或改写历史。
+- 先读[下一轮起点](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[失败记录](research/FAILED_APPROACHES.md)与[核验环境](research/VERIFICATION.md)。仓库根执行 python -B research/split-20261221/replay31.py。--previous 递归至第十卷。也可用 python -B research/split-20261221/chain31.py 分段复算，--matrix 和 --large 另行调用较大计算。
+- 同时推进独立审查、无穷远与多分量、一般理论。按 [G684](research/split-20261221/audit31.md) 重读。G676b 限于 G650 的情形 II，G660–663 可分出一般中间域部分。保留情形 I 的 G630、任意投影次数和 G489。
+- 保留原研究及失败记录，更新中文 ctexbook、计算源码和验证日志及九份研究入口。优先精确计算与关键引理形式化。严格区分已证明、待验证、猜想及错误，禁止占位证明与新增未证公理。只有一般证明或真实多项式反例经独立完整复核后才可宣告解决。
+
 ## 第三十卷后的研究指令
 
 - 只把本 GitHub 仓库作为持久化研究工作区。第三十卷在 research/20261220-discriminant 从 49809e4 接续。下一轮先核对所有跟踪目录、历史、分支、标签、Releases、PR 和压缩包，选最新可复核的累计成果创建独立分支，向 main 提 PR，保留历史，不自动合并。

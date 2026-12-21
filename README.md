@@ -1,5 +1,11 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第三十一卷 · 分裂二次投影的唯一高重底值
+
+[中文论文，40 页](research/split-20261221/book.pdf) · [排版源](research/split-20261221/book.tex) · [依赖审查](research/split-20261221/audit31.md) · [验证](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
+
+**二维雅可比猜想仍未解决。** 本卷证明一项必要条件。在二次投影的[情形 II](research/split-20261221/points31.md) 中，即使最高部的两个因子相同，所有极组也只能落在[同一个高重底值](research/split-20261221/unique31.md)。对留下的[三种首项](research/split-20261221/triple31.md)分别检查根的提升与特殊纤维的收缩重数。另有不限定投影次数的[原源极组引理](research/split-20261221/constant31.md)和[逐底值次数公式](research/split-20261221/deficit31.md)。
+
 ## 第三十卷 · 判别式与多分量坐标
 
 [中文论文，45 页](research/discriminant-20261220/book.pdf) · [排版源](research/discriminant-20261220/book.tex) · [审查顺序](research/discriminant-20261220/audit30.md) · [验证](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
