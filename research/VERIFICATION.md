@@ -1,5 +1,13 @@
 # 验证记录 · 2026-12-14
 
+## 第三十七卷 · 2026-12-21
+
+在仓库根运行 python -B research/germs-20261221/replay37.py。版本为 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 和匹配 Mathlib。保持断言开启。
+
+- [常规重放](./germs-20261221/replay.log)逐字比较[六个程序的记录](./germs-20261221/verify.log)和 [43 条 Lean 声明](./germs-20261221/lean.log)。[G1081](./germs-20261221/audit37.md) 列明手证与形式化的边界。未将整个曲线论证形式化。
+- [局部模型](./germs-20261221/models.log)、[主部换图](./germs-20261221/residues.log)及[矩微分](./germs-20261221/matrix.log)在有理数上核算。[加权消元](./germs-20261221/weighted.log)检验九个局部长度，[总次数](./germs-20261221/fibers.log)和[标准基](./germs-20261221/standard.log)复核前五个。G1082 给出停止条件，G1073–1075 才是参数证明。
+- --previous 串联第十至三十六卷常规重放，核对[上游摘要](./germs-20261221/previous.log)。已另运行上卷 replay36.py --direct --eliminate --isolate，三项额外慢算例和常规输出均通过。也可对 replay37.py 使用这三项。更早的可选项见 --help。
+
 ## 第三十六卷 · 2026-12-21
 
 在仓库根运行 python -B research/lines-20261221/replay36.py --isolate。使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 与匹配 Mathlib。保持断言开启。

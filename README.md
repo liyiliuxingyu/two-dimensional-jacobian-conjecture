@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第三十七卷 · 局部实现与矩曲线
+
+[中文论文，85 页](research/germs-20261221/book.pdf) · [排版源](research/germs-20261221/book.tex) · [与第三至五卷对照](research/germs-20261221/earlier37.md) · [复算说明](research/VERIFICATION.md) · [后续问题](research/NEXT_TASK.md)
+
+对首一中心化的纵多项式，[局部无极点定理](research/germs-20261221/rational37.md)说明雅可比只依赖底参数且为正则单位时，两个坐标的 Laurent 系数都正则。由此，[矩曲线](research/germs-20261221/curve37.md)对最后一个矩的[一次运动分量](research/germs-20261221/section37.md)自动给多项式截面。对于纵次数 m>n≥2 且 n 不整除 m，存在这种分量就等价于存在反例。**尚未判断这种分量是否存在，二维雅可比猜想仍未解决。**
+
+另得[整轴实现](research/germs-20261221/entire37.md)、[局部长度乘法](research/germs-20261221/multiplicity37.md)和[四重投影的长度公式](research/germs-20261221/fourmass37.md)。在 G905 的多底值假设下，证明[无穷轴参数本原](research/germs-20261221/transverse37.md)。若另有 q=2、e 为素数，则两纵导数[至少有一处公共三重根](research/germs-20261221/triple37.md)。
+
 ## 第三十六卷 · 分离尺度与双端消元
 
 [中文论文，79 页](research/lines-20261221/book.pdf) · [排版源](research/lines-20261221/book.tex) · [独立核查入口](research/lines-20261221/audit36.md) · [复算说明](research/VERIFICATION.md) · [后续问题](research/NEXT_TASK.md)
