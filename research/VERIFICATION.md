@@ -1,5 +1,14 @@
 # 验证记录 · 2026-12-14
 
+## 第三十三卷 · 2026-12-21
+
+仓库根运行 python -B research/rotation-20261221/replay33.py。Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 及匹配的 Mathlib。第三十二、三十三卷各自常规重放与日志逐字相符。已从上卷的三份日志重建 [previous.log](./rotation-20261221/previous.log)。本卷未重跑整链 --previous、--matrix、--large。
+
+- [轨道](./rotation-20261221/orbit.log) 检查 11556 组 G776 数值关系、34775 组终点数据及三个小次数。较大 B 的表仅查 hχ=1、一个非终点。[坐标](./rotation-20261221/maps.log) 核对两张图、任意一阶导数下的消元及 384 个权上限。
+- [分支乘积](./rotation-20261221/branch.log) 样本删去指数三后，子图次数 22 超过上界 21。另检验 77760 组端点界及 253251 组真因子下降。[二进](./rotation-20261221/dyadic.log) 枚举 16383 个二元域人工样本，22 个通过指定端点。一般论证见 G793、G795。
+- [Rotation.lean](./rotation-20261221/Rotation.lean) 的 [35 条声明](./rotation-20261221/lean.log) 分别打印公理依赖，无新增公理。some_drop 证明有限因子的次数比较，critical_odd 证明给定余式方程后的互素消元。未整体形式化曲面归约、局部开根或非阿基米德估计。[常规回放](./rotation-20261221/replay.log) 检查了程序与 Lean 的逐项输出。
+- 中文 ctexbook 双遍 XeLaTeX 生成 57 页，53 章，无超宽、缺字、未定义引用。已抽查第 1、3、12、19、27、33、36、39、44、50、57 页。
+
 ## 第三十二卷 · 2026-12-21
 
 仓库根运行 python -B research/trees-20261221/replay32.py。使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 及同版本 Mathlib 的 LEAN_PATH。[常规重放](./trees-20261221/replay.log)逐字相符。上游 [previous.log](./trees-20261221/previous.log) 已按第三十一卷递归顺序重建并核对 [Matched 31](./split-20261221/chain.log) 摘要。本卷未另跑整链 --previous、--matrix 或 --large。

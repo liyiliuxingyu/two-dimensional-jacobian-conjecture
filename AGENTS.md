@@ -1,5 +1,12 @@
 # 二维雅可比猜想研究
 
+## 第三十三卷后的研究指令
+
+- 仅用本 GitHub 仓库持久化。第三十三卷从 bd9b85a 在 research/20261221-rotation 接续。每轮核查全部目录、历史、分支、PR、标签、Releases 及历史压缩包，选最新已核实的累计提交开独立分支，向 main 提 PR，不自动合并、不改写原历史。
+- 先读[下一步](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[失败记录](research/FAILED_APPROACHES.md)及[复算说明](research/VERIFICATION.md)。从仓库根运行 python -B research/rotation-20261221/replay33.py。上游重放可分段，参见第三十一卷 chain31.py 和 leaf31.py。
+- 按 [G798](research/rotation-20261221/audit33.md) 独立复核三条路径。区分 G660 一般中间域、G777 水平支撑、G762 与 G791 的专用方程。计数时分开零根、非零轨道以及终点。并行研究无穷远与多分量、非固有值集与单值群、一般递推问题。G489 讨论递推归零。
+- 每轮保存全部推导、中文 ctexbook、可复算程序与日志，更新本文件、README 和七份研究记录。优先精确计算及关键引理形式化。严禁占位证明与引入未证公理。只有完整一般证明或真实多项式反例经独立核验才能宣告解决。
+
 ## 第三十二卷后的研究指令
 
 - 仅用本 GitHub 仓库持久化。第三十二卷从 7ac38b2 在 research/20261221-trees 接续。每轮核查全部目录、历史、分支、PR、标签、Releases 及历史压缩包，选最新已核实的累计提交开独立分支，向 main 提 PR，不自动合并、不改写原历史。

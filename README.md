@@ -1,5 +1,11 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第三十三卷 · 分离树的轨道与水平系数
+
+[中文论文，57 页](research/rotation-20261221/book.pdf) · [排版源](research/rotation-20261221/book.tex) · [独立复核次序](research/rotation-20261221/audit33.md) · [验证](research/VERIFICATION.md) · [下一轮起点](research/NEXT_TASK.md)
+
+**二维雅可比猜想仍未解决。** 在 G660、G716 的中间域与仿射直线纤维化下，[分支乘积](research/rotation-20261221/product33.md)把每个非终点对应到同一水平展开中的非零系数。由此得到[深度界](research/rotation-20261221/depth33.md)和[固定纤维参数后的有限直线族](research/rotation-20261221/lines33.md)。排除三次参数。四次参数必须满足[单变量微分恒等式](research/rotation-20261221/equation33.md)，五次参数保留[四种分拆](research/rotation-20261221/five33.md)。两个反向构造均有尚未解决的多项式存在性条件。
+
 ## 第三十二卷 · 补点解消树与负分离阶
 
 [中文论文，65 页](research/trees-20261221/book.pdf) · [排版源](research/trees-20261221/book.tex) · [三条复核路径](research/trees-20261221/audit32.md) · [验证](research/VERIFICATION.md) · [下一轮起点](research/NEXT_TASK.md)
