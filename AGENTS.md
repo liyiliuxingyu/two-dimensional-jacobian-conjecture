@@ -1,5 +1,12 @@
 # 二维雅可比猜想研究
 
+## 第三十二卷后的研究指令
+
+- 仅用本 GitHub 仓库持久化。第三十二卷从 7ac38b2 在 research/20261221-trees 接续。每轮核查全部目录、历史、分支、PR、标签、Releases 及历史压缩包，选最新已核实的累计提交开独立分支，向 main 提 PR，不自动合并、不改写原历史。
+- 先读[下一步](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[失败记录](research/FAILED_APPROACHES.md)及[复算说明](research/VERIFICATION.md)。从仓库根运行 python -B research/trees-20261221/replay32.py。上游重放可分段，参见第三十一卷 chain31.py 和 leaf31.py。
+- 按 [G745](research/trees-20261221/audit32.md) 独立复核三条路径。分开 G650 的二次关系情形 II、G731 的局部次数及 G660 的一般中间域。并行研究无穷远与多分量、非固有值集与单值群、一般递推问题。G489 讨论递推归零。
+- 每轮保存全部推导、中文 ctexbook、可复算程序与日志，更新本文件、README 和七份研究记录。优先精确计算及关键引理形式化。严禁占位证明与引入未证公理。只有完整一般证明或真实多项式反例经独立核验才能宣告解决。
+
 ## 第三十一卷后的研究指令
 
 - 只用本 GitHub 仓库持久化研究。第三十一卷从 832318d 在 research/20261221-split 接续。每轮核对全部目录、历史、分支、标签、Releases、PR 和压缩包，从最新可复核的累计提交创建独立分支，对 main 提 PR，不自动合并或改写历史。

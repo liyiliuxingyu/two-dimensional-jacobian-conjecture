@@ -1,5 +1,11 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第三十二卷 · 补点解消树与负分离阶
+
+[中文论文，65 页](research/trees-20261221/book.pdf) · [排版源](research/trees-20261221/book.tex) · [三条复核路径](research/trees-20261221/audit32.md) · [验证](research/VERIFICATION.md) · [下一轮起点](research/NEXT_TASK.md)
+
+**一般二维雅可比猜想仍未解决。** 在 G660 的中间域与仿射直线纤维化条件下，不限制余式投影次数，得到[高重底值必分叉](research/trees-20261221/high32.md)、[一般纤维亏格分解](research/trees-20261221/genus32.md)和[负分离阶的逐底值严格上界](research/trees-20261221/strict32.md)。另外，对二次情形 II 用[负权判别式](research/trees-20261221/bound32.md)排除两份变化提升有相同截断的分支。[整数树定理](research/trees-20261221/gcd32.md)有两种证明，第二种已在 Lean 中验证。
+
 ## 第三十一卷 · 分裂二次投影的唯一高重底值
 
 [中文论文，40 页](research/split-20261221/book.pdf) · [排版源](research/split-20261221/book.tex) · [依赖审查](research/split-20261221/audit31.md) · [验证](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)

@@ -1,5 +1,14 @@
 # 验证记录 · 2026-12-14
 
+## 第三十二卷 · 2026-12-21
+
+仓库根运行 python -B research/trees-20261221/replay32.py。使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 及同版本 Mathlib 的 LEAN_PATH。[常规重放](./trees-20261221/replay.log)逐字相符。上游 [previous.log](./trees-20261221/previous.log) 已按第三十一卷递归顺序重建并核对 [Matched 31](./split-20261221/chain.log) 摘要。本卷未另跑整链 --previous、--matrix 或 --large。
+
+- [判别式](./trees-20261221/face.log) 检查 24 个幂差恒等式、100 组消元、21210 个整数权样本。[解消链](./trees-20261221/fiber.log) 从 101 条链和 158328 组原始输入中检验 3032 个满足程序前置条件的行列式模型。
+- [整数树](./trees-20261221/tree.log) 的两批正定样本分别为 179264 和 17383 个，另取 165228 组完整剩余类。[亏格与分离](./trees-20261221/genus.log) 检查 25392 组亏格恒等式、局部次数二、两个中心的有理解、12080 个极阶估计与 110176 组两步比较。样本包含人工数列，均不证明几何实现。
+- [BranchTrees.lean](./trees-20261221/BranchTrees.lean) 的 46 条声明逐条打印公理依赖，无新增公理。Marked 的两条生成规则下，marked_deficit 证明 (729) 的界和整除式。另有判别式次数比较、乘积取等、亏格整理、分离阶与严格界的代数步骤。未整体形式化解析或曲面论证。
+- 中文 ctexbook 双遍 XeLaTeX 生成 65 页，无超宽、缺字和未定义引用。已抽查第 1、3、11、20、34、40、53、60、62、64、65 页。
+
 ## 第三十一卷 · 2026-12-21
 
 在仓库根运行 python -B research/split-20261221/replay31.py。使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 及匹配 Mathlib 的 LEAN_PATH。重跑[四项程序](./split-20261221/verify.log)和 [Lean 声明](./split-20261221/lean.log)，与[常规日志](./split-20261221/replay.log)逐字相同。
