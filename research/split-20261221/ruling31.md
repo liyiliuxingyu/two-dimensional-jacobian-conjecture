@@ -2,7 +2,7 @@
 
 ## G655a　两种不同的次数
 
-令 $\mathcal Z$ 为目标 $(U,V)$ 在 $F$ 中的正规化，删去真分歧轴 $D_i$ 得 $X^\circ$。使用 [G547a](../vertical-20261220/axes28.md) 的一般边界输入及 [G241](../rulings-20261219/ruling18.md)、[G243–244](../rulings-20261219/axis18.md) 的仿射直线纤维化 $t$。如 G594a 选取满足 (244) 的投影。平面情形仍可用 G552a 的源矩形归约，因为真轴在目标上的次数比为 $q:p$。记 $y$ 为一般纤维上的仿射坐标，$\omega=dU\wedge dV=dt\wedge dy$。于是
+令 $\mathcal Z$ 为目标 $(U,V)$ 在 $F$ 中的正规化，删去真分歧轴 $D_i$ 得 $X^\circ$。使用 [G547a](../vertical-20261220/axes28.md) 的一般边界输入及 [G241](../rulings-20261219/ruling18.md)、[G243](../rulings-20261219/hamilton18.md) 和 [G244](../rulings-20261219/axis18.md) 的仿射直线纤维化 $t$。如 G594a 选取满足 (244) 的投影。平面情形仍可用 G552a 的源矩形归约，因为真轴在目标上的次数比为 $q:p$。记 $y$ 为一般纤维上的仿射坐标，$\omega=dU\wedge dV=dt\wedge dy$。于是
 $$
       \mathcal D f=\frac{dt\wedge df}{\omega}=\partial_y f
 $$
