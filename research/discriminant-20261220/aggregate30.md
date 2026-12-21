@@ -36,7 +36,7 @@ $$
  m\{Q(V',V')-Q(e'-e,V')\}
     \ \ge\ k\|b(n')\|^2-\mathbf1\cdot b(n')\ \ge\ 0 .         \tag{645b}
 $$
-两种写法的末项分别为 $\sum_j(kz_j^2-z_j)$ 与 $\sum_j(kz_j^2+z_j)$，所以不要求各坐标同号。
+其实这一步只用 $k b(n')\in\mathbb Z^\ell$。乘 $k$ 后即为 $\sum_j n_j(n_j-1)$，其中 $n_j=k b(n')_j$，无须 (549)。在更精确的 (645a) 下，两种写法的末项分别为 $\sum_j(kz_j^2-z_j)$ 与 $\sum_j(kz_j^2+z_j)$，所以不要求各坐标同号。
 
 ## G645c　只选有限端
 

@@ -1,0 +1,11 @@
+a R H 2 3 1 mixed 8 leading orders tested 2
+a R H 3 2 1 mixed 8 leading orders tested 0
+a R H 3 4 2 mixed 104 leading orders tested 12
+a R H 4 5 3 mixed 1543 leading orders tested 21
+a R H 5 2 2 mixed 36 leading orders tested 0
+a R H 5 3 3 mixed 430 leading orders tested 0
+a R H 5 6 4 mixed 26589 leading orders tested 34
+a R H 6 7 5 mixed 511495 leading orders tested 50
+simple components 0 inputs, row survivors, pair survivors, leading orders, final 32819 0 0 0 0
+simple components 1 inputs, row survivors, pair survivors, leading orders, final 105626 30 30 119 0
+simple components 2+ inputs, row survivors, pair survivors, leading orders, final 401768 1331 0 0 0

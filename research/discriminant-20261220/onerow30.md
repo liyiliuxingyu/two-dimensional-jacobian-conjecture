@@ -33,6 +33,10 @@ $$
       \ge (T_{ij}-1)(\delta_i+\delta_j)
                    +\sum_{k\ne i,j}(e_k+1)\delta_k .
 $$
-右边因至少一个 $e_k>1$ 而严格大于 $2(a-2)$，所以 $H=a-1,\ R=a+1$。再由 $\sum_{k\ne i,j}\delta_k\ge a-2$ 得 $\sum_{k\ne i,j}e_k\delta_k\le a$，故 $\delta_i+\delta_j\ge a^2$。两行分开看又有 $|\delta_i-\delta_j|\le1$。
+右边因至少一个 $e_k>1$ 而严格大于 $2(a-2)$，所以 $H=a-1,\ R=a+1$。再由 $\sum_{k\ne i,j}\delta_k\ge a-2$ 得 $\sum_{k\ne i,j}e_k\delta_k\le a$，故 $\delta_i+\delta_j\ge a^2$。又每项 $(e_k+1)\delta_k$ 除去基准二后总量至多为二，故 $e_k\le3$。
 
-取 $e_k>1$。上式还迫使 $\delta_k=1$，否则该项比二至少多四。取一张 $k$ 图，在 (607b) 中有一个重一分量的贡献至少为 $(a^2-1)/2$，对角只减 $1/e_k$，其余贡献非负。于是 $H\ge(a^2-2)/2>a-1$，这里 $a\ge3$。矛盾。
+取 $e_k>1$。第 $k$ 行的自身贡献非负，与两条重一分量的交叉系数都至少为一。因此
+$$
+         3(a-1)\ge e_k H\ge \delta_i+\delta_j\ge a^2 ,
+$$
+对 $a\ge3$ 矛盾。这里直接用了整条分量的接触总数，无须选择一张图。
