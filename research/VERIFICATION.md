@@ -1,5 +1,14 @@
 # 验证记录 · 2026-12-14
 
+## 第三十四卷 · 2026-12-21
+
+在仓库根运行 python -B research/six-20261221/replay34.py。环境为 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 及匹配的 Mathlib。[常规复跑](./six-20261221/replay.log) 与[七项日志摘要](./six-20261221/verify.log)逐字一致。上游三份日志摘要见 [previous.log](./six-20261221/previous.log)。
+
+- [七行](./six-20261221/branch.log) 保留 G800 的手证前提。[符号恒等式](./six-20261221/chart.log) 核对换元、奇次雅可比、低次递推及 n=2 的有理数域消元。n=2 至 7 取两组素数作[直接秩](./six-20261221/solve.log)和[逐权秩](./six-20261221/graded.log)。r=1 至 6 逐个[有理因子](./six-20261221/triple.log)算目标权。156 组微分代入和 96 组插值只用于检查实现。
+- 另加 --eight 可复算 [G851](./six-20261221/gradedlarge.log) 的 16451 列，另加 --seven 可复算 [G855](./six-20261221/triplelarge.log) 的 8200 列。两个大例均用提交版程序重跑并逐权对照，均仅用一种秩算法。--previous、--matrix、--large 对应上游各卷的不同范围。
+- [Six.lean](./six-20261221/Six.lean) 的 [29 条声明](./six-20261221/lean.log) 无占位、无新增公理。覆盖常数朗斯基行列式、二元平方分解、奇次方程的次数矛盾及若干系数恒等式。没有将全套几何、开根和秩计算形式化。
+- 中文 ctexbook 双遍 XeLaTeX 生成 65 页，61 章，无超宽、缺字或未定义引用。抽查第 1、3、7、15、26、31、37、43、47、50、57、60、65 页。
+
 ## 第三十三卷 · 2026-12-21
 
 仓库根运行 python -B research/rotation-20261221/replay33.py。Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 及匹配的 Mathlib。第三十二、三十三卷各自常规重放与日志逐字相符。已从上卷的三份日志重建 [previous.log](./rotation-20261221/previous.log)。本卷未重跑整链 --previous、--matrix、--large。

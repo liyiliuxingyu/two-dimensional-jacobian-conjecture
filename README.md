@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第三十四卷 · 普通线之间的对称性
+
+[中文论文，65 页](research/six-20261221/book.pdf) · [排版源](research/six-20261221/book.tex) · [审查入口](research/six-20261221/review34.md) · [验证范围](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md)
+
+在 G660、G716 的中间域归约下，五次纤维参数的四种分拆中只剩 [(4,1)](research/six-20261221/factor34.md)。六次参数有[七行初表](research/six-20261221/lines34.md)。多底值截面引理和两组插值排除一行并限制高重底值数。对两条普通线，形式展开给出[同时对称性](research/six-20261221/symmetry34.md)及[指数二子域](research/six-20261221/subfield34.md)。
+
+[二次与五次判据](research/six-20261221/inverse34.md)和[三次与四次判据](research/six-20261221/build34.md)给出两种反向构造。特定参数的[次数界](research/six-20261221/eight34.md)和[二次换底](research/six-20261221/basechange34.md)仍留下无限多个候选。未找到完整一般证明或真实反例。
+
 ## 第三十三卷 · 分离树的轨道与水平系数
 
 [中文论文，57 页](research/rotation-20261221/book.pdf) · [排版源](research/rotation-20261221/book.tex) · [独立复核次序](research/rotation-20261221/audit33.md) · [验证](research/VERIFICATION.md) · [下一轮起点](research/NEXT_TASK.md)

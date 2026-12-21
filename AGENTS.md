@@ -1,5 +1,12 @@
 # 二维雅可比猜想研究
 
+## 第三十四卷后的研究指令
+
+- 仅用本 GitHub 仓库持久化。第三十四卷在 research/20261221-six 从 3940f23 接续。核查所有目录、分支、提交、PR、标签、Releases 及历史压缩包后，从最新已核实的累计提交开独立分支。向 main 提 PR，不自动合并，不改写历史。
+- 从[下一步](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[失败记录](research/FAILED_APPROACHES.md)和[复算说明](research/VERIFICATION.md)进入。仓库根运行 python -B research/six-20261221/replay34.py。两个大例可分开选择 --eight 或 --seven。
+- 独立复查 [G859](research/six-20261221/review34.md)。分开 G660 的一般中间域、G806 和 G822 的多项式引理、G830 和 G847 的反向构造。并行推进多条匹配分量与伴随分量、极轴和无穷远、一般中间域及不依赖固定曲线的论证。
+- 每轮保存全部新推导、失败原因、中文 ctexbook、可复算源码及日志。更新本文件、README 和七份研究记录。优先精确计算与关键引理形式化，不得用占位或未经证明的公理填补缺口。只有一般证明或真实反例经独立复核，才可宣告解决。
+
 ## 第三十三卷后的研究指令
 
 - 仅用本 GitHub 仓库持久化。第三十三卷从 bd9b85a 在 research/20261221-rotation 接续。每轮核查全部目录、历史、分支、PR、标签、Releases 及历史压缩包，选最新已核实的累计提交开独立分支，向 main 提 PR，不自动合并、不改写原历史。
