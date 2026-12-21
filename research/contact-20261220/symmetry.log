@@ -1,0 +1,11 @@
+test 1 center 3 shift x**(-2)
+test 2 center 3 shift x**(-2)
+test 3 center 3 shift x**(-2)
+test 4 center 3 shift x**(-2)
+test 5 center 3 shift x**(-2)
+test 6 center 3 shift x**(-2)
+test 7 center 3 shift x**(-2)
+test 8 center 3 shift x**(-2)
+test 9 center 3 shift x**(-2)
+non-monomial denominator orders 4 2 1
+odd-index test 1
