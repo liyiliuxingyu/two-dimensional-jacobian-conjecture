@@ -8,10 +8,13 @@ $$
 $$
 由 [G605](../reconstruction-20261220/equality29.md) 与 [G607](../reconstruction-20261220/escape29.md)，开面 $X^\circ$ 是仿射平面，$x=t-\gamma$ 是平面坐标。每条真轴 $D_i$ 都在 $x=\infty$，令其极阶为 $R_i$，体积形式的零阶为 $\lambda_i$。有
 $$
+    \begin{gathered}
        h=a,\quad g=B/a,\quad a\mid r+1,\quad
        A=mg,\quad R_i=\lambda_i,\quad
+       \\
        K_i=\deg(w|_{D_i})=\mu_i g,\qquad
-                      \sum_i\lambda_i\mu_i=a .               \tag{611}
+                      \sum_i\lambda_i\mu_i=a .
+     \end{gathered}                                              \tag{611}
 $$
 特别 $\gcd(a,r)=1$。
 

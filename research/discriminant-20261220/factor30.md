@@ -4,9 +4,11 @@
 
 本章返回 [G591–592](../reconstruction-20261220/bound29.md)。以下 $q$ 指剩余域的多项式，用 $q_{\rm geo}$ 表示几何次数。工作在特征三的代数闭域。对 $l\ge1$，要检验
 $$
+  \begin{gathered}
   \deg t=l,\quad\deg v\le l,\quad\deg q=2l+1,\quad
-  q(0)=-1,\quad v(0)=0,\quad t\mid qv,\qquad
-           q(1+q)+t(zv^3+z^2 t^3)=0.                         \tag{620}
+  q(0)=-1,\quad v(0)=0,\quad t\mid qv,\\
+           q(1+q)+t(zv^3+z^2 t^3)=0.
+  \end{gathered}                                              \tag{620}
 $$
 按 G592a 先使 $t$ 首一。令 $M=2l+1$，$q$ 的首系数 $c$ 满足 $c^2=-1$。取非零 $\rho$ 使 $c\rho^M=1$。换成 $q(\rho z),\ \rho^{-l}t(\rho z),\ \delta v(\rho z)$，其中 $\delta^3=\rho^{l+1}$。因 $\rho^{2M}=-1$，仍写 $q,t,v$ 时，二者首一且
 $$

@@ -4,9 +4,11 @@
 
 返回 G611–619 的几何假设，仍允许任意多个节点线，但取消 $C=1$。本章将把次数降到一或零。为区别原来的 $w,Y$，以 $W,Q$ 表示每一步新用的有理坐标。以 $b'$ 表示常数，与 (611) 的次数 $b$ 无关。取首一 $a$ 次多项式 $D$。置
 $$
- f=WQ^2-b'Q,\qquad S=QD(f),\qquad u=D(f)/S=1/Q,
+ \begin{gathered}
+ f=WQ^2-b'Q,\qquad S=QD(f),\qquad u=D(f)/S=1/Q,\\
  \qquad
  \mathcal R(b',D)=\mathbb C[W,WQ,f,S]\subset\mathbb C[W,Q].
+ \end{gathered}
                                                                \tag{623}
 $$
 其中 $W=fu^2+b'u$。可分别倒置 $S$ 或 $W$，得到 $\mathbb C[S,S^{-1},f]$ 或 $\mathbb C[W,W^{-1},Q]$。例如 $WQ=fu+b'$。两对坐标的外积关系是
