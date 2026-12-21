@@ -1,0 +1,37 @@
+weaker test 99 degree cap 48
+(5, 15, 2) bounded options 0 matches 0
+(6, 18, 2) bounded options 0 matches 0
+(8, 14, 4) bounded options 0 matches 0
+(8, 20, 4) bounded options 0 matches 0
+(12, 21, 4) bounded options 0 matches 0
+(12, 30, 4) bounded options 0 matches 0
+(16, 28, 4) bounded options 0 matches 0
+(18, 34, 9) bounded options 0 matches 0
+(18, 42, 9) bounded options 0 matches 0
+(20, 35, 4) bounded options 0 matches 0
+(20, 35, 8) bounded options 0 matches 0
+(20, 50, 4) bounded options 10 matches 0
+(20, 50, 8) bounded options 0 matches 0
+(20, 50, 12) bounded options 0 matches 0
+(24, 42, 4) bounded options 0 matches 0
+(27, 39, 9) bounded options 0 matches 0
+(27, 51, 9) bounded options 0 matches 0
+(27, 63, 9) bounded options 0 matches 0
+(28, 49, 4) bounded options 2 matches 0
+(32, 56, 4) bounded options 3 matches 0
+(32, 56, 8) bounded options 0 matches 0
+(32, 56, 12) bounded options 0 matches 0
+(32, 62, 16) bounded options 0 matches 0
+(32, 72, 16) bounded options 0 matches 0
+(36, 52, 9) bounded options 0 matches 0
+(36, 63, 4) bounded options 4 matches 0
+(36, 68, 9) bounded options 0 matches 0
+(40, 70, 4) bounded options 3 matches 0
+(44, 77, 4) bounded options 1 matches 0
+(48, 84, 4) bounded options 10 matches 0
+(48, 93, 16) bounded options 0 matches 0
+(60, 105, 4) bounded options 28 matches 0
+(64, 84, 16) bounded options 0 matches 0
+(64, 124, 16) bounded options 0 matches 0
+(75, 147, 25) bounded options 0 matches 0
+surviving 0

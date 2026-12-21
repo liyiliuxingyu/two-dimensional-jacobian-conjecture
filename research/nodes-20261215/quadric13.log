@@ -1,0 +1,6 @@
+n 1 b_R from centers [2, 3] b_R from simple axis 15
+n 2 b_R from centers [1, 2] b_R from simple axis 11
+n 3 b_R from centers [1] b_R from simple axis 7
+n 4 b_R from centers [] b_R from simple axis 3
+n 5 b_R from centers [] b_R from simple axis None
+G185d row 37 double component only: all five graph tests OK
