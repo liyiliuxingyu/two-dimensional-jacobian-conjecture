@@ -1,5 +1,13 @@
 # 验证记录 · 2026-12-14
 
+## 第三十五卷 · 2026-12-21
+
+仓库根运行 python -B research/single-20261221/replay35.py。环境为 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 与匹配 Mathlib。见[八项摘要](./single-20261221/verify.log)、[常规重放](./single-20261221/replay.log)、[上游记录](./single-20261221/previous.log)。
+
+- [G922](./single-20261221/quarticlarge.log) 另选 --quartic，目标权 60 共 39822 列。程序按权递推同余关系，矩阵留在有限域内。常规复算会运行[多元多项式重建](./single-20261221/audit.log)与小例直接矩阵核对。--previous 可串联第 10 至 34 卷常规重放，--eight、--seven、--matrix、--large 是上游单独的大例。
+- [G910 模检验](./single-20261221/cubic.log) 只取 c=3 至 42，b=0 另用 G914。[G917 递推](./single-20261221/triangle.log) 有限检查至 r=151。G915–921 无上界的证明另用实根交错和赋值。整数条件、换图、二次式及配对的核对范围见 [G924](./single-20261221/formal35.md)。
+- [Single.lean](./single-20261221/Single.lean) 的 [28 条声明](./single-20261221/lean.log) 只有标准公理依赖。含对角系数、极点计数、线性算子降次、三点算术中的部分引理。未形式化全部曲面或数域推理。中文 ctexbook 双遍 XeLaTeX，69 章 74 页，无超宽、缺字及未定义引用，抽查第 1、2、18、56、61、65、68、69、74 页。
+
 ## 第三十四卷 · 2026-12-21
 
 在仓库根运行 python -B research/six-20261221/replay34.py。环境为 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 及匹配的 Mathlib。[常规复跑](./six-20261221/replay.log) 与[七项日志摘要](./six-20261221/verify.log)逐字一致。上游三份日志摘要见 [previous.log](./six-20261221/previous.log)。

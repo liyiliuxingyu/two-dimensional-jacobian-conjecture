@@ -1,5 +1,12 @@
 # 二维雅可比猜想研究
 
+## 第三十五卷后的研究指令
+
+- 仅用本 GitHub 仓库持久化。本卷在 research/20261221-single 从 f461aad 接续。核查目录、提交、分支、PR、标签、Releases 及压缩包，从最新可复核的累计提交另开分支，向 main 提 PR，不合并或改写历史。
+- 从[下一步](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[失败记录](research/FAILED_APPROACHES.md)及[复算说明](research/VERIFICATION.md)进入。仓库根运行 python -B research/single-20261221/replay35.py。第八阶大矩阵另选 --quartic。
+- 按 [G928](research/single-20261221/review35.md) 交叉核对 G660、G716 的几何前提、G867 反向充分性、G915 三点代数问题与 G922 的有限秩证书。并行推进独立审查、非固有值集与多分量、一般归约。保留 G489 的全称量词。
+- 每轮保存推导、中文 ctexbook、源码、日志与失败原因，维护本文件、README 和七份研究记录。优先精确算术与关键引理形式化，禁止占位与新增未证公理。只有完整一般证明或真实反例经独立严格复核，才能宣告解决。
+
 ## 第三十四卷后的研究指令
 
 - 仅用本 GitHub 仓库持久化。第三十四卷在 research/20261221-six 从 3940f23 接续。核查所有目录、分支、提交、PR、标签、Releases 及历史压缩包后，从最新已核实的累计提交开独立分支。向 main 提 PR，不自动合并，不改写历史。

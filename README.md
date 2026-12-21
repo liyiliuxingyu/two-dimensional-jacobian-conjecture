@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第三十五卷 · 重根中心与三点排除
+
+[中文论文，74 页](research/single-20261221/book.pdf) · [排版源](research/single-20261221/book.tex) · [审查入口](research/single-20261221/review35.md) · [复算范围](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md)
+
+本卷讨论首次分离为一单根和一重根的中间域情形。水平开根阶为一时给出[可独立核查的反例充分条件](research/single-20261221/inverse35.md)，并排除较小次数参数 [q=2](research/single-20261221/small35.md)。开根阶大于一时，用[分组留数](research/single-20261221/split35.md)限制无穷中心。若无低重根且多个高重底值均为上述分拆，则重根中心满足[一次插值](research/single-20261221/affine35.md)，从而[高重底值恰有三个不可能](research/single-20261221/exclude35.md)。
+
+另在四次纤维参数分支，[第八阶满秩](research/single-20261221/rank35.md)将下界提高到 q≥17、p≥25。上述结论均有限定前提。**二维雅可比猜想仍未解决。**
+
 ## 第三十四卷 · 普通线之间的对称性
 
 [中文论文，65 页](research/six-20261221/book.pdf) · [排版源](research/six-20261221/book.tex) · [审查入口](research/six-20261221/review34.md) · [验证范围](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md)
