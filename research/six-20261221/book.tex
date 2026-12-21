@@ -1,0 +1,124 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 普通线之间的对称性},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}普通线之间的对称性}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第三十四卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 普通线之间的对称性\par}
+\vspace{5mm}
+{\Large 五次与六次参数、单变量方程和反向构造\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+设复仿射平面上的多项式对有非零常数雅可比行列式。本卷研究假想非可逆映射在中间曲面上给出的几种局部图。前提沿用 G660、G716 及 G747 的归约。一般的二维雅可比猜想仍未解决。
+
+\medskip
+\noindent\textbf{普通中心与重根。}
+对六次纤维参数，先列出七行必要条件。用所有有限中心的根重数与无穷处的次数同时取等，构造有理截面，排除多个高重底值。对五次参数，利用分组插值与总次数下降排除三种分拆，仍留下四重方向与两种次数关系。
+
+\medskip
+\noindent\textbf{两条普通线。}
+将两组根的共同开根写成一个二次多项式。两个目标各自可以带奇次余项，但雅可比等式使这些余项同时消失。因此得到一个指数二的子域，且能在商上改用三次与四次坐标。
+
+\medskip
+\noindent\textbf{构造和证书。}
+对六次参数中的两类情形给出可独立核验的反向判据。利用加权齐次方程和有限域满秩子式排除若干次数。只对明确计算过的范围作排除，保留大参数和其余分支。
+
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.855}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{0.955}\selectfont
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\input{part60}
+\backmatter
+\chapter*{输入与复算}
+\addcontentsline{toc}{chapter}{输入与复算}
+\section*{阅读入口}
+一般情形的输入见 G800。只核对多项式方程时可以从 G830 或 G847 开始。G831、G833 及 G848 分别核对反向构造。三条依赖链和仍缺的步骤见 G859、G860。
+
+\section*{复算命令}
+在仓库根运行 \texttt{python -B research/six-20261221/replay34.py}。默认逐项核对七个程序和 \texttt{Six.lean}。另加 \texttt{--eight} 复算 G851，另加 \texttt{--seven} 复算 G855。两者可以同时选择，较大矩阵需要更多时间。环境版本及较早各卷的选项见研究验证记录。
+
+\medskip
+本卷由同目录下的 \texttt{make\_chapters.py} 将各节 Markdown 重建为正文，再用 XeLaTeX 编译两次。形式化仅限 G858 与复算记录所列的局部步骤。
+\end{document}

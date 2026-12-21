@@ -1,0 +1,8 @@
+Python 3.12.16 SymPy 1.14.0 mpmath 1.3.0 python-flint 0.9.0 numpy 2.3.5
+axes.log 97716174b261f4bacaacd8b52aecafd8841741052e7a99186895172db3c25fc1
+checks.log 70ed8b360a9341dcbef530e86f041ee04a57397b775a056a6046c7e30ff8e141
+rank.log f422dc9df4c1003747c2c9bfeb89f250630ede04ce31c2f47c8c46599778e634
+border.log eaca56b3fb62ec154abb181b4b0ecbc63afe4bccb0ade4568ebee684ddb6115a
+audit.log e591c2f7a2569d12914dc34593ad4b29a02d15902b5314f2972b8ace73fab395
+quintic.log f3219491cc37d50fff6b0d28fcdec79ca6cbea63bc4d44d1592275ea2d38036e
+Passed 6 programs.
