@@ -1,0 +1,5 @@
+(1, 1) I -3 L* T*(9*T*z**2 - 1) disc* 1 Q 2
+(1, 2) I -3 L* (3*T*z - 1)*(3*T*z + 1) disc* 36*z**2 Q 2
+(2, 1) I -2 L* (3*T*z + 1)**2 disc* -12*z Q 3
+24 two-sheet projections checked by elimination, discriminants and Jacobian minors.
+No V or Keller condition in these examples.

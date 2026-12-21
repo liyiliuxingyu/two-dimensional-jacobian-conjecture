@@ -1,0 +1,15 @@
+(8, 2, 1) rank 33 nonconstant length 2 one stops immediately
+(12, 2, 1) rank 53 nonconstant length 4 one stops immediately
+(16, 4, 1) rank 123 nonconstant length 5 one stops immediately
+(18, 9, 1) rank 251 nonconstant length 4 one stops immediately
+(20, 8, 1) rank 267 nonconstant length 2 one stops immediately
+(8, 2, 2) rank 33 nonconstant length 2 one stops immediately
+(12, 2, 2) rank 53 nonconstant length 4 one stops immediately
+(16, 4, 2) rank 123 nonconstant length 5 one stops immediately
+(18, 9, 2) rank 251 nonconstant length 4 one stops immediately
+(20, 8, 2) rank 267 nonconstant length 2 one stops immediately
+(8, 2, -1) rank 33 nonconstant length 2 one stops immediately
+(12, 2, -1) rank 53 nonconstant length 4 one stops immediately
+(16, 4, -1) rank 123 nonconstant length 5 one stops immediately
+(18, 9, -1) rank 251 nonconstant length 4 one stops immediately
+(20, 8, -1) rank 267 nonconstant length 2 one stops immediately
