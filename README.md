@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第三十八卷 · 矩曲线的逃逸与连通分量
+
+[中文论文，82 页](research/moments-20261221/book.pdf) · [排版源](research/moments-20261221/book.tex) · [验证范围](research/moments-20261221/audit38.md) · [复算说明](research/VERIFICATION.md) · [后续问题](research/NEXT_TASK.md)
+
+对[给定低矩的仿射代数集](research/moments-20261221/surface38.md)，二维雅可比猜想等价于[连通分量的相交问题](research/moments-20261221/idempotent38.md)。还可对[任一固定的参数次数](research/moments-20261221/back38.md)提出等价问题。若有反例，其对应分量的自由矩投影次数由[顶点方向和 Catalan 数](research/moments-20261221/catalan38.md)决定。**相交问题未解决，尚无一般证明或真实反例。**
+
+对于有限高度的系数逃逸，最大根极阶严格小于分歧指数的一半，[常数最优](research/moments-20261221/sharp38.md)。在一个八次模型中，给出[运动部分的整条方程](research/moments-20261221/kummer38.md)，证明投影的[单值群为十九次对称群](research/moments-20261221/monodromy38.md)。
+
 ## 第三十七卷 · 局部实现与矩曲线
 
 [中文论文，85 页](research/germs-20261221/book.pdf) · [排版源](research/germs-20261221/book.tex) · [与第三至五卷对照](research/germs-20261221/earlier37.md) · [复算说明](research/VERIFICATION.md) · [后续问题](research/NEXT_TASK.md)

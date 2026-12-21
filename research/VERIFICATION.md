@@ -1,5 +1,13 @@
 # 验证记录 · 2026-12-14
 
+## 第三十八卷 · 2026-12-21
+
+在仓库根运行 python -B research/moments-20261221/replay38.py。Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 和匹配 Mathlib。保持断言开启。
+
+- [常规重放](./moments-20261221/replay.log)逐字比较[八个程序](./moments-20261221/verify.log)和 [46 条 Lean 声明](./moments-20261221/lean.log)。范围见 [G1158](./moments-20261221/audit38.md)。形式化仅覆盖所列代数、数值与不等式子引理。
+- [显式模型](./moments-20261221/small.log)、[首项](./moments-20261221/cosine.log)、[临界点](./moments-20261221/critical.log)、[极阶](./moments-20261221/large.log)、[着色树](./moments-20261221/colored.log)、[有根树](./moments-20261221/count.log)是有限交叉核查。[结式插值](./moments-20261221/cover.log)另依赖 G1133 的 154 次上界。[反演](./moments-20261221/twos.log)的 35 例只检验投影公式。
+- --previous 串联第十至三十七卷常规重放，核对[上游摘要](./moments-20261221/previous.log)。另已从第十卷串联至第三十六卷，并独立通过第三十七、三十八卷常规重放。可选慢算例见 --help。
+
 ## 第三十七卷 · 2026-12-21
 
 在仓库根运行 python -B research/germs-20261221/replay37.py。版本为 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 和匹配 Mathlib。保持断言开启。
