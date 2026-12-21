@@ -2,7 +2,7 @@
 
 ## G1136a　从假想反例出发
 
-若反例存在，沿 [G247b](../rulings-20261219/rectangle18.md) 取矩形归约，按总次数从低到高将两坐标记为 $P(X,Y),Q(X,Y)$，雅可比为 $K\ne0$。选互素正整数 $A>B$ 和正整数 $a,b$ 使
+若反例存在，沿 [G247b](../rulings-20261219/rectangle18.md) 取矩形归约。记两坐标为 $P(X,Y),Q(X,Y)$，按总次数递增排列，雅可比为 $K\ne0$。选互素正整数 $A>B$ 和正整数 $a,b$ 使
 $$
  \begin{gathered}
      R=A+B,\qquad \delta=A-B,\qquad
