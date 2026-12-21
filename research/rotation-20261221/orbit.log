@@ -1,0 +1,16 @@
+G776b zero at centre: rs=-5/2, I=1, d=2, J'=8. ODE checked.
+G776 arithmetic 11556 including fractional centre 2776
+B=3,4,5 direct branch and line tables checked
+B 3 before terminal divisibility 0 by ell [] each terminal has some line 0
+B 4 before terminal divisibility 1 by ell [(3, 1)] each terminal has some line 1
+B 5 before terminal divisibility 4 by ell [(4, 4)] each terminal has some line 4
+B 6 before terminal divisibility 8 by ell [(5, 8)] each terminal has some line 3
+B 7 before terminal divisibility 15 by ell [(3, 3), (5, 2), (6, 10)] each terminal has some line 15
+B 8 before terminal divisibility 23 by ell [(3, 2), (7, 21)] each terminal has some line 22
+B 9 before terminal divisibility 33 by ell [(4, 8), (7, 4), (8, 21)] each terminal has some line 29
+B 10 before terminal divisibility 57 by ell [(3, 7), (4, 7), (7, 2), (9, 41)] each terminal has some line 27
+B 11 before terminal divisibility 72 by ell [(3, 3), (5, 18), (9, 6), (10, 45)] each terminal has some line 72
+B 13 before terminal divisibility 171 by ell [(3, 14), (4, 28), (6, 37), (9, 2), (10, 4), (11, 10), (12, 76)] each terminal has some line 164
+B 17 before terminal divisibility 519 by ell [(3, 10), (4, 63), (5, 41), (7, 3), (8, 131), (13, 4), (15, 21), (16, 246)] each terminal has some line 518
+B 19 before terminal divisibility 916 by ell [(3, 38), (4, 17), (5, 4), (6, 202), (9, 230), (13, 2), (16, 10), (17, 29), (18, 384)] each terminal has some line 913
+G749 G783 terminal tuples 34775

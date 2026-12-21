@@ -1,0 +1,136 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 分离尺度与双端消元},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}分离尺度与双端消元}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第三十六卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 分离尺度与双端消元\par}
+\vspace{5mm}
+{\Large 单底值与双底值的次数下界、无穷轴的临界点\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+取复仿射平面上的多项式对 $(U,V)$，假定雅可比行列式为非零常数。以 $p>q>1$ 记归约后互素的目标次数参数。本卷研究 G660、G716、G861 的几何假设下，首次分离为单根和重根时，较小的参数 $q$ 能否为二。
+
+\medskip
+\noindent\textbf{一个底值。}
+当首系数基式只有一个根时，逐阶求代数原函数限制无穷截断的分离尺度。再取二次多项式的临界值，在平方根坐标中比较第三个降次量。两个独立的矩阵计算结合整数差分，给出不设次数上界的条件结论 $q\ge3$。
+
+\medskip
+\noindent\textbf{多个底值。}
+计算无穷轴上两坐标导数的结式阶，在单临界根处得到整除条件，并说明重根分裂时为何会失效。若只有两个高重底值、没有低重根、首次分拆均为一单一重且水平开根阶大于一，利用同一个 Laurent 多项式的两个极点，也得到 $q\ge3$。
+
+\medskip
+\noindent\textbf{研究边界。}
+两条次数下界均有几何前提。其余分拆、更多底值及一般二维雅可比猜想仍然开放。
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.855}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{0.955}\selectfont
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\input{part72}
+\input{part73}
+\backmatter
+\chapter*{输入与复算}
+\addcontentsline{toc}{chapter}{输入与复算}
+\section*{阅读入口}
+单底值的问题从 G861、G892、G899 开始，本卷先在 G930--948 处理一个独立的 Laurent 多项式问题，再按 G949--959 控制不同的轴，最后由 G975 合并。多个高重底值采用 G905 的全部输入，G978 是两导数的结式公式，两个底值的排除见 G997。G980、G982 及 G998 可脱离几何归约阅读。
+
+\section*{复算命令}
+在仓库根运行 \texttt{python -B research/lines-20261221/replay36.py}，核对十五个程序和 \texttt{Lines.lean}。请再加 \texttt{--isolate} 核对 G996 的多项式消元。加 \texttt{--direct} 与 \texttt{--eliminate} 分别复核两个较慢的独立行列式算法。用 \texttt{--previous} 串联上游常规重放。计算版本、前提和形式化范围见研究验证记录。
+
+\medskip
+以本目录的 \texttt{make\_chapters.py} 从各节 Markdown 重建正文，再用 XeLaTeX 编译两次。
+\end{document}

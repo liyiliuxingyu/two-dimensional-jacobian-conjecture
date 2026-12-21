@@ -1,0 +1,6 @@
+G612 G636 G645 G646 G647 scalar identities passed
+G613 G636 G647 both charts: rounding tests 8604
+G645 G647 scaled norm tests 39050
+G638 G640 G642 inverse and contraction tests 200
+G637 a=3 congruence candidates [(3, 8)] surviving 0
+G627 divisor transitions 177
