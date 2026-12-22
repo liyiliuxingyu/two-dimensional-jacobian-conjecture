@@ -1,5 +1,13 @@
 # 验证记录 · 2026-12-14
 
+## 第四十一卷 · 2026-12-22
+
+在仓库根运行 python -B research/heights-20261222/replay41.py，须保留断言。Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 和匹配 Mathlib。
+
+- [本卷重放](./heights-20261222/replay.log)逐字核对[十个程序](./heights-20261222/verify.log)和 [90 条 Lean 声明](./heights-20261222/lean.log)。[证据范围](./heights-20261222/checks41.md)列出各项用途。形式化部分限于辅助引理。
+- [入端差](./heights-20261222/edges.log)、[正向](./heights-20261222/height.log)、[反推](./heights-20261222/second.log)、[扩大范围](./heights-20261222/next.log)与[有理矩阵](./heights-20261222/shape.log)、[单中心](./heights-20261222/upper.log)支持高度排除。[正性](./heights-20261222/positive.log)限 4 至 28。[偏次数](./heights-20261222/limit.log)、[初筛](./heights-20261222/total.log)、[总次数](./heights-20261222/reach.log)共用反推函数。
+- --previous 串联前卷。首次运行在第十四卷 graded14.py 遇到 Windows 退出码 3221226505，原因未明。单独复跑第十四卷通过。[前卷预期输出](./heights-20261222/previous.log)按已存摘要构造，新一次全串联的结果尚待独立比对。历史长算例另见 --help。
+
 ## 第四十卷 · 2026-12-22
 
 仓库根运行 python -B research/action-20261222/replay40.py。保持断言开启。Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 与匹配 Mathlib。

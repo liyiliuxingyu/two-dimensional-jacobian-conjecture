@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第四十一卷 · 高度投影与特征指数
+
+[中文论文，120 页](research/heights-20261222/book.pdf) · [排版源](research/heights-20261222/book.tex) · [证明依赖](research/heights-20261222/audit41.md) · [核查范围](research/heights-20261222/checks41.md) · [下一步](research/NEXT_TASK.md)
+
+- 若复平面 Keller 对不可逆，则在任意源多项式坐标中，[每个非常数目标多项式的拉回](research/heights-20261222/fiftysix41.md)的两偏次数都至少为 12，总次数至少为 56。用到[各级真正分裂的共同特征指数](research/heights-20261222/gcdlist41.md)、既有几何归约、有限整数筛查及有理数消元。
+- 在[固定次数比且矩形周长最小](research/heights-20261222/monodromy41.md)的额外假设下，唯一跨组分量到两个高度的[投影次数至少为 1074](research/heights-20261222/stronger41.md)。它与原映射的覆盖次数不同。
+- 在 G905 的特定分拆下，两个底值的[首次反演差](research/heights-20261222/shortage41.md)给出全参数限制。[十项精确计算和九十条 Lean 声明](research/heights-20261222/replay.log)已复算，未形式化全部几何推导。
+
+**一般二维雅可比猜想仍未解决。**
+
 ## 第四十卷 · 径向分歧与高重底值
 
 [中文论文，85 页](research/action-20261222/book.pdf) · [排版源](research/action-20261222/book.tex) · [依赖审查](research/action-20261222/audit40.md) · [证据范围](research/action-20261222/checks40.md) · [下一步](research/NEXT_TASK.md)
