@@ -42,6 +42,10 @@ section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,after
 在三个小次数模型中，分别使用按总次的线性方程、移动一次余式的坐标和两层外积的比较。独立命题见 G1572、G1575 和 G1585。
 
 \medskip
+\noindent\textbf{三层比较。}
+当另一次数不固定时，用相邻的 Laurent 系数构造一个次数至多六的非零多项式。G1595 至 G1600 排除两参数首边族中的 $K\ge2$ 情形。
+
+\medskip
 \noindent\textbf{证据范围。}
 结论包含手证、精确有限表和部分形式化证明。一般二维雅可比猜想仍未解决。
 \begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.855}\selectfont\tableofcontents\endgroup
@@ -107,14 +111,30 @@ section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,after
 \input{part53}
 \input{part54}
 \input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
 \backmatter
 \chapter*{输入与复算}
 \addcontentsline{toc}{chapter}{输入与复算}
 \section*{阅读入口}
-G1533 给出分离根组公式。总次数界分两段，前段到 G1556，后段见 G1570 至 G1588。偏次数部分见 G1557 至 G1569。若只关心双三重组的抵消，见 G1566 至 G1568。矩形归约见 G247，任意坐标见 G1415 至 G1419、G1436。
+G1533 给出分离根组公式。总次数界分两段，前段到 G1556，后段见 G1570 至 G1588。偏次数部分见 G1557 至 G1569。若只关心双三重组的抵消，见 G1566 至 G1568。矩形归约见 G247，任意坐标见 G1415 至 G1419、G1436。三层变形见 G1589 至 G1594，首边应用见 G1595 至 G1600。G1601 至 G1604 给出复核、依赖及未决问题。
 
 \section*{复算命令}
-在仓库根运行 \texttt{python -B research/remainders-20261222/replay43.py}，重算八个程序并重放 \texttt{RootBounds.lean}。追加 \texttt{--previous} 可以串联前卷。所需版本见仓库验证记录。
+在仓库根运行 \texttt{python -B research/remainders-20261222/replay43.py}，重算九个程序并重放 \texttt{RootBounds.lean}。追加 \texttt{--previous} 可以串联前卷。所需版本见仓库验证记录。
 
 \medskip
 用本目录的 \texttt{make\_chapters.py} 从各节 Markdown 生成正文，再用 XeLaTeX 编译两次。
