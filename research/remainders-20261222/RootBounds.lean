@@ -276,6 +276,68 @@ theorem quadratic_slope (a d b g r y x t z : K)
 
 end Weights
 
+
+section Consecutive
+variable {K : Type*} [Field K]
+
+theorem lifted_quotient (x d m h N : K) :
+    (-N*h + N*(N+1)*m*d)+x*h-2*N*x*m*d+x*(x-1)*m*d =
+       (x-N)*(h+m*d*(x-N-1)) := by ring
+
+theorem scalar_elimination (d j N a c f y z t L M : K) (hy : y ≠ 0)
+    (h : d*(j-1-N)*z+a*y+f*(j+1)*t = 0)
+    (g : L*y+c*(j+1)*t = 0)
+    (q : M*z+c*j*y = 0) :
+    M*(a*c-f*L)-d*c^2*j*(j-1-N)=0 := by
+  apply mul_left_cancel₀ hy
+  linear_combination M*c*h - M*f*g - d*c*(j-1-N)*q
+
+theorem family_identity (N k : ℤ) :
+    N*(k*N+1-k)-(k*N+1) = (k*(N-2)-1+2)*N-1 ∧
+    k*N+1-(k*(N-2)-1+2) = 2*k := by constructor <;> ring
+
+theorem last_corner (N k : ℤ) (hk : k≥2) (h : k*(N-2)-1≥3)
+    (s : k ≤ 3) : N ≥ 4 := by
+  have g : k = 2 ∨ k = 3 := by omega
+  rcases g with e | e <;> rw [e] at h <;> omega
+
+theorem linear_forcing (a b c x : K) (hc : c ≠ 0)
+    (ha : a ≠ 0) (u : -b*x=c) (v : -a*x=0) : False := by
+  have hx := (mul_eq_zero.mp v).resolve_left (neg_ne_zero.mpr ha)
+  apply hc
+  rw [← u, hx, mul_zero]
+
+theorem nonzero_cubic [CharZero K] (m : K) (h : m ≠ 0) :
+    m^3/6-m*(m^2/2) ≠ 0 := by
+  rw [show m^3/6-m*(m^2/2)= -m^3/3 by ring]
+  exact div_ne_zero (neg_ne_zero.mpr (pow_ne_zero 3 h)) (by norm_num)
+
+open Polynomial
+
+theorem too_many_integers [CharZero K] (q : Polynomial K) (N : ℕ)
+    (hne : q ≠ 0) (bound : q.natDegree < N)
+    (roots_on : ∀ i : ℕ, i < N → q.eval ((i : K) - 1) = 0) : False := by
+  classical
+  let g : ℕ → K := fun i => (i : K)-1
+  have hi : Function.Injective g := by
+    intro a b h
+    exact Nat.cast_injective (sub_left_inj.mp h)
+  have hle : (range N).image g ⊆ q.roots.toFinset := by
+    intro x hx
+    obtain ⟨i, h, rfl⟩ := mem_image.mp hx
+    exact Multiset.mem_toFinset.mpr ((mem_roots hne).mpr (roots_on i (mem_range.mp h)))
+  have h0 := card_le_card hle
+  rw [card_image_of_injective _ hi, card_range] at h0
+  have h1 := h0.trans (Multiset.toFinset_card_le _)
+  exact (Nat.not_lt.mpr (h1.trans (card_roots' q))) bound
+
+theorem seven_bound [CharZero K] (q : Polynomial K) (N : ℕ)
+    (n : 4 ≤ N) (hne : q ≠ 0) (d : q.natDegree ≤ 6)
+    (h : ∀ i : ℕ, i ≤ N+2 → q.eval ((i : K)-1) = 0) : False := by
+  exact too_many_integers q (N+3) hne (by omega) (by intro i hi; exact h i (by omega))
+
+end Consecutive
+
 #print axioms triple_forced
 #print axioms triple_form
 #print axioms two_coeffs
@@ -317,5 +379,13 @@ end Weights
 #print axioms no_small_child
 #print axioms critical_point
 #print axioms quadratic_slope
+#print axioms lifted_quotient
+#print axioms scalar_elimination
+#print axioms family_identity
+#print axioms last_corner
+#print axioms linear_forcing
+#print axioms nonzero_cubic
+#print axioms too_many_integers
+#print axioms seven_bound
 
 end RootBounds
