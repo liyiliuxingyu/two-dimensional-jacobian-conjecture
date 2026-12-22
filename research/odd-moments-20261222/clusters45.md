@@ -17,7 +17,7 @@ $$
 
 取
 $$
-  \delta=\min_{\substack{i<h\\[t^j W^i]U\ne0}}\frac j{h-i}>0 .
+  \delta=\min_{\substack{i<h\\{[t^j W^i]U}\ne0}}\frac j{h-i}>0 .
 $$
 令 $W=t^\delta w$，则 $U$ 的最低层是 $t^{h\delta}P_*(w)$。$P_*$ 的次数为 $h$，次高项为零，另有低次项，不是一个一次式的 $h$ 次幂。由于 $h$ 是素数，它不是真幂。这是本节用到素数的地方。若不预设 $h$ 为素数而逐点已知 $P_*$ 不是真幂，下面论证也成立。
 

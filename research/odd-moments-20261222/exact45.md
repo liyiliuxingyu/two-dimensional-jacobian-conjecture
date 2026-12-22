@@ -12,10 +12,10 @@ $$
 
 ## G1697b　怎样找到表中的数
 
-给出生成过程供扩大精度时参考。设 (1687) 左侧为 $\mathscr R(f)$，用 G1688a 的坐标。初始 $f=z$。当 $\mathscr R(f)$ 已被 $3^i$ 整除时，作
+给出生成过程供扩大精度时参考。设 (1687) 左侧为 $\mathcal R(f)$，用 G1688a 的坐标。初始 $f=z$。当 $\mathcal R(f)$ 已被 $3^i$ 整除时，作
 $$
- f\ \longleftarrow\ f-\mathscr R(f)
-            +\sigma z(E_z^2-E_z)\mathscr R(f),\qquad
+ f\ \longleftarrow\ f-\mathcal R(f)
+            +\sigma z(E_z^2-E_z)\mathcal R(f),\qquad
                           E_z=z\partial_z .
 $$
 这是因为 G1687b 的两式在 $f=z$ 处模三线性化均为 $1+\sigma z(E_z^2-E_z)$。其中 $z(E_z^2-E_z)$ 的平方模三为零，它只保留二模三次，再升一次。故精度至少增加一。此生成方法只用来寻表，证书的真实性也可仅按 G1697a 验证。

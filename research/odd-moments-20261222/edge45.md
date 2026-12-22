@@ -10,7 +10,7 @@ $$
 
 设置
 $$
- \rho=\max_{\substack{0\le i<m,\ j>0\\[y^i s^j]A\ne0}}
+ \rho=\max_{\substack{0\le i<m,\ j>0\\{[y^i s^j]A}\ne0}}
                       \frac{m-i}{j}=\frac{r}{b},
  \qquad \gcd(r,b)=1,\quad \lambda=\frac m\rho .
 $$

@@ -5,9 +5,9 @@
 以下回到 [G1399](../heights-20261222/contrast41.md) 的完整输入，固定 $\eta=1$，允许 $r_0=0$。写
 $$
  \begin{gathered}
- B=2c,\quad k=B-1,\quad e=k-1,\quad N=Bq,\quad N'=Bp,\qquad
+ B=2c,\quad k=B-1,\quad e=k-1,\quad N=Bq,\quad N'=Bp,\quad
  \tau=L+cr_0,\quad d=2\tau-r_0,\\
- \{qL,pL\}=\{Ad-\tau,Cd\},\qquad
+ \{qL,pL\}=\{Ad-\tau,Cd\},\quad
  c=A+C+1,\quad A\ge2,\quad C\ge1 .
  \end{gathered}                                                 \tag{1700}
 $$
