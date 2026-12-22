@@ -204,6 +204,66 @@ theorem second_split (b m t : ℚ) (hb : 5≤b) (ht : 0<t)
 
 end Roots
 
+
+section Common
+variable {K : Type*} [Field K] [CharZero K]
+
+omit [CharZero K] in
+theorem simple_root_pole (p a e v : K) (hp : p ≠ 1)
+    (h : (p+1)*a+v=e) (k : 2*a+v=e) : a=0 := by
+  have he : (p-1)*a=0 := by linear_combination h-k
+  exact (mul_eq_zero.mp he).resolve_left (sub_ne_zero.mpr hp)
+
+omit [CharZero K] in
+theorem affine_layer (n p r a b u j : K)
+    (h : a+n*b=u) (k : (p+2-r)*a+2*b=j) :
+    (2-n*(p+2-r))*b=j-(p+2-r)*u := by
+  linear_combination k - (p+2-r)*h
+
+omit [CharZero K] in
+theorem coefficient_adjust (n d e c : K) (h : 2*e=(n+1-c)*d^2) :
+    4*e-(n+2)*d^2=d^2*(n-2*c) := by linear_combination 2*h
+
+theorem constant_residual (p n h l : ℚ) (hp : p ≥ 3) (hn : n ≥ 4)
+    (hh : h>0) (hl : 2*l≥p*h) : 1+(h/2-n)<l+h-1 := by
+  nlinarith [mul_nonneg (sub_nonneg.mpr hp) hh.le]
+
+theorem linear_residual (h l : ℚ) (hh : h>2) (hl : 2*l≥3*h) :
+    5+(h/2-2)<l+h-1 := by linarith
+
+theorem affine_positive (n p : ℚ) (hn : 4≤n) (hp : 3≤p) :
+    0 < 2*(n*p+n-2)/((p+1)*(n*p-2)) ∧
+    0 < 4*n^2*p*(n*p+n-2)^2/((p+1)^2*(n*p-2)^2*(n*p-n-2)) := by
+  have hm : 12≤n*p := by nlinarith [mul_nonneg (sub_nonneg.mpr hn) (sub_nonneg.mpr hp)]
+  have : 0<n*p-2 := by linarith
+  have : 0<n*p+n-2 := by linarith
+  have : 0<n*p-n-2 := by nlinarith [mul_nonneg (sub_nonneg.mpr hn) (sub_nonneg.mpr hp)]
+  constructor <;> positivity
+
+theorem quartic_eliminate (e m : K)
+    (h : 6*e^3+109*e^2-e*m-165*e+12*m-47028=0)
+    (k : 24*e^3+252*e^2-3*e*m+5580*e+22*m-144296=0)
+    (l : 16*e^4+1616*e^3-8*e^2*m+43076*e^2-404*e*m+114736*e+m^2-568*m+46906=0) :
+    (6*e^4-231*e^3+5449*e^2-73802*e+696936=0) ∧
+    (36*e^6-1572*e^5+56125*e^4-936970*e^3+12426265*e^2-46678872*e+45052344=0) := by
+  have hm : m=(6*e^3-75*e^2+6075*e-3212)/14 := by linear_combination (3*h-k)/14
+  rw [hm] at h l
+  constructor
+  · linear_combination -14*h
+  · linear_combination 196*l
+
+theorem quartic_bezout (e : K)
+    (h : 6*e^4-231*e^3+5449*e^2-73802*e+696936=0)
+    (g : 36*e^6-1572*e^5+56125*e^4-936970*e^3+12426265*e^2-46678872*e+45052344=0) :
+    False := by
+  have h0 : (7175491614410933541501840504816 : K) = 0 := by
+    linear_combination (-3537068653748482020*e^5 + 104933657056948078284*e^4 - 358697603932690761717*e^3
+      - 21077713484729276680040*e^2 + 1328276590026411765241477*e + 10059450561691044642701904)*h +
+      (589511442291413670*e^3 - 14443133724319042419*e^2 - 281266344866902714737*e + 3655711626196933335938)*g
+  norm_num at h0
+
+end Common
+
 #print axioms leading_determinant
 #print axioms layers
 #print axioms wronskian
@@ -231,5 +291,13 @@ end Roots
 #print axioms small_root
 #print axioms first_split
 #print axioms second_split
+#print axioms simple_root_pole
+#print axioms affine_layer
+#print axioms coefficient_adjust
+#print axioms constant_residual
+#print axioms linear_residual
+#print axioms affine_positive
+#print axioms quartic_eliminate
+#print axioms quartic_bezout
 
 end LinearCenter
