@@ -1,0 +1,104 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 仿射直线纤维与矩形短边},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}仿射直线纤维与矩形短边}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第十八卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 仿射直线纤维与矩形短边\par}
+\vspace{5mm}
+{\Large 正合形式、外端的共轭分组和平方行列式\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+设 $U,V$ 是复仿射平面上的多项式对，雅可比行列式为一。若它不可逆，可归约到两个矩形顶点 $(pA,pB),(qA,qB)$，其中 $A>B>0$，$p>q>1$ 互素。本卷考察短边指数 $B$ 和一般映射的片数 $m$。
+
+\medskip
+\noindent\textbf{曲面。}
+在光滑仿射曲面上，若有来自仿射平面的支配态射和无零的正合二形式，则有到底仿射直线的一般仿射直线纤维化。完备底也可能存在。用正规化边界上的横截面研究这两类坐标。
+
+\medskip
+\noindent\textbf{全部外端。}
+从每个首系数的高重根沿 Newton 边继续。首个变系数给出外积恒等式，分母和重数给出一个严格下降的整数。用旋转的短轨道和长轨道分别重建两方向的端表。
+
+\medskip
+\noindent\textbf{短边。}
+在本卷手证下，$B\ge4$。四次情形回到第十卷的 Abel 方程。五次情形借形式根截断和一般纤维的极点计数，归约到两组一元多项式恒等式。第 25 章另从一般纤维反解公共截断，复核所需的坐标图。
+
+\medskip
+\noindent\textbf{状态。}
+G 表示在列明前提下已有推导，含待独立复阅的手证。尚未找到满足全部恒等式的解，未证明一般无解。二维雅可比猜想仍未解决。
+
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.93}\selectfont\tableofcontents\endgroup
+\mainmatter
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\backmatter
+\chapter*{输入、证书与复核}
+\addcontentsline{toc}{chapter}{输入、证书与复核}
+\section*{外部输入及对照}
+原正规化边界的几何输入见
+\href{https://www.math.univ-toulouse.fr/~orevkov/jc86.pdf#page=2}{\textcolor{pine}{Orevkov，引理 2.1 及第 5 节}}。
+非固有值集的参数次数比见
+\href{https://www.impan.pl/shop/en/publication/transaction/download/product/85283#page=2}{\textcolor{pine}{Nguyen Van Chau，定理 1}}。
+关于仿射直线纤维化，参见
+\href{https://arxiv.org/pdf/1408.1328#page=1}{\textcolor{pine}{Dubouloz 与 Kishimoto}} 和
+\href{https://arxiv.org/pdf/2002.12838#page=2}{\textcolor{pine}{Dubouloz，命题 3}}。
+形式展开可参看
+\href{https://homepages.math.uic.edu/~marker/valued_fields.pdf#page=52}{\textcolor{pine}{Marker，第 52 页}}。
+
+矩形归约和完整链的记号对照
+\href{https://arxiv.org/pdf/1401.1784#page=16}{\textcolor{pine}{Guccione、Guccione 与 Valqui，命题 4.7}}、
+\href{https://arxiv.org/pdf/1708.07936#page=25}{\textcolor{pine}{Guccione 等，表 F1 至 F6}}。
+另参见 Makar-Limanov 的
+\href{https://arxiv.org/pdf/2106.06869#page=10}{\textcolor{pine}{函数域次数上界}}和
+\href{https://serdica.math.bas.bg/index.php/serdica/article/download/300/153/862#page=7}{\textcolor{pine}{首面微分方程}}。
+各章源文件保留仓库内依赖和原文链接。本卷未据对照表主张文献优先权。
+
+\section*{怎样复核}
+本卷目录为 \texttt{research/rulings-20261219}。按 \texttt{research/VERIFICATION.md} 配置依赖，在仓库根运行本卷的 \texttt{replay18.py --previous}。核对五份程序输出与 \texttt{Rulings.lean} 的 46 项公理依赖，再递归调用上卷的复算入口。
+
+\medskip
+阅读短边证明时可先读第 10、11、14、15、16、18、19 章和第 25 章，再核对第 20 至 24 章。低重组计入原有直线，各个非零重根都须跟踪。若某一条件被推翻，按命题依赖恢复对应的候选，不能用有限程序代替所需的一般证明。
+\end{document}

@@ -1,0 +1,5 @@
+chart 3 y at Q=0: b**2 + w - 1 w at x=0: -b**2 + y + 1
+chart 4 y at Q=0: b**3*c3 + 3*b**2*c2 - 3*b*c3**2 - 3*c2*c3 + w w at x=0: -b**3*c3 - 3*b**2*c2 + 3*b*c3**2 + 3*c2*c3 + y
+cubic residual exactly -E/(3w^3) at arbitrary first jets
+reverse chart and puncture identities checked
+support maxima 384

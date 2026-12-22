@@ -1,0 +1,106 @@
+Python 3.12.16 SymPy 1.14.0 mpmath 1.3.0
+Running review12.py
+G161c determinant 81 xi order 25
+G161d J7, J6, J5, J4(0,0) -16*a - 8*b + 18*u + 6*v 4*A + 12*x**2 -2*(-2*a*v + 3*b*u + 4*c - 3*h - 6*r + 18*x) 28
+Running ends12.py
+G162c -(z - 1)**2*(z**2 - 2*z - 1) (z - 1)**2*(2*z + 1)
+G162d tail bounds {(1, 1): 1, (1, 0): 3, (0, 1): 2, (0, 0): 3}
+(-1, -2, 14) 2*(-8*a - 4*b + 9*u + 3*v + 6*z**2)
+(0, -1, 6) 4*(A + 3*z**2)
+(1, -2, 10) (-12*b*u - 4*b*v - 16*c + 24*r + 12*s + 9*u*v + 3*v**2 + 24*z**2)/2
+(1, -1, 4) 4*(3*z**2 - 9*z + 7)
+gaps 7 [1, 2, 3, 5, 6, 9, 10, 13, 17]
+gaps 9 [1, 2, 3, 5, 6, 7, 10, 11, 14, 15, 19, 23]
+Running multiple12.py
+G163c 1 6 0 2 84
+G163c 2 2 -16 6 52
+Running plane12.py
+G163i 1/4 -e*u*(6 + 6*I) - 12*u**3
+G163i 1/3 D*(4 + 4*I) - 12*u**3
+G163i 1/2 -12*u**3 + u**2*(12 - 12*I) + 8*u*(1 + I)**2 - 5 - 5*I
+G163h-i (5, 6) [1, 2, 3, 4, 7, 8, 9, 13, 14, 19]
+G163h-i (6, 8, 9) [1, 2, 3, 4, 5, 7, 10, 11, 13, 19]
+Running term12.py
+G163g pivot 1 j verified
+G163g pivot 2 B verified
+G163g pivot 3 e verified
+G163g pivot 4 D verified
+G163g pivot 5 C verified
+G163g coefficient 6 = (3r^3+11r^2+r+1)/3 != 0
+Running free12.py
+G164b-c parity errors 38 boundary term 2*A**3*T
+G164f both degree-gap identities checked
+G164b,e,g rational identities and 2/5 bound checked
+G167a-b perturbation expansion checked 57 terms
+G167d parity and weighted error checked
+Running quartic12.py
+G166 top equations GroebnerBasis([r - 13/36, l - 31/36, m + 11/36], r, l, m, domain='QQ', order='lex')
+P,Q 5239*z**6 + 2808*z**5 + 219*z**4 - 216*z**3 - 51*z**2 + 1 -143*z**4 - 144*z**3 - 34*z**2 + 1
+linear term 9216*B + 4608*a
+blowups {b: -5*a, f: 234*a - 143*d, i: -36*A - 51*a**2/50 + a*d, j: 180*A + 471*a**2/50 - 5*a*d}
+critical coefficients -288*(3*a**2 - 1600)/5 -54*a*(a**2 - 320)/5
+semigroup 6 8 13 minima [0, 13, 8, 21, 16, 29] gaps 12
+semigroup 6 8 15 minima [0, 31, 8, 15, 16, 23] gaps 13
+PASS G166 identities and gap counts
+Running slope12.py
+E6 before 3 n (4, 2, 3, 2, 3, 2) a (6, 3, 4, 2, 4, 2) D.T (1, 0, 0, 3, 0, 0)
+E7 before 3 n (6, 4, 2, 5, 4, 2, 3) a (9, 6, 3, 7, 5, 2, 5) D.T (0, 0, 0, 0, 1, 2, 1)
+Running rescue12.py
+G167d projected polynomial and exact error checked
+G167e reduction and congruences checked
+Running laurent12.py
+degree 12, leading coefficient -1
+coefficient 11 forces a = 0
+coefficient 10 forces f = -2*b
+coefficient 9 forces g = 2*d
+coefficient 8 forces h = -5*b**2
+coefficient 7 forces i = -2*b*d/3 - 8/3
+G172: coefficients 5, 1 force b=d=0, then coefficient 2 is 625/9
+Running last12.py
+2*(w - 1)*(w + 1)*(-5*B*w**2 + 4*B + 2*w**4 + 2*w**2 - 4)
+r minpoly r**4 - 8*r**2/5 + 6/5
+den 96*r**2/5 - 192/5
+1 c pivot -168*r**3/25 + 96*r/25 sol 0
+2 i pivot 18*r**2/5 - 6/5 sol -4*b*r**2/35 - 92*b/35
+3 e pivot -176*r**3/25 + 272*r/25 sol -25*d*r**2/36 + 13*d/12
+4 l pivot 26*r**2/5 - 32/5 sol -599*b**2*r**2/245 + 398*b**2/245 + 2*f*r**2/7 + 4*f/7
+5 g pivot 116*r**3/25 - 152*r/25 sol 565*b*d*r**2/322 - 338*b*d/161
+6 A pivot 272/25 - 176*r**2/25 sol 445*b**3*r**2/392 + 55*b**3/196 - 5*b*f*r**2/28 + 3*b*f/14 - 205*d**2*r**2/432 + 43*d**2/144
+condition 7 -d*r*(153375*b**2*r**2 - 155040*b**2 - 21574*f*r**2 + 33488*f)/5635
+condition 8 -(2478825*b**4*r**2 + 2520225*b**4 - 1323420*b**2*f*r**2 + 859740*b**2*f + 764400*b*d**2*r**2 - 2895900*b*d**2 + 49588*f**2*r**2 - 76636*f**2)/394450
+condition 9 -d*r*(3147975*b**3*r**2 - 3656790*b**3 - 258846*b*f*r**2 + 621852*b*f + 85652*d**2*r**2 - 47334*d**2)/33810
+d!=0 f d^2 H8 845373/116242 - 198690*r**2/58121 253247310*r**2/121647253 - 1054166076/121647253 4063884414768*r**2/144291020237 - 65031775911972/1010037141659
+Running table12.py
+53 B 0 arms [[-2], [-2]] length 2 KB 4 b2 > 3
+115 B -1 arms [[-5], [-5], [-2, -2, -2, -2, -2]] length 7 KB -24/7 b2 > 38/7
+120 B -1 arms [[-3, -2], [-4], [-2]] length 4 KB -4/3 b2 > 19/3
+121 B -2 arms [[-2, -2, -2, -2, -2, -2, -2], [-2, -2, -2], [-2]] length 11 KB 0 b2 > -2
+122 B -1 arms [[-2, -2, -2], [-2]] length 4 KB 4 b2 > 1
+123 B -1 arms [[-9], [-2], [-2]] length 3 KB -5 b2 > 11
+125 B -1 arms [[-3, -3], [-2, -2, -2]] length 5 KB 1 b2 > 3
+126 B -1 arms [[-2], [-2, -3, -2, -2]] length 5 KB 10/3 b2 > 2/3
+  section 3 degree 7 poles 6 4
+128 B -1 arms [[-2, -2], [-3, -2, -2, -2, -2]] length 7 KB 2 b2 > 0
+  section 4 degree 5 poles 4 6
+129 B -1 arms [[-10], [-2], [-2]] length 3 KB -6 b2 > 12
+130 B -1 arms [[-5], [-2, -2, -2, -2, -2, -2, -2, -2, -2, -2]] length 11 KB -1/3 b2 > -5/3
+  section 6 degree 3 poles 2 10
+K,pieces [((0, 1), 19), ((0, 2), 27), ((0, 3), 10), ((1, 1), 3), ((1, 2), 1)]
+conditional remainder by row [(1, 4), (4, 1), (7, 3), (9, 8), (12, 1), (13, 4), (16, 7), (21, 1), (23, 4), (29, 2), (34, 3), (37, 2), (39, 1), (53, 1), (55, 1), (112, 1)]
+pieces [(1, 8), (2, 26), (3, 10)]
+G176: slope, intersection and genus formulas
+G175-176 conditional counts and identities passed
+Running fan12.py
+row 4 M,N,t 3 2 2 bound 7 corrected -1/2 n [1, 3, 5]
+row 12 M,N,t 1 3 3 bound 20 corrected -1/3 n [2, 5, 8, 11, 14, 17]
+chain 21 2 [-2, -2, -2, -1, -2] [4, 3, 2, 1] [2]
+chain 21 5 [-2, -1, -3, -2, -1, -2] [2, 1, 1, 2, 2] [1]
+row 21 M,N,t 3 3 3 bound 8 corrected -1/3 n [2, 5]
+row 39 M,N,t 1 4 2 bound 27 corrected -1/2 n [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25]
+chain 55 1 [-3, -2, -1, -2, -2] [3, 2] [-2, 0, -2]
+chain 55 3 [-3, -1, -3, -1, -2, -2] [2, 3, 2] [-1, 0, -2]
+chain 55 5 [-3, -1, -2, -3, -1, -2, -2] [2, 2, 3, 2] [0, 0, -2]
+chain 55 7 [-3, -1, -2, -2, -3, -1, -2, -2] [2, 2, 1, 3, 3, 3] [0, 0]
+row 55 M,N,t 4 4 2 bound 9 corrected -1/2 n [1, 3, 5, 7]
+G179 conditional rows {1: 4, 4: 1, 7: 3, 9: 8, 12: 1, 13: 4, 16: 7, 23: 4, 29: 2, 34: 3, 37: 2, 39: 1, 53: 1}
+Passed 13 programs.
