@@ -1,0 +1,14 @@
+a min max terms 1 1 2 2
+a min max terms 2 1 4 3
+a min max terms 3 0 6 7
+a min max terms 4 0 6 7
+a min max terms 5 -4 8 13
+a min max terms 6 -4 12 14
+a min max terms 7 -4 14 18
+a min max terms 8 -4 14 19
+a min max terms 9 -7 17 24
+a min max terms 10 -10 17 26
+a min max terms 11 -10 21 29
+a min max terms 12 -10 21 30
+a min max terms 13 -12 24 35
+Unique minimum tests 18
