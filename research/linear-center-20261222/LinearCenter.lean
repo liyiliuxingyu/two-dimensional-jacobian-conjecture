@@ -1,0 +1,156 @@
+import Mathlib.Algebra.Polynomial.FieldDivision
+import Mathlib.Algebra.Polynomial.Derivative
+import Mathlib.Algebra.Polynomial.Roots
+import Mathlib.RingTheory.Coprime.Basic
+import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+open Finset
+namespace LinearCenter
+
+
+section Formal
+variable {K : Type*} [Field K]
+
+theorem leading_determinant (A B dA dB z : K) :
+    (A-z*dA)*(B+z*dB)+z^2*dA*dB = A*B+z*(A*dB-dA*B) := by ring
+
+theorem layers (n p r a v U j : K)
+    (first : a+n*v=U) (second : (p+2-r)*a+(r+1)*v=j) :
+    ((r+1)-n*(p+2-r))*v=j-(p+2-r)*U := by
+  linear_combination second - (p+2-r)*first
+
+theorem wronskian (D H dD dH p a v V U : K)
+    (h : p*D*a+dD*v=V) (k : 2*H*a+dH*v=U) :
+    (p*D*dH-2*dD*H)*v=p*D*U-2*H*V := by
+  linear_combination p*D*k-2*H*h
+
+variable [CharZero K]
+
+theorem raw_symbol (d e g n c delta x : K)
+    (he : 2*e=(n+1-c)*d^2)
+    (hg : 6*g=d^3*((n-c)*(2*n-2*c)+delta)+6*d*e-2*d^3) :
+    ((x-n)*e+(x-n)*(x-n-1)*d^2/2=d^2/2*(x-n)*(x-c)) ∧
+    ((x-n)*g+(x-n)*(x-n-1)*d*e+(x-n)*(x-n-1)*(x-n-2)*d^3/6 =
+      d^3/6*(x-n)*((x-c)*(x+n-2*c)+delta)) := by
+  constructor
+  · linear_combination (x-n)/2*he
+  · linear_combination (x-n)/6*hg + (x-n)^2*d/2*he
+
+theorem principal_elimination (d n c delta x : K) :
+    3*d*(d^3/6*(x-n)*((x-c)*(x+n-2*c)+delta)) -
+      d^2*(x+n-2*c)*(d^2/2*(x-n)*(x-c))=d^4*delta/2*(x-n) := by ring
+
+theorem exact_order (r t d n delta : K) (h : d ≠ 0) (z : delta ≠ 0)
+    (hs : ∀ x : K, x*r+t=d^4*delta/2*(x-n)) :
+    r=d^4*delta/2 ∧ r ≠ 0 := by
+  have hr : r=d^4*delta/2 := by linear_combination hs 1 - hs 0
+  exact ⟨hr, hr.symm ▸ div_ne_zero (mul_ne_zero (pow_ne_zero 4 h) z) (by norm_num)⟩
+
+theorem kill_second (v r a dv : K) :
+    3*v*(v*r+a*v^2/2)-v^2*(v*dv+r+a*v)-(4*r+a*v-2*v*dv)*v^2/2=0 := by ring
+
+theorem square_third (y z u t : K) (hy : y ≠ 0) (h : 2*y*t+2*z*u=0) :
+    t=-(z/y)*u := by
+  field_simp
+  linear_combination h/2
+
+theorem exact_third (v t l m n w : K)
+    (hv : v ≠ 0) (h : 3*v*t-v^2*m-w*l=n)
+    (hl : l=0) (hm : m=0) (hn : n=0) : t=0 := by
+  rw [hl, hm, hn, mul_zero, mul_zero, sub_zero, sub_zero] at h
+  exact (mul_eq_zero.mp h).resolve_left (mul_ne_zero (by norm_num) hv)
+
+theorem clear_riccati (R S dR dS v w b : K) (hr : R ≠ 0) :
+    R^2*(v^2/2*((S*dR-R*dS)/R^2+(-S/R)^2)+w*(-S/R)+b) =
+    v^2/2*(S*dR-R*dS+S^2)-w*S*R+b*R^2 := by field_simp; ring
+
+theorem riccati_difference (e u du de v w b : K) :
+    (v^2/2*((du+de)+(u+e)^2)+w*(u+e)+b) -
+    (v^2/2*(du+u^2)+w*u+b) = v^2/2*(de+2*u*e+e^2)+w*e := by ring
+end Formal
+
+section Divisibility
+variable {A : Type*} [CommRing A]
+
+theorem second_factor (v r a b R S X Y Z : A)
+    (hr : R= -4*r^2+v*X) (hs : S= -4*r*b+v*Y) :
+    v ∣ v^2*Z-(r+a*v)*S*R+b*R^2 := by
+  use v*Z+(b*X-r*Y-a*S)*R
+  linear_combination b*R*hr-r*R*hs
+
+end Divisibility
+
+section Polynomials
+open Polynomial
+variable {K : Type*} [Field K]
+
+theorem forced_zero (v q : Polynomial K)
+    (hv : v.natDegree=2) (hq : q.natDegree < 2) (h : v ∣ q) :
+    q=0 := by
+  by_contra hn
+  have he := natDegree_le_of_dvd h hn
+  omega
+
+theorem degree_contradiction (v H : Polynomial K) (n : ℕ)
+    (hn : n≥6) (hv : v.natDegree=2) (hh : H.natDegree=2*n)
+    (h : H ∣ v) : False := by
+  have nz : v ≠ 0 := by
+    intro he
+    simp [he] at hv
+  have he := natDegree_le_of_dvd h nz
+  omega
+
+theorem degree_bounds (h n x : ℤ) (hm : h ≤ 2) (hs : 2*n-h>10)
+    (hx : x≤h-n-2) :
+    12+h-2*n < 2 ∧ x≤ -n ∧ x+1 < x+3 := by omega
+
+end Polynomials
+
+
+section Rational
+
+theorem positive_coefficients (n p : ℚ) (hn : 6 ≤ n) (hp : 3 ≤ p) :
+    0 < (3*n*(p+1)+p-3)/((p+1)*(n*p-3)) ∧
+    0 < 2*p*(n+1)^2*(p+3)*(n*p+n-2)^2/
+             ((p+1)^2*(n*p-3)^2*(n*p-n-4)) := by
+  have hm : 18 ≤ n*p := by nlinarith [mul_nonneg (sub_nonneg.mpr hn) (sub_nonneg.mpr hp)]
+  have ha : 0<n*p-3 := by linarith
+  have hb : 0<n*p-n-4 := by nlinarith [mul_nonneg (sub_nonneg.mpr hn) (sub_nonneg.mpr hp)]
+  have hc : 0<n*p+n-2 := by linarith
+  have hd : 0<3*n*(p+1)+p-3 := by linarith
+  constructor <;> positivity
+
+theorem cubic_nonzero (x n c delta d : ℚ)
+    (hn : 0<n) (hc : 0<c) (hd : 0<delta)
+    (hx : x≤ -n) (hz : d≠0) :
+    d^3/6*(x-n)*((x-c)*(x+n-2*c)+delta) ≠ 0 := by
+  have hu : 0 < (x-c)*(x+n-2*c) := mul_pos_of_neg_of_neg (by linarith) (by linarith)
+  exact mul_ne_zero (mul_ne_zero (div_ne_zero (pow_ne_zero 3 hz) (by norm_num))
+    (by linarith)) (ne_of_gt (add_pos hu hd))
+
+end Rational
+
+#print axioms leading_determinant
+#print axioms layers
+#print axioms wronskian
+#print axioms raw_symbol
+#print axioms principal_elimination
+#print axioms exact_order
+#print axioms kill_second
+#print axioms square_third
+#print axioms exact_third
+#print axioms clear_riccati
+#print axioms riccati_difference
+#print axioms second_factor
+#print axioms forced_zero
+#print axioms degree_contradiction
+#print axioms degree_bounds
+#print axioms positive_coefficients
+#print axioms cubic_nonzero
+
+end LinearCenter
