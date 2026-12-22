@@ -135,6 +135,75 @@ theorem cubic_nonzero (x n c delta d : ℚ)
 
 end Rational
 
+
+section Roots
+variable {K : Type*} [Field K] [CharZero K]
+
+theorem three_rotations (x : K) (hx : x ≠ 0) : x+x+x ≠ 0 := by
+  rw [show x+x+x=3*x by ring]
+  exact mul_ne_zero (by norm_num) hx
+
+omit [CharZero K] in
+theorem inverse_series (h d u k T hp kp up : K)
+    (hd : 22*d=22*k*h+T*(kp*h-3*k*hp))
+    (h1 : u*hp+2*up*h=0) :
+    22*u*d=h*((22*k+T*kp)*u+6*T*k*up) := by
+  linear_combination u*hd-3*T*k*h1
+
+omit [CharZero K] in
+theorem independent_series (h y i U V L : K)
+    (h1 : 2*y=h-U)
+    (h2 : (22-3*i)*h+L=22*(h+y+V)) :
+    (11+3*i)*h=L+11*U-22*V := by
+  linear_combination -h2-11*h1
+
+omit [CharZero K] in
+theorem coefficient_vanish (x : K) (z : x^22=0 ∨ x^11=0 ∨ x^8=0 ∨
+    x^6=0 ∨ x^5=0) : x=0 := by
+  by_contra h
+  rcases z with e | e | e | e | e <;> exact (pow_ne_zero _ h) e
+
+theorem terminal_weight (t s v J : ℤ) (he : (5*t-1)*v=s*J)
+    (h1 : s=3) (h2 : v=1) : t%3=2 := by
+  rw [h1,h2] at he
+  omega
+
+theorem one_group (b d j t : ℤ) (hb : b≥6) (ht : 4*t≤b)
+    (lower : 5*d≥2*b) (hj : j≥4) (upper : j*b+3*d≤6*b)
+    (zeros : j=4 → d≥b-t) : False := by
+  by_cases h : j=4
+  · rw [h] at upper
+    have := zeros h
+    omega
+  · have : j≥5 := by omega
+    have : 5*b≤j*b := mul_le_mul_of_nonneg_right this (by omega)
+    omega
+
+theorem two_groups (d j a : ℤ) (hd : d≥5) (hl : j≥12)
+    (hj : j≤18-d) (hr : 5*j+14*a≥84) (hn : d≥3+2*a) :
+    False := by omega
+
+theorem small_root (t d : ℤ) (ht : t=8 ∨ t=11)
+    (hu : d≤t-4) (hl : 3*d≥2*t) : False := by omega
+
+theorem first_split (u b m : ℚ)
+    (h : 1≤b-m) (hu : u<3) (ha : (b-m)*(3-u)≤1) : 2≤u := by
+  nlinarith [mul_le_mul_of_nonneg_right h (show 0≤3-u by linarith)]
+
+theorem second_split (b m t : ℚ) (hb : 5≤b) (ht : 0<t)
+    (ht' : t<1) (hm : m=1 ∨ m=2 ∨ (3≤m ∧ (3*m≤b ∨ (2*m≤b ∧ t=1/2)))) :
+    1+(3*m-b)*t<m := by
+  rcases hm with h|h|⟨h,v|⟨v,u⟩⟩
+  · rw [h]
+    nlinarith [mul_nonneg (sub_nonneg.mpr hb) ht.le]
+  · rw [h]
+    nlinarith [mul_nonneg (sub_nonneg.mpr hb) ht.le]
+  · nlinarith [mul_nonneg (sub_nonneg.mpr v) ht.le]
+  · rw [u]
+    linarith
+
+end Roots
+
 #print axioms leading_determinant
 #print axioms layers
 #print axioms wronskian
@@ -152,5 +221,15 @@ end Rational
 #print axioms degree_bounds
 #print axioms positive_coefficients
 #print axioms cubic_nonzero
+#print axioms three_rotations
+#print axioms inverse_series
+#print axioms independent_series
+#print axioms coefficient_vanish
+#print axioms terminal_weight
+#print axioms one_group
+#print axioms two_groups
+#print axioms small_root
+#print axioms first_split
+#print axioms second_split
 
 end LinearCenter
