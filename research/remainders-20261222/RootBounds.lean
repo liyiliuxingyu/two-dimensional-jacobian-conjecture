@@ -145,6 +145,137 @@ theorem forced_low_degree (i j n : ℤ) (a : i+j ≤ 8*n) (b : 2*j-i ≤ n) :
 
 end Differential
 
+
+section Moving
+variable {K : Type*} [Field K] [CharZero K]
+
+theorem split_residual (W r g x y a b p q : K) :
+    ((3*W^2+3*r/2)*x+3*W*a/2+p)*(2*W*y+b)
+    - ((3*W^2+3*r/2)*y+3*W*b/2+q)*(2*W*x+a)
+    = (3/4)*(x*(2*r*b-8/3*(y*g+W*q))-y*(2*r*a-8/3*(x*g+W*p))) +
+      (p*b-q*a) := by ring
+
+omit [CharZero K] in
+theorem quadratic_quotient (A B C u : K) :
+    ((A*u+B)*(A*u^2+B*u+2*C))*u =
+    (A*u^2+B*u+C)^2-C^2 := by ring
+
+omit [CharZero K] in
+theorem subleading_ratio (A B C x : K) :
+    A*(A*x^2+B*x+2*C)+(A*x+B)*(2*A*x+B) =
+    3*A^2*x^2+4*A*B*x+2*A*C+B^2 := by ring
+
+omit [CharZero K] in
+theorem eighth_coefficient (v : K) :
+    4*v*(4+3*v)-(4+4*v)^2 = -4*(v+2)^2 := by ring
+
+theorem eighth_resonance (v : K) (e : 4*v*(4+3*v)-(4+4*v)^2=0) :
+    v = -2 := by
+  rw [eighth_coefficient] at e
+  have h := (mul_eq_zero.mp e).resolve_left (by norm_num)
+  have k : v+2=0 := by
+    by_contra h'
+    exact pow_ne_zero 2 h' h
+  linear_combination k
+
+theorem bottom_contradiction (a b c d u : K) (hd : d ≠ 0) (hu : u ≠ 0)
+    (q : -33*a^2+u = 0)
+    (r : -52*a*b = 0)
+    (s : -38*a*c -20*b^2 = 0)
+    (t : -24*a*d -28*b*c = 0) : False := by
+  have ha : a ≠ 0 := by
+    intro h
+    apply hu
+    simpa [h] using q
+  have hb := (mul_eq_zero.mp r).resolve_left (mul_ne_zero (by norm_num) ha)
+  have hc : c = 0 := by
+    have x : -38*a*c = 0 := by simpa [hb] using s
+    exact (mul_eq_zero.mp x).resolve_left (mul_ne_zero (by norm_num) ha)
+  have y : -24*a*d = 0 := by simpa [hc] using t
+  exact hd ((mul_eq_zero.mp y).resolve_left (mul_ne_zero (by norm_num) ha))
+
+theorem upper_corner (i j n : ℤ) (a : i+j ≤ 8*n) (b : 2*i-j ≤ n) :
+    i ≤ 3*n ∧ (i=3*n → j=5*n) := by omega
+
+end Moving
+
+section OddDerivative
+variable {K : Type*} [Field K] [CharZero K]
+
+omit [CharZero K] in
+theorem odd_product (a b c w : K) :
+    (a*w+b)*(a*w^2+b*w+2*c)*w =
+       (a*w^2+b*w+c)^2 - c^2 := by ring
+
+theorem constant_jacobian (a b c : K) (h : c ≠ 0)
+    (r : 6*c^2 = a^3) (e : b*(a^3-32*c^2) = 0) : b = 0 := by
+  apply (mul_eq_zero.mp e).resolve_right
+  intro t
+  have z : c^2 = 0 := by linear_combination -(r+t)/26
+  exact pow_ne_zero 2 h z
+
+theorem vertical_three (i j n : ℤ) (a : i+2*j ≤ 7*n) (b : 4*i-j ≤ n) :
+    i ≤ n ∧ (i=n → j=3*n) := by omega
+
+theorem fold_root (H F E T U v : K) (_h : H ≠ 0)
+    (r : F= -H*(T+U)) (e : E-v = H*T*U) :
+    E-F^2/(4*H)=v-H*(T-U)^2/4 := by
+  rw [r, show E = H*T*U+v by linear_combination e]
+  field_simp
+  ring
+
+theorem five_coefficients (s t r L k m n : K)
+    (hs : s ≠ 0) (ht : t ≠ 0) (hn : n ≠ 0)
+    (a : r+3*L+3*m^2=0) (b : 3*k+6*m*n=0) (c : s*(r+L)+3*n^2=0)
+    (d : s*k=0) (e : t*(r-L+m^2)=0) : False := by
+  have hk := (mul_eq_zero.mp d).resolve_left hs
+  have hm : m=0 := by
+    have x : m*n=0 := by linear_combination (b-3*hk)/6
+    exact (mul_eq_zero.mp x).resolve_right hn
+  have y := (mul_eq_zero.mp e).resolve_left ht
+  have z : r+L = 0 := by
+    rw [hm] at a y
+    linear_combination (a+y)/2
+  rw [z] at c
+  have u : n^2=0 := by linear_combination c/3
+  exact pow_ne_zero 2 hn u
+
+end OddDerivative
+
+
+section Weights
+variable {K : Type*} [Field K]
+
+theorem homogeneous_minor (m d g f G F u : K) :
+    F*(m*g-u*G)-G*(d*f-u*F) = m*F*g-d*G*f := by ring
+
+theorem weighted_support (a b n : ℤ)
+    (nonneg : 0 ≤ b) (h : 4*a-b = n) : n ≤ 4*a := by omega
+
+theorem layer_count (n m k g : ℤ) (b : 10 ≤ n) (c : n+2 ≤ m)
+    (d : m ≤ 17) (e : m < 2*n) (h : g = 2*n-m)
+    (f : k ≤ n) : n ≤ 15 ∧ 3 ≤ g ∧ k ≤ 15 := by omega
+
+theorem no_small_child (j s : ℤ) (r : 3 ≤ j) (u : j ≤ 9)
+    (l : 1 ≤ s) (v : s ≤ 3) : ¬ (5*j-1 ∣ s*(2*j-4)) := by
+  intro h
+  have h1 : 0 < s*(2*j-4) := mul_pos (show 0 < s by omega) (by omega)
+  have h2 := Int.le_of_dvd h1 h
+  have h3 := mul_le_mul_of_nonneg_right v (show 0 ≤ 2*j-4 by omega)
+  omega
+
+theorem critical_point (p q a b : K) (ha : a=0) (hb : b=0)
+    (h : p*a - q*b ≠ 0) : False := by simp [ha, hb] at h
+
+theorem quadratic_slope (a d b g r y x t z : K)
+    (h : d = 4*a+3*r*a^2) (k : b = 2*g*t)
+    (l : g^2 = d*y) (f : z = x+y*t^2) :
+    4*a*(4+3*r*a)*(z-x) = b^2 := by
+  rw [k, f, add_sub_cancel_left, mul_pow, mul_pow, l, h]
+  ring
+
+end Weights
+
 #print axioms triple_forced
 #print axioms triple_form
 #print axioms two_coeffs
@@ -168,5 +299,23 @@ end Differential
 #print axioms fourth_count_bounds
 #print axioms reverse_cut
 #print axioms forced_low_degree
+#print axioms split_residual
+#print axioms quadratic_quotient
+#print axioms subleading_ratio
+#print axioms eighth_coefficient
+#print axioms eighth_resonance
+#print axioms bottom_contradiction
+#print axioms upper_corner
+#print axioms odd_product
+#print axioms constant_jacobian
+#print axioms vertical_three
+#print axioms fold_root
+#print axioms five_coefficients
+#print axioms homogeneous_minor
+#print axioms weighted_support
+#print axioms layer_count
+#print axioms no_small_child
+#print axioms critical_point
+#print axioms quadratic_slope
 
 end RootBounds

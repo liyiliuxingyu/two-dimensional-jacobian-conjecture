@@ -1,0 +1,30 @@
+A=1, determinant 179200*t**2*(405*t**3 - 270*t**2 + 63*t - 5) cubic irreducible over Q
+A=0, B=1, C= 0
+layer 0 rows 10 rank 9 nonzero residuals 0
+layer 1 rows 9 rank 9 nonzero residuals 0
+layer 2 rows 8 rank 8 nonzero residuals 0
+Q_u(0,0) = Q_z(0,0) = 0
+A=1, cubic B, C= 0
+layer 0 rows 10 rank 9 nonzero residuals 0
+layer 1 rows 9 rank 9 nonzero residuals 0
+layer 2 rows 8 rank 8 nonzero residuals 0
+layer 3 rows 7 rank 7 nonzero residuals 0
+b = 0
+A=0, B=1, C= 1
+layer 0 rows 10 rank 9 nonzero residuals 0
+layer 1 rows 9 rank 9 nonzero residuals 0
+layer 2 rows 8 rank 8 nonzero residuals 0
+Q_u(0,0) = Q_z(0,0) = 0
+A=1, cubic B, C= 1
+layer 0 rows 10 rank 9 nonzero residuals 0
+layer 1 rows 9 rank 9 nonzero residuals 0
+layer 2 rows 8 rank 8 nonzero residuals 0
+layer 3 rows 7 rank 7 nonzero residuals 0
+layer 4 rows 6 rank 6 nonzero residuals 0
+layer 5 rows 5 rank 3 nonzero residuals 2
+mod 71 0 parameters [] residual [0]
+mod 71 1 parameters [63] residual []
+mod 71 2 parameters [59, 27] residual []
+mod 71 3 parameters [53] residual []
+mod 71 4 parameters [37] residual []
+mod 71 5 parameters [] residual [7, 19]
