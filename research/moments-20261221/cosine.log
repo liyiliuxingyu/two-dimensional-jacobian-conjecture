@@ -1,0 +1,11 @@
+d 2 det 4 tau leading 1/2 linear correction nonzero 0
+d 3 det -512 tau leading 1 linear correction nonzero 2
+d 4 det 2097152/3 tau leading 2 linear correction nonzero 3
+d 5 det -343597383680/27 tau leading 4 linear correction nonzero 3
+d 6 det 90071992547409920/27 tau leading 8 linear correction nonzero 3
+d 7 det -1057810092162800527867904/81 tau leading 16 linear correction nonzero 3
+d 8 det 567907468902246771870523036008448/729 tau leading 32 linear correction nonzero 3
+d 9 det -174224571863520493293247799005065324265472/243 tau leading 64 linear correction nonzero 3
+d 10 det 7482888383134222941202866343507369060638374620037120/729 tau leading 128 linear correction nonzero 3
+d 11 det -45251375326333166159261652520327138887025236304923446242086748160/19683 tau leading 256 linear correction nonzero 3
+d 12 det 159214122701309768707410104386945873298246228915255775554254178010880553254912/19683 tau leading 512 linear correction nonzero 3

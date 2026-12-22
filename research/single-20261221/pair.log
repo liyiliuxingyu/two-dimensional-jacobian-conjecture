@@ -1,0 +1,9 @@
+k 3 two-chart tests 6 nonzero 6 normalized tests 10
+k 4 two-chart tests 9 nonzero 9 normalized tests 15
+k 5 two-chart tests 12 nonzero 12 normalized tests 21
+k 6 two-chart tests 15 nonzero 15 normalized tests 22
+k 7 two-chart tests 18 nonzero 18 normalized tests 30
+k 8 two-chart tests 21 nonzero 21 normalized tests 30
+k 9 two-chart tests 24 nonzero 24 normalized tests 40
+G877 n=2..80, balanced roots 40
+OK

@@ -1,0 +1,6 @@
+y 0 degrees 1 2 integer poles []
+y 1 degrees 3 2 integer poles []
+y 2 degrees 7 4 integer poles [0]
+y 0 degrees 4 3 integer poles [0]
+y 1 degrees 5 5 integer poles [1]
+all five equations vanish on both truncated substitutions in Q(m)

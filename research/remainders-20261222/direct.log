@@ -1,0 +1,7 @@
+total 9 rows 10 unknown 9 augmented pivots [0, 1, 2, 3, 4, 5, 6, 7, 8]
+total 8 rows 9 unknown 9 augmented pivots [0, 1, 2, 3, 4, 5, 6, 7, 8]
+total 7 rows 8 unknown 8 augmented pivots [0, 1, 2, 3, 4, 5, 6, 7]
+total 6 rows 7 unknown 7 augmented pivots [0, 1, 2, 3, 4, 5, 6]
+total 5 rows 6 unknown 6 augmented pivots [0, 1, 2, 3, 4, 5]
+total 4 rows 5 unknown 3 augmented pivots [0, 1, 2, 3]
+rank augmented = 4 > 3

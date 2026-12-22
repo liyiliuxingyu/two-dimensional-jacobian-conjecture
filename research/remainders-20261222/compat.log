@@ -1,0 +1,8 @@
+first face {e: -6*a/5, f: 54*a**2/35 - 11*b/7, g: -81*a**3/35 + 333*a*b/70 - 5*c/2}
+Rejected reduction at 11, degree 3
+J 2359878125*b**5 - 5478536250*b**4 + 1682729640*b**3 + 2318045040*b**2 - 2281653360*b + 617888736 mod 43 remainder -3*b**4 - 5*b**3 + 21*b**2 + 13*b - 7 gcd 1
+terminal Wronskian and two inequivalent embeddings checked
+sqrt H at 61 [1, 20, 8, 29, 22, 29]
+denominator, numerator, ratio, beta, J(beta) at 61 [37, 45, 21, 5, 38]
+J(beta) nonzero in the quadratic field
+Two deformation identities and elimination verified.

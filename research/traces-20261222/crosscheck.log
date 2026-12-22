@@ -1,0 +1,16 @@
+unbounded 4 count 4
+unbounded 5 count 8
+unbounded 6 count 27
+unbounded 7 count 34
+unbounded 8 count 121
+unbounded 9 count 192
+unbounded 10 count 499
+unbounded 11 count 388
+unbounded 12 count 2283
+unbounded 13 count 867
+p=3 12 matched
+odd 25 matched
+partial 3 matched
+total Q 6 matched
+total m 1 matched
+All independent comparisons passed.
