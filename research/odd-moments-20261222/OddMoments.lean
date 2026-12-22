@@ -258,6 +258,90 @@ theorem defect_six (x n : ℚ) (hx : 0<x) (hn : 4*x<n)
 
 end Tree
 
+
+section Rotation
+
+theorem degree_rotation (p q N M D E e : ℤ)
+    (h1 : q ∣ M-p*N) (h2 : q ∣ D-p*(E-N))
+    (h3 : M+D=q*e+p) : q ∣ p*(E-1) := by
+  obtain ⟨a,ha⟩:=h1
+  obtain ⟨b,hb⟩:=h2
+  refine ⟨e-a-b,?_⟩
+  linear_combination h3-ha-hb
+
+theorem center_contradiction (p q E e v d : ℤ) (hq : q≠0) (h : q ∣ E-1)
+    (hc : (E-1)*(q+v*p)=q*(e*v-1))
+    (hd : d ∣ v) (hne : ¬ d ∣ E) : False := by
+  obtain ⟨a,ha⟩:=h
+  rw [ha,mul_assoc] at hc
+  have hh := mul_left_cancel₀ hq hc
+  have he : E=v*(e-a*p) := by linear_combination ha+hh
+  exact hne (hd.trans ⟨e-a*p,he⟩)
+
+theorem center_ratio (r v d w : ℚ)
+    (hr : r≠0) (hd : d=r+v) :
+    2*d/r+2*v*(w-1/r)=2+2*v*w := by
+  rw [hd]
+  field_simp
+  ring
+
+theorem terminal_slope (v beta e w : ℚ)
+    (h : (1+beta/2)*(2+2*v*w)=e+w) :
+    (v*(beta+2)-1)*w=e-beta-2 := by
+  linear_combination h
+
+theorem forced_width (v r n w : ℚ) (hr : r≠0) :
+    r*(2*(r+v)/r-1)+r*(n/r-1)+(2*v-1)*(2+2*v*w-1) =
+      2*v+n+(2*v-1)*(1+2*v*w) := by
+  field_simp
+  ring
+
+theorem coordinate_elementary (a d n K : ℤ)
+    (ha : a*n=d*K+1) :
+    d*(K-1)+1-d*(2*a-1)=a*(n-2*d) := by
+  linear_combination -ha
+
+theorem not_zero_monomial (m d n : ℚ) (hm : 1≤m)
+    (hn : 2*d<n) : d*(2*m-1)<(m*n-1)-d+1 := by nlinarith
+
+theorem remaining_exponent (d K k j n : ℤ) :
+    d*(K-2*k)+j*(n-2*d)+k*n=d*K+(j+k)*(n-2*d) := by ring
+
+theorem volume_unit (h fy fw gy gw dy : ℚ) (hu : h ≠ 0) :
+    fw*((gy+gw*dy)/h) - ((fy+fw*dy)/h)*gw = (fw*gy-fy*gw)/h := by
+  field_simp
+  ring
+
+end Rotation
+
+
+section Projection
+
+theorem projected_monomial (m n a b z : ℚ) (hm : m≠0) (hb : b≠0) :
+    m*b*(n*a/(m*b)*z)-n*a*z=0 := by
+  field_simp
+  ring
+
+theorem unique_low_exponent (K j d m n l : ℤ) (hl : 0<l) (hn : m*d<n) :
+    d*(K-j)-l*n < d*(K-j-l*m) := by
+  linarith [mul_lt_mul_of_pos_left hn hl]
+
+theorem incompatible (n d K : ℤ) (hd : 0<d) (hn : d<n)
+    (h : n ∣ d*K+1) (h' : n ∣ d*(K-1)+1) : False := by
+  have h1 := dvd_sub h h'
+  rw [show d*K+1-(d*(K-1)+1)=d by ring] at h1
+  exact (not_le.mpr hn) (Int.le_of_dvd hd h1)
+
+theorem unit_cutoff (x : ℚ) (hx : x≤1+x/2) : x≤2 := by linarith
+
+theorem all_ordinary_degrees (r v n x : ℚ) (hr : r≠0) :
+    r*(2*(r+v)/r-1)+r*(n/r-1)+(2*v-1)*(x-1)
+    = 2*v+n+(2*v-1)*(x-1) := by
+  field_simp
+  ring
+
+end Projection
+
 #print axioms cancel_last
 #print axioms combine_moment
 #print axioms third_root
@@ -291,5 +375,19 @@ end Tree
 #print axioms compact_three
 #print axioms twenty_min
 #print axioms defect_six
+#print axioms degree_rotation
+#print axioms center_contradiction
+#print axioms center_ratio
+#print axioms terminal_slope
+#print axioms forced_width
+#print axioms coordinate_elementary
+#print axioms not_zero_monomial
+#print axioms remaining_exponent
+#print axioms volume_unit
+#print axioms projected_monomial
+#print axioms unique_low_exponent
+#print axioms incompatible
+#print axioms unit_cutoff
+#print axioms all_ordinary_degrees
 
 end OddMoments
