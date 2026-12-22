@@ -1,0 +1,85 @@
+F41 update, panel and free-coordinate tests passed.
+layer 40 new 51 rank 33 basis 87 constraints 5
+layer 44 new 72 rank 55 basis 104 constraints 16
+layer 48 new 100 rank 86 basis 118 constraints 42
+layer 52 new 133 rank 127 basis 124 constraints 96
+layer 56 new 180 rank 174 basis 130 constraints 207
+s 7 D 56 rows 720 columns 637 constraints 207 temporary basis 130
+constraints sha256 a8cc7eb1b20ad3dec06dea3e68f249d8b5f6fdbc5dbb2179ce482051e070e0c2
+rank 110 nullity 20
+constraint coefficients 207 nonzero 51
+reverse 56 rows 287 nonzero 71
+reverse 52 rows 183 nonzero 71
+reverse 48 rows 113 nonzero 52
+reverse 44 rows 67 nonzero 38
+reverse 40 rows 37 nonzero 20
+reverse 0 rows 0 nonzero 0
+power7.rows rows 720 used 266 sha256 fdd704f3d9db1e32efc68603c06f869c16760c0663207b3ec0169e210b4c902e
+layer 42 new 185 rank 99 basis 420 constraints 0
+layer 45 new 245 rank 158 basis 507 constraints 0
+layer 48 new 324 rank 245 basis 586 constraints 0
+layer 51 new 419 rank 365 basis 640 constraints 0
+layer 54 new 541 rank 513 basis 668 constraints 16
+layer 57 new 689 rank 671 basis 686 constraints 92
+layer 60 new 873 rank 860 basis 699 constraints 278
+layer 63 new 1093 rank 1085 basis 707 constraints 651
+layer 66 new 1362 rank 1361 basis 708 constraints 1293
+s 8 D 66 rows 7363 columns 6190 constraints 1293 temporary basis 708
+constraints sha256 ae3780da1b8d2c64d1dc24f6ac0212608cdb5c1955db043fbbf242c5a73d764e
+rank 694 nullity 14
+constraint coefficients 1293 nonzero 343
+reverse 66 rows 2210 nonzero 612
+reverse 63 rows 1610 nonzero 654
+reverse 60 rows 1154 nonzero 489
+reverse 57 rows 813 nonzero 366
+reverse 54 rows 562 nonzero 258
+reverse 51 rows 380 nonzero 172
+reverse 48 rows 250 nonzero 124
+reverse 45 rows 160 nonzero 79
+reverse 42 rows 99 nonzero 45
+reverse 0 rows 0 nonzero 0
+power8.rows rows 7363 used 2858 sha256 3377e11d3bf6d12e8ea5762d2ebf11a6a10338da4cd56b857fa4ff1a48b23ac0
+layer 40 new 511 rank 152 basis 1825 constraints 0
+layer 42 new 644 rank 224 basis 2245 constraints 0
+layer 44 new 797 rank 320 basis 2722 constraints 0
+layer 46 new 982 rank 452 basis 3252 constraints 0
+layer 48 new 1213 rank 627 basis 3838 constraints 0
+layer 50 new 1476 rank 853 basis 4461 constraints 0
+layer 52 new 1791 rank 1146 basis 5106 constraints 0
+layer 54 new 2173 rank 1521 basis 5758 constraints 0
+layer 56 new 2610 rank 1986 basis 6382 constraints 0
+layer 58 new 3122 rank 2567 basis 6937 constraints 0
+layer 60 new 3735 rank 3280 basis 7392 constraints 0
+layer 62 new 4430 rank 4140 basis 7682 constraints 0
+layer 64 new 5240 rank 5176 basis 7746 constraints 0
+layer 66 new 6190 rank 6176 basis 7760 constraints 251
+layer 68 new 7267 rank 7259 basis 7768 constraints 921
+layer 70 new 8506 rank 8503 basis 7771 constraints 2150
+layer 72 new 9945 rank 9942 basis 7774 constraints 4141
+layer 74 new 11565 rank 11561 basis 7778 constraints 7110
+layer 76 new 13415 rank 13413 basis 7780 constraints 11833
+s 9 D 76 rows 106326 columns 87341 constraints 11833 temporary basis 7780
+constraints sha256 25ac85580006581746961a19cc31da86f379bd4aac97c0189b8505ee2677e216
+rank 7775 nullity 5
+constraint coefficients 11833 nonzero 3770
+reverse 76 rows 21715 nonzero 7605
+reverse 74 rows 17697 nonzero 6679
+reverse 72 rows 14349 nonzero 5598
+reverse 70 rows 11559 nonzero 4631
+reverse 68 rows 9253 nonzero 3848
+reverse 66 rows 7363 nonzero 3109
+reverse 64 rows 5813 nonzero 2528
+reverse 62 rows 4554 nonzero 2013
+reverse 60 rows 3543 nonzero 1602
+reverse 58 rows 2729 nonzero 1252
+reverse 56 rows 2082 nonzero 967
+reverse 54 rows 1576 nonzero 742
+reverse 52 rows 1176 nonzero 564
+reverse 50 rows 868 nonzero 415
+reverse 48 rows 634 nonzero 305
+reverse 46 rows 455 nonzero 221
+reverse 44 rows 321 nonzero 155
+reverse 42 rows 224 nonzero 114
+reverse 40 rows 152 nonzero 72
+reverse 0 rows 0 nonzero 0
+power9.rows rows 106326 used 42550 sha256 89834a60febe89f7bdc2bf79f74ac35a53fa4eb94b291f5684629c11de9a7fc2

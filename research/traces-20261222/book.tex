@@ -1,0 +1,147 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 纤维上的迹与根组估计},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}纤维上的迹与根组估计}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第四十二卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 纤维上的迹与根组估计\par}
+\vspace{5mm}
+{\Large 从分歧型、平方根截断到拉回次数下界\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+取复仿射平面上的多项式映射，设其雅可比行列式为非零常数。本卷研究假定映射不可逆时，目标代数中的多项式在原平面上至少有多大次数。
+
+\medskip
+\noindent\textbf{任意源坐标。}
+在矩形归约、历史卷引理和本卷精确计算的基础上，任意非常数目标多项式的拉回在任意源多项式坐标下，两个偏次数均至少为十六，总次数至少为七十二。详见 G1528。
+
+\medskip
+\noindent\textbf{短边与极轴。}
+若矩形顶点为 $p(A,B),q(A,B)$，其中 $A>B,\ p>q>1$ 且 $p,q$ 互素，当 $q=2$ 时必有 $B\ge8$，当 $(p,q)=(3,2)$ 时必有 $B\ge10$。计算分别使用分歧型的计数、迹的有理原函数和无穷远根组。
+
+\medskip
+\noindent\textbf{适用范围。}
+这些结论都是对假定反例的必要限制。G1511、G1516 和 G1522 给出独立的代数引理。G1529 至 G1532 列出复核方法、依赖及尚未解决的问题。一般猜想仍未解决。
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.855}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{0.955}\selectfont
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+\input{part80}
+\input{part81}
+\input{part82}
+\input{part83}
+\input{part84}
+\backmatter
+\chapter*{输入与复算}
+\addcontentsline{toc}{chapter}{输入与复算}
+\section*{阅读入口}
+若只关心结论，可先读 G1528 与 G1530。矩形归约见 G247 与 G1334。G1448 至 G1474 讨论四种覆盖中前两种的归一化和消元。G1475 至 G1502 回到三比二的短边，G1504 至 G1510 处理其他奇数。G1512 至 G1521 和 G1522 至 G1528 分别给出偏次数与总次数的估计。
+
+\section*{复算命令}
+在仓库根运行 \texttt{python -B research/traces-20261222/replay42.py}，检查十个程序和 \texttt{TraceShape.lean}。加 \texttt{--previous} 串联前卷，或单独运行同目录的 \texttt{history42.py} 作分段复核。版本和长算例选项见仓库验证记录。
+
+\medskip
+用本目录的 \texttt{make\_chapters.py} 从各节 Markdown 生成正文，再用 XeLaTeX 编译两次。
+\end{document}
