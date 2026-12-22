@@ -11,7 +11,7 @@ $$
         Q=P^{p/q}+\gamma w^{1-qk}+O(w^{-qk}),\qquad
              \gamma=\frac C{q(1-Sk)}\ne0 .                   \tag{1167a}
 $$
-在 $q\lambda+p\nu=1$ 时，$P^\lambda Q^\nu-P^{1/q}$ 的次数至多 $k+1-Sk<-1$。所以 (1166) 在终点只增加一个独立的系数条件。不能把不同的 $\lambda,\nu$ 当作许多独立的方程。
+在 $q\lambda+p\nu=1$ 时，$P^\lambda Q^\nu-P^{1/q}$ 的次数至多 $k+1-Sk<-1$。所以 (1166) 在终点等价于单个系数条件。不能把不同的 $\lambda,\nu$ 当作许多独立的方程。
 
 ## G1167b　旋转
 

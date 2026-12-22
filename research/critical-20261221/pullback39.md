@@ -16,7 +16,7 @@ $$
 $$
              \begin{pmatrix}P'&2P\\ R'&pR\end{pmatrix},
 $$
-其行列式恒为 $\kappa_*$。由唯一性， $X,T$ 在 $(x,s)\mapsto(-x,-s)$ 下同时变号，$\phi$ 为偶式，$\psi,g$ 为奇式，$h$ 为偶式。
+其行列式恒为 $\kappa_*$。由唯一性，$X,T$ 在 $(x,s)\mapsto(-x,-s)$ 下同时变号，$\phi$ 为偶式，$\psi,g$ 为奇式，$h$ 为偶式。
 
 ## G1171b　雅可比的第二项
 
