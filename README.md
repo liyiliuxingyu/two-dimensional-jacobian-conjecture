@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第四十卷 · 径向分歧与高重底值
+
+[中文论文，85 页](research/action-20261222/book.pdf) · [排版源](research/action-20261222/book.tex) · [依赖审查](research/action-20261222/audit40.md) · [证据范围](research/action-20261222/checks40.md) · [下一步](research/NEXT_TASK.md)
+
+取同一目标值的两个源点，以两点的高度为底。[三次投影](research/action-20261222/classify40.md)只可能给有理自对应。对矩形最小反例中有多个对应点的分量，[一般径向曲线在两端外必分歧](research/action-20261222/recheck40.md)。若另有零极限，或纵首系数只有一个不同根，[高度投影次数至少六](research/action-20261222/fifth40.md)。
+
+在 [G905 指定的同时分拆模型](research/single-20261221/many35.md)下，用[二进赋值](research/action-20261222/modtwo40.md)排除四个高重底值，[仅余两个](research/action-20261222/two40.md)。对两个底值只得到[附条件的有限参数排除](research/action-20261222/finite40.md)。
+
+**一般二维雅可比猜想仍未解决。** 八个程序和 60 条 Lean 声明只核查所列范围。
+
 ## 第三十九卷 · 同像曲线与水平投影
 
 [中文论文，98 页](research/critical-20261221/book.pdf) · [排版源](research/critical-20261221/book.tex) · [依赖审查](research/critical-20261221/audit39.md) · [复算范围](research/critical-20261221/checks39.md) · [下一步](research/NEXT_TASK.md)

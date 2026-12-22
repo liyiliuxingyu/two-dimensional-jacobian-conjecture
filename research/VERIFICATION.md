@@ -1,5 +1,13 @@
 # 验证记录 · 2026-12-14
 
+## 第四十卷 · 2026-12-22
+
+仓库根运行 python -B research/action-20261222/replay40.py。保持断言开启。Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 与匹配 Mathlib。
+
+- [重放记录](./action-20261222/replay.log)逐字比较[八个程序](./action-20261222/verify.log)和 [60 条 Lean 声明](./action-20261222/lean.log)。[G1332](./action-20261222/checks40.md) 给出证据范围。形式化未覆盖整个几何及赋值论证。
+- [三次](./action-20261222/cubic.log)、[径向](./action-20261222/radial.log)、[四次](./action-20261222/fourth.log)、[五次](./action-20261222/fifth.log)包括符号计算和有限样本。[二进系数](./action-20261222/valuation.log)与[对称式](./action-20261222/odd.log)复核四点证明。[分裂素数](./action-20261222/moments.log)和[有理数](./action-20261222/direct.log)用于两点的有限排除。
+- 加 --previous 串联前卷常规重放。第一次在第二十卷 blocks20.py --test 出现 Windows 退出码 3221226505。单独复跑与 blocktest.log 逐字一致，未查明退出原因。第十至第三十九卷的常规串联重放已通过。见[前卷输出](./action-20261222/previous.log)。慢算例另列于 --help。
+
 ## 第三十九卷 · 2026-12-22
 
 在仓库根运行 python -B research/critical-20261221/replay39.py。Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 和匹配 Mathlib。保持断言开启。
