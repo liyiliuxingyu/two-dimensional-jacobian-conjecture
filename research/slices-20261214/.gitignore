@@ -1,0 +1,5 @@
+/part[0-9].tex
+/book.aux
+/book.log
+/book.out
+/book.toc

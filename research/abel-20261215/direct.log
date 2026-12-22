@@ -1,0 +1,7 @@
+n 8 prime 1151 lambda 455 pivots x16 [250, 653, 1056, 308, 711, 1114, 366, 769, 21, 424, 827, 79, 482, 885, 499]
+weights (8, 6, 5, 4, 3, 2, 1) degree 50 rows 18627 columns 16576
+entries loaded
+rank 16576
+weights (8, 6, 4, 3) degree 48 rows 186 columns 65
+entries loaded
+rank 65

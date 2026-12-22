@@ -1,0 +1,5 @@
+N=3 q=5 p0=32003 lambda=32002 wt=14 rows=9 cols=5 rank=5
+N=3 q=5 p0=32003 lambda=10668 wt=14 rows=9 cols=5 rank=5
+N=4 q=7 p0=32003 lambda=9769 wt=19 rows=38 cols=30 rank=30
+N=5 q=9 p0=32029 lambda=1078 wt=27 rows=237 cols=189 rank=189
+N=6 q=11 p0=32009 lambda=2299 wt=36 rows=1379 cols=1072 rank=1072

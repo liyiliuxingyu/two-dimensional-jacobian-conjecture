@@ -1,0 +1,11 @@
+jet 0 degrees 1 2
+positive integer poles []
+jet 1 degrees 3 2
+positive integer poles []
+jet 2 degrees 7 4
+positive integer poles []
+jet 3 degrees 11 6
+positive integer poles []
+jet 4 degrees 17 10
+positive integer poles []
+all four cleared equations vanish modulo t^5 over Q(n)

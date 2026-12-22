@@ -1,0 +1,6 @@
+V = (B - 2)*(B - 1)*(-3*B*a*x + B*v*x - 4*L*xp - 4*Lp*x)/6
+R = 16*(B - 2)/(3*B*(2*B - 3)) 2/nu-R = 4*(2*B**2 - 5*B + 8)/(3*B*(B + 1)*(2*B - 3))
+v multiplier = 2*(2*B**2 - 8*B + 5)/(3*(B + 1)*(2*B - 3))
+remainder = -(6*B**3*L*a + 6*B**3*m + 4*B**2*L*Lp - 21*B**2*L*a - 3*B**2*m + 2*B*L*Lp + 3*B*L*a - 9*B*m - 32*L*Lp)/(3*B*L*(B + 1)*(2*B - 3))
+shift by B=6: 2*(2*sig**2 + 16*sig + 29)/(3*(sig + 7)*(2*sig + 9))
+Symbolic first-order comparison passed.

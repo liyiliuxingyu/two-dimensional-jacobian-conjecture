@@ -1,0 +1,13 @@
+first coordinate and determinant: 4 symbolic equalities
+Cramer substitution: 4 residuals zero
+Omega = (S - 1)*(k + n)*(S**2*k*n - 3*S*k*n + 3*S*k - 3*S*n + S + 2*k*n - 3*k + 3*n - 5)/(2*(S*k - 2*k - 3)*(S*k - k - 2)**2)
+d positive: (term count, constant) for numerator/denominator [(4, 26), (1, 1)]
+e positive: (term count, constant) for numerator/denominator [(4, 18), (1, 1)]
+a positive: (term count, constant) for numerator/denominator [(2, 4), (4, 26)]
+-g positive: (term count, constant) for numerator/denominator [(1, 2), (4, 26)]
+L positive: (term count, constant) for numerator/denominator [(9, 560), (9, 1352)]
+-H positive: (term count, constant) for numerator/denominator [(3, 48), (9, 676)]
+-b positive: (term count, constant) for numerator/denominator [(12, 1776), (16, 24336)]
+h positive: (term count, constant) for numerator/denominator [(9, 2352), (16, 24336)]
+Omega positive: (term count, constant) for numerator/denominator [(32, 12000), (16, 24336)]
+No specialization of k, S, n in the symbolic checks.
