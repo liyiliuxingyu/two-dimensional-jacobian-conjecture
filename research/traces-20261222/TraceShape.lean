@@ -278,11 +278,55 @@ theorem top_cubic (s g i d : K) (hg : 8*s*g=3*i^2)
 theorem outer_round (i : ℤ) (hi : 2*i ≤ 20-5) : i ≤ 7 := by omega
 
 theorem three_terminal (p : ℤ) (h : 0 < p)
-    (h1 : p ∣ 3) (h2 : 19 ∣ 7*p) : False := by
-  have h3 := Int.le_of_dvd (by decide : (0:ℤ)<3) h1
+    (h1 : p ≤ 3) (h2 : 19 ∣ 7*p) : False := by
   omega
 
 end TwoJets
+section RemainderGap
+variable {K : Type*} [Field K]
+
+theorem gap_seven_derivative (w u a b c d : K) :
+    let tw := a*(896*w^6+2240*w^4*u+1680*w^2*u^2+280*u^3) +
+              b*(640*w^4+960*w^2*u+240*u^2) + c*(384*w^2+192*u)+128*d
+    let tu := a*(448*w^5+1120*w^3*u+840*w*u^2) +
+              b*(320*w^3+480*w*u) + c*192*w
+    let du := a*140*u^3 + b*120*u^2 + c*96*u + 64*d
+    tw-2*w*tu-2*du = 0 := by
+  dsimp
+  ring
+
+theorem chain_product (j w g h z p q : K) (hw : w ≠ 0)
+    (dj : j=(p-2*w*q)*h) (dh : (p-2*w*q)*w^2= -z)
+    (dg : w*g=z) : j*w = -g*h := by
+  apply mul_right_cancel₀ hw
+  rw [dj]
+  linear_combination h*dh + h*dg
+
+theorem finite_fiber_derivative (px py qx qy dy : K)
+    (hp : px+py*dy=0) (hq : qx+qy*dy=0) :
+    px*qy-py*qx=0 := by
+  linear_combination qy*hp-py*hq
+
+theorem gap_coefficient (d a k : ℤ)
+    (ga : 4 ≤ d) (lo : 4 ≤ a) (hi : 3*a+d ≤ 18) (hk : 7*a+5*k ≥ 40)
+    (gr : (d ≥ 1+2*k ∨ d ≥ 5+k)) : False := by omega
+
+theorem two_cubic_roots (m : ℤ) (hp : 0 < m) (hq : m ≤ 3)
+    (possible : 19 ∣ 5*m ∨ 34 ∣ 10*m) : False := by omega
+
+theorem target_generation (r j m p q s v : ℤ)
+    (hm : 1 ≤ m) (hv : 1 ≤ v) (hj : 1 ≤ j) (hp : 1 ≤ p) (hq : 2 ≤ q)
+    (hs : s ≤ q*m) (eq : ((p+q)*m - 1)*v = s*j)
+    (hr : r=q*j) : p < r := by
+  have hu : p*m < (p+q)*m-1 := by nlinarith
+  have ht : (p+q)*m-1 ≤ s*j := eq ▸ (le_mul_of_one_le_right
+    (by nlinarith : 0 ≤ (p+q)*m-1) hv)
+  have hf := mul_le_mul_of_nonneg_right hs (by omega : 0 ≤ j)
+  rw [hr]
+  by_contra! h
+  nlinarith [mul_le_mul_of_nonneg_right h (by omega : 0 ≤ m)]
+
+end RemainderGap
 
 #print axioms divided_quartic
 #print axioms two_roots
@@ -326,5 +370,11 @@ end TwoJets
 #print axioms top_cubic
 #print axioms outer_round
 #print axioms three_terminal
+#print axioms gap_seven_derivative
+#print axioms chain_product
+#print axioms finite_fiber_derivative
+#print axioms gap_coefficient
+#print axioms two_cubic_roots
+#print axioms target_generation
 
 end TraceShape

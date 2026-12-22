@@ -1,5 +1,14 @@
 # 验证记录 · 2026-12-14
 
+## 第四十二卷 · 2026-12-22
+
+在仓库根运行 python -B research/traces-20261222/replay42.py。保留断言，使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 和匹配的 Mathlib。
+
+- [重放摘要](./traces-20261222/replay.log)来自实际重跑并逐字比较[十个程序](./traces-20261222/verify.log)与 [48 条 Lean 声明](./traces-20261222/lean.log)的输出。未加入证明占位或自设公理。形式化仅及[指定的辅助步骤](./traces-20261222/replayguide42.md)。
+- [独立实现](./traces-20261222/crosscheck42.py)不用前卷程序，重新生成三比二、其余奇数、偏次数和两种总次数表，核对 12、25、3、6、1 行。计算一致不能替代对前提的审查。
+- 历史递归曾在第十四卷发生 Windows 进程异常，单卷重试通过。后续长串联中断后改作[分段运行](./traces-20261222/history42.py)。第十至四十一卷的常规内容已实跑并核对[相邻输入和输出](./traces-20261222/history.log)。可选长算例没有全部重跑。可按区间复现，例如 python -B research/traces-20261222/history42.py 11-20 21-41。
+- 在本卷目录生成章节，用 XeLaTeX 编译两遍。SOURCE_DATE_EPOCH=1797951600，重复生成的 PDF 对象号一致。90 页，章节号与 Markdown 一致。
+
 ## 第四十一卷 · 2026-12-22
 
 在仓库根运行 python -B research/heights-20261222/replay41.py，须保留断言。Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 和匹配 Mathlib。

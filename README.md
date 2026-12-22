@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第四十二卷 · 纤维上的迹与根组估计
+
+[中文论文，90 页](research/traces-20261222/book.pdf) · [排版源](research/traces-20261222/book.tex) · [证明依赖](research/traces-20261222/logic42.md) · [复算入口](research/traces-20261222/replayguide42.md) · [下一步](research/NEXT_TASK.md)
+
+- 在仓库矩形归约、几何引理和列出的精确计算下，若复平面 Keller 对不可逆，任意源多项式坐标中[每个非常数目标多项式的拉回](research/traces-20261222/seventy42.md)都满足两偏次数至少 16、总次数至少 72。
+- [三比二](research/traces-20261222/span42.md)的矩形短边至少 10，[所有小次数为二的情形](research/traces-20261222/integral42.md)短边至少 8。前卷指定的[七重轨道](research/traces-20261222/exclusion42.md)已排除。
+- 独立的[最高迹系数引理](research/traces-20261222/toptrace42.md)和[平方根余式下界](research/traces-20261222/ygap42.md)保留适用前提。[十项程序](research/traces-20261222/verify.log)和 [48 条 Lean 辅助声明](research/traces-20261222/lean.log)已重放。[另一套递推](research/traces-20261222/crosscheck.log)逐行核对候选表。
+
+**一般二维雅可比猜想仍未解决。** 本卷没有给出一般证明或真实反例，完整几何推导尚未形式化。
+
 ## 第四十一卷 · 高度投影与特征指数
 
 [中文论文，120 页](research/heights-20261222/book.pdf) · [排版源](research/heights-20261222/book.tex) · [证明依赖](research/heights-20261222/audit41.md) · [核查范围](research/heights-20261222/checks41.md) · [下一步](research/NEXT_TASK.md)

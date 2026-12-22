@@ -17,15 +17,17 @@ $$
 $$
            Z^jT^i:\qquad i+j\le11n,\qquad 3j-i\le n .
 $$
-最高总次式为常数乘 $(T+\gamma Z)^{3n}T^{8n}$，特别 $Z^{3n}T^{8n}$ 项不为零。第二界令 $j\le3n$，等号只在此项。
+最高总次式为常数乘 $(T+\gamma Z)^{3n}T^{8n}$，特别 $Z^{3n}T^{8n}$ 项不为零。联立得 $j\le3n$，等号只在此项。
 
 ## G1514b　移动到原直线
 
 令
 $$
-   T=1/s,\quad Z=a/s+c+d s+e s^2+w s^3,\qquad
-          a=-1/\gamma,\quad c=-b/\gamma,\quad
-          d=-\kappa/(\gamma a),\quad e=\kappa c/(\gamma a^2).
+   \begin{gathered}
+     T=1/s,\qquad Z=a/s+c+d s+e s^2+w s^3,\\
+     a=-1/\gamma,\quad c=-b/\gamma,\quad
+     d=-\kappa/(\gamma a),\quad e=\kappa c/(\gamma a^2).
+   \end{gathered}
 $$
 由 $Y=Z^3(1/s+\gamma Z+b+\kappa/Z)$，括号内负一次至二次的项全消去。故在 $s=0$ 有 $X=0$，$Y$ 趋于 $a^3\gamma w+$ 常数，斜率非零。代回后的 Laurent 多项式正则。又最高 $s$ 次数为 $n$，故
 $$
