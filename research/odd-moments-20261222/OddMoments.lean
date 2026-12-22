@@ -153,6 +153,111 @@ theorem force_one (l : ℕ) (ho : Odd l) (x y : ℚ)
 
 end Endpoint
 
+
+section Split
+theorem shift_general (a g j : ℚ) (hg : 2≤g) (hj : 0≤j) :
+    j*(a+1)-1 ≤ j*(a-g)+3*j*(g-1) := by
+  nlinarith
+
+theorem low_revert (a g : ℚ) (hh : 2*(g+1)≤a+1) :
+    a+1≤2*(a-g) := by linarith
+
+theorem split_bound (a g e k j t u : ℚ)
+    (hh : 1≤a) (hk : 1<k) (he : k≤e) (hj : 0<j)
+    (hu : (e-1)*(a-g)≤u) (ha : a+1≤2*(a-g))
+    (ht : t≤j*(a+1)-1) :
+    t≤2*j*u/(k-1) := by
+  have hk' : 0<k-1 := by linarith
+  have hn : (k-1)*(a+1)≤2*u := by
+    nlinarith [mul_nonneg (sub_nonneg.mpr he) (show 0≤a-g by linarith),
+      mul_le_mul_of_nonneg_left ha hk'.le]
+  apply (le_div_iff₀ hk').mpr
+  linarith [mul_le_mul_of_nonneg_left hn hj.le,mul_le_mul_of_nonneg_right ht hk'.le]
+
+theorem split_fraction (N S M j P k : ℚ)
+    (hN : 0<N) (hj : 0<j) (hk : 23≤k)
+    (hp : P<j*N/2) (hm : M<5*N)
+    (h : j*N-P≤3*j*S+2*j*M/(k-1)) :
+    N/66<S := by
+  have hb : 2*j*M/(k-1) < 10*j*N/22 := by
+    rw [div_lt_div_iff₀ (by linarith : 0<k-1) (by norm_num : (0:ℚ)<22)]
+    linarith [mul_lt_mul_of_pos_left hm hj,
+      mul_nonneg (show 0≤k-23 by linarith) (mul_pos hj hN).le]
+  apply lt_of_mul_lt_mul_left _ hj.le
+  linarith
+
+theorem exact_mass (c r d t : ℚ) (hd : d=2*t-r) (ht : t=1+c*r) :
+    (2*c-3)*(4*c*d)-4*(2*c-1)*((c-3)*d-t)+2 =
+      20*c*d-12*d-2 := by
+  rw [hd,ht]
+  ring
+
+theorem force_exception (N P H e mass : ℚ) (he : 0<e)
+    (hh : H≤N/2) (hu : mass≤5*N) (hp : P<(e/4-1)*N)
+    (h : (e-1)*N-P≤e*(H+mass/20)) : False := by
+  linarith [mul_le_mul_of_nonneg_left hh he.le,
+    mul_le_mul_of_nonneg_left hu he.le]
+
+end Split
+
+
+section Tree
+
+theorem weights (L v δ γ ν k : ℚ) (hL : 0<L) (hd : 0<δ)
+    (h : (L+v*δ)*k=(γ*L+ν)*v) (hv : 0<v)
+    (hv' : ν≤γ*v*δ) (hk : k*δ≤ν) :
+    ν=γ*v*δ := by
+  by_contra! hn
+  have hh := mul_lt_mul_of_pos_left (lt_of_le_of_ne hv' hn) hL
+  have hg := mul_le_mul_of_nonneg_left hk (show 0≤L+v*δ by positivity)
+  linarith [congrArg (fun a => a*δ) h]
+
+theorem tree_lower (x m t l : ℚ)
+    (hx : 1<x) (ht : 1≤t) (hl : 1≤l) (hm : 2*t≤m) :
+    m/2*(x-1)≤(m-t)*(x-1)+(t-1)*(l-1) := by
+  nlinarith [mul_nonneg (sub_nonneg.mpr ht) (sub_nonneg.mpr hl)]
+
+theorem triple_lower (x m t l : ℚ)
+    (hx : 3<x) (ht : 1≤t) (hl : 3≤l) (hm : 3*t≤m) (hn : 6≤m) :
+    m*(2*x-1)/3≤(m-t)*(x-1)+(t-1)*(l-1) := by
+  nlinarith [mul_nonneg (sub_nonneg.mpr ht) (sub_nonneg.mpr hl),
+    mul_nonneg (sub_nonneg.mpr hm) (sub_nonneg.mpr hx.le)]
+
+theorem compact_four (x : ℚ) (hx : 0<x) :
+    1/4-1/x < (x-1)/40 := by
+  field_simp
+  nlinarith [sq_nonneg (2*x-11)]
+
+theorem compact_three (x : ℚ) (hx : 0<x) :
+    1/3-1/x < (2*x-1)/60 := by
+  field_simp
+  nlinarith [sq_nonneg (4*x-21)]
+
+theorem twenty_min (x : ℚ) (hx : 0<x) :
+    265/21<x+40/x := by
+  field_simp
+  nlinarith [sq_nonneg (42*x-265)]
+
+theorem defect_six (x n : ℚ) (hx : 0<x) (hn : 4*x<n)
+    (hm : 2*x+240/x+n<76) : 24<n ∧ n<80/3 := by
+  have h43 : 43<2*x+240/x := by
+    field_simp
+    nlinarith [sq_nonneg (4*x-43)]
+  have hl : 0<n := by linarith
+  have hb : x*n<480 := by
+    nlinarith [mul_lt_mul_of_pos_right (show n<33 by linarith) hx,
+      show x<33/4 by linarith]
+  have hi : n/2+960/n<2*x+240/x := by
+    field_simp
+    nlinarith [mul_pos (sub_pos.mpr hn) (sub_pos.mpr hb)]
+  have hv : (n-24)*(3*n-80)<0 := by
+    have h : n/2+960/n+n<76 := by linarith
+    field_simp at h
+    nlinarith
+  constructor <;> nlinarith
+
+end Tree
+
 #print axioms cancel_last
 #print axioms combine_moment
 #print axioms third_root
@@ -173,5 +278,18 @@ end Endpoint
 #print axioms three_tau
 #print axioms force_large_A
 #print axioms force_one
+#print axioms shift_general
+#print axioms low_revert
+#print axioms split_bound
+#print axioms split_fraction
+#print axioms exact_mass
+#print axioms force_exception
+#print axioms weights
+#print axioms tree_lower
+#print axioms triple_lower
+#print axioms compact_four
+#print axioms compact_three
+#print axioms twenty_min
+#print axioms defect_six
 
 end OddMoments
