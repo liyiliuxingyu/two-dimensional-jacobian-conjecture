@@ -1,0 +1,131 @@
+import Mathlib.Algebra.Polynomial.FieldDivision
+import Mathlib.Algebra.Polynomial.Derivative
+import Mathlib.Algebra.Polynomial.Roots
+import Mathlib.RingTheory.Coprime.Basic
+import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+open Finset
+namespace CriticalAxis
+
+section Dyadic
+
+theorem first_moment (c z : ℤ) :
+    - (c-2)*(1-z)^2+6*z = -c*(1-z)^2+2*(1+z+z^2) := by ring
+
+theorem low_bound (i e v : ℤ) (hi : 2 ≤ i) (he : 3 ≤ e) (hv : 1 ≤ v) :
+    e-2 ≤ (i-1)*(e-2)-1+v := by
+  nlinarith [mul_nonneg (show 0 ≤ i-2 by omega) (show 0 ≤ e-2 by omega)]
+
+theorem high_bound (i e k u v : ℤ) (hi : u ≤ i) (he : 3 ≤ e)
+    (hk : k ≤ (u-2)*(e-2)+1) (hv : 1 ≤ v) :
+    e-2 ≤ (i-1)*(e-2)-k+v := by
+  nlinarith [mul_nonneg (sub_nonneg.mpr hi) (show 0 ≤ e-2 by omega)]
+
+theorem inverse_equation (t h f ed edd : ℚ) (hh : h*(1-ed)=1)
+    (hs : f=h*(t*h+t*h^2*edd)) :
+    f*(1-ed)^3=t*(1-ed+edd) := by
+  rw [hs]
+  have h2 := congrArg (fun a : ℚ => a^2) hh
+  have h3 := congrArg (fun a : ℚ => a^3) hh
+  linear_combination t*(1-ed)*h2+t*edd*h3
+
+theorem nilpotent_inverse {T : Type*} [AddCommGroup T] (f : T →+ T)
+    (h : ∀ x, f (f x) = 0) (y : T) :
+    (y+f y)-f (y+f y) = y := by
+  rw [map_add,h,add_zero,add_sub_cancel_right]
+
+theorem radius_bound (j i l b : ℤ) (hj : 1 ≤ j) (hl : 0 ≤ l) (hb : 0 ≤ b)
+    (hi : i+2*l ≤ j) (hz : b=0 → i=0) (hs : b=1 → i ≤ j-1) :
+    15-14*b+l+28*i  ≤  28*j-12 := by omega
+
+theorem index_range (d k h j : ℤ) (hd : 10*k ≤ d) (hk : 3 ≤ k)
+    (hh : -28*k ≤ h ∧ h ≤ 28*k) (hj : 0 ≤ j ∧ j ≤ 4*d-4+h) :
+    0<d-1+j ∧ d-1+j<8*d := by omega
+
+theorem unique_carry (b d j : ℤ) (hb : 0<b ∧ b<8*d) (hd : 0<d)
+    (hj : b=d-1+j) (hc : 4*d ∣ b) : j=3*d+1 := by
+  obtain ⟨l,hl⟩ := hc
+  have hp : 0<l := by
+    by_contra! hn
+    nlinarith [mul_nonpos_of_nonneg_of_nonpos (show 0 ≤ 4*d by omega) hn]
+  have hq : l<2 := by
+    by_contra! hn
+    nlinarith [mul_nonneg (show 0 ≤ 4*d by omega) (sub_nonneg.mpr hn)]
+  rw [show l=1 by omega] at hl
+  omega
+
+theorem moving_gap (e u j c l d : ℤ) (hu : j+4 ≤ u)
+    (hl : d ≤ c-l) (hd : d ≥ 2) :
+    e+1-u+j<e-2 ∧ c+l<2*c-d+1 ∧ 2*c-d+1 ≤ 2*c-1 := by omega
+
+theorem moving_size (c l a : ℤ) (ha : a ≥ 0) (hc : c=l+a+1)
+    (hl : l ≤ 2*a^2-1) : c<2*(c-l)^2 := by
+  rw [show c-l=a+1 by omega]
+  nlinarith
+
+end Dyadic
+
+
+section Cubic
+
+theorem high_even (i e r k : ℚ) (he : 3 ≤ e) (hi : 2*r ≤ i)
+    (hk : k ≤ (r-1)*(e-2)-1) : 2 ≤ (i/2-1)*(e-2)-k+1 := by
+  nlinarith [mul_nonneg (sub_nonneg.mpr hi) (show 0 ≤ e-2 by linarith)]
+
+theorem high_odd (i e r k : ℚ) (he : 3 ≤ e) (hi : 2*r+1 ≤ i)
+    (hk : k ≤ (r-1)*(e-2)-1) : e/2+2 ≤ (i/2-1)*(e-2)-k+2 := by
+  nlinarith [mul_nonneg (sub_nonneg.mpr hi) (show 0 ≤ e-2 by linarith)]
+
+theorem low_odd (i e : ℚ) (he : 3 ≤ e) (hi : 7 ≤ i) :
+    e/2+2 ≤ (i/2-1)*(e-2)+1 := by
+  nlinarith [mul_nonneg (sub_nonneg.mpr hi) (show 0 ≤ e-2 by linarith)]
+
+def fourTerms (n : ℤ) : ℤ := n*((n+2)^3+2*(n+2)^2+4*(n+2)+8)
+
+theorem first_cancellation : (-3^5+fourTerms 1 : ℤ) = 2+4*(-45) := by
+  norm_num [fourTerms]
+
+theorem odd_step (x : ℤ) : ∃ q : ℤ, fourTerms (2*x+1)=1+2*q := by
+  refine ⟨8*x^4+48*x^3+108*x^2+108*x+32,?_⟩
+  unfold fourTerms
+  ring
+
+theorem odd_persistence (a : ℕ → ℤ) (hs : ∃ z : ℤ, a 0=2+4*z)
+    (ht : ∀ j : ℕ, ∃ r : ℤ, a (j+1)= -fourTerms (2*j+3)*a j+4*r)
+    (n : ℕ) : ∃ z : ℤ, a n=2+4*z := by
+  induction n with
+  | zero => exact hs
+  | succ j ih =>
+    obtain ⟨z,hz⟩ := ih
+    obtain ⟨r,hr⟩ := ht j
+    obtain ⟨q,hq⟩ := odd_step (j+1)
+    rw [show 2*((j:ℤ)+1)+1=2*j+3 by ring] at hq
+    refine ⟨r-1-z-q-2*q*z, ?_⟩
+    rw [hr,hz,hq]
+    ring
+
+end Cubic
+
+#print axioms first_moment
+#print axioms low_bound
+#print axioms high_bound
+#print axioms inverse_equation
+#print axioms nilpotent_inverse
+#print axioms radius_bound
+#print axioms index_range
+#print axioms unique_carry
+#print axioms moving_gap
+#print axioms moving_size
+#print axioms high_even
+#print axioms high_odd
+#print axioms low_odd
+#print axioms first_cancellation
+#print axioms odd_step
+#print axioms odd_persistence
+
+end CriticalAxis
