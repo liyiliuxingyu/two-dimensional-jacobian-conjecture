@@ -4,9 +4,11 @@
 
 取 G1609a 的 $v=v_1,W,M=R\partial+S$。有 $W=O(w)$，$R=O(w^2),S=O(w)$。因 $a_1=-Nd$，
 $$
- [w]W=4e-(N+2)d^2=d^2(N-2c),\qquad
- x[w^2]R+[w]S=3dP_3(x)-d^2(x+N-2c)P_2(x)
-                      =\tfrac12d^4\delta(x-N).
+ \begin{aligned}
+  [w]W&=4e-(N+2)d^2=d^2(N-2c),\\
+  x[w^2]R+[w]S&=3dP_3(x)-d^2(x+N-2c)P_2(x)\\
+               &=\tfrac12d^4\delta(x-N).
+ \end{aligned}
 $$
 特别 $R$ 次数恰为二。为查零点极阶，写
 $$

@@ -4,13 +4,13 @@
 
 在 $f\to0$ 的分数幂级数域中以 $\lambda=-\operatorname{ord}_f$ 记极阶。设 $Q-v$ 关于 $t$ 为 $qB$ 次多项式，首系数为单位，$v$ 为一般值。按 [G276](../square-20261219/discs19.md) 分为严格分离的末组，组质量为根数除以 $q$。设有如下结构。
 
-- 外部质量 $L$ 全在 $E_i=0$ 的末组。它们与内部每一组的接触指数均为一。内部总质量 $M=B-L$。
+- 外部质量 $L$ 全在 $E_i=0$ 的末组。它们与内部每一组的接触指数均为一。内部总质量 $M=B-L$，内部末组指标集记为 $\mathcal I$。
 - 内部各末组之间的接触指数为零。第 $i$ 组半径指数为 $-\xi_i<0$，$E_i\ge0$，且 $E_i\le\xi_i$。
 
 写 $W=[Q^{1/q}]_{\ge0,t},\ R=Q-W^q$，其中 $B\ge2$，首系数根选定。若 $R$ 的次数为 $d\ge1$，取任意整数 $1\le k\le qL$。若
 $$
       k<1+\frac{dL}B,\qquad d+1-k\le
-            \sum_{i\ {\rm 内}}\max\big(0,\lceil(k-qE_i)/\xi_i\rceil\big),
+            \sum_{i\in\mathcal I}\max\big(0,\lceil(k-qE_i)/\xi_i\rceil\big),
                                                                \tag{1643}
 $$
 则 $\operatorname{ord}_f [t^d]R>0$。这个命题不要求 $d<B$。它没有把 $W=w$ 与 $Q=v$ 的末组逐一对应。

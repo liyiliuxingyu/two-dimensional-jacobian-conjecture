@@ -288,6 +288,61 @@ theorem seven_obstruction {K : Type*} [Field K] (m h V G : K)
 
 end Interpolation
 
+
+section RootRelations
+
+variable {K : Type*} [Field K] [CharZero K]
+
+omit [CharZero K] in
+theorem two_triples (u v z t : K) (hz : z≠0)
+    (hs : z+t=0) (hc : u^3*z^7=(-v)^3*t^7) :
+    u-v=0 ∨ u^2+u*v+v^2=0 := by
+  have h : t = -z := by linear_combination hs
+  rw [h] at hc
+  have he : ((u-v)*(u^2+u*v+v^2))*z^7=0 := by linear_combination hc
+  exact mul_eq_zero.mp ((mul_eq_zero.mp he).resolve_right (pow_ne_zero _ hz))
+
+omit [CharZero K] in
+theorem two_residues (a b x y : K) (h : a≠b)
+    (hs : x+y=0) (ht : a*x+b*y=0) : x=0 ∧ y=0 := by
+  have k : (a-b)*x=0 := by linear_combination ht - b*hs
+  have hx := (mul_eq_zero.mp k).resolve_left (sub_ne_zero.mpr h)
+  exact ⟨hx,by linear_combination hs - hx⟩
+
+theorem four_centers (a x y : K) (hx : x≠0)
+    (hp : 7*a^4-18*a^2+27=0)
+    (h : -(3-2*a)*x+(3+2*a)*y=0)
+    (k : (-5+3*a)*x+(-5-3*a)*y=0) : False := by
+  have hd : (30-12*a^2)*x = 0 := by
+    linear_combination (-5-3*a)*h - (3+2*a)*k
+  have h0 := (mul_eq_zero.mp hd).resolve_right hx
+  have hc : (618 : K)=0 := by
+    linear_combination 24*hp + (14*a^2-1)*h0
+  norm_num at hc
+
+omit [CharZero K] in
+theorem fractional_relation (a b c d r : K)
+    (h : c=r^2*a) (k : d=r^2*b) : a*d-b*c=0 := by
+  linear_combination a*k - b*h
+
+omit [CharZero K] in
+theorem two_coefficients (a b c d r : K)
+    (h : c=r*a) (k : d=r*b) : a*d-b*c=0 := by
+  linear_combination a*k - b*h
+
+theorem edge_nonzero (l m : K) (hm : m≠0)
+    (h : 35*l^4-126*l^2*m+54*m^2=0) : l≠0 := by
+  intro hz
+  rw [hz] at h
+  have k : (54:K)*m^2=0 := by linear_combination h
+  exact (pow_ne_zero 2 hm) ((mul_eq_zero.mp k).resolve_left (by norm_num))
+
+theorem seven_child (s : ℕ) (hs : s=34) (h : s ∣ 2 ∨ s ∣ 3) : False := by
+  rw [hs] at h
+  norm_num at h
+
+end RootRelations
+
 #print axioms leading_determinant
 #print axioms layers
 #print axioms wronskian
@@ -326,5 +381,12 @@ end Interpolation
 #print axioms outer_budget
 #print axioms inner_budget
 #print axioms seven_obstruction
+#print axioms two_triples
+#print axioms two_residues
+#print axioms four_centers
+#print axioms fractional_relation
+#print axioms two_coefficients
+#print axioms edge_nonzero
+#print axioms seven_child
 
 end LinearCenter
