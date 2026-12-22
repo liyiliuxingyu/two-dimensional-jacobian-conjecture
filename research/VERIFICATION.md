@@ -1,5 +1,14 @@
 # 验证记录 · 2026-12-14
 
+## 第四十四卷 · 2026-12-22
+
+在仓库根运行 python -B research/linear-center-20261222/replay44.py。开启断言，使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 及匹配的 Mathlib。
+
+- [重放摘要](./linear-center-20261222/replay.log)逐字核对 [16 项计算](./linear-center-20261222/verify.log)和 [45 条 Lean 辅助声明](./linear-center-20261222/lean.log)。[验证范围](./linear-center-20261222/replayguide44.md)列明未形式化部分，未使用证明占位或未证公理。
+- [九次域第一种表示](./linear-center-20261222/jets44.py)在特征零消元后用三个素位检验子式。[第二种表示](./linear-center-20261222/exact44.py)改变生成元，直接对有理多项式取余。两者分别取得秩 11、13、12、26。
+- 另行重放第四十三卷常规命令。[历史串联摘要](./linear-center-20261222/previous.log)结合前卷保存的输入摘要和本次实跑结果。未重跑全部历史可选长算例。
+- 由 make_chapters.py 生成正文，使用 XeLaTeX，SOURCE_DATE_EPOCH=1797951600。PDF 共 82 页，检查 G1605–1681 章节、缺字与溢出及抽样页面。
+
 ## 第四十三卷 · 2026-12-22
 
 在仓库根运行 python -B research/remainders-20261222/replay43.py。保留断言，使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 和匹配的 Mathlib。

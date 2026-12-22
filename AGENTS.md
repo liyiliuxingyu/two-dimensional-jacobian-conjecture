@@ -1,5 +1,12 @@
 # 二维雅可比猜想研究
 
+## 第四十四卷后的研究指令
+
+- GitHub 本仓库是唯一持久化研究工作区。第四十四卷 research/20261222-linear-center 接续 10af239。每轮先核对分支、目录、历史、标签、Releases、存档和未合并 PR，从最新可复核提交接续。保留原件及历史，另开分支，向 main 提交 PR，不自行合并。
+- 优先读[下一轮起点](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[命题依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)和[失败记录](research/FAILED_APPROACHES.md)。从仓库根运行 python -B research/linear-center-20261222/replay44.py。前卷按记录分段重放。
+- 独立审查 G1610、G1634、G1643–1646、G1655、G1665–1669、G1672–1676。继续非固有值集、无穷远、Newton 多边形、分歧曲线、拓扑单值群、多条匹配分量和高次伴随分量。一般路线不固定首边或反例次数。
+- 保存中文 ctexbook 论文、推导、源码、验证和失败记录。每轮更新本文件、README 和七项研究记录。严格区分已证条件命题、计算验证、待证和错误论证，不用占位或未证公理。除非一般证明或真实多项式反例经严格独立复核，不得宣称解决。
+
 ## 第四十三卷后的研究指令
 
 - 以 GitHub 本仓库为唯一持久化研究工作区。第四十三卷 research/20261222-remainders 从 4df2d21 接续。下一轮从最新可复核提交开始，先检查分支、提交、目录、标签、Releases、未合并 PR 和存档。保留全部原件和历史，独立开分支，向 main 提交 PR，不自行合并。

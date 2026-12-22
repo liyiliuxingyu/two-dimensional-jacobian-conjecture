@@ -1,5 +1,16 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第四十四卷 · 三层变形与逐点留数
+
+[中文论文，82 页](research/linear-center-20261222/book.pdf) · [排版源](research/linear-center-20261222/book.tex) · [证明依赖](research/linear-center-20261222/logic44.md) · [复算说明](research/linear-center-20261222/replayguide44.md) · [下一轮](research/NEXT_TASK.md)
+
+- 在所列矩形归约、几何引理和精确计算下，假定复平面 Keller 对不可逆。任意源多项式坐标中，每个非常数目标多项式拉回的[总次数至少 100，两个偏次数均至少 18](research/linear-center-20261222/hundred44.md)。偏次数部分沿用 G1569。
+- [三层变形](research/linear-center-20261222/fourleading44.md) 排除[指定首边族](research/linear-center-20261222/entireedge44.md)中余下的 K=1，合并前卷覆盖 K≥1、N≥3、p=K(N−2)−1≥3 为奇数、q=2 的整个该族。
+- [七次方关系](research/linear-center-20261222/seventhpower44.md) 同时约束不同三重根。[逐点留数](research/linear-center-20261222/eachresidue44.md) 和[两种九次域表示](research/linear-center-20261222/twofields44.md)用于多中心和七重根消元。
+- 已重放 [16 项计算](research/linear-center-20261222/verify.log)及 [45 条 Lean 辅助声明](research/linear-center-20261222/lean.log)。整体几何归约和枚举完备性仍需审查手证。
+
+**一般二维雅可比猜想仍未解决。**
+
 ## 第四十三卷 · 根组、余式与两层变形
 
 [中文论文，77 页](research/remainders-20261222/book.pdf) · [排版源](research/remainders-20261222/book.tex) · [证明依赖](research/remainders-20261222/logic43.md) · [复算说明](research/remainders-20261222/replayguide43.md) · [下一步](research/NEXT_TASK.md)

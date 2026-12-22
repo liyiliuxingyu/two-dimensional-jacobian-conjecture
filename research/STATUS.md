@@ -1,5 +1,13 @@
 # 续研记录
 
+## 第四十四卷 · 2026-12-22
+
+从 10af239 接续至 research/20261222-linear-center。[论文](./linear-center-20261222/book.pdf) G1605–1681。一般问题仍开放。
+
+- Q43.1 的一次中心已在指定条件下排除，见 [G1613](./linear-center-20261222/entireedge44.md)。[G1631](./linear-center-20261222/commonzero44.md) 单独处理最高外积有一个单零的模型。两个结果均不从总次数候选推出。
+- 总次数下界依次到 [96](./linear-center-20261222/ninetysix44.md)、[98](./linear-center-20261222/to9844.md)、[99](./linear-center-20261222/lastseven44.md)、[100](./linear-center-20261222/hundred44.md)。沿用几何输入和跨卷计算，量词包含任意源坐标和任一非常数目标拉回。两偏次数下界仍为 18。
+- [G1643](./linear-center-20261222/capacity44.md) 给出分组插值条件。[G1665](./linear-center-20261222/eachresidue44.md) 逐中心取留数。一般分母、多重匹配和高次伴随分量仍未统一。
+
 ## 第四十三卷 · 2026-12-22
 
 从 4df2d21 接续至 research/20261222-remainders。[论文](./remainders-20261222/book.pdf) G1533–1604。一般问题仍开放。
