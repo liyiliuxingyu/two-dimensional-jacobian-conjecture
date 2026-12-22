@@ -1,5 +1,17 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第三十九卷 · 同像曲线与水平投影
+
+[中文论文，98 页](research/critical-20261221/book.pdf) · [排版源](research/critical-20261221/book.tex) · [依赖审查](research/critical-20261221/audit39.md) · [复算范围](research/critical-20261221/checks39.md) · [下一步](research/NEXT_TASK.md)
+
+对矩形归约后的常雅可比映射，若两条同像参数曲线的四个坐标具有[共同的非空极点集](research/critical-20261221/coincident39.md)，则两条曲线相等。[无降阶版本](research/critical-20261221/unbroken39.md)允许部分坐标保持有限。
+
+对每个非对角分量，取两点的纵坐标作投影。求出[可能逃逸的射线](research/critical-20261221/top39.md)，构造[首一势函数方程](research/critical-20261221/potential39.md)，把[二次情形](research/critical-20261221/birational39.md)限制到一种有理对应。
+
+在 [G905 指定的多底值模型](research/single-20261221/many35.md)下，得到[开根阶为二，高重底值仅余二或四个](research/critical-20261221/between39.md)，另有[四点的必要等式](research/critical-20261221/roots39.md)。
+
+**一般二维雅可比猜想仍未解决。** 九个程序与 50 条 Lean 声明只核查所列局部结论。
+
 ## 第三十八卷 · 矩曲线的逃逸与连通分量
 
 [中文论文，82 页](research/moments-20261221/book.pdf) · [排版源](research/moments-20261221/book.tex) · [验证范围](research/moments-20261221/audit38.md) · [复算说明](research/VERIFICATION.md) · [后续问题](research/NEXT_TASK.md)

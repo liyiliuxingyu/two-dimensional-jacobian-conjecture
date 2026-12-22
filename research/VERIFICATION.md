@@ -1,5 +1,13 @@
 # 验证记录 · 2026-12-14
 
+## 第三十九卷 · 2026-12-22
+
+在仓库根运行 python -B research/critical-20261221/replay39.py。Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 和匹配 Mathlib。保持断言开启。
+
+- [常规重放](./critical-20261221/replay.log)逐字比较[九个程序](./critical-20261221/verify.log)和 [50 条 Lean 声明](./critical-20261221/lean.log)。[G1252](./critical-20261221/checks39.md) 说明符号证明与有限样本的边界。几何归约、形式级数环换序与解析部分并未全部形式化。
+- [双端](./critical-20261221/binary.log)、[两阶修正](./critical-20261221/jets.log)、[截面](./critical-20261221/section.log)、[第四项](./critical-20261221/rational.log)、[第五项](./critical-20261221/fifth.log)、[微分方程](./critical-20261221/ode.log)、[范数及余式](./critical-20261221/cubic.log)、[两轨道系数](./critical-20261221/transverse.log)用于多底值推导。[水平范数](./critical-20261221/surface.log)为 27 个 Laurent 样本。
+- 第十至第三十八卷已实际串联运行并通过，输出见[前卷记录](./critical-20261221/previous.log)。第三十九卷另行重放通过。加 --previous 可从本卷重跑全链。可选慢算例见 --help。
+
 ## 第三十八卷 · 2026-12-21
 
 在仓库根运行 python -B research/moments-20261221/replay38.py。Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 和匹配 Mathlib。保持断言开启。
