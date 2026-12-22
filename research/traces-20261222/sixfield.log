@@ -1,0 +1,6 @@
+degree 6 irreducible True
+verified 2 d' H - 3 d H' = c != 0; d^2-H^3 has degree 7
+last column [6, 1, 10, 8, 14]
+k2,k4,k5,k6,k7 [5, 11, 7, 5, 2]
+ascending H [10, 12, 10, 8, 6, 11, 13, 10, 9, 5, 3, 0, 1]
+determinant of first 39 rows modulo 17 14

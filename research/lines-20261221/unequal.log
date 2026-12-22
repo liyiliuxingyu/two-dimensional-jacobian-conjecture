@@ -1,0 +1,9 @@
+weight 4 coefficient degrees [43, 42, 41, 37, 36] denominator degree 40
+weight 5 coefficient degrees [50, 49, 48, 47, 43, 42] denominator degree 47
+pivot index 0 degree 43
+pivot index 5 degree 257
+degree 383
+signs n=1,2 1 1
+negative coefficients of D(3+X) 384
+sha256 signed lower hex, ascending powers, LF 6c30271bf36b84990089ffc4cae506ec70b8563e1150ab051186a07b1ef2d5ac
+transposed integer determinant check n=1..416 OK, forward signs from 3 OK

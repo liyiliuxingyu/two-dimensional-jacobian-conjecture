@@ -1,0 +1,7 @@
+Python 3.12.16 SymPy 1.14.0 mpmath 1.3.0 python-flint 0.9.0 numpy 2.3.5
+arithmetic.log 0cce6bcbec8cf11c51c1d1258102d4b460c3770f712a8e7bf15326ef3531adfa
+coefficients.log 5e8d0a002d7034116fc2c60a3badb495d376e4bd864f2c65c1b6d8825798944e
+models.log 63bf5c18c9eb35bebbf6be9c6aceba0580efa6c3154fdb877e5fec173e28ed9a
+critical.log c66e2a13194815c87f7bc81cd1cf11cc6b269dbde4aca9e58cac2a145949add3
+normal.log d5f52b5a42f3f6fea94aab101cf9970bcf56753ecf7aa8467a76f24ca1fe8370
+Passed 5 programs.

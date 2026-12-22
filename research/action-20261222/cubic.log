@@ -1,0 +1,3 @@
+discriminant, double line -3*a*l/2 3*(a**2 - 4*c*l**2)/(8*l)
+Kummer polynomial -c**3*t - 3*c*d*t*w - d**3*t**2 + w**3
+fixed point away from pole, Jacobian one, square at equal centers

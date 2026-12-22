@@ -1,0 +1,6 @@
+'Ends.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ends.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ends.contactWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ends.jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ends.genera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ends.cuspEquality' depends on axioms: [propext, Classical.choice, Quot.sound]
