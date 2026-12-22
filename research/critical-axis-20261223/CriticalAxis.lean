@@ -111,6 +111,52 @@ theorem odd_persistence (a : ℕ → ℤ) (hs : ∃ z : ℤ, a 0=2+4*z)
 
 end Cubic
 
+
+section Higher
+
+theorem tri_radius (j i l d : ℤ) (hj : 1 ≤ j) (hl : 0 ≤ l) (hd : 0 ≤ d)
+    (hi : i+l ≤ j) (hz : d=0 → i=0) (hs : d=1 → i ≤ j-1) :
+    32-33*d+l+66*i ≤ 66*j-32 := by omega
+
+theorem five_radius (j i l d : ℤ) (hj : 1 ≤ j) (hl : 0 ≤ l) (hd : 0 ≤ d)
+    (hi : i+l ≤ j) (hz : d=0 → i=0) (hs : d=1 → i ≤ j-1) :
+    69-74*d+l+150*i ≤ 150*j-72 := by omega
+
+theorem tri_gap (e u j c l d r : ℤ) (hu : j+2*r-1 ≤ u)
+    (hl : r*d ≤ c-l) (hd : d ≥ 2) (hr : 1 ≤ r) :
+    e-u+j < e-2*r+2 ∧ c+l < 2*c-r*(d-1) ∧ 2*c-r*(d-1) ≤ 2*c-1 := by
+  have : 0 ≤ r*(d-2) := mul_nonneg (by omega) (by omega)
+  constructor
+  · omega
+  constructor <;> nlinarith
+
+theorem five_gap (e u j r : ℤ) (hu : j+3-r ≤ u) :
+    e-u+j < e+r-2 := by omega
+
+theorem tri_high (e i k t : ℚ) (he : 4 ≤ e) (hi : t ≤ i)
+    (hk : k ≤ (t/2-2)*e-t+2) : e-2 ≤ (i/2-1)*e-i-k := by
+  nlinarith [mul_nonneg (sub_nonneg.mpr hi) (show 0 ≤ e-2 by linarith)]
+
+theorem five_high (e i k t : ℚ) (he : 2 ≤ e) (hi : t ≤ i)
+    (hk : k ≤ (t/2-2)*e) : e ≤ (i/2-1)*e-k := by
+  nlinarith [mul_nonneg (sub_nonneg.mpr hi) (show 0 ≤ e by linarith)]
+
+theorem low_five (e i : ℚ) (he : 2 ≤ e) (hi : 2 ≤ i) :
+    e-1 ≤ (i-1)*e-i/2 := by
+  nlinarith [mul_nonneg (sub_nonneg.mpr hi) (show 0 ≤ e-1/2 by linarith)]
+
+theorem five_substitution (x : ℤ) :
+    (1+3*x)*(1+2*x)-(1+x^2)=5*(x+x^2) := by ring
+
+theorem five_column (i x : ℤ) :
+    (1+2*x)^2-3*(x+3*x^2)*i-x*(1+2*x)*(i^2-i) =
+    1+(4-2*i-i^2)*x+(4-7*i-2*i^2)*x^2 := by ring
+
+theorem tri_pair (x y : ℤ) (h : x % 3 = y % 3) (hu : x % 3 ≠ 0) :
+    (x+y)%3 ≠ 0 := by omega
+
+end Higher
+
 #print axioms first_moment
 #print axioms low_bound
 #print axioms high_bound
@@ -127,5 +173,15 @@ end Cubic
 #print axioms first_cancellation
 #print axioms odd_step
 #print axioms odd_persistence
+#print axioms tri_radius
+#print axioms five_radius
+#print axioms tri_gap
+#print axioms five_gap
+#print axioms tri_high
+#print axioms five_high
+#print axioms low_five
+#print axioms five_substitution
+#print axioms five_column
+#print axioms tri_pair
 
 end CriticalAxis
