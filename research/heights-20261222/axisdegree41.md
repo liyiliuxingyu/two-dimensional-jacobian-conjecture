@@ -17,7 +17,7 @@ $$
 
 因此对完整原源，按 [G73](../boundary-20261215/general8.md) 的 Euler 式有
 $$
-       D-1\ \ge\sum_{X\ {\rm 极轴}} e_i f_i
+       D-1\ \ge\sum_{X\text{ 极轴}} e_i f_i
                          + \sum_{\text{非零单根轨道}}(W-R+K).
                                                                \tag{1376a}
 $$

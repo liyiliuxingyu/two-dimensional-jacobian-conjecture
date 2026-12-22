@@ -4,9 +4,11 @@
 
 从本节起，除非另作说明，固定 $p,q$ 后使反例的 $A+B$ 最小。令
 $$
-  L_0=\mathbb C(X,Y),\quad K_0=\mathbb C(P,Q),\quad
-  \Gamma=\operatorname{Aut}_{K_0} L_0,\quad g=|\Gamma|,
-       \qquad M=[L_0^\Gamma:K_0],\qquad D=gM .
+  \begin{gathered}
+    L_0=\mathbb C(X,Y),\quad K_0=\mathbb C(P,Q),\quad
+      \Gamma=\operatorname{Aut}_{K_0} L_0,\\
+      g=|\Gamma|,\qquad M=[L_0^\Gamma:K_0],\qquad D=gM .
+  \end{gathered}
 $$
 这里的 $M$ 不带下标，区别于 (1334) 的混合投影次数。由 [G345](../contact-20261220/cyclic20.md)，$\Gamma$ 循环，固定域对 $K_0$ 无真中间域。由 [G368c](../orbits-20261220/crossing21.md)，这个本原层有两条在共同标号下支撑不交的非恒等经线，故 $M\ge4$。由 [G371](../orbits-20261220/giant21.md) 其群含 $A_M$。
 
