@@ -253,6 +253,37 @@ theorem quartic_obstruction (A B C r k z : K)
   exact pos (by rw [← r4, hc, zero_mul])
 end Quintic
 
+section TwoJets
+variable {K : Type*} [Field K]
+
+theorem trace_two_ends (r n a e : K) (hr : r ≠ 0) (hr1 : r ≠ 1) (hn : n ≠ 0)
+    (jet : (1-r)*a=(r-1)*e) (inf : (1-r*n)*a = -e) :
+    a = 0 ∧ e = 0 := by
+  have hv : (1-r)*(a+e)=0 := by linear_combination jet
+  have h1 := (mul_eq_zero.mp hv).resolve_left (sub_ne_zero.mpr (Ne.symm hr1))
+  have h2 : (r*n)*a=0 := by linear_combination h1-inf
+  have ha := (mul_eq_zero.mp h2).resolve_left (mul_ne_zero hr hn)
+  exact ⟨ha, by rw [ha,zero_add] at h1; exact h1⟩
+
+theorem gap_identity (p q w i g d : K) (hp : 2*p=2*w^3+3*w*i+2*g)
+    (hq : q=w^2+i) (hd : 3*d=3*i^2-8*w*g) :
+    4*(p^2-q^3) = -3*w^2*d+12*w*i*g+4*g^2-4*i^3 := by
+  rw [hq]
+  linear_combination (2*p+2*w^3+3*w*i+2*g)*hp+w^2*hd
+
+theorem top_cubic (s g i d : K) (hg : 8*s*g=3*i^2)
+    (hd : 3*s^2*d=12*s*i*g-4*i^3) : 6*s^2*d=i^3 := by
+  linear_combination 2*hd+3*i*hg
+
+theorem outer_round (i : ℤ) (hi : 2*i ≤ 20-5) : i ≤ 7 := by omega
+
+theorem three_terminal (p : ℤ) (h : 0 < p)
+    (h1 : p ∣ 3) (h2 : 19 ∣ 7*p) : False := by
+  have h3 := Int.le_of_dvd (by decide : (0:ℤ)<3) h1
+  omega
+
+end TwoJets
+
 #print axioms divided_quartic
 #print axioms two_roots
 #print axioms split_chart
@@ -290,5 +321,10 @@ end Quintic
 #print axioms even_reduction
 #print axioms quartic_integral
 #print axioms quartic_obstruction
+#print axioms trace_two_ends
+#print axioms gap_identity
+#print axioms top_cubic
+#print axioms outer_round
+#print axioms three_terminal
 
 end TraceShape

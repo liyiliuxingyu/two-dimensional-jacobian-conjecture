@@ -35,3 +35,8 @@
 'TraceShape.even_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TraceShape.quartic_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TraceShape.quartic_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceShape.trace_two_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceShape.gap_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceShape.top_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceShape.outer_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceShape.three_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
