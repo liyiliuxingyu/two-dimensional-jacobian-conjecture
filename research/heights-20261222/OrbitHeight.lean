@@ -93,7 +93,6 @@ theorem gaps_condition (p q t k h : ℤ) (hh : 0 < h)
 
 end Projection
 
-
 section Edges
 
 theorem slope_equation (a D K R l W : ℤ)
@@ -175,7 +174,6 @@ theorem second_orbit (f j W : ℤ) (hf : 1 ≤ f) (hff : f ≤ 2)
     f=2 ∧ j=3 ∧ W=2 := by omega
 
 end Edges
-
 
 section Cubic
 variable {K : Type*} [Field K]
@@ -358,6 +356,105 @@ theorem degree_test {K : Type*} [Field K] (B p n m u : K)
 
 end Inversion
 
+section Degree
+theorem degree_accumulation (D p q C j H : ℤ)
+    (h : (D-j*q)*C ≤ H + j*(p*C-1)) :
+    (D-j*p*q)*C+j*((p*q-p-q)*C+1) ≤ H := by linarith
+
+theorem lower_at_least_q (p q : ℤ) (h : 3 ≤ q) (hp : q<p) :
+    q ≤ p*q-p-q := by nlinarith
+
+theorem lower_at_two (p : ℤ) (h : 5 ≤ p) : 2 ≤ p*2-p-2 := by omega
+
+theorem positive_loss (w q C j : ℤ)
+    (hw : q ≤ w) (hc : 0 < C) (hq : 0 < q) (hj : 0 < j) :
+    q*C < j*(w*C+1) := by
+  have hg : 0 < w := by omega
+  have hk : 0 < w*C+1 := by positivity
+  nlinarith [mul_le_mul_of_nonneg_right hw hc.le,
+      mul_le_mul_of_nonneg_right (show 1 ≤ j by omega) hk.le]
+
+theorem exception_shape (j C t : ℤ)
+    (ht : 0 ≤ t) (hj : 0 < j) (hc : 0 < C)
+    (h : t*C+j*(C+1) ≤ 2*C) : j=1 ∧ t=0 := by
+  have h1 : j=1 := by
+    by_contra h'
+    have hj' : 2 ≤ j := by omega
+    nlinarith [mul_nonneg ht hc.le]
+  subst j
+  constructor
+  · rfl
+  · by_contra h'
+    have ht' : 1 ≤ t := by omega
+    nlinarith
+
+theorem affine_min (B C m : ℤ) (hc : 0 < C) (hm : m < 2*B) :
+    m*C < 2*C*B := by nlinarith
+
+theorem gap_cap (B C m : ℤ) (hc : B ≤ C) (hb : 0 < B)
+    (h : m*C ≤ 11*B) : m ≤ 11 := by
+  by_contra! ht
+  nlinarith
+
+theorem edge_fraction (j B ell D : ℤ) (h : (j+3*B)*D=B*ell) :
+    (4*B+j)*D=B*(D+ell) := by linarith
+
+theorem conductor_bound (p q C : ℤ) :
+    (p*C-C)*q*C+C*(1-p*C)=(p*q-p-q)*C^2+C := by ring
+
+theorem endpoint_bound (e : ℤ) (h : 7*e ≤ 20) : e ≤ 2 := by omega
+
+theorem affine_contradiction (u v : ℤ) (h : 2 ≤ u)
+    (hk : u = 2*v+1) : 3 ≤ u := by omega
+
+end Degree
+
+section Persistence
+
+theorem critical_rise (m J r s : ℚ) (hj : 0 < J) (hr : r < s) :
+    (1-r)*(m*(1-s)-J) < (1-s)*(m*(1-r)-J) := by nlinarith [mul_lt_mul_of_pos_right hr hj]
+
+theorem strict_interval (A B m J r s : ℚ)
+    (hj : 0 < J) (hr : r < s)
+    (hl : A=m*(1-r)-J) (hu : B=m*(1-s)-J)
+    (h : A*(1-s) ≤ B*(1-r)) : False := by
+  have h1 := critical_rise m J r s hj hr
+  rw [hl,hu] at h
+  linarith
+
+theorem slope_frontier (l r j a : ℚ) (h : l<r)
+    (h1 : a-r*j=1-r) (h2 : a-l*j ≤ 1-l) :
+    j ≤ 1 := by nlinarith
+
+theorem node_ode {K : Type*} [Field K] (p E J H F H' F' : K) :
+    -p*E*H*F'+J*p*H'*F= -p*(E*H*F'-J*H'*F) := by ring
+
+theorem distinct_node (l d : ℤ) (hd : 2 ≤ d) (h : l=d) : l≠1 := by omega
+
+theorem slope_identity (W R K a L : ℤ) (hw : W=R*L-K*a) :
+    a*(R-K)-W=R*(a-L) := by rw [hw]; ring
+
+theorem coefficient_drop (B x y t : ℤ)
+    (h : x ∣ y) (hv : B ∣ x*t) (hu : ¬ B ∣ y*t) : False := by
+  obtain ⟨n,hn⟩ := h
+  rw [hn, mul_right_comm] at hu
+  exact hu (dvd_mul_of_dvd_left hv n)
+
+theorem strict_gcd (B x y t g : ℤ)
+    (h : g ∣ y) (hv : B ∣ x*t) (hu : ¬ B ∣ y*t)
+    (hd : g≤x) : g<x := by
+  have hn : g ≠ x := by
+    intro he
+    subst g
+    exact coefficient_drop B x y t h hv hu
+  omega
+
+theorem low_orbit (v m e j f : ℤ)
+    (hp : 0 ≤ m*(j+e)-f*v) :
+    f*v-m*j ≤ m*e := by linarith
+
+end Persistence
+
 #print axioms pole_sum
 #print axioms projection_bound
 #print axioms rectangle_cost
@@ -428,5 +525,25 @@ end Inversion
 #print axioms reflection_scale
 #print axioms cross_term
 #print axioms degree_test
+#print axioms degree_accumulation
+#print axioms lower_at_least_q
+#print axioms lower_at_two
+#print axioms positive_loss
+#print axioms exception_shape
+#print axioms affine_min
+#print axioms gap_cap
+#print axioms edge_fraction
+#print axioms conductor_bound
+#print axioms endpoint_bound
+#print axioms affine_contradiction
+#print axioms critical_rise
+#print axioms strict_interval
+#print axioms slope_frontier
+#print axioms node_ode
+#print axioms distinct_node
+#print axioms slope_identity
+#print axioms coefficient_drop
+#print axioms strict_gcd
+#print axioms low_orbit
 
 end OrbitHeight
