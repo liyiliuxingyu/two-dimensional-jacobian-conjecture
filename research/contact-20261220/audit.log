@@ -1,0 +1,5 @@
+G330 normalized gradients, affine solution, first variation OK
+G330 [k^5] z*(z - 2)*(z - 1)*(2*z - 3)*(3*z - 4)/120
+G329 layer 5 monomials [(1, 2, 0)] pole-order samples q=2..299
+G331-332 arithmetic samples 1156
+G332 Laurent Jacobian samples 36

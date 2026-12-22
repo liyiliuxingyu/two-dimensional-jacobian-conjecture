@@ -1,0 +1,7 @@
+layer 1 determinant -N*p - N + 2
+layer 2 determinant -N*p + 3
+layer 3 determinant -N*p + N + 4
+c positive
+delta positive
+P3 positive
+G1608 and G1609 exact identities passed.

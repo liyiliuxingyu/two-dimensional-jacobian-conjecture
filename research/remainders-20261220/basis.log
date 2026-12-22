@@ -1,0 +1,12 @@
+coordinate 3 chains 6 steps 6 longest 1
+coordinate 4 chains 15 steps 21 longest 2
+coordinate 5 chains 30 steps 54 longest 3
+coordinate 6 chains 51 steps 114 longest 4
+coordinate 7 chains 78 steps 210 longest 5
+coordinate 8 chains 111 steps 351 longest 6
+submersion 3 chains 6 steps 6 longest 1
+submersion 4 chains 15 steps 21 longest 2
+submersion 5 chains 30 steps 54 longest 3
+submersion 6 chains 51 steps 114 longest 4
+two shears 4 chains 15 steps 21 longest 2
+Exact chain and step totals 408 972

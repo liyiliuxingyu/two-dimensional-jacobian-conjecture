@@ -1,0 +1,4 @@
+d=1..7, required directional multiplicities: [2, 4, 4, 6, 6, 6, 8]
+w^-1 7*a*d**4*(5*a**2 - d)/128
+w^-3 -7*d**5*(4*a**2 - d)/1024
+16a f - (20a^2+d)g = d^2, inconsistent with d nonzero

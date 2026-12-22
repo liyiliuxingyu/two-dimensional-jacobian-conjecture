@@ -1,0 +1,140 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 奇矩、临界分裂与局部体积方程},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}奇矩、临界分裂与局部体积方程}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第四十五卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 奇矩、临界分裂与局部体积方程\par}
+\vspace{5mm}
+{\Large 双底值的端点对称、两次伸缩与解析模型\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+在两个高重底值均分拆为 $(1,2c-1)$ 的图上，先比较两端的反演，再在无穷轴的各临界点追踪分裂。第三个问题可以独立表述。设 $m\ge2,\ n>md,\ d,K\ge1$，且 $\phi$ 在原点的零阶为 $d$。何时可选形式级数 $B$ 和单位 $H$，使
+\[
+         J_{w,y}(w^m+y^n,B)=(w-\phi(y))^K H(w,y)\,?
+\]
+答案是 $m=2$ 且 $n\mid dK+1$。当 $\phi$ 收敛时可选解析解。对指定的 $H$，还须检验一组线性方程。
+
+\medskip
+\noindent\textbf{奇矩。}
+严格宽度下，若 $c$ 为三的至少二次幂，两个端点必须关于原点对称。证明使用两种不同的三进伸缩。另给出具有无界附加因子的判据。
+
+\medskip
+\noindent\textbf{临界分裂。}
+在对称图中排除整数参数 $A=2$ 和 $C=1$。当 $C=2$ 且 $c-1$ 的最小素因子至少为二十三，必出现平方首式。相关例外点至多经两次伸缩读完临界根。
+
+\medskip
+\noindent\textbf{证据范围。}
+局部解析构造的雅可比在轴上消失。一般二维雅可比猜想仍未解决。
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.855}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{0.955}\selectfont
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\input{part72}
+\backmatter
+\chapter*{输入与复算}
+\addcontentsline{toc}{chapter}{输入与复算}
+\section*{阅读入口}
+双底值的输入见 G1682。三进判据见 G1691、G1692、G1695。奇部与法向求导见 G1700 至 G1705。不同投影与分裂计数见 G1706 至 G1711。固定投影后的例外点见 G1716、G1724、G1729 和 G1736。解析构造及指定体积判据见 G1739 至 G1750。最后四节汇总边界、依赖、验证和下轮问题。
+
+\section*{复算命令}
+在仓库根运行 \texttt{python -B research/odd-moments-20261222/replay45.py}，重算十个程序并重放 \texttt{OddMoments.lean}。追加 \texttt{--previous} 可以串联前卷。所需版本见仓库验证记录。
+
+\medskip
+用本目录的 \texttt{make\_chapters.py} 从各节 Markdown 生成正文，再用 XeLaTeX 编译两次。
+\end{document}

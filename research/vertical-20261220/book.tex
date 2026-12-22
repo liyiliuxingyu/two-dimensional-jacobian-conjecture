@@ -1,0 +1,90 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 两条特殊分量与循环图},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}两条特殊分量与循环图}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第二十八卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 两条特殊分量与循环图\par}
+\vspace{5mm}
+{\Large 真轴交数、首部导子与行列式消元\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+给定复平面上的多项式 $U,V$，假定 $U_xV_y-U_yV_x=1$。本卷接续第二十七卷的二次关系，研究一个假想反例的中间正规化。一般猜想仍未解决。
+
+\medskip
+\noindent\textbf{从局部到全局。}
+复查伸缩纤维与分歧计数，计算循环图上体积形式的零阶及各轴在特殊纤维上的交数。由除子类群推回两条特殊分量时的新平面。
+
+\medskip
+\noindent\textbf{无穷远与首部。}
+先处理 $m=3$，再保留一般 $m=2a+1$。在新平面比较两种方向的无穷远根组，利用局部幂零导子排除若干矩形及首面。用循环群特征标约束两条曲线在原点的切向。
+
+\medskip
+\noindent\textbf{剩余方程。}
+在一次剩余线的情形给出幂次行列式及留数条件。三次、五次伴随分量的部分小次数可由多项式恒等式和有限的精确秩计算排除。
+
+\medskip
+\noindent\textbf{证据范围。}
+各命题在正文列明所用假设，末章汇总适用范围和未决问题。
+
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.93}\selectfont\tableofcontents\endgroup
+\mainmatter
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\backmatter
+\chapter*{输入与复算}
+\addcontentsline{toc}{chapter}{输入与复算}
+\section*{主要数学输入}
+第六卷 G53 的真分歧轴、第十八卷 G238--248 的仿射直线纤维与矩形归约、第二十七卷 G523--542 的终式关系和中间正规化是本卷的主要输入。本文还使用正规曲面上的除子类群、Zariski 主定理、复解析隐函数定理与有限群不变环。
+
+\section*{核验命令}
+在仓库根运行 \texttt{python -B research/vertical-20261220/replay28.py}。环境配置见研究核验记录。附加 \texttt{--previous} 核对第十至第二十七卷常规记录，附加 \texttt{--matrix} 单独重算本卷权 47 的两项矩阵检验，\texttt{--large} 另算第二十卷大矩阵。
+
+\medskip
+六项 Python 源码及其输出和 \texttt{Vertical.lean} 在同一目录。Lean 列出 46 条声明的依赖。一般几何推导仍需独立书面复查。
+\end{document}
