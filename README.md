@@ -1,5 +1,16 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第四十五卷 · 奇矩、临界分裂与局部体积方程
+
+[中文论文，78 页](research/odd-moments-20261222/book.pdf) · [排版源](research/odd-moments-20261222/book.tex) · [证明依赖](research/odd-moments-20261222/logic45.md) · [复算说明](research/odd-moments-20261222/replayguide45.md) · [下一轮](research/NEXT_TASK.md)
+
+- 在[双底值分拆](research/odd-moments-20261222/strict45.md)和严格宽度下，若 c 是三的至少二次幂，必有[端点对称](research/odd-moments-20261222/powers45.md)。[两种二项式条件](research/odd-moments-20261222/exclude45.md)和[长空缺条件](research/odd-moments-20261222/interval45.md)另覆盖无界的 c。
+- 端点对称时必有 [A≥3、C≥2](research/odd-moments-20261222/two45.md)。若 C=2 且 c−1 的最小素因子至少为 23，必有[平方首式](research/odd-moments-20261222/onefamily45.md)，相关例外点的临界根在[两次伸缩内读完](research/odd-moments-20261222/stop45.md)。
+- [局部体积方程](research/odd-moments-20261222/criterion45.md)给出可变单位下的充要条件。固定体积时另有[完整线性判据](research/odd-moments-20261222/complete45.md)。[两个算例](research/odd-moments-20261222/residue45.md)说明二者为何必须区分。
+- 已逐字核对 [10 项精确计算](research/odd-moments-20261222/verify.log)和 [47 条 Lean 辅助声明](research/odd-moments-20261222/lean.log)。局部模型的雅可比在轴上消失。
+
+**一般二维雅可比猜想仍未解决。**
+
 ## 第四十四卷 · 三层变形与逐点留数
 
 [中文论文，82 页](research/linear-center-20261222/book.pdf) · [排版源](research/linear-center-20261222/book.tex) · [证明依赖](research/linear-center-20261222/logic44.md) · [复算说明](research/linear-center-20261222/replayguide44.md) · [下一轮](research/NEXT_TASK.md)

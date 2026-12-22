@@ -1,5 +1,13 @@
 # 续研记录
 
+## 第四十五卷 · 2026-12-22
+
+从 ccfe6d6 接续至 research/20261222-odd-moments。[论文](./odd-moments-20261222/book.pdf) G1682–1754。一般问题仍开放。
+
+- Q44.1 部分推进。[G1691](./odd-moments-20261222/exclude45.md)、[G1692](./odd-moments-20261222/powers45.md)、[G1695](./odd-moments-20261222/interval45.md) 各给端点对称的充分条件。G1705 的对称端点界也允许宽度取等。
+- C=2、A≥3，且 c−1 的最小素因子至少 23 时，无须对称也有[分裂重数下界](./odd-moments-20261222/forced45.md)。在对称情形，某些点必须违反 G1724 的局部极阶界，这些点都有[受限的平方首式](./odd-moments-20261222/onefamily45.md)。[G1737](./odd-moments-20261222/centerend45.md) 给出非空中心簇的精确长度。
+- [G1743–1746](./odd-moments-20261222/criterion45.md) 独立解决第一函数为 w^m+y^n、曲线为 w=φ(y)、n>m ord φ 的局部体积问题。完善了 v=0 的局部判据。全局多项式相容性仍未证。
+
 ## 第四十四卷 · 2026-12-22
 
 从 10af239 接续至 research/20261222-linear-center。[论文](./linear-center-20261222/book.pdf) G1605–1681。一般问题仍开放。
