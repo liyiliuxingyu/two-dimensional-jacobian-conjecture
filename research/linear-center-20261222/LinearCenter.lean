@@ -264,6 +264,30 @@ theorem quartic_bezout (e : K)
 
 end Common
 
+
+section Interpolation
+
+theorem outer_budget (d k l m : ℚ) (hl : 0<l) (hm : 0<m)
+    (hd : 0≤d) (h : k < 1 + d*l/(l+m)) :
+    0<d+1-k ∧ (k-1)*m/l < d+1-k := by
+  have h0 := (lt_div_iff₀ (by linarith : 0<l+m)).mp (show k-1<d*l/(l+m) by linarith)
+  have h1 : (k-1)*m < (d+1-k)*l := by linarith
+  have h2 : (k-1)*m/l < d+1-k := (div_lt_iff₀ hl).mpr h1
+  by_cases hk : 1≤k
+  · exact ⟨lt_of_le_of_lt (div_nonneg (mul_nonneg (sub_nonneg.mpr hk) hm.le) hl.le) h2, h2⟩
+  · exact ⟨by linarith,h2⟩
+
+theorem inner_budget (r k e x : ℚ) (hx : 0<x) :
+    r-1 < (k-e)/x ↔ e<k-(r-1)*x := by
+  rw [lt_div_iff₀ hx]
+  constructor <;> intro h <;> linarith
+
+theorem seven_obstruction {K : Type*} [Field K] (m h V G : K)
+    (hg : G≠0) (hh : h*V≠0) (hn : m=0 → h*V=0) (he : m^2*G=0) : False :=
+  hh (hn (sq_eq_zero_iff.mp ((mul_eq_zero.mp he).resolve_right hg)))
+
+end Interpolation
+
 #print axioms leading_determinant
 #print axioms layers
 #print axioms wronskian
@@ -299,5 +323,8 @@ end Common
 #print axioms affine_positive
 #print axioms quartic_eliminate
 #print axioms quartic_bezout
+#print axioms outer_budget
+#print axioms inner_budget
+#print axioms seven_obstruction
 
 end LinearCenter
