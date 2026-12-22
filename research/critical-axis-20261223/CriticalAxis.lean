@@ -157,6 +157,34 @@ theorem tri_pair (x y : ℤ) (h : x % 3 = y % 3) (hu : x % 3 ≠ 0) :
 
 end Higher
 
+
+section Variation
+
+theorem inverse_left {K : Type*} [CommRing K] (p q a b c d r s : K) :
+   a*(p*d*r-q*b*s)+q*b*(a*s-c*r)=(p*a*d-q*b*c)*r := by ring
+
+theorem inverse_right {K : Type*} [CommRing K] (p q a b c d r s : K) :
+   c*(p*d*r-q*b*s)+p*d*(a*s-c*r)=(p*a*d-q*b*c)*s := by ring
+
+theorem linearized {K : Type*} [CommRing K] (p q a b c d u v f g x y : K) :
+    p*(u*f+a*x+q*a*g+q*b*y)*d+(p-1)*a*(c*f+p*d*g)
+    -(q-1)*(a*f+q*b*g)*c-q*b*(v*f+c*x+p*c*g+p*d*y) =
+    (p*u*d+(p-q)*a*c-q*b*v)*f+(p*a*d-q*b*c)*(x+(p+q-1)*g) := by ring
+
+theorem end_incompatibility (k s i a : ℚ) (hi : 1 ≤ i) (hs : 1 < s)
+    (ha : i*(k+1) ≤ a) (he : a*(s-1)=i*(k*(s-1)-2)) : False := by
+  have hp := mul_nonneg (sub_nonneg.mpr ha) (sub_nonneg.mpr hs.le)
+  nlinarith [mul_pos (show 0 < i by linarith) (sub_pos.mpr hs)]
+
+theorem odd_degree_rule (c : ℤ) : (2*c-9)%5=0 ↔ c%5=2 := by omega
+
+theorem derivative_limit (q s a b : ℚ) (hq : 1 ≤ q) (hs : 1 < s) (hb : 0 < b)
+    (h : (2*s-1)*(a+2) ≤ b*((q+1)*s-2*q)) : 2*a < b*(q+1) := by
+  apply lt_of_mul_lt_mul_left _ (show 0 ≤ 2*s-1 by linarith)
+  nlinarith [mul_pos hb (show 0 < 3*q-1 by linarith)]
+
+end Variation
+
 #print axioms first_moment
 #print axioms low_bound
 #print axioms high_bound
@@ -183,5 +211,11 @@ end Higher
 #print axioms five_substitution
 #print axioms five_column
 #print axioms tri_pair
+#print axioms inverse_left
+#print axioms inverse_right
+#print axioms linearized
+#print axioms end_incompatibility
+#print axioms odd_degree_rule
+#print axioms derivative_limit
 
 end CriticalAxis
