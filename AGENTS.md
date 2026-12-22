@@ -1,5 +1,12 @@
 # 二维雅可比猜想研究
 
+## 第四十三卷后的研究指令
+
+- 以 GitHub 本仓库为唯一持久化研究工作区。第四十三卷 research/20261222-remainders 从 4df2d21 接续。下一轮从最新可复核提交开始，先检查分支、提交、目录、标签、Releases、未合并 PR 和存档。保留全部原件和历史，独立开分支，向 main 提交 PR，不自行合并。
+- 先读[起点](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)和[失败记录](research/FAILED_APPROACHES.md)。在仓库根运行 python -B research/remainders-20261222/replay43.py。前卷可按各卷记录分段重放。
+- 独立复查 G1533、G1552、G1566–1569、G1576 和 G1589–1600。多分量路线保留多条匹配分量、高次伴随分量、非固有值集、无穷远、分歧曲线和拓扑单值群问题。一般路线从任意次数出发，检查一次中心等未覆盖假设。
+- 保存推导、精确源码和记录、中文 ctexbook 论文与失败方案，更新本文件、README 和七项研究记录。区分手证、计算前提、已形式化步骤、猜想与被否结论。不得用证明占位或未证公理充当证明。局部排除或有限计算均不解决一般问题。
+
 ## 第四十二卷后的研究指令
 
 - GitHub 仓库是唯一持久化研究工作区。第四十二卷在 research/20261222-traces 从 aee4bdd 接续。下一轮以实际可复核的最新提交为准，核对目录、分支、历史、标签、开放 PR、Releases 和压缩包。保留旧成果与历史，在独立分支上工作，向 main 开 PR，不自行合并。

@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第四十三卷 · 根组、余式与两层变形
+
+[中文论文，77 页](research/remainders-20261222/book.pdf) · [排版源](research/remainders-20261222/book.tex) · [证明依赖](research/remainders-20261222/logic43.md) · [复算说明](research/remainders-20261222/replayguide43.md) · [下一步](research/NEXT_TASK.md)
+
+- 在本仓库矩形归约、几何引理和精确候选表下，假定复平面 Keller 对不可逆。任意源多项式坐标中，每个非常数目标多项式的拉回均须满足[两个偏次数至少 18](research/remainders-20261222/eighteen43.md)、[总次数至少 90](research/remainders-20261222/ninety43.md)。
+- [分离根组公式](research/remainders-20261222/moments43.md)适用于任意多个分离组。[三层变形](research/remainders-20261222/threeorders43.md)和[相邻递推](research/remainders-20261222/sevendistinct43.md)排除[指定的两参数首边](research/remainders-20261222/arbitraryorbit43.md)中 K≥2、p=K(N−2)−1 是大于一的奇数、q=2 的全部情形。
+- [9 项程序](research/remainders-20261222/verify.log)及 [49 条 Lean 辅助声明](research/remainders-20261222/lean.log)已重放。几何归约、候选完备性和跨卷组合仍依赖手证。
+
+**一般二维雅可比猜想仍未解决。**
+
 ## 第四十二卷 · 纤维上的迹与根组估计
 
 [中文论文，90 页](research/traces-20261222/book.pdf) · [排版源](research/traces-20261222/book.tex) · [证明依赖](research/traces-20261222/logic42.md) · [复算入口](research/traces-20261222/replayguide42.md) · [下一步](research/NEXT_TASK.md)

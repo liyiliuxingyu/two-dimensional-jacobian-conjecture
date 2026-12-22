@@ -1,5 +1,14 @@
 # 验证记录 · 2026-12-14
 
+## 第四十三卷 · 2026-12-22
+
+在仓库根运行 python -B research/remainders-20261222/replay43.py。保留断言，使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 和匹配的 Mathlib。
+
+- [重放摘要](./remainders-20261222/replay.log)来自逐字比较[九项计算](./remainders-20261222/verify.log)和 [49 条 Lean 声明](./remainders-20261222/lean.log)。仅对[列出的辅助步骤](./remainders-20261222/replayguide43.md)形式化。无证明占位或未证公理。
+- [八十三](./remainders-20261222/frontier.log)、[偏次数](./remainders-20261222/partial.log)、[八十九](./remainders-20261222/higher.log)分别用前卷两套实现核对。两套实现共享数学假设。[八次与三次](./remainders-20261222/direct.log)使用另一种方式直接微分复查指定末支。
+- 单独重放了第四十二卷常规命令。[历史串联摘要](./remainders-20261222/previous.log)结合了前卷历史输入摘要和本次实跑结果。未重跑全部可选长算例。
+- 运行本卷 make_chapters.py，使用 XeLaTeX 编译目录及正文，SOURCE_DATE_EPOCH=1797951600。PDF 共 77 页，检查 G1533–1604 章节号及抽样页面。
+
 ## 第四十二卷 · 2026-12-22
 
 在仓库根运行 python -B research/traces-20261222/replay42.py。保留断言，使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 和匹配的 Mathlib。
