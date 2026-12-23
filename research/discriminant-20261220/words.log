@@ -1,0 +1,41 @@
+initial roots (1,) moves [('S', (0, 1, 1))]
+  undo S Q-degrees W,N,f,S = [12, 9, 6, 3]
+last b,roots 1 (1,) J degrees (1, 4) terms and digest 5 8e51b56c2a3806d22cb9ba39e976180c2bff549fe56eaba766d0dbccc7807130
+matched m,C,r (3, 1, 1) leading coefficient [(1, -1)]
+initial roots (1,) moves [('S', (0, 0, 1)), ('W', (0, 1)), ('X', ())]
+  undo X Q-degrees W,N,f,S = [3, 2, 1, 0]
+  undo W Q-degrees W,N,f,S = [3, 6, 9, 12]
+  undo S Q-degrees W,N,f,S = [48, 36, 24, 12]
+last b,roots -1 (0,) J degrees (5, 16) terms and digest 20 f82c399cd2e7dc0550c809f7b566fab1af8464421d42d5621ba23d69208f19d9
+matched m,C,r (3, 4, 5) leading coefficient [(5, 1)]
+initial roots (1,) moves [('S', (0, 1, 1)), ('W', (1, 1)), ('X', ())]
+  undo X Q-degrees W,N,f,S = [3, 2, 1, 0]
+  undo W Q-degrees W,N,f,S = [3, 6, 9, 12]
+  undo S Q-degrees W,N,f,S = [48, 36, 24, 12]
+last b,roots 0 (-1,) J degrees (5, 16) terms and digest 32 65b4c3424d96e3ebc96ef70fc2b68427aa38995b49474d7c31858a21a28a6ad7
+matched m,C,r (3, 4, 5) leading coefficient [(5, 1)]
+initial roots (1, 2) moves [('S', (0, 1)), ('W', (-1,)), ('S', (0, 1))]
+  undo S Q-degrees W,N,f,S = [15, 10, 5, 5]
+  undo W Q-degrees W,N,f,S = [15, 15, 15, 30]
+  undo S Q-degrees W,N,f,S = [90, 60, 30, 30]
+last b,roots -2 (-1, 0) J degrees (14, 36) terms and digest 216 13c5201729e63faf1f33a4ed90931f90b1bd34af8d5756edfa73a4cc046ca96a
+matched m,C,r (5, 6, 7) leading coefficient [(14, 1)]
+initial roots (1, 1) moves [('S', (0, 1)), ('W', (1,)), ('S', (0, 1))]
+  undo S Q-degrees W,N,f,S = [15, 10, 5, 5]
+  undo W Q-degrees W,N,f,S = [15, 15, 15, 30]
+  undo S Q-degrees W,N,f,S = [90, 60, 30, 30]
+last b,roots -5 (2, 2) J degrees (14, 36) terms and digest 216 d708868ac289c081550385d085ea78f494eaaedc9f71c3d1b6dd65130162431c
+matched m,C,r (5, 6, 7) leading coefficient [(14, 1)]
+initial roots (1, -2, 1) moves [('S', (0, -2))]
+  undo S Q-degrees W,N,f,S = [35, 21, 7, 7]
+last b,roots 4 (1, -2, 1) J degrees (6, 15) terms and digest 28 41c5c7df7c007335915c557358010fb80a5e79049b42867ab5aaca41daa8b19c
+matched m,C,r (7, 1, 2) leading coefficient [(6, 8)]
+initial roots (2,) moves [('X', ()), ('X', ()), ('W', (2,)), ('W', (-2,)), ('S', (0, 1)), ('S', (0, -1))]
+  undo S Q-degrees W,N,f,S = [3, 3, 3, 3]
+  undo S Q-degrees W,N,f,S = [0, 1, 2, 3]
+  undo W Q-degrees W,N,f,S = [0, 1, 2, 3]
+  undo W Q-degrees W,N,f,S = [0, 1, 2, 3]
+  undo X Q-degrees W,N,f,S = [3, 2, 1, 0]
+  undo X Q-degrees W,N,f,S = [0, 1, 2, 3]
+last b,roots 0 (2,) J degrees (0, 0) terms and digest 1 ed1076cf63d9534ac790f791bb372cdd20c50b08ec7ff87442742a4e68c6b282
+All round trips, chart relations and three differentiated determinants agree.

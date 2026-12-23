@@ -1,0 +1,14 @@
+first layer
+-U*n - 7*V*m/2
+-3*V*n - 11*W*m/2
+second layer
+8*U*m*n/3 - 4*U*v/3 + 17*V*m**2/2 - 4*V*u
+U*n**2 + 41*V*m*n/3 - 10*V*v/3 + 37*W*m**2/2 - 6*W*u
+6*V*n**2 + 98*W*m*n/3 - 16*W*v/3 + 65*Z*m**2/2 - 8*Z*u
+determinant -8*U*W + 40*V**2/3
+u,v
+m**2*(37*U*W - 67*V**2)/(4*(3*U*W - 5*V**2))
+-V*m**2*(237*U*W - 427*V**2)/(8*U*(3*U*W - 5*V**2))
+Cleared obstruction verified.
+normalized square root mod 23 [1, 11, 20, 6, 10, 8, 7, 5]
+All six expressions nonzero in the G1464 specialization.

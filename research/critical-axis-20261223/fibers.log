@@ -1,0 +1,7 @@
+6..1000 by G1812 / additional G1817 / undecided: [825, 97, 73]
+first undecided: [38, 55, 59, 90, 115, 122, 123, 136, 188, 191, 202, 220]
+c=38: D=2737 factors {7: 1, 17: 1, 23: 1}
+G1815b, h=7, P=23, nonempty groups rejected exactly: 186
+G1814b, explicit distinct sets have identical first 19 power sums
+G1813 and G1815 agree and separate these sets at n=1,7,8,19
+G1816b, exact reductions at all 42 pairs n,u
