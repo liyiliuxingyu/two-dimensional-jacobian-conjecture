@@ -185,6 +185,76 @@ theorem derivative_limit (q s a b : ℚ) (hq : 1 ≤ q) (hs : 1 < s) (hb : 0 < b
 
 end Variation
 
+
+section Strict
+
+theorem variation_any {K : Type*} [CommRing K] (p q a b c d u v f g x y h : K) :
+    p*(u*f+a*x+q*a*g+q*b*y)*d+(p-h)*a*(c*f+p*d*g)
+    -(q-h)*(a*f+q*b*g)*c-q*b*(v*f+c*x+p*c*g+p*d*y) =
+    (p*u*d+(p-q)*a*c-q*b*v)*f+(p*a*d-q*b*c)*(x+(p+q-h)*g) := by ring
+
+theorem scaled_parameters (c r : ℤ) :
+    let k := 2*c-1
+    let t := 1+c*r
+    let d := 2*t-r
+    let p := (c-3)*d-t
+    k*t = c*d-1 ∧ k*p-1=(k*(c-3)-c)*d ∧
+      d*(2*c-3)-r=2*(p+2*d) ∧ (2*k+(k*(c-3)-c))=2*(c-1)^2-1 := by
+  dsimp
+  refine ⟨?_,?_,?_,?_⟩ <;> ring
+
+theorem strict_parity (c r : ℤ) (hp : ((c-3)*(2*(1+c*r)-r)-(1+c*r))%2=1) :
+    r%2=0 := by
+  have hh : (c-3)*(2*(1+c*r)-r)-(1+c*r) =
+      2*(c-3)*(1+c*r)-2*(c*r)+3*r-1 := by ring
+  rw [hh, mul_assoc] at hp
+  omega
+
+theorem remainder (c r v j : ℤ) :
+    let t := 1+c*r
+    let i := 2*t+v
+    let n := c*i+j
+    let b := 2*n+2-i
+    n*(2*t-r)-t*b=v-j*r ∧ b=(2*c-1)*i+2*j+2 := by
+  dsimp
+  constructor <;> ring
+
+theorem residue_split (c r : ℤ) (hc : 6 ≤ c) (hr : 1 ≤ r) :
+    2*(1+c*r-r)>1+c*r ∧ 2*(1+c*r-r)>0 ∧ 1+c*r-r<1+c*r := by
+  have : 0 ≤ (c-6)*r := mul_nonneg (by omega) (by omega)
+  constructor
+  · nlinarith
+  constructor <;> nlinarith
+
+theorem final_incompatibility (k t i b : ℚ) (hi : 0 < i) (ht : 0 < t)
+    (hb : k*i < b) (he : b*t=i*(k*t-2)) : False := by
+  nlinarith [mul_pos (sub_pos.mpr hb) ht]
+
+end Strict
+
+
+section Specialization
+
+theorem frequency_size (k d p h : ℤ) (hk : 1 ≤ k) (hh : 0 < h)
+    (hp : k < p) (hd : 2*d=k^2-2*k-1) (hpq : p*h=d) : 2*h<k := by
+  by_contra! he
+  nlinarith [mul_pos (sub_pos.mpr hp) hh, mul_le_mul_of_nonneg_left he (show 0 ≤ k by omega)]
+
+theorem difference_quotient {K : Type*} [CommRing K] (n h w p : K) :
+    n*(n+h)-(n+w*p)*(n+h+w*p)= -p*w*(2*n+h+w*p) := by ring
+
+theorem geometric_separation {K : Type*} [Field K] (x y h : K)
+    (he : x ≠ y) (hh : h ≠ 0) :
+    h*((1-x)⁻¹-(1-y)⁻¹) ≠ 0 := by
+  apply mul_ne_zero hh
+  apply sub_ne_zero.mpr
+  intro hc
+  have hi : 1-x=1-y := inv_injective hc
+  apply he
+  linear_combination -hi
+
+end Specialization
+
 #print axioms first_moment
 #print axioms low_bound
 #print axioms high_bound
@@ -217,5 +287,14 @@ end Variation
 #print axioms end_incompatibility
 #print axioms odd_degree_rule
 #print axioms derivative_limit
+#print axioms variation_any
+#print axioms scaled_parameters
+#print axioms strict_parity
+#print axioms remainder
+#print axioms residue_split
+#print axioms final_incompatibility
+#print axioms frequency_size
+#print axioms difference_quotient
+#print axioms geometric_separation
 
 end CriticalAxis
