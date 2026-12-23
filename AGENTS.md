@@ -1,5 +1,12 @@
 # 二维雅可比猜想研究
 
+## 第四十六卷后的研究指令
+
+- 本 GitHub 仓库是唯一持久化研究工作区。第四十六卷 research/20261223-critical-axis 接续 3dda604。先核对目录、历史、分支、标签、Releases、压缩包和未合并 PR，按最新可复核提交接续。保留原件和全部历史，每轮另开分支，向 main 提交 PR，不自行合并。
+- 依次读[起点](research/NEXT_TASK.md)、[进度](research/STATUS.md)、[证明依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)与[失败记录](research/FAILED_APPROACHES.md)。在仓库根运行 python -B research/critical-axis-20261223/replay46.py。历史验证可以分段执行，须标清实跑和复用范围。
+- 独立审查 G1757–1787 的赋值精度、G1798–1805 的旋转与分数次共振、G1819–1823 的单位根引理、G1825–1831 的极限及 G1836 的整性。继续非固有值集、Newton 多边形、无穷远展开、分歧、拓扑单值群及多条匹配分量和高次伴随分量。保留不限曲线与次数的一般路线。
+- 每轮保存中文 ctexbook 论文、数学推导、精确源码与记录，更新本文件、README 和七项研究记录。区分证明、计算、猜想与失败。严禁用证明占位或未经证明的公理填补缺口。只有一般证明或真实多项式反例经严格独立复核后才可宣称解决。
+
 ## 第四十五卷后的研究指令
 
 - GitHub 本仓库是唯一持久化研究工作区。第四十五卷 research/20261222-odd-moments 接续 ccfe6d6。每轮先核对分支、目录、历史、标签、Releases、存档和未合并 PR，从最新可复核提交接续。保留原件及历史，另开分支，向 main 提交 PR，不自行合并。

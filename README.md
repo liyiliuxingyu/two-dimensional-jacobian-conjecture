@@ -1,5 +1,17 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第四十六卷 · 端点共振与分圆特化
+
+[中文论文，92 页](research/critical-axis-20261223/book.pdf) · [排版源](research/critical-axis-20261223/book.tex) · [依赖](research/PROOF_DEPENDENCIES.md) · [验证](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
+
+**二维雅可比猜想仍未解决。** 本卷研究两高重底值、各自首次分拆为 (1,2c−1)、无低重根的图。主要进展如下。
+
+- 严格宽度下，二、三、五的幂次及固定附加因子的充分大指数有对称端点，见 [G1787](research/critical-axis-20261223/uniform46.md)。宽度取等时，[G1792](research/critical-axis-20261223/exclude46.md) 与 [G1795](research/critical-axis-20261223/fifthcase46.md) 排除两族小次数。
+- 对称且 C=2 时，[G1804](research/critical-axis-20261223/unavoidable46.md) 强迫严格宽度下出现分数次共振。对每个 6≤c≤1000000 及所有充分大的 c，宽度参数只有有限种可能，分别见 [G1824](research/critical-axis-20261223/million46.md) 与 [G1825](research/critical-axis-20261223/asymptotic46.md)。渐近起点未知，两个范围之间未证明衔接。另在 6≤c≤10 的严格宽度中排除次数和为素数，见 [G1838](research/critical-axis-20261223/fivebyfive46.md)。
+- 独立的 [G1819](research/critical-axis-20261223/polygon46.md)、[G1820](research/critical-axis-20261223/squareaction46.md) 证明奇数阶单位根的两个等势子集若大小至多为 2s 且前 s 个幂和相同，则不同部分只能是两个正多边形。[G1839](research/critical-axis-20261223/criterion46.md) 给出相应一元方程族的有限性判据。
+
+从仓库根运行 python -B research/critical-axis-20261223/replay46.py。当前工作分支 research/20261223-critical-axis，接续 PR #44。
+
 ## 第四十五卷 · 奇矩、临界分裂与局部体积方程
 
 [中文论文，78 页](research/odd-moments-20261222/book.pdf) · [排版源](research/odd-moments-20261222/book.tex) · [证明依赖](research/odd-moments-20261222/logic45.md) · [复算说明](research/odd-moments-20261222/replayguide45.md) · [下一轮](research/NEXT_TASK.md)

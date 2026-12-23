@@ -1,5 +1,14 @@
 # 验证记录 · 2026-12-14
 
+## 第四十六卷 · 2026-12-23
+
+运行 python -B research/critical-axis-20261223/replay46.py。使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 及相配的 Mathlib，开启断言。
+
+- [重放记录](./critical-axis-20261223/replay.log)逐字核对 [14 项计算](./critical-axis-20261223/verify.log)与 [47 条 Lean 声明](./critical-axis-20261223/lean.log)。形式化范围见 [G1841](./critical-axis-20261223/evidence46.md)，无占位或未证公理。一般特化论证和素数分布未全部形式化。
+- [正向筛](./critical-axis-20261223/separate46.py)和[反向筛](./critical-axis-20261223/opposite46.py)分别从高度和余因子出发。有限计算仅覆盖 6≤c≤1000000。[分圆行列式](./critical-axis-20261223/reduction46.py)与[整数插值](./critical-axis-20261223/determinant46.py)独立核对 G1838。
+- 重放第四十五卷常规验证。[历史串联摘要](./critical-axis-20261223/previous.log)按上卷所存前序记录及本轮复算结果生成，未重跑历史可选长算例。
+- 从 Markdown 用 make_chapters.py 生成正文，XeLaTeX 编译，SOURCE_DATE_EPOCH=1797951600。[论文](./critical-axis-20261223/book.pdf)共 92 页，核对章节、缺字、溢出与抽样页。
+
 ## 第四十五卷 · 2026-12-22
 
 在仓库根运行 python -B research/odd-moments-20261222/replay45.py。开启断言，使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 及匹配的 Mathlib。

@@ -1,5 +1,13 @@
 # 续研记录
 
+## 第四十六卷 · 2026-12-23
+
+从 3dda604 接续至 research/20261223-critical-axis。[论文](./critical-axis-20261223/book.pdf) G1755–1841。一般猜想仍开放。
+
+- Q45.1 部分推进。在 G1716 的全部前提下，c 必偶，故由 [G1792](./critical-axis-20261223/exclude46.md) 排除 r₀=0，[G1797](./critical-axis-20261223/axislead46.md) 还要求 r₀ 为偶数。其余临界点相容性待证。
+- Q45 的奇矩方向新增 [G1764](./critical-axis-20261223/powers46.md)、[G1777](./critical-axis-20261223/general46.md)、[G1784](./critical-axis-20261223/fifth46.md)。固定附加因子只要求指数充分大。
+- 严格宽度、对称、C=2 时，两端首式必不同，公共截断覆盖一半以上。由 [G1824](./critical-axis-20261223/million46.md)、[G1831](./critical-axis-20261223/liftedpair46.md) 得固定高度下的条件有限性。[G1835](./critical-axis-20261223/coverage46.md)、[G1838](./critical-axis-20261223/fivebyfive46.md) 排除满足指定素因子条件的单独正参数。上述结论没有排除全部参数。
+
 ## 第四十五卷 · 2026-12-22
 
 从 ccfe6d6 接续至 research/20261222-odd-moments。[论文](./odd-moments-20261222/book.pdf) G1682–1754。一般问题仍开放。
