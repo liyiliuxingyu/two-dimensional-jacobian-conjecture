@@ -1,0 +1,13 @@
+longer case c P leading coefficients 26 29 [1, 28, 12, 3, 11, 4, 0, 1]
+longer case c P leading coefficients 29 37 [1, 9, 1, 27, 26]
+longer case c P leading coefficients 34 41 [1, 14, 36, 22, 37, 31]
+longer case c P leading coefficients 49 59 [1, 16, 53, 57, 0, 53]
+longer case c P leading coefficients 56 71 [1, 29, 53, 6, 20]
+longer case c P leading coefficients 73 89 [1, 76, 76, 43, 12, 79]
+longer case c P leading coefficients 78 101 [1, 24, 44, 0, 40]
+longer case c P leading coefficients 92 107 [1, 17, 48, 42, 48, 18, 94]
+longer case c P leading coefficients 238 313 [1, 145, 284, 108, 92]
+inclusive 4.. 2000000 G1892b 1999845 max primes tried in fast success 76
+other G1892a cases by t {2: 93, 3: 31, 4: 4, 5: 3, 6: 1, 7: 1}
+remaining, all covered by G1330 [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 18, 20, 21, 24, 25, 36, 41, 48]
+ordered decision transcript 0e23c203cae6d2346245114a7280a854b8334ab9a6e121e3019eb21e36b272f2

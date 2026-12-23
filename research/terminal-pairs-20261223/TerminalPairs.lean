@@ -203,6 +203,114 @@ theorem new_cut (c k D h P L : ℤ) (hc : 4 ≤ c) (hk : k=2*c-1)
 
 end Force
 
+section Early
+
+theorem below_translation (c L r i d t : ℤ) (ht : t=L+c*r)
+    (hd : d=2*t-r) (hr : 0 < r) (hi : 2 ≤ i) :
+    t-i*r<d-t ∧ d*i+t*(1-2*i)=t-i*r ∧ t-i*r=L+(c-i)*r := by
+  rw [hd, ht]
+  have h0 := mul_le_mul_of_nonneg_right hi hr.le
+  constructor
+  · nlinarith
+  constructor <;> ring
+
+theorem cannot_divide_two (L c : ℤ) (hl : 1 < L)
+    (hd : L ∣ 2*(c-1)^2-1) : ¬ L ∣ c-2 := by
+  intro hc
+  have he : 2*(c-1)^2-1 - (c-2)*(2*c) = 1 := by ring
+  have h : L ∣ 1 := he ▸ dvd_sub hd (dvd_mul_of_dvd_left hc (2*c))
+  exact (not_le.mpr hl) (Int.le_of_dvd (by norm_num) h)
+
+theorem k_invertible (c k L a : ℤ)
+    (hk : k=2*c-1) (he : 2*(c-1)^2-1=L*a) :
+    k*(k-2)-2*L*a=1 := by
+  rw [hk]
+  linear_combination 2*he
+
+theorem no_early_resonance (k L x h y : ℤ)
+    (hb : k*x-L*y=1) (hh : ¬ L ∣ h) : ¬ L ∣ k*h := by
+  intro hk
+  apply hh
+  obtain ⟨v,hv⟩ := hk
+  refine ⟨x*v-y*h, ?_⟩
+  linear_combination -h*hb+x*hv
+
+theorem transfer_shift (i l r t d : ℤ) (hd : d=2*t-r) :
+    d*l+t*(1-2*i)=(t-i*r)+d*(l-i) := by rw [hd]; ring
+
+def polyN (c x : ℚ) : ℚ :=
+    45*(c-1)*(2*c-3)*x^2+30*(c-1)*(2*c-3)*(2*c-1)*x
+       -8*c^4+12*c^3+42*c^2-53*c+15
+
+theorem a_two (c x : ℚ) (hc : 4 ≤ c) :
+    let u := 2/c
+    let m := (2*c+3*x-1)/(2*c)
+    let n := (4*c^2+20*c*x+15*x^2-10*x-1)/(4*c*(c+1))
+    let a := (2-1/c)*m/6;
+    -( (u-2)*a^2/2+(u-2)*(u-3)*m*a/6+(u-2)*(u-3)*(u-4)*n/120 ) =
+      (c-1)*(2*c-1)*polyN c x/(720*c^5*(c+1)) := by
+  dsimp [polyN]
+  have hc0 : 0 < c := by linarith
+  field_simp
+  ring
+
+theorem mu_three (c : ℚ) :
+    polyN c (1/3) = -4*c*(2*c^3-13*c^2+17*c-8) := by
+  unfold polyN
+  ring
+
+theorem monotone_N (c x y : ℚ) (hc : 4 ≤ c) (hx : 0 < x) (hy : x < y) :
+    polyN c x < polyN c y := by
+  apply sub_pos.mp
+  have h0 : polyN c y-polyN c x =
+      (c-1)*(2*c-3)*(y-x)*(45*(x+y)+30*(2*c-1)) := by unfold polyN; ring
+  rw [h0]
+  exact mul_pos (mul_pos (mul_pos (by linarith) (by linarith)) (by linarith)) (by linarith)
+
+end Early
+
+section Inverses
+
+theorem multiples (P c w t : ℤ) (hp : P=c+w-1) (hl : c+1<t*w)
+    (hu : t*w<P) : (t-1)*w<c ∧ c<t*w := by constructor <;> nlinarith
+
+theorem second_case (c p w : ℤ) (hw : w=p-c+1)
+    (hl : 3*c<2*p) (hh : p<2*c-3) :
+    c+1<2*w ∧ 2*w+1<p ∧ c< p := by omega
+
+theorem leading_second {K : Type*} [Field K] (z a b : K) (hz : 2*z ≠ 0)
+    (hz1 : 2*z-1 ≠ 0) (haz : z-1 ≠ 0) (ha : a ≠ 0)
+    (he : 2*z*((2*z-1)*b+(2*z-1)*(z-1)*a^2)=0) : b ≠ 0 := by
+  intro hb
+  rw [hb,mul_zero,zero_add] at he
+  exact mul_ne_zero hz (mul_ne_zero (mul_ne_zero hz1 haz) (pow_ne_zero 2 ha)) he
+
+theorem interval_bounds (P c U : ℤ)
+    (hc : 100 ≤ c) (hl : 3*c < 2*P) (hu : 20*P < 31*c)
+    (hx : 3*P-4 < 4*U) (hy : 5*U < 4*P) :
+    2*(P-c+1)+1 < U ∧ 0 < 2*U-P ∧ 2*U-P < 2*(P-c+1)+1 := by
+  omega
+
+theorem inverse_exchange (c P R U : ℤ) (hc : 0 < c) (hp : c < P)
+    (hr : 0 < R) (hb : R < c) (h : c*(U+1)=1+(c-R)*P) :
+    0 ≤ U ∧ U < P := by
+  have hx := mul_pos (sub_pos.mpr hb) (lt_trans hc hp)
+  have hy := mul_pos hr (lt_trans hc hp)
+  constructor
+  · by_contra! hl
+    nlinarith [mul_nonpos_of_nonneg_of_nonpos hc.le (show U+1 ≤ 0 by omega)]
+  · by_contra! hu
+    nlinarith [mul_le_mul_of_nonneg_left hu hc.le]
+
+theorem fourth_factor {K : Type*} [CommRing K] (s x z : K) :
+    s*(x*(s-x)-z*(s-z))=s*(x-z)*(s-x-z) := by ring
+
+theorem rational_lift {K : Type*} [CommRing K] (s x y t k q : K)
+    (hk : t*x*y-s*(x+y)=k*q) : (t*x-s)*(t*y-s)=s^2+t*k*q := by
+  linear_combination t*hk
+
+end Inverses
+
 #print axioms endpoint_layer
 #print axioms no_resonance
 #print axioms linearized
@@ -231,5 +339,20 @@ end Force
 #print axioms radial_coefficient
 #print axioms prefix_after_force
 #print axioms new_cut
+#print axioms below_translation
+#print axioms cannot_divide_two
+#print axioms k_invertible
+#print axioms no_early_resonance
+#print axioms transfer_shift
+#print axioms a_two
+#print axioms mu_three
+#print axioms monotone_N
+#print axioms multiples
+#print axioms second_case
+#print axioms leading_second
+#print axioms interval_bounds
+#print axioms inverse_exchange
+#print axioms fourth_factor
+#print axioms rational_lift
 
 end TerminalPairs
