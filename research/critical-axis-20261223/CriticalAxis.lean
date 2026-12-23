@@ -255,6 +255,49 @@ theorem geometric_separation {K : Type*} [Field K] (x y h : K)
 
 end Specialization
 
+
+section Polygon
+
+theorem common_split {K : Type*} [CommRing K] (l r a b u v : K) :
+    (l+a*u)*(r+a*v)-(l+b*u)*(r+b*v) =
+      (a-b)*(l*v+r*u)+(a^2-b^2)*u*v := by ring
+
+theorem norm_size (k g h : ℤ) (hk : 19 ≤ k) (hg : g < 2*k) (hh : 1 ≤ h)
+    (hd : 2*(g*h) = k^2-2*k-1) :
+    2*k-g < (h+1)^2 ∨ g ≤ k := by
+  by_cases small : g ≤ k
+  · exact Or.inr small
+  have h1 : k < 4*h+3 := by
+    by_contra! he
+    nlinarith [mul_pos (sub_pos.mpr hg) hh, mul_le_mul_of_nonneg_left he (show 0 ≤ k by omega)]
+  have h2 : k+1 < 4*(h+1) := by omega
+  left
+  nlinarith [mul_pos (sub_pos.mpr h2) (show 0 < k+1+4*(h+1) by omega),
+    mul_nonneg (show 0 ≤ k-19 by omega) (show 0 ≤ k+5 by omega)]
+
+theorem reverse_range (c g h : ℤ) (hc : 6 ≤ c) (hh : 1 ≤ h)
+    (hg : 2*c-1 < g) (hb : g < 2*(2*c-1)) (hd : g*h=2*(c-1)^2-1) :
+    h+2 ≤ c ∧ c ≤ 2*h+1 := by
+  constructor
+  · by_contra! he
+    nlinarith [mul_pos (sub_pos.mpr hg) hh,
+      mul_nonneg (show 0 ≤ h-c+1 by omega) (show 0 ≤ 2*c-1 by omega)]
+  · by_contra! he
+    nlinarith [mul_pos (sub_pos.mpr hb) hh,
+      mul_nonneg (show 0 ≤ c-2*h-2 by omega) (show 0 ≤ c by omega)]
+
+theorem scaled_ratio (g k h : ℚ) (hg : g ≠ 0)
+    (hd : 2*(g*h)=k^2-2*k-1) : h/g=(k/g)^2/2-(2*k+1)/(2*g^2) := by
+  field_simp
+  nlinarith
+
+theorem sixth_endpoint : (7/12 : ℚ)^2/(2*(1/6))=49/48 := by norm_num
+
+theorem half_pair (b a t : ℚ) (ha : 7 ≤ a) (ht : b/2+a/2 ≤ b*t) :
+    b/2+3 < b*t := by linarith
+
+end Polygon
+
 #print axioms first_moment
 #print axioms low_bound
 #print axioms high_bound
@@ -296,5 +339,11 @@ end Specialization
 #print axioms frequency_size
 #print axioms difference_quotient
 #print axioms geometric_separation
+#print axioms common_split
+#print axioms norm_size
+#print axioms reverse_range
+#print axioms scaled_ratio
+#print axioms sixth_endpoint
+#print axioms half_pair
 
 end CriticalAxis
