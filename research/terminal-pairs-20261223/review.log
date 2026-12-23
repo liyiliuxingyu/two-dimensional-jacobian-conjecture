@@ -1,0 +1,3 @@
+heights through 10000, integer assignments through 240 {'both': 7140, 'large': 6113, 'symmetric': 7921, 'tested_both': 21097, 'tested_symmetric': 24067}
+first (c,P) meeting P>2k [(4, 17), (5, 31), (7, 71), (8, 97), (9, 127), (11, 199), (12, 241), (14, 337), (16, 449), (17, 73), (18, 577), (19, 647)]
+eta*w orientation at all powers for 4<=c<=55 checked in the group ring
