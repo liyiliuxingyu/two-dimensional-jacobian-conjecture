@@ -364,6 +364,68 @@ theorem thick_axis (r e b h : ℤ) (hb : b=(r-1)*(e-1)) :
 
 end Pairing
 
+
+section Vertices
+
+theorem rotation_relation (e a b m r h j : ℤ) (he : e*a=b*(m*(r+h)-1))
+    (hj : j ∣ m) : j ∣ e*a+b := by
+  obtain ⟨k,hk⟩ := hj
+  exact ⟨b*k*(r+h), by rw [he,hk]; ring⟩
+
+theorem far_positive (m d r n : ℤ) (hm : 0<m) (hd : 0<d)
+    (hr : 2≤r) (hn : r<n) :
+    0 < m*((d*r)*(d*n)-d*(d*r+d*n))+d := by
+  have h : 0 < r*n-r-n := by nlinarith
+  have h1 := mul_pos hm (mul_pos (mul_pos hd hd) h)
+  nlinarith
+
+theorem strict_descent (e s q d N : ℚ) (hs : 0<s) (hd : 0<d)
+    (hn : 1≤N) (he : s<e+q) :
+    (e+(q+d))/(s+N*d) < (e+q)/s := by
+  have hnd : 0 < N*d := mul_pos (by linarith) hd
+  rw [div_lt_div_iff₀ (by linarith : 0<s+N*d) hs]
+  have h : s<N*(e+q) := by nlinarith
+  nlinarith [mul_lt_mul_of_pos_left h hd]
+
+theorem slope_transfer (e s q d N h H r : ℚ)
+    (h₁ : s*(r+H)=r*(e+q))
+    (h₂ : (s+N*d)*(r+h)=r*(e+q+d)) :
+    (s+N*d)*(N*(r+h)-r)=s*(N*(r+H)-r) := by
+  linear_combination N*h₂ - N*h₁
+
+theorem positive_count (J b N H : ℤ) (hJ : 2≤J)
+    (hN : 0≤N) (hb : b≤N) (hH : 2*N+1≤H) :
+    2 ≤ (J-1)*H+1-J*b := by
+  have h₁ := mul_le_mul_of_nonneg_left hH (show 0≤J-1 by omega)
+  have h₂ := mul_le_mul_of_nonneg_left hb (show 0≤J by omega)
+  nlinarith
+
+theorem phase_count (H J b d : ℤ) :
+    d*J*(H-b)-d*(H-1)=d*((J-1)*H+1-J*b) := by ring
+
+theorem vertex_count (D S r d B u : ℚ) (hr : r ≠ 0) (hD : D ≠ 0)
+    (hs : S≠0) (hu : S=D*u) :
+    1/D * (S*d/r)*B*(r/u)=d*B := by
+  have hn : u≠0 := by intro hz; rw [hz,mul_zero] at hu; exact hs hu
+  field_simp
+  rw [hu]
+  ring
+
+theorem general_contact (a b H n : ℚ) :
+    a*(H-n)-b*(H-1)=(a-b)*H+b-a*n := by ring
+
+theorem all_levels {ι : Type*} (T : Finset ι) (m r : ℤ)
+    (cost height left right : ι → ℤ)
+    (hl : ∀ i ∈ T, cost i=m*height i+right i-left i)
+    (ht : ∑ i ∈ T, right i = (∑ i ∈ T, left i) + 1-r*(m*r))
+    (delta : ℤ) (hg : ∑ i ∈ T, height i = r*(r-1)+2*delta+r-1) :
+    ∑ i ∈ T, cost i = 2*m*delta-m+1 := by
+  rw [Finset.sum_congr rfl hl, Finset.sum_sub_distrib, Finset.sum_add_distrib,
+    ← Finset.mul_sum, hg, ht]
+  ring
+
+end Vertices
+
 #print axioms slope_injective
 #print axioms slope_no_opposite
 #print axioms slope_step
@@ -392,5 +454,14 @@ end Pairing
 #print axioms conductor_difference
 #print axioms quotient_correction
 #print axioms thick_axis
+#print axioms rotation_relation
+#print axioms far_positive
+#print axioms strict_descent
+#print axioms slope_transfer
+#print axioms positive_count
+#print axioms phase_count
+#print axioms vertex_count
+#print axioms general_contact
+#print axioms all_levels
 
 end SliceDifferences
