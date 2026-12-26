@@ -1,0 +1,8 @@
+'BoundaryOrders.degree_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryOrders.surplus_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryOrders.positive_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryOrders.compensation' depends on axioms: [propext, Quot.sound]
+'BoundaryOrders.vertical_line_poles' depends on axioms: [propext, Quot.sound]
+'BoundaryOrders.full_orbit' depends on axioms: [propext]
+'BoundaryOrders.orbit_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryOrders.integer_height' depends on axioms: [propext, Classical.choice, Quot.sound]
