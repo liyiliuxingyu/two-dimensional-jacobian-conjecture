@@ -35,3 +35,9 @@
 'SliceDifferences.vertex_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SliceDifferences.general_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SliceDifferences.all_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceDifferences.kernel_at_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceDifferences.isolate_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceDifferences.fixed_input' does not depend on any axioms
+'SliceDifferences.wrap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceDifferences.short_autocorrelation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceDifferences.two_column_sums' depends on axioms: [propext, Classical.choice, Quot.sound]

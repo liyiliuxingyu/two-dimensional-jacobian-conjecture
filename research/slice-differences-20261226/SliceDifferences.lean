@@ -426,6 +426,93 @@ theorem all_levels {ι : Type*} (T : Finset ι) (m r : ℤ)
 
 end Vertices
 
+
+section Isolation
+
+theorem kernel_at_power {ι X : Type*} (T : Finset ι) (a : ι) (ha : a ∈ T)
+    (M : ℤ) (w : ι → ℤ) (σ : ι → X → X) (v : X → ℤ)
+    (hu : IsCoprime M (w a)) (hw : ∀ i ∈ T, i ≠ a → M ∣ w i)
+    (hs : Function.Surjective (σ a))
+    (hz : ∀ x, ∑ i ∈ T, w i*v (σ i x) = 0) :
+    ∀ k : ℕ, ∀ x, M^k ∣ v x := by
+  classical
+  intro k
+  induction k with
+  | zero => simp
+  | succ k ih =>
+    intro x
+    obtain ⟨y,rfl⟩ := hs x
+    have hd : M^(k+1) ∣ ∑ i ∈ T.erase a, w i*v (σ i y) := by
+      rw [pow_succ']
+      apply Finset.dvd_sum
+      intro i hi
+      obtain ⟨hne,hh⟩ := mem_erase.mp hi
+      exact mul_dvd_mul (hw i hh hne) (ih _)
+    apply hu.pow_left.dvd_of_dvd_mul_left
+    have he := T.sum_erase_add (fun i => w i*v (σ i y)) ha
+    rw [hz] at he
+    rw [show w a*v (σ a y) = -∑ i ∈ T.erase a, w i*v (σ i y) by omega]
+    exact dvd_neg.mpr hd
+
+theorem isolate_kernel {ι X : Type*} (T : Finset ι) (a : ι) (ha : a ∈ T)
+    (M : ℤ) (hM : 2 ≤ M.natAbs) (w : ι → ℤ) (σ : ι → X → X) (v : X → ℤ)
+    (hu : IsCoprime M (w a)) (hw : ∀ i ∈ T, i ≠ a → M ∣ w i)
+    (hs : Function.Surjective (σ a))
+    (hz : ∀ x, ∑ i ∈ T, w i*v (σ i x) = 0) : ∀ x, v x = 0 := by
+  intro x
+  apply Int.eq_zero_of_dvd_of_natAbs_lt_natAbs
+    (kernel_at_power T a ha M w σ v hu hw hs hz (v x).natAbs x)
+  rw [Int.natAbs_pow]
+  exact lt_of_lt_of_le Nat.lt_two_pow_self (Nat.pow_le_pow_left hM _)
+
+theorem fixed_input {X : Type*} (T g : X → X) (h : Function.Injective T)
+    (hc : Function.Commute T g) (x : X) (hf : g (T x) = T x) :
+    g x=x := h ((hc x).trans hf)
+
+theorem wrap_zero (p q c n e k : ℕ)
+    (hp : p.Coprime q) (he : p ∣ e) (hn : n*(p*c)=q^2*k+e)
+    (hk : k<p) (h1 : q ≤ n+2) (hq : 5≤q) (hc : 0<c) (h2 : e<p*q) :
+    c=1 := by
+  have hd : p ∣ n*(p*c) := dvd_mul_of_dvd_right (dvd_mul_right p c) n
+  rw [hn] at hd
+  have hk0 := (hp.pow_right 2).dvd_of_dvd_mul_left ((Nat.dvd_add_left he).mp hd)
+  have h0 : k=0 := by
+    by_contra hh
+    exact (not_le.mpr hk) (Nat.le_of_dvd (by omega) hk0)
+  rw [h0,mul_zero,zero_add] at hn
+  have hnc : n*c<q := by
+    apply Nat.lt_of_mul_lt_mul_left (a:=p)
+    rw [show p*(n*c)=n*(p*c) by ring,hn]
+    exact h2
+  nlinarith
+
+theorem short_autocorrelation (q b u v : ℤ) (hb : b<q)
+    (hu : 0≤u ∧ u≤b) (hv : 0≤v ∧ v≤b) (hd : q ∣ u-v) :
+    u=v := by
+  have h : u-v=0 := Int.eq_zero_of_dvd_of_natAbs_lt_natAbs hd (by omega)
+  omega
+
+theorem two_column_sums (p q b u v : ℤ) (hq : p<q)
+    (hb : 0<b ∧ b<q) (hg : IsCoprime b (q-b))
+    (hz : b*u+(q-b)*v=0) (hs : |u|+|v|≤p) :
+    u=0 ∧ v=0 := by
+  have hd : q-b ∣ b*u := by
+    rw [show b*u= -((q-b)*v) by omega]
+    exact dvd_neg.mpr (dvd_mul_right _ _)
+  obtain ⟨k,rfl⟩ := hg.symm.dvd_of_dvd_mul_left hd
+  have hv : v= -b*k := by
+    apply mul_left_cancel₀ (show q-b ≠ 0 by omega)
+    linear_combination hz
+  rw [hv] at hs
+  rcases lt_trichotomy k 0 with h | h | h
+  · have hqk := mul_le_mul_of_nonneg_left (show k ≤ -1 by omega) (show 0≤q by omega)
+    nlinarith [neg_le_abs ((q-b)*k),le_abs_self (-b*k)]
+  · simp [h,hv]
+  · have hqk := mul_le_mul_of_nonneg_left (show 1 ≤ k by omega) (show 0≤q by omega)
+    nlinarith [le_abs_self ((q-b)*k),neg_le_abs (-b*k)]
+
+end Isolation
+
 #print axioms slope_injective
 #print axioms slope_no_opposite
 #print axioms slope_step
@@ -463,5 +550,11 @@ end Vertices
 #print axioms vertex_count
 #print axioms general_contact
 #print axioms all_levels
+#print axioms kernel_at_power
+#print axioms isolate_kernel
+#print axioms fixed_input
+#print axioms wrap_zero
+#print axioms short_autocorrelation
+#print axioms two_column_sums
 
 end SliceDifferences
