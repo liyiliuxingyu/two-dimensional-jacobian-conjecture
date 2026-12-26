@@ -73,6 +73,89 @@ theorem integer_height {d D C : ℤ} (hd : 2*d=C+1) (hD : 2*D=C+1) :
 
 end Endpoints
 
+
+section LocalNorm
+
+theorem no_multiple_period {c k : ℤ} (hc : 1 ≤ c) (hk : 0 ≤ k)
+    (he : c + k*(c-1) ≤ k) : c = 1 := by
+  by_contra h
+  have : 0 ≤ k * (c-2) := mul_nonneg hk (by omega)
+  nlinarith
+
+theorem marked_majority {A B : Finset ℕ} {p : ℕ → ℕ}
+    (hp : ∀ i ∈ B, 1 ≤ p i)
+    (he : A.card = 1 + ∑ i ∈ B, p i) : B.card < A.card := by
+  have hl : ∑ _i ∈ B, (1:ℕ) ≤ ∑ i ∈ B, p i := Finset.sum_le_sum hp
+  simp only [Finset.sum_const, smul_eq_mul, mul_one] at hl
+  omega
+
+theorem incompatible_majorities {n a b : ℕ}
+    (ha : n < 2*a) (hb : n < 2*b) : n < a+b := by omega
+
+theorem root_slope {M Φ h d : ℚ} (hp : 0 < Φ) (hm : 0 < M)
+    (hh : 0 < h) (eq : d*Φ + M*h = 0) : d < 0 := by
+  by_contra! hn
+  have hm' := mul_pos hm hh
+  have hd := mul_nonneg hn hp.le
+  linarith
+
+theorem preserve_ratio {M Φ h x y : ℚ} (eq : y*Φ = -M*h) :
+    (h+x*y)*Φ = h*(Φ-x*M) := by
+  linear_combination x * eq
+
+theorem cannot_rejoin {d h x y : ℚ}
+    (hd : h < d) (hx : 0 ≤ x) (hy : y < 0) : h + x*y < d+x := by
+  nlinarith [mul_nonpos_of_nonneg_of_nonpos hx hy.le]
+
+theorem min_weight {h u M V : ℚ}
+    (hu : u = h*V) : (h*(-M))*V-u*(-M) = 0 := by
+  rw [hu]
+  ring
+
+theorem weighted_flow {M V d t b : ℚ} :
+    V*(t-b*M) - (t*d+b*V)*(-M) = t*(V+d*M) := by ring
+
+theorem balance_at_vertex {s : Finset ℕ} {r φ H u : ℚ}
+    {b j : ℕ → ℚ}
+    (hr : r = φ*(u - ∑ i ∈ s, b i)) :
+    r = (φ*u-H*(∑ i ∈ s, j i)) -
+        ∑ i ∈ s, (φ*b i-H*j i) := by
+  rw [hr, Finset.sum_sub_distrib, ← Finset.mul_sum, ← Finset.mul_sum]
+  ring
+
+theorem split_contribution {s : Finset ℕ} {r d φ b : ℚ}
+    {m p : ℕ → ℚ}
+    (hp : ∀ i ∈ s, p i * φ = d * m i)
+    (hr : r = φ*(1-b+∑ i ∈ s, p i)) :
+    r=(1-b)*φ+d*(∑ i ∈ s, m i) := by
+  have e : (∑ i ∈ s, p i)*φ=d*(∑ i ∈ s, m i) := by
+    rw [Finset.sum_mul, Finset.mul_sum]
+    exact Finset.sum_congr rfl hp
+  rw [hr, ← e]
+  ring
+
+theorem first_binary {x y f n R : ℤ}
+    (hx : 0 < x) (hy : 0 < y) (hf : 0 < f) (hn : 1 ≤ n)
+    (hr : R = n*(f+x+y)-(f+x)-(f+y)) (hp : 0 ≤ R) :
+    2 ≤ n ∧ x + y ≤ R := by
+  have h2 : 2 ≤ n := by
+    by_contra ht
+    have h1 : n=1 := by omega
+    rw [h1] at hr
+    omega
+  refine ⟨h2, ?_⟩
+  nlinarith [mul_nonneg (show 0 ≤ n-2 by omega) (show 0 ≤ f+x+y by omega)]
+
+theorem two_orders_one_period {A n c l s : ℕ}
+    (h : Nat.Coprime l s)
+    (hl : A ∣ n*c*l) (hs : A ∣ n*c*s) :
+    A ∣ n*c := by
+  have he := Nat.dvd_gcd hl hs
+  rw [Nat.gcd_mul_left, h.gcd_eq_one, mul_one] at he
+  exact he
+
+end LocalNorm
+
 #print axioms degree_rows
 #print axioms surplus_height
 #print axioms positive_residual
@@ -81,5 +164,17 @@ end Endpoints
 #print axioms full_orbit
 #print axioms orbit_degree
 #print axioms integer_height
+#print axioms no_multiple_period
+#print axioms marked_majority
+#print axioms incompatible_majorities
+#print axioms root_slope
+#print axioms preserve_ratio
+#print axioms cannot_rejoin
+#print axioms min_weight
+#print axioms weighted_flow
+#print axioms balance_at_vertex
+#print axioms split_contribution
+#print axioms first_binary
+#print axioms two_orders_one_period
 
 end BoundaryOrders
