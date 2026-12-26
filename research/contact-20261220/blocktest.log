@@ -1,0 +1,14 @@
+FLINT comparisons 80 matrices at two widths
+field degree 5 irreducible at 29 r 6
+reduction 1013 715 top ([34, 258, 358, 270, 1], [173, 173, 109, 1])
+direct determinant comparison 24252 terms
+(1, 2, 3, 4, 5, 7) weight 35 matrix 2171 1960 rank 1960
+(2, 3, 4) weight 21 matrix 12 12 rank 12
+(2, 4) weight 20 matrix 7 6 rank 6
+reduction 1021 267 top ([63, 674, 46, 126, 1], [228, 228, 637, 1])
+direct determinant comparison 24253 terms
+(1, 2, 3, 4, 5, 7) weight 35 matrix 2171 1960 rank 1960
+(2, 3, 4) weight 21 matrix 12 12 rank 12
+(2, 4) weight 20 matrix 7 6 rank 6
+excluded factor 6 5
+excluded r 6

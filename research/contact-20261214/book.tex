@@ -1,0 +1,68 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 接近方程与局部切片},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}接近方程与局部切片}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{1mm}
+{\large\color{pine}二维雅可比猜想研究\quad 2026 年 12 月 14 日续卷\par}
+\vspace{5mm}
+{\Huge\bfseries\color{ink} 接近方程与局部切片\par}
+\vspace{5mm}
+{\Large 截断的刚性、十二次候选与多分量经线\par}
+\vspace{6mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+设 $F=(F_1,F_2)$ 为复平面上雅可比行列式为非零常数的多项式映射。
+记 $S_F$ 为沿逃向无穷的源点列所得的所有有限像极限组成的集合。
+本卷的目标是刻画 $S_F\ne\varnothing$ 时的必要条件。一般猜想仍未解决。
+
+\medskip
+\noindent\textbf{一般情形。}
+同一条一般直线可以比较各分量的无穷远高度。固定高度中指数大于 $-1$
+的全部非零项和横坐标次数后，本原多项式参数在归一化后只有有限多组。
+局部方面，切片的 Milnor 数控制有限正规化的局部次数。末两章给出
+秩一 Hessian 情形的权齐次限制，并构造一族满足条件的局部模型。
+
+\medskip
+\noindent\textbf{指定曲线。}
+取 $B=(s^6+s^2,s^9+3s^5/5)(\mathbb C)$。
+十二次参数中至少有 $352$ 条不同的十三阶接近曲线。
+它们只证实代数条件相容。关于多条六次伴随的排除以 $B\subset S_F$
+及前卷的局部与拓扑结论为前提，手写输送仍需独立审阅。
+
+\medskip
+\noindent\textbf{证据范围。}
+原卷保持原样。区间证书以有理数和整数界验收。
+Lean 仅覆盖分母链的算术推论和带假设的压缩映射步骤。
+各章符号在章内定义。第三、四章共用记号，第五至七章也共用记号。
+完整复算入口和文献链接随仓库研究记录保存。\par\medskip
+\begingroup
+\small
+\let\clearpage\relax
+\tableofcontents
+\endgroup
+\mainmatter
+\input{part0}
+\input{degree12}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\end{document}

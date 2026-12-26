@@ -1,0 +1,81 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 五片覆盖与一元递推},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}五片覆盖与一元递推}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第七卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 五片覆盖与一元递推\par}
+\vspace{5mm}
+{\Large 边界同调、次数约化与分组平移\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+设 $F$ 是复仿射平面的多项式自映射，雅可比行列式为非零常数。它是否一定有多项式逆？本卷继续研究候选反例的必要条件。一般问题仍然未解。
+
+\medskip
+\noindent\textbf{若有相对目标为五次的中间域，会出现怎样的端部？}
+先复核两分量与四片的局部论证。五片情形分出一条和两条真分歧像。对单真像，曲面交数和近似根估计留下十八行整数数据。无穷远辫的逐层置换关系留下五行。用分歧盘的法标架做两种填充，从边界一阶同调和典范类得到矛盾。此排除稿仍依赖多项几何手证。
+
+\medskip
+\noindent\textbf{一元方程能排除多少参数？}
+从第六卷四条恒等式重新求系数。分块消元和混合单项式将有限排除推进至 $j=8$。选取 $4j+1$ 为素数的情形，两次缩放排除一个退化模型，并对剩余正次项给出次数界。另从闭微分形式直接检查任意纤维端的留数。
+
+\medskip
+\noindent\textbf{被挡住的接入路是否必不可少？}
+在指定六次七阶表上，把内外两组穿孔分开。在两次小平移间传递有限覆盖的单支条件。按前卷输入，处理四伴随末余的 560 组，以及五伴随中的 672 组。
+
+\vfill
+\noindent\small 2026 年 12 月 14 日\quad 第七卷研究稿\quad 各章输入与验证范围见卷末
+\tableofcontents
+\mainmatter
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\backmatter
+\chapter{输入与复核范围}
+\section*{曲面和边界}
+第 1 章使用第四至六卷的单值、紧化与末端整枝推导，尤其是 G40–43、G50–56。圆柱和仿射直线纤维的曲面输入见
+\href{https://www.numdam.org/item/10.24033/bsmf.2692.pdf}{\textcolor{pine}{Dubouloz 与 Kishimoto 的引言}}和
+\href{https://arxiv.org/abs/2002.12838}{\textcolor{pine}{Dubouloz 的定义 4 后引理}}。第 2 至 4 章使用 G64 的整数表。光滑仿射曲面的维数界可参阅
+\href{https://arxiv.org/abs/2410.04291}{\textcolor{pine}{Benoist 引言}}。
+五片的两次计算各有独立的旋转和生成元约定，均用整数 Smith 标准形。尚须从曲线局部图、分歧盘法标架和交叉形式独立重建全部几何输入。
+
+\section*{一元化和分组平移}
+第 5 至 12 章的 A42 归约来自第六卷，相关 Abel 方程见
+\href{https://arxiv.org/abs/1310.8249}{\textcolor{pine}{Valqui、Guccione 与 Guccione}}。
+第 13、14 章沿用第二、四至六卷的分类、经线和位移输入。代数化见
+\href{https://arxiv.org/abs/math/0206203}{\textcolor{pine}{SGA 1 第 XII 篇}}。程序认证区间包围及组合计数，盘内经线和全局拼合仍属手证。
+
+\section*{复算索引}
+在仓库的 \texttt{research/recurrence-20261214/} 目录中，\texttt{verify.py} 为九项常规复算入口，\texttt{pivot7.py} 默认复算前七个参数，另指定参数八复算大矩阵。\texttt{Weights.lean} 检查十六项算术和代数引理。主命题未全部形式化。推导、输入和下一轮首要检查项目见
+\begin{quote}\small\ttfamily research/PROOF\_DEPENDENCIES.md\\research/VERIFICATION.md\\research/NEXT\_TASK.md\end{quote}
+\end{document}

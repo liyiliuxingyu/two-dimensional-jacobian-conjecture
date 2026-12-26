@@ -1,0 +1,4 @@
+'JCSlices.childStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JCSlices.strictDrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JCSlices.lastSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JCSlices.reverseStep' depends on axioms: [propext, Classical.choice, Quot.sound]

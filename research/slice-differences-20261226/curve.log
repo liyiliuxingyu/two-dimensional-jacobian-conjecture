@@ -1,0 +1,7 @@
+adjugate determinant identity OK
+rational grid 2 by difference [(0, 11), (1, 4)]
+rational grid 3 by difference [(0, 33), (1, 24), (2, 6)]
+rational grid 4 by difference [(0, 99), (1, 88), (2, 60), (3, 8)]
+rational grid 5 by difference [(0, 313), (1, 260), (2, 320), (3, 120), (4, 10)]
+thick: simple residual roots and size checks 1296
+binomial: gaps, intersection lengths and sizes 16994

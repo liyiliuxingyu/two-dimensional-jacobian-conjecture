@@ -1,0 +1,106 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 多孔覆盖与伴随分量的递推},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}多孔覆盖与伴随分量的递推}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第二十五卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 多孔覆盖与伴随分量的递推\par}
+\vspace{5mm}
+{\Large 无穷远分裂、临界轴与首坐标的线性方程\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+取复仿射平面上无临界点的多项式 $U$，考察何时存在多项式 $V$ 使 $J(U,V)=1$，以及这样的二元映射是否必可逆。
+
+\medskip
+\noindent\textbf{无穷远。}
+从分裂处首个变系数的旋转性质得到严格的整数界。把低重轨道上的负幂截断与正幂树接起来，按不同方向给出覆盖的片数。在多个高重根的补集上逐孔计算绕数和亏格。
+
+\medskip
+\noindent\textbf{分歧轴。}
+在共同标号下保留同一高度的各个轮换所在的陪集。用正交投影计算交数条件何时加强。另在临界轴上独立复查两个特征指数，给出固定首坐标的局部解及障碍。
+
+\medskip
+\noindent\textbf{一般方程。}
+最后六章不预设矩形或像曲线。以纤维上的插值界构造一次矩阵，比较有理解和多项式解。猜想等价于一列向量若到达零，则在第一步就到达零。这个断言尚未证实。
+
+\medskip
+\noindent\textbf{证据范围。}
+G 标出列明条件的推导，Q 标出待解问题。有限计算和形式化各有明确范围。尚无二维雅可比猜想的一般证明或真实反例。
+
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.93}\selectfont\tableofcontents\endgroup
+\mainmatter
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\backmatter
+\chapter*{外部输入与复算}
+\addcontentsline{toc}{chapter}{外部输入与复算}
+\section*{外部输入及对照}
+无穷远边界的局部图及其链结构见前卷及
+\href{https://www.math.univ-toulouse.fr/~orevkov/jc86.pdf#page=2}{\textcolor{pine}{Orevkov，引理 2.1 与第 5 节}}。目标参数的次数比参见
+\href{https://www.impan.pl/shop/en/publication/transaction/download/product/85283#page=2}{\textcolor{pine}{Nguyen Van Chau，定理 1}}。
+
+曲面上的指标定理见
+\href{https://www.math.ucsd.edu/~jmckerna/Teaching/20-21/Spring/206A/l_7.pdf#page=8}{\textcolor{pine}{McKernan，曲面讲义}}，正规曲面数值拉回及交数见
+\href{https://chenjiangfudan.github.io/home/pdf/kawamata-book-final-2023-8.pdf#page=80}{\textcolor{pine}{Kawamata，第一章}}。
+
+\medskip
+局部问题可对照
+\href{https://arxiv.org/pdf/2512.07986#page=1}{\textcolor{pine}{S. Yu. Orevkov，On germs of mappings，第 1 节}}。该处对指定分歧像的逆像另有双射条件。本卷关于固定首坐标的构造直接按偏导计算。
+
+代数 Brieskorn 模的定义见
+\href{https://arxiv.org/pdf/math/9906129#page=2}{\textcolor{pine}{A. Dimca 与 M. Saito，Algebraic Gauss-Manin Systems and Brieskorn Modules，导言}}。
+G489b 使用平面自同构的两次数整除性质，证明见
+\href{https://gasiull.webs.ull.es/2018-GB-Ploski-RACC.pdf#page=9}{\textcolor{pine}{García Barroso 与 Płoski，命题 4.7}}。
+
+\section*{如何核验}
+在仓库根运行 \texttt{python -B research/widths-20261220/replay25.py}。按验证记录配置 Python、FLINT、NumPy、Lean 与 Mathlib。附加 \texttt{--large} 另算第二十卷大矩阵，附加 \texttt{--previous} 递归核验第十至第二十四卷的常规输出。六项 Python 源码及实测记录与本卷的中文推导源保存在同一目录。
+
+\medskip
+\texttt{Widths.lean} 输出 78 条命题的依赖，含真分裂的整数界、循环关系的生成、逐孔次数、投影内积、延后指数的算术、固定矩阵的行列式展开、多项式约化、插值与递推步骤。没有形式化所有曲面、局部反演及全局等价性论证。
+\end{document}

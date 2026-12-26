@@ -1,0 +1,8 @@
+(4, 3, 1, 2, 1) degrees (1, 2, 6) terminal determinant -8/9
+(7, 3, 1, 3, 0) degrees (1, 2, 7) terminal determinant 14/3
+distinct branches at (1,1) s**2/5 + s + 1 7*s**3/125 + 14*s**2/25 + 7*s/5 + 1 critical X -1/4
+discriminant up to scalar (u - 1)**2*(4*u + 1)/4
+(7, 5, 3, 7, 1) degrees (2, 3, 15) terminal determinant -49/625
+(5, 4, 1, 2, 0) degrees (2, 2, 10) terminal determinant 5/32
+(7, 5, 3, 7, 1) degrees (2, 3, 15) terminal determinant -294/625
+Terminal models only; constants need not be normalized.

@@ -1,0 +1,5 @@
+common value 7 5 3 1 7 3 c - 1/5
+first (p,q,m,delta,b,degree) [(('Phi', 0), (4, 3, 3, 4, 3, 2)), (('Psi', 1), (5, 4, 1, 2, 2, 1)), (('Psi', 2), (5, 3, 2, 3, 3, 2))]
+[('coincidence_degree', 1), ('models', 222), ('repeated_degree', 0), ('root_degree_with_multiplicity', 1011), ('wronskian_entries', 2338)]
+Identities modulo the entire coefficient polynomial, including all conjugates.
+No local example is a global polynomial map.
