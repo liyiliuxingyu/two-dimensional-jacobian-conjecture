@@ -4,8 +4,11 @@
 
 取 [G317](../contact-20261220/cover20.md) 的全部条件。特别
 $$
-  N\ge4,\quad d(n+1)=N-2,\quad m=N-d,\quad
-      T=1/L,\quad w=T^m Z-\Phi(T),\quad \Phi(T)=T^N R(1/T).
+  \begin{gathered}
+  N\ge4,\quad d(n+1)=N-2,\quad m=N-d,
+      \\
+  T=1/L,\quad w=T^m Z-\Phi(T),\quad \Phi(T)=T^N R(1/T).
+  \end{gathered}
 $$
 这里的 $m$ 是过渡式中的固定整数，与前章的轴参数局部次数记号分开。曲面 $\mathcal S$ 上的有限映射 $F=(X,Y)$ 有次数 $M$，临界除子为 $n\mathcal D$，$\mathcal D=\{Z=0\}$。另一条直线为 $\mathcal A=\{L=0\}$，记 $\mathcal V=\{T=0\}$。临界像 $\mathcal B$ 与 $\mathcal A$ 的像 $\mathcal E$ 不同，两参数都是正规化，见 [G319](../contact-20261220/contact20.md)。
 
