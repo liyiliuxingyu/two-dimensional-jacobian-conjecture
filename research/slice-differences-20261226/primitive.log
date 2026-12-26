@@ -1,0 +1,7 @@
+p, count, largest q,P,v 7 3811 [431, 4243, 30]
+p, count, largest q,P,v 11 162 [47, 257, 24]
+p, count, largest q,P,v 13 56 [41, 89, 22]
+p, count, largest q,P,v 17 12 [29, 47, 22]
+p, count, largest q,P,v 19 2 [23, 31, 22]
+p, count, largest q,P,v 23 0 [0, 0, 0]
+pairs, triples 3975 4043
