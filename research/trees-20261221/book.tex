@@ -1,0 +1,124 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 补点解消树与负分离阶},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}补点解消树与负分离阶}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第三十二卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 补点解消树与负分离阶\par}
+\vspace{5mm}
+{\Large 判别式、亏格缺额与逐底值极阶界\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+本卷研究复仿射平面上雅可比行列式为非零常数的多项式映射。二维雅可比猜想仍未解决。下文区分三组论证的前提，以便分别复核。
+
+\medskip
+\noindent\textbf{二次投影。}
+在第三十一卷的情形 II 中，利用判别式的一个负权面排除两份变化提升有相同截断的可能。对留下的情形，以两张接触表和商点的极小解消处理可能的多条分歧轴。
+
+\medskip
+\noindent\textbf{一般中间域。}
+在原有 Keller 归约及直线纤维化下，不限制余式的投影次数。由补点解消树得到带有非负整数缺额的亏格等式。分开比较两个坐标投影和相应的局部开根。
+
+\medskip
+\noindent\textbf{直接的分离计算。}
+最后一部分从微分方程出发，逐层比较负分离阶，证明首个整数的上界及逐底值的严格极阶估计。最后两章列出独立复核次序及未决问题。
+
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.855}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{0.955}\selectfont
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\input{part60}
+\backmatter
+\chapter*{输入与复算}
+\addcontentsline{toc}{chapter}{输入与复算}
+\section*{入口}
+先读第三十一卷的 G650、G660--663 及 G676--683。在一般中间域部分仍需要第十八卷的直线纤维化和第二十六卷的原源极组。二次投影部分另需第二十七卷的双覆盖归约。
+
+\section*{复算命令}
+在仓库根运行 \texttt{python -B research/trees-20261221/replay32.py}。环境与核验范围见研究验证记录。附加 \texttt{--previous} 可递归至第十卷，或以第三十一卷的分段程序复算先前各卷。大矩阵用 \texttt{--matrix} 与 \texttt{--large} 单独调用。
+
+\medskip
+四项 Python 检验、\texttt{BranchTrees.lean} 和逐项日志在同一目录。正文可从 \texttt{make\_chapters.py} 所列的 Markdown 文件重建。Lean 只核验整数树与所列代数步骤，曲面及局部解析论证仍由书面证明承担。
+\end{document}

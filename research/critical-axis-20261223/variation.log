@@ -1,0 +1,4 @@
+inverse matrix, linearized Jacobian and derivative of K: exact identities
+nonintegral truncation in Q((1/x)): checked through x^0, degree 49
+admissible coprime congruence inputs, 6 <= c <= 3000: {4: 1498, 5: 599}
+No values in this test are asserted to come from a Keller pair.

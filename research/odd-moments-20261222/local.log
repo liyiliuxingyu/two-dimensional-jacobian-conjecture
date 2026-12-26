@@ -1,0 +1,11 @@
+split 3 5 first 3/2 Delta 7 pole 4
+split 4 6 first 4/3 Delta 14 pole 5
+split 5 7 first 5/4 Delta 23 pole 6
+split 8 4 first 8/7 Delta 20 pole 3
+split 9 12 first 9/8 Delta 87 pole 11
+split 13 8 first 13/12 Delta 83 pole 7
+split 20 6 first 20/19 Delta 94 pole 5
+unramified projection 2 4 first difference 4 3/y
+unramified projection 3 5 first difference 5 8/y**2
+unramified projection 6 8 first difference 8 840/y**5
+unramified projection 7 10 first difference 10 51840/y**6

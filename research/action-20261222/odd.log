@@ -1,0 +1,5 @@
+two elementary symmetric recurrences and third Newton sum
+reciprocal interpolation and vanishing moment
+derivative quotient 3*A*x + 3*A*y + 2*B + 4*x**2 + 4*x*y + 4*y**2
+remote center Taylor error divisible by t^3
+finite recurrence check; general inequalities in Action.lean

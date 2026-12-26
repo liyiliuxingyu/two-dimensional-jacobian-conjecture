@@ -1,0 +1,7 @@
+Taylor 0 OK
+Taylor 1 OK
+Taylor 2 OK
+Taylor 3 zero branch: terms beyond 2 83
+nonzero principal terms -R**2/3 - 12*u**3 - u*(D**2 + 6*R)/3
+zero approximation -D**4/27 - D**3/9 - 4*D**2*R/27 - 4*D*R/3 - R**2/9
+Exact jet checks passed.

@@ -1,0 +1,55 @@
+c 24 rows 36 by v [13, 22, 1, 0, 0, 0] multiplicity-four [(13, 13), (25, 7)]
+  d 2 r 2 beta 13 n 13 mu_min 12 gain_max 86/115
+  d 2 r 2 beta 25 n 7 mu_min 6 gain_max 121/230
+  d 3 r 3 beta 7 n 34 mu_min 33 gain_max 351/460
+  d 3 r 3 beta 15 n 17 mu_min 16 gain_max 251/230
+  d 3 r 3 beta 33 n 8 mu_min 7 gain_max 169/460
+  d 4 r 3 beta 9 n 27 mu_min 37 gain_max 89/460
+  d 4 r 3 beta 17 n 15 mu_min 21 gain_max 137/460
+  d 6 r 5 beta 9 n 45 mu_min 55 gain_max 75/92
+  d 6 r 5 beta 17 n 25 mu_min 31 gain_max 447/460
+  d 6 r 5 beta 29 n 15 mu_min 19 gain_max 3/460
+  d 7 r 6 beta 9 n 54 mu_min 64 gain_max 259/230
+  d 7 r 6 beta 17 n 30 mu_min 36 gain_max 301/230
+  d 7 r 6 beta 29 n 18 mu_min 22 gain_max 21/115
+  d 7 r 7 beta 7 n 79 mu_min 78 gain_max 199/115
+  d 8 r 7 beta 9 n 63 mu_min 73 gain_max 661/460
+  d 8 r 7 beta 17 n 35 mu_min 41 gain_max 757/460
+  d 8 r 7 beta 29 n 21 mu_min 25 gain_max 33/92
+  d 8 r 8 beta 37 n 19 mu_min 18 gain_max 73/230
+  d 9 r 9 beta 13 n 58 mu_min 57 gain_max 1479/460
+  d 9 r 9 beta 27 n 29 mu_min 28 gain_max 443/230
+  d 10 r 9 beta 9 n 81 mu_min 91 gain_max 947/460
+  d 10 r 9 beta 17 n 45 mu_min 51 gain_max 1067/460
+  d 10 r 9 beta 29 n 27 mu_min 31 gain_max 327/460
+  d 10 r 10 beta 21 n 41 mu_min 40 gain_max 3
+  d 11 r 9 beta 7 n 101 mu_min 125 gain_max 55/92
+  d 11 r 10 beta 5 n 150 mu_min 166 gain_max 3/115
+  d 11 r 10 beta 9 n 90 mu_min 100 gain_max 109/46
+  d 11 r 10 beta 17 n 50 mu_min 56 gain_max 611/230
+  d 11 r 10 beta 29 n 30 mu_min 34 gain_max 102/115
+  d 11 r 11 beta 7 n 124 mu_min 123 gain_max 1241/460
+  d 11 r 11 beta 15 n 62 mu_min 61 gain_max 1787/460
+  d 11 r 11 beta 31 n 31 mu_min 30 gain_max 37/23
+  d 12 r 11 beta 5 n 165 mu_min 181 gain_max 57/460
+  d 12 r 11 beta 9 n 99 mu_min 109 gain_max 1233/460
+  d 12 r 11 beta 17 n 55 mu_min 61 gain_max 1377/460
+  d 12 r 11 beta 29 n 33 mu_min 37 gain_max 489/460
+c 30 rows 30 by v [16, 7, 6, 1, 0, 0] multiplicity-four [(9, 23), (45, 5)]
+c 32 rows 29 by v [25, 0, 3, 1, 0, 0] multiplicity-four []
+c 38 rows 28 by v [20, 0, 8, 0, 0, 0] multiplicity-four [(13, 21), (41, 7)]
+c 42 rows 31 by v [11, 14, 4, 2, 0, 0] multiplicity-four []
+c 44 rows 29 by v [20, 8, 1, 0, 0, 0] multiplicity-four [(17, 19), (37, 9)]
+c 48 rows 30 by v [16, 7, 5, 2, 0, 0] multiplicity-four [(21, 17), (33, 11)]
+c 54 rows 38 by v [12, 23, 2, 1, 0, 0] multiplicity-four []
+c 60 rows 45 by v [22, 20, 2, 1, 0, 0] multiplicity-four [(93, 5)]
+c 62 rows 40 by v [21, 7, 9, 3, 0, 0] multiplicity-four [(17, 27), (53, 9)]
+c 68 rows 35 by v [19, 9, 6, 1, 0, 0] multiplicity-four []
+c 72 rows 26 by v [12, 7, 7, 0, 0, 0] multiplicity-four []
+c 74 rows 29 by v [15, 8, 6, 0, 0, 0] multiplicity-four []
+c 80 rows 35 by v [34, 0, 0, 1, 0, 0] multiplicity-four [(17, 35), (29, 21), (41, 15), (69, 9), (89, 7), (125, 5)]
+c 84 rows 37 by v [9, 22, 6, 0, 0, 0] multiplicity-four []
+c 90 rows 29 by v [17, 7, 3, 2, 0, 0] multiplicity-four [(141, 5)]
+c 98 rows 27 by v [23, 0, 4, 0, 0, 0] multiplicity-four [(85, 9)]
+n in multiplicity-four is the t-order from G1729a.
+G1723b and G1733b small odd cases checked

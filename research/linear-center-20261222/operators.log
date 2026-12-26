@@ -1,0 +1,7 @@
+Taylor coefficients, square, differential order and two coefficients passed.
+Numerator divisible by v without dividing by R or v2.
+Riccati denominator and error passed.
+h 0 first N 6 upper degree of numerator 0
+h 1 first N 6 upper degree of numerator 1
+h 2 first N 7 upper degree of numerator 0
+Uncovered boundary at N=6 h=2 2

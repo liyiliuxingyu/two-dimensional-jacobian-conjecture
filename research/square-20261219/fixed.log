@@ -1,0 +1,101 @@
+order 4 pivots 219 free 30 total degree 256 z degree 180
+leading 4 1 degree 30 irreducible at 113 4408cfb64f5e051bcbabb6155114352ec561d7d9756d61bf064fa63321b8ca5a
+field 1009 root 448 top ([643, 552, 110, 439, 828, 615, 485, 1], [404, 404, 381, 616, 1])
+(1, 2) weight 5 matrix 3 3 rank 3
+(2,) weight 4 matrix 1 1 rank 1
+field 1019 root 361 top ([670, 187, 124, 551, 368, 913, 962, 1], [728, 728, 925, 212, 1])
+direct determinant comparison 17 terms
+(1, 2) weight 5 matrix 3 3 rank 3
+(2,) weight 4 matrix 1 1 rank 1
+excluded 4 1
+leading 4 2 degree 30 irreducible at 107 c79fe2f3e19bc592ec2c95c9f02366c2372c6a0a67ea04c18dd94422548064dc
+field 1013 root 148 top ([852, 164, 474, 189, 759, 745, 973, 1], [984, 984, 773, 311, 1])
+(1, 2, 3) weight 10 matrix 16 14 rank 14
+(3,) weight 6 matrix 1 1 rank 1
+field 1033 root 1016 top ([764, 440, 496, 176, 540, 5, 264, 1], [766, 766, 407, 176, 1])
+direct determinant comparison 133 terms
+(1, 2, 3) weight 10 matrix 16 14 rank 14
+(3,) weight 6 matrix 1 1 rank 1
+excluded 4 2
+leading 4 3 degree 30 irreducible at 307 f8716a87867a93a310f63d0280bba6aac670e3b34786a6f6ddf0ebaf46b89ebe
+field 1009 root 518 top ([771, 976, 512, 395, 320, 809, 794, 1], [211, 211, 326, 597, 1])
+(1, 2, 3, 4) weight 16 matrix 74 64 rank 64
+(3,) weight 9 matrix 1 1 rank 1
+field 1021 root 599 top ([143, 253, 929, 874, 875, 179, 514, 1], [443, 443, 918, 884, 1])
+direct determinant comparison 687 terms
+(1, 2, 3, 4) weight 16 matrix 74 64 rank 64
+(3,) weight 9 matrix 1 1 rank 1
+excluded 4 3
+leading 4 4 degree 30 irreducible at 241 4085fbe4dc901858e379895283977022b322844a361c40f1cbb6816e331c8951
+field 1009 root 640 top ([771, 589, 205, 449, 420, 889, 112, 1], [275, 275, 434, 661, 1])
+(1, 2, 3, 4, 5) weight 22 matrix 268 255 rank 255
+(3, 4, 5) weight 15 matrix 5 4 rank 4
+(4,) weight 12 matrix 1 1 rank 1
+field 1013 root 537 top ([459, 810, 226, 127, 80, 439, 177, 1], [674, 674, 297, 40, 1])
+direct determinant comparison 3614 terms
+(1, 2, 3, 4, 5) weight 22 matrix 268 255 rank 255
+(3, 4, 5) weight 15 matrix 5 4 rank 4
+(4,) weight 12 matrix 1 1 rank 1
+excluded 4 4
+leading 4 5 degree 30 irreducible at 199 b1f1c1ba90c794045b37271f526bbfd216ceaafb193e2625ee61c757b67c55da
+field 1013 root 955 top ([672, 171, 856, 352, 524, 546, 920, 1], [571, 571, 311, 112, 1])
+(1, 2, 3, 4, 5, 6) weight 30 matrix 1353 1206 rank 1206
+(4,) weight 12 matrix 1 1 rank 1
+field 1019 root 208 top ([120, 357, 5, 470, 129, 677, 612, 1], [300, 300, 241, 374, 1])
+direct determinant comparison 22269 terms
+(1, 2, 3, 4, 5, 6) weight 30 matrix 1353 1206 rank 1206
+(4,) weight 12 matrix 1 1 rank 1
+excluded 4 5
+leading 4 6 degree 30 irreducible at 109 f557ffc149aac2c84d736175eaf98cb648543477e4d3da1bfd11636641b4a908
+field 1009 root 106 top ([261, 419, 601, 873, 771, 189, 549, 1], [593, 593, 300, 637, 1])
+(1, 2, 3, 4, 5, 6, 7) weight 38 matrix 5558 5102 rank 5102
+(3, 4, 5, 6, 7) weight 27 matrix 42 39 rank 39
+(4, 5, 6, 7) weight 21 matrix 6 6 rank 6
+(4, 5, 6) weight 20 matrix 5 4 rank 4
+(6,) weight 18 matrix 1 1 rank 1
+field 1031 root 19 top ([520, 709, 523, 650, 182, 433, 84, 1], [909, 909, 775, 866, 1])
+direct determinant comparison 109463 terms
+(1, 2, 3, 4, 5, 6, 7) weight 38 matrix 5558 5102 rank 5102
+(3, 4, 5, 6, 7) weight 27 matrix 42 39 rank 39
+(4, 5, 6, 7) weight 21 matrix 6 6 rank 6
+(4, 5, 6) weight 20 matrix 5 4 rank 4
+(6,) weight 18 matrix 1 1 rank 1
+excluded 4 6
+order 3 pivots 46 free 15 total degree 91 z degree 75
+leading 3 2 degree 15 irreducible at 139 94bf273b0b78c0d5f65d49902983da695585ab2eb4a3781b52801931669bb4bf
+field 1009 root 313 top ([101, 548, 857, 665, 548, 171, 342, 511, 1], [272, 272, 380, 1])
+(1, 2, 3) weight 9 matrix 17 12 rank 12
+(2,) weight 4 matrix 1 1 rank 1
+field 1013 root 296 top ([670, 131, 602, 448, 220, 170, 43, 630, 1], [57, 57, 664, 1])
+direct determinant comparison 111 terms
+(1, 2, 3) weight 9 matrix 17 12 rank 12
+(2,) weight 4 matrix 1 1 rank 1
+excluded 3 2
+leading 3 4 degree 15 irreducible at 113 61849ffdc99b414d2ad3af25157c0d8a27afb2f577ec7fffe5d4ef219c23fd98
+field 1009 root 253 top ([331, 400, 235, 765, 119, 705, 270, 526, 1], [588, 588, 441, 1])
+(1, 2, 3, 4, 5) weight 21 matrix 244 221 rank 221
+(2, 4, 5) weight 14 matrix 7 6 rank 6
+(4, 5) weight 8 matrix 1 1 rank 1
+(5,) weight 10 matrix 1 1 rank 1
+field 1013 root 324 top ([721, 561, 1007, 507, 893, 4, 540, 638, 1], [484, 484, 814, 1])
+direct determinant comparison 2253 terms
+(1, 2, 3, 4, 5) weight 21 matrix 244 221 rank 221
+(2, 4, 5) weight 14 matrix 7 6 rank 6
+(4, 5) weight 8 matrix 1 1 rank 1
+(5,) weight 10 matrix 1 1 rank 1
+excluded 3 4
+leading 3 6 degree 15 irreducible at 467 bde87fe2dacd8c947f350f9b981f9da7babd3173a56bf658627d46928269307b
+field 1009 root 399 top ([849, 110, 221, 972, 473, 840, 71, 812, 1], [273, 273, 964, 1])
+(1, 2, 3, 4, 5, 6, 7) weight 37 matrix 5141 4526 rank 4526
+(2, 3, 4, 5, 6, 7) weight 32 matrix 373 307 rank 307
+(3, 5, 6, 7) weight 20 matrix 7 7 rank 7
+(3, 6, 7) weight 14 matrix 1 1 rank 1
+(3, 6) weight 18 matrix 4 4 rank 4
+field 1019 root 334 top ([881, 924, 291, 306, 127, 165, 176, 626, 1], [395, 395, 479, 1])
+direct determinant comparison 66123 terms
+(1, 2, 3, 4, 5, 6, 7) weight 37 matrix 5141 4526 rank 4526
+(2, 3, 4, 5, 6, 7) weight 32 matrix 373 307 rank 307
+(3, 5, 6, 7) weight 20 matrix 7 7 rank 7
+(3, 6, 7) weight 14 matrix 1 1 rank 1
+(3, 6) weight 18 matrix 4 4 rank 4
+excluded 3 6

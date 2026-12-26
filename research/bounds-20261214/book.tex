@@ -1,0 +1,94 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 双覆盖、边界树与解析规范形},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}双覆盖、边界树与解析规范形}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第五卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 双覆盖、边界树与解析规范形\par}
+\vspace{5mm}
+{\Large 两分量次数界、局部等价与三伴随检验\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+若复平面多项式映射的雅可比行列式是非零常数，它是否必有多项式逆？本文从非固有值集的分量、单个分歧芽及指定曲线三个方面讨论这个问题。一般猜想仍未解决。
+
+\medskip
+\noindent\textbf{两条曲线本身给出什么映射？}
+任取两条非平行的非固有值分量，用两条约化方程作为坐标，得到一个有限映射，次数为仿射交数。交数二时得到一个双覆盖。此结论允许有限处出现奇异支。
+
+\medskip
+\noindent\textbf{两条浸入分量如何限制片数？}
+若完整集合恰有两条非平行浸入分量，记几何次数为 $N$，较大的仿射自交数为 $\Delta$。本卷给出 $N\le\Delta$ 的手证。主要步骤是由源边界树判断末端标签何时不交，再在更早的紧化上计算交数。标记在自身共轭中旋转的情形另作待审分析。
+
+\medskip
+\noindent\textbf{一个给定的解析芽怎样规范化？}
+在光滑源上先作有限阶消去，再以根簇检验矩和解析流得到右等价。对多项式切片比较零端与无穷端。区分局部解析坐标和全局多项式坐标。
+
+\medskip
+\noindent\textbf{指定曲线的三伴随。}
+在前卷分类和拼合假设下，对六次七阶表的 $\binom{139}3=437989$ 个选择给出条件排除。精确计算核验路径的部分不等式和计数。
+
+\vfill
+\noindent\small 2026 年 12 月 14 日\quad 研究稿\quad 各章依赖及复核范围见卷末
+\tableofcontents
+\mainmatter
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\backmatter
+\chapter{输入、勘误与验证范围}
+
+\section*{一般路线}
+G25、G36 用第四卷 G15 的圆周估计和本原参数。交数与主除子次数见
+\href{https://stacks.math.columbia.edu/tag/0AYQ}{\textcolor{pine}{Stacks Project §33.44}}。
+非固有值集不能有嵌入直线分量的输入见
+\href{https://arxiv.org/pdf/0711.3894\#page=3}{\textcolor{pine}{Chau 定理 4}}。
+G27 至 G39 另用第四卷 G9、G10、G13 至 G15、G21 至 G24，及
+\href{https://stacks.math.columbia.edu/tag/0C5H}{\textcolor{pine}{Stacks Project 引理 54.4.3}}。
+G39 只需要 G35a 的近似根估计，不依赖 G33 至 G35 的商中心手证。
+G39 中 $N$ 指原 Keller 映射次数，G25 的 $I$ 指辅助映射次数。
+
+\section*{局部问题}
+A20 至 A25 的输入见第三卷 C8、第四卷 A6、A14 至 A17 及 C18。
+整数分拆参照
+\href{https://www.labri.fr/perso/zvonkin/Research/wt.pdf\#page=10}{\textcolor{pine}{Pakovich 与 Zvonkin 定理 2.24 和 3.1}}。
+第四卷 A16 的末段有重复。前两份的外和分子多算四，以 A20 的直接求和为准。
+A23 至 A27 仍为手写论证。A26、A27 对一般 Keller 对讨论首面，仅给充分条件与未排除情形的必要形式。把一般映射化到相应的全局多项式切片仍缺依据。
+
+\section*{伴随与复算}
+B6-6 至 B6-8 使用第二卷多穿孔盘判据、第三卷 B6-3 及第四卷 B6-4、B6-5 的代数与拓扑输入。分组经线和整体拼合没有形式化。
+
+\par 在仓库根目录运行
+\begin{quote}\small\ttfamily python -B research/bounds-20261214/verify.py\end{quote}
+本卷 \texttt{Bounds.lean} 核验七项算术推论，尚未形式化解析、交数与单值群步骤。验证命令及依赖表分别列于
+\begin{quote}\small\ttfamily research/VERIFICATION.md\\research/PROOF\_DEPENDENCIES.md\end{quote}
+\end{document}

@@ -1,0 +1,12 @@
+r 1 det 2*Z + 1 matrix correct
+r 2 det 1 matrix correct
+e c L above 3c/5 n 2 25 [] 41
+e c L above 3c/5 n 3 125 [] 201
+e c L above 3c/5 n 4 625 [] 1001
+e c L above 3c/5 n 5 3125 [] 5001
+e c L above 3c/5 n 6 15625 [] 25001
+e c L above 3c/5 n 7 78125 [] 125001
+e c L above 3c/5 n 8 390625 [] 625001
+e c L above 3c/5 n 9 1953125 [] 3125001
+e c L above 3c/5 n 10 9765625 [] 15625001
+All decimal inputs in the base-five table passed.

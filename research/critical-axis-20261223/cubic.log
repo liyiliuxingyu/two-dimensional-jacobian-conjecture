@@ -1,0 +1,6 @@
+c cutoff count twice-normalized 24 47 24 [3, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]
+c cutoff count twice-normalized 48 19 10 [4, 6, 6, 6, 6, 6, 6, 6, 6, 6]
+c cutoff count twice-normalized 72 19 10 [3, 5, 5, 5, 5, 5, 5, 5, 5, 5]
+c cutoff count twice-normalized 96 19 10 [5, 7, 7, 7, 7, 7, 7, 7, 7, 7]
+c cutoff count twice-normalized 192 19 10 [6, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+c cutoff count twice-normalized 384 19 10 [7, 9, 9, 9, 9, 9, 9, 9, 9, 9]

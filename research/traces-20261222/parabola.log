@@ -1,0 +1,5 @@
+Wronskian -3055831358108445939130132710946309366874112
+H high to low mod 23 [1, 0, 17, 21, 17, 8, 7, 21, 19]
+First 25 rows, determinant mod 23 18
+Exact determinant, numerator digits 342
+All exact checks passed.
