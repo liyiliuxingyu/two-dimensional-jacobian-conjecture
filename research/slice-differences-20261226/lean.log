@@ -1,0 +1,8 @@
+'SliceDifferences.slope_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceDifferences.slope_no_opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceDifferences.slope_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceDifferences.separated_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceDifferences.short_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceDifferences.increasing_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceDifferences.interval_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceDifferences.equal_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
