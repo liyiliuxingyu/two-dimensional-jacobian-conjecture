@@ -1,5 +1,13 @@
 # 下一轮起点
 
+## 第四十八卷之后 · 2026-12-26
+
+从 research/20261226-slice-differences 的最新可复核提交接续。读 [AGENTS](../AGENTS.md)、[依赖](PROOF_DEPENDENCIES.md)、[验证](VERIFICATION.md)以及 [G2020](./slice-differences-20261226/range48.md)、[G2021](./slice-differences-20261226/boundary48.md)。
+
+- 路线 A 独立复查 G2009 的逐素数幂整除、G2011–2013 的分母隔离和变动特征估计。重点分析 s<p 时两个混合方向都改变的情形，检查能否用有理比例的其他约束替代全群生成。追查 G1913–1916 的重复因子在更短截断时缺失的频率。
+- 路线 B 先以 G317、G325、G349 的伴随分量为检验。将 G1988 的周期和交数逐点分配，对每条分量同时纳入有限分歧、无穷极点及端点次数。在全局应用时保留多轴与商点。独立考察 G1399 图上孤立正参数。
+- 路线 C 从 [G1](./slices-20261214/global.md) 与 [G1964](./slice-differences-20261226/conductor48.md) 的两个长度公式开始。在平面原像与底曲线正规化后的图之间写精确列，把普通部分、厚轴及两者相交的余长分别比较。再检查能否约束任意 Keller 对的有限正规化，不预设双底值或固定曲线。
+
 ## 第四十七卷之后 · 2026-12-26
 
 从 research/20261223-terminal-pairs 的最新可复核提交接续。读 [AGENTS](../AGENTS.md)、[依赖](PROOF_DEPENDENCIES.md)、[验证](VERIFICATION.md)与 [G1931](./terminal-pairs-20261223/audit47.md)。

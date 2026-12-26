@@ -9,9 +9,11 @@ $$
 $$
 轴的映射写作 $U(0,v)=v^{mr},\ V(0,v)=Y(v^m)$。商阶为 $j$，$j\mid m$，权为 $(1,-e)$，$(j,e)=1$。没有商时取一。下列数以后反复使用，
 $$
+ \begin{gathered}
  D_h=m(r+h)-1,\quad g_h=\gcd(e,D_h),\quad
- a_h=D_h/g_h,\quad b_h=e/g_h,\qquad
+ a_h=D_h/g_h,\quad b_h=e/g_h,\\
        a=a_n,\quad b=b_n,\quad l=mb .
+ \end{gathered}
 $$
 假定源坐标可取到 $U,V$ 按权 $(a,b)$ 的最低次数恰为 $lr,ln$，并有 $J=z^{e-1}$ 乘单位。记两个初式为 $U_0,V_0$。由 $ea+b=l(r+n)$，比较最小权得
 $$

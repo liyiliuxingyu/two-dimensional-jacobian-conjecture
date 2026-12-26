@@ -8,8 +8,7 @@ $$
     m+l=D,\qquad 1\le s<D,\\
     \boxed{\quad|\Theta(m,l,s)|<\infty
                  \quad\Longleftrightarrow\quad\gcd(m,D)\le s.\quad}
-                                                               \tag{2008}
- \end{gathered}
+ \end{gathered} \tag{2008}
 $$
 充分大的起点只允许依赖 $p,q$。下文给出证明及可直接核查的充分条件，不指定统一数值起点。这里不预设极限子集只在一个素数方向上交换整层。
 

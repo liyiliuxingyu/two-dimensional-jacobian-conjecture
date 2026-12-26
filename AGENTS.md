@@ -1,5 +1,12 @@
 # 二维雅可比猜想研究
 
+## 第四十八卷后的研究指令
+
+- 唯一持久化研究区为本 GitHub 仓库。第四十八卷 research/20261226-slice-differences 接续 PR #46 的 23c3a3f。先核对最新提交、分支、完整目录、标签、Releases、历史压缩包和开放 PR。读[下一轮](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)及[失败记录](research/FAILED_APPROACHES.md)。保留原件、历史和其他分支，每轮另建分支向 main 提交 PR，不自行合并。
+- 在仓库根运行 python -B research/slice-differences-20261226/replay48.py。区分实跑结果与前卷所存的串联记录。优先复核 G1962–1965 的删支对偶、G1979–1988 的换图与短周期、G2002–2006 的整数格消元和 G2010–2016 的素数分母及特征和假设。
+- 路线 A 独立找漏洞、循环及边界反例。路线 B 研究非固有值集、无穷远展开、Newton 多边形、分歧曲线、拓扑单值群、多条匹配和任意高次伴随分量。路线 C 从一般 Keller 对出发，避免把固定曲线或局部组合数据作为普遍假设。
+- 保存全部新推导、精确源码、日志和中文 ctexbook 论文，维护本文件、README 和七项研究记录。区分证明、待复核、猜想与错误。禁止使用证明占位或未经证明的公理冒充证明。一般证明或真实二维多项式反例经严格独立复核后才能宣称解决。
+
 ## 第四十七卷后的研究指令
 
 - 唯一持久化研究区为本 GitHub 仓库。第四十七卷 research/20261223-terminal-pairs 接续 PR #45 的 3955c9b。先检查最新提交、文件目录、分支、标签、Releases、全部压缩包与开放 PR。读[下一轮](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)和[失败记录](research/FAILED_APPROACHES.md)。保留历史、原件与并行分支，每轮另建分支向 main 提交 PR，不自行合并。

@@ -513,6 +513,65 @@ theorem two_column_sums (p q b u v : ℤ) (hq : p<q)
 
 end Isolation
 
+
+section Residue
+
+theorem discard_coordinate (d M z b : ℤ)
+    (hM : IsCoprime d M) (hd : d ∣ M*z)
+    (hb : z.natAbs ≤ b.natAbs) (hlt : b.natAbs < d.natAbs) : z=0 :=
+  Int.eq_zero_of_dvd_of_natAbs_lt_natAbs (hM.dvd_of_dvd_mul_left hd)
+    (lt_of_le_of_lt hb hlt)
+
+theorem discard_with_common (d M h a c z : ℤ) (hd : d=h*a)
+    (hm : M=h*c) (hh : h≠0) (hg : IsCoprime a c) (he : d ∣ M*z)
+    (hz : z.natAbs < a.natAbs) : z=0 := by
+  rw [hd,hm] at he
+  obtain ⟨k,hk⟩ := he
+  have hdv : a ∣ c*z := by
+    refine ⟨k,?_⟩
+    apply mul_left_cancel₀ hh
+    rw [← mul_assoc, ← mul_assoc, hk]
+  exact Int.eq_zero_of_dvd_of_natAbs_lt_natAbs (hg.dvd_of_dvd_mul_left hdv) hz
+
+theorem integer_layer_coefficient (h u v : ℤ) (hu : -6≤u ∧ u≤6)
+    (hv : -1≤v ∧ v≤1) (hh : 0≤h) :
+    -(24*h) ≤ 4*h*(u*v) ∧ 4*h*(u*v) ≤ 24*h := by
+  have h₁ : -6 ≤ u*v ∧ u*v≤6 := by
+    rcases show v= -1 ∨ v=0 ∨ v=1 by omega with r|r|r <;> rw [r] <;> omega
+  constructor <;> nlinarith
+
+theorem residue_size (p q P : ℤ) (hp : 7≤p) (hq : 11≤q) (hP : 0<P) :
+    (p+1)*(4*P)<p*q*P := by
+  have h : (p+1)*4 < p*q := by nlinarith
+  nlinarith [mul_lt_mul_of_pos_right h hP]
+
+theorem zero_product_case {K : Type*} [Field K] {A B A' B' : K}
+    (h : A*B=0) (h' : A'*B'=0) (hb : B≠0) (hb' : B'≠0) : A=0 ∧ A'=0 :=
+  ⟨(mul_eq_zero.mp h).resolve_right hb, (mul_eq_zero.mp h').resolve_right hb'⟩
+
+theorem rational_ratio {K : Type*} [Field K] {A B A' B' c : K}
+    (h : A*B=A'*B') (hb : B≠0) (hc : B'=c*B) : A=c*A' := by
+  apply mul_right_cancel₀ hb
+  rw [h,hc]
+  ring
+
+theorem difference_before_division {K : Type*} [Field K] (a b a' b' c : K)
+    (h : b'=c*b) : a*b-a'*b'=(a-c*a')*b := by rw [h]; ring
+
+theorem binary_common_ratio (a b x y c : ℚ) (ha : a=0 ∨ a=1)
+    (hb : b=0 ∨ b=1) (hx : x=0 ∨ x=1) (hy : y=0 ∨ y=1)
+    (h : a-c*x=b-c*y) (hne : a ≠ b) : c=1 ∨ c= -1 := by
+  rcases ha with rfl|rfl <;> rcases hb with rfl|rfl <;>
+    rcases hx with rfl|rfl <;> rcases hy with rfl|rfl <;>
+    first | contradiction | left; linarith | right; linarith
+
+theorem no_negative_ratio (m q : ℕ) (hc : q.Coprime 2) (h : ¬q ∣ m)
+    (h2 : q ∣ m+m) : False := by
+  rw [← two_mul] at h2
+  exact h (hc.dvd_of_dvd_mul_left h2)
+
+end Residue
+
 #print axioms slope_injective
 #print axioms slope_no_opposite
 #print axioms slope_step
@@ -556,5 +615,14 @@ end Isolation
 #print axioms wrap_zero
 #print axioms short_autocorrelation
 #print axioms two_column_sums
+#print axioms discard_coordinate
+#print axioms discard_with_common
+#print axioms integer_layer_coefficient
+#print axioms residue_size
+#print axioms zero_product_case
+#print axioms rational_ratio
+#print axioms difference_before_division
+#print axioms binary_common_ratio
+#print axioms no_negative_ratio
 
 end SliceDifferences

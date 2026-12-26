@@ -1,5 +1,14 @@
 # 续研记录
 
+## 第四十八卷 · 2026-12-26
+
+从 23c3a3f 接续至 research/20261226-slice-differences。[论文](./slice-differences-20261226/book.pdf) G1932–2021。未得到一般证明或反例。
+
+- Q47.1 中 q≤s<min(P,pq) 的最小周期 pq 已排除。P<pq 见 [G1941](./slice-differences-20261226/order48.md)，P>pq 见 [G2006](./slice-differences-20261226/lastrow48.md)。重复因子用 [G1957–1959](./slice-differences-20261226/square48.md) 和前卷 G1917。三因子以内的 [G1960](./slice-differences-20261226/geometry48.md) 不要求对称或渐近高度。
+- 更短的截断在 [G2008](./slice-differences-20261226/unbounded48.md) 得到固定 p,q 和充分大 P 的结果。九组直接证书另见 [G2018](./slice-differences-20261226/pruning48.md)、[G2019](./slice-differences-20261226/certificates48.md)。全体中间素数尚未覆盖。
+- Q47.4 在局部有进展。[G1968](./slice-differences-20261226/quotient48.md) 允许多轴与多条伴随分量。对实际芽，[G1985](./slice-differences-20261226/cycles48.md)、[G1988](./slice-differences-20261226/shorter48.md) 给出自身和异支提升的全部周期和交数。G1995–1997 约束六至八重轴同一参数上的混合纤维。全局覆盖还需要无穷端和共同标号。
+- Q47.2 的高度缺口、Q47.3 的单个正参数和一般 Keller 对的可逆性均保留。
+
 ## 第四十七卷 · 2026-12-26
 
 从 3955c9b 接续至 research/20261223-terminal-pairs。[论文](./terminal-pairs-20261223/book.pdf) G1842–1931。没有一般证明或反例。

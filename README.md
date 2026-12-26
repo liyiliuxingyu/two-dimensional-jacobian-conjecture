@@ -1,5 +1,16 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第四十八卷 · 切片差与提升支的分歧
+
+[中文论文，95 页](research/slice-differences-20261226/book.pdf) · [排版源](research/slice-differences-20261226/book.tex) · [证明依赖](research/PROOF_DEPENDENCIES.md) · [验证记录](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
+
+**一般二维雅可比猜想仍未解决。** 本卷从两个独立问题推进。
+
+- 在[一元方程](research/slice-differences-20261226/input48.md)中，若总次数有三个素因子，按重数排列且都至少为七，则公共截断 s 达到中间素数时，参数集有限当且仅当 gcd(m,D)≤s。见 [G2006](research/slice-differences-20261226/lastrow48.md)。三个不同素数中固定较小两者，第三个充分大时，判据对所有 s≥1 成立。另有[九组直接证书](research/slice-differences-20261226/certificates48.md)。在指定双底值图上，[G1960](research/slice-differences-20261226/geometry48.md) 证明三因子以内的每个固定高度只剩有限个宽度参数。仍可能有孤立正参数。
+- 对有限曲面上的参数曲线，[G1964](research/slice-differences-20261226/conductor48.md) 与 [G1968](research/slice-differences-20261226/quotient48.md) 给出逐支与全局分歧等式，计入被删的厚分量与商点。[G1992](research/slice-differences-20261226/recover48.md) 从无标号根树恢复普通提升的周期和轴交数。不同环路如何共同作用于同一批片仍须解决。
+
+当前分支 research/20261226-slice-differences 接续 PR #46。在仓库根运行 python -B research/slice-differences-20261226/replay48.py。
+
 ## 第四十七卷 · 终点分离与反演参数
 
 [中文论文，95 页](research/terminal-pairs-20261223/book.pdf) · [排版源](research/terminal-pairs-20261223/book.tex) · [证明依赖](research/PROOF_DEPENDENCIES.md) · [复算](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)

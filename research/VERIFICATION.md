@@ -1,5 +1,15 @@
 # 验证记录 · 2026-12-14
 
+## 第四十八卷 · 2026-12-26
+
+在仓库根运行 python -B research/slice-differences-20261226/replay48.py，保留断言。Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 及相配 Mathlib。
+
+- [完整重放](./slice-differences-20261226/replay.log)比对[12 个计算程序](./slice-differences-20261226/verify.log)和 [52 条 Lean 声明](./slice-differences-20261226/lean.log)。[形式化文件](./slice-differences-20261226/SliceDifferences.lean)涉及剩余类排序、整数与有理数界、差商行列式、层计数、算子核和二值比例。一条不依赖任何公理，其余只报告标准基础依赖。未将全卷手证或外部定理全部形式化。
+- [顺查](./slice-differences-20261226/half.log)和[逆查](./slice-differences-20261226/reverse.log)逐对摘要一致，涉及 55641558 个单位。[分母界](./slice-differences-20261226/isolate.log)用有理乘积和整数交叉相乘。另查[1920 对代表](./slice-differences-20261226/ranks.log)与[九组证书](./slice-differences-20261226/certificate.log)。
+- [曲线格](./slice-differences-20261226/curve.log)、[延后型首式](./slice-differences-20261226/delayed.log)、[周期](./slice-differences-20261226/cycles.log)、[无标号树](./slice-differences-20261226/unlabeled.log)和[纤维组合](./slice-differences-20261226/mixed.log)仅检验所列模型。局部实现不保证存在全局 Keller 对。
+- 本轮已重跑第四十七卷常规验证。[前序摘要](./slice-differences-20261226/previous.log)结合第四十七卷留存的历史摘要，未重跑全部历史可选长算例。
+- 用 make_chapters.py 生成正文，再用 XeLaTeX 编译，SOURCE_DATE_EPOCH=1797951600。[中文论文](./slice-differences-20261226/book.pdf) 95 页，90 章均检出，最终日志无缺字和溢出，抽看封面、目录、长公式、分歧表、证书与复算页。
+
 ## 第四十七卷 · 2026-12-26
 
 在仓库根运行 python -B research/terminal-pairs-20261223/replay47.py。Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 及相配 Mathlib，开启断言。
