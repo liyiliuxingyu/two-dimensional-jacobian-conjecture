@@ -1,5 +1,17 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第四十九卷 · 正规化后的交长与二阶变分
+
+[中文论文，100 页](research/axis-defect-20261226/book.pdf) · [九十五节推导与计算](research/axis-defect-20261226/) · [验证记录](research/VERIFICATION.md) · [下一轮起点](research/NEXT_TASK.md)
+
+**一般二维雅可比猜想仍未解决。** 本卷接续 [PR #47](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/47) 的 7f36040，保留原研究分支与历史。
+
+- 在光滑曲面之间的有限映射芽上，按全部重数分成两块。目标正规化前后的交长差等于各块基变换后的挠长。对奇异临界像支，[G2036](research/axis-defect-20261226/parameter49.md) 只用厚轴上的第一坐标计算删轴交长。给出六重及七重延后型的显式值。
+- 由远支共同标号修正有限交数，求出伴随分量的分歧与余长约束。用根树求平面接触，再在图上作分块。对六重延后型的每个奇数 3≤g≤101，[G2095–2098](research/axis-defect-20261226/allblocks49.md) 通过根群证书得到所有分组的公式。更大 g 的一般判据带有假设。
+- 对固定的素数幂 pᵉ，p≥7，P 为充分大的素数，[G2108](research/axis-defect-20261226/general49.md) 证明总次数 D=pᵉP 的一元参数集合有限当且仅当 gcd(m,D)≤s，适用于任意 1≤s<D。尚不能排除孤立正参数。
+
+仓库根运行 python -B research/axis-defect-20261226/replay49.py。七组程序和 55 条 Lean 局部声明已重放。
+
 ## 第四十八卷 · 切片差与提升支的分歧
 
 [中文论文，95 页](research/slice-differences-20261226/book.pdf) · [排版源](research/slice-differences-20261226/book.tex) · [证明依赖](research/PROOF_DEPENDENCIES.md) · [验证记录](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)

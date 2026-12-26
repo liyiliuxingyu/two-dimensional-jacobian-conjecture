@@ -1,5 +1,13 @@
 # 下一轮起点
 
+## 第四十九卷之后 · 2026-12-26
+
+从 research/20261226-axis-defect 的最新可复核提交接续。读 [AGENTS](../AGENTS.md)、[依赖](PROOF_DEPENDENCIES.md)、[验证](VERIFICATION.md)与[未决问题](OPEN_PROBLEMS.md)。优先从以下三个相互独立的入口继续。
+
+- 路线 A 重查 [G2112](./axis-defect-20261226/exactrow49.md) 的分母与两次取模、[G2113](./axis-defect-20261226/progression49.md) 的任意删类，以及 [G2078](./axis-defect-20261226/initial49.md) 开根后的计数。探查二阶式能否只用小分母隔离，减少对 P 的大小要求。
+- 路线 B 从 [G2068](./axis-defect-20261226/oneend49.md) 的有理函数 T 和 G2069 的恒等分量出发。沿所有极点和零点比较 Phi(T) 与 Phi(t)，检查删支交长与伴随分量相交是否容许这些分量。保留多个匹配与高次伴随，不用数值系统存在代替曲面实现。
+- 路线 C 从任意 Keller 对的有限正规化与原仿射平面的开嵌入出发。对一条目标像上的全部普通分量，在原平面取各项不可约方程，比较其沿每条边界的阶、相互交数以及 [G2025–2031](./axis-defect-20261226/comparison49.md) 的挠长与商点校正。检查哪些约束不依赖两图假设。
+
 ## 第四十八卷之后 · 2026-12-26
 
 从 research/20261226-slice-differences 的最新可复核提交接续。读 [AGENTS](../AGENTS.md)、[依赖](PROOF_DEPENDENCIES.md)、[验证](VERIFICATION.md)以及 [G2020](./slice-differences-20261226/range48.md)、[G2021](./slice-differences-20261226/boundary48.md)。

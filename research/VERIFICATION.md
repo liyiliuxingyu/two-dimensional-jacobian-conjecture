@@ -1,5 +1,15 @@
 # 验证记录 · 2026-12-14
 
+## 第四十九卷 · 2026-12-26
+
+仓库根运行 python -B research/axis-defect-20261226/replay49.py，保留断言。Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 及配套 Mathlib。
+
+- [完整重放](./axis-defect-20261226/replay.log)核对[七项计算](./axis-defect-20261226/verify.log)及 [55 条 Lean 声明](./axis-defect-20261226/lean.log)。[形式化文件](./axis-defect-20261226/AxisDefect.lean)含任意个互异指数的二项式列独立性、七重系数、分歧与交数等式、清分母后提升满秩、G2107 矩阵在特征零的核和二阶权的整除。依赖仅见 Lean 标准基础。没有把整卷手证和外部定理形式化。
+- [厚轴](./axis-defect-20261226/thick.log)用有理数和二次扩域，[分组](./axis-defect-20261226/groups.log)用闭纤维与分次矩阵两法，[直纹面](./axis-defect-20261226/ruling.log)查 10021 组互素数值系统，[根树](./axis-defect-20261226/tree.log)查 827 个输入且导入上卷 cycles48.py 对照周期。均不证明一般实现。
+- [根群](./axis-defect-20261226/frobenius.log)查 50 个 g 的 146 对参数与素数、因子重乘和逐因子不可约性、四组余式行列式。[分块表](./axis-defect-20261226/sixblocks.log)查 63750 组大小与 164625 个次模性方格。[二阶权与整数引理](./axis-defect-20261226/power.log)查 24 个小素因子证书、507668 个矩阵元素及 470474 个删除类。
+- 已重跑上一卷常规验证。[前序记录](./axis-defect-20261226/previous.log)串接第四十八卷留存的历史摘要，未声称重跑全部早期可选长算例。
+- [中文论文](./axis-defect-20261226/book.pdf) 用 make_chapters.py 和 XeLaTeX 编译，SOURCE_DATE_EPOCH=1797951600。100 页，95 章首节全部检出，无缺字或溢出，抽看封面、目录、等式、证书及复算页。
+
 ## 第四十八卷 · 2026-12-26
 
 在仓库根运行 python -B research/slice-differences-20261226/replay48.py，保留断言。Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 及相配 Mathlib。
