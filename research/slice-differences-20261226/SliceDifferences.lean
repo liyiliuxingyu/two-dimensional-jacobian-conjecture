@@ -179,6 +179,191 @@ theorem equal_slopes (p q u v k : ℕ) (hpq : p+2 ≤ q) (hk : 0 < k)
 
 end Match
 
+
+section RationalBounds
+
+theorem support_product (p q a b : ℚ)
+    (hp : 7 ≤ p) (hq : 11 ≤ q) (ha : 0 ≤ a) (hb : 0 ≤ b)
+    (hab : a+b ≤ p*q) :
+    4*(a*b) ≤ (p*q)^2 ∧ p*q < 2*((p-1)*(q-1)) := by
+  constructor
+  · have hx := mul_nonneg (sub_nonneg.mpr hab) (show 0 ≤ p*q+(a+b) by nlinarith)
+    nlinarith [sq_nonneg (a-b)]
+  · nlinarith [mul_nonneg (show 0 ≤ p-7 by linarith) (show 0 ≤ q-11 by linarith)]
+
+theorem factor_gap (p q : ℚ) (hp : 7 ≤ p) (hq : p+2 ≤ q) :
+    p^2 < (p-1)*q := by nlinarith
+
+theorem row_scale (u j : ℚ) (hu : 0 < u) (hj : 0 < j) :
+    (1/u+1/j)/(u+j)=1/(u*j) := by
+  have := add_pos hu hj
+  field_simp
+  ring
+
+theorem sign_range (L w p q : ℤ) (hl : -q < L ∧ L < 0)
+    (hw : 1 ≤ w ∧ w < p) (hp : p < q) (h : q ∣ L+w) : L = -w := by
+  obtain ⟨t, ht⟩ := h
+  rcases lt_trichotomy t 0 with he | he | he
+  · have h1 := mul_le_mul_of_nonneg_left (show t ≤ -1 by omega) (show 0 ≤ q by omega)
+    nlinarith
+  · rw [he, mul_zero] at ht
+    omega
+  · have h1 := mul_le_mul_of_nonneg_left (show 1 ≤ t by omega) (show 0 ≤ q by omega)
+    nlinarith
+
+theorem upper_residue (p q w v e L : ℤ)
+    (hw : 1 ≤ w ∧ w < p) (hq : 0 < q) (hv : 0 < v ∧ v < p*q)
+    (hL : v-e=q*L) (hz : L = -w)
+    (hd : p ∣ v+q*w) : e < 2*(p*q) ∧ p ∣ e := by
+  rw [hz] at hL
+  have h : e=v+q*w := by nlinarith
+  rw [h]
+  exact ⟨by nlinarith,hd⟩
+
+theorem second_row (p q v L : ℤ) (hpq : p+2 ≤ q) (hp : 7 ≤ p)
+    (hl : 1 ≤ L ∧ L < p) (hv : v=1+q*L) :
+    v+p<p*q ∧ (p+1)*v=v+p+p*q*L ∧ v+p-(p+1)=q*L := by
+  rw [hv]
+  constructor
+  · nlinarith
+  · constructor <;> ring
+
+theorem separated_third {K : Type*} [Field K] (A B C t : K)
+    (ht : t ≠ 0) (hu : t ≠ 1) (he : A+B+C = 0)
+    (he' : A+B+C/t = 0) : C = 0 := by
+  have hc : C/t = C := by
+    linear_combination he' - he
+  have hm := (div_eq_iff ht).mp hc
+  exact (mul_eq_zero.mp (show C*(t-1)=0 by linear_combination -hm)).resolve_right
+    (sub_ne_zero.mpr hu)
+
+end RationalBounds
+
+
+section Endpoints
+
+theorem small_tail (p q : ℚ) (hp : 79 ≤ p) (hq : p+2 ≤ q) :
+    (1/p + 1/(q-p)) < 5/8 := by
+  have hp0 : 0 < p := by linarith
+  have hd : 0 < q-p := by linarith
+  have hb : 1/p ≤ 1/79 := by rw [div_le_div_iff₀ hp0 (by norm_num : (0:ℚ)<79)]; linarith
+  have hc : 1/(q-p) ≤ 1/2 := by rw [div_le_div_iff₀ hd (by norm_num : (0:ℚ)<2)]; linarith
+  linarith
+
+theorem small_gap (p q x : ℚ) (hp : 79 ≤ p) (hq : p+2 ≤ q)
+    (hx : x*p < 6*q) (hu : q < 8*p) :
+    x < p ∧ 24*x < q*(q-p) := by
+  have p0 : 0 < p := by linarith
+  constructor
+  · have : x < 48 := by apply lt_of_mul_lt_mul_right _ p0.le; nlinarith
+    linarith
+  · have : 12*x < q := by apply lt_of_mul_lt_mul_right _ p0.le; nlinarith
+    nlinarith
+
+theorem last_four (x g y : ℤ) (hx : 24*x < g) (hp : 0 < x)
+    (ht : g < 8*y ∨ g < x+y) (hy : y ≤ g) :
+    0 < y-3*x ∧ y-3*x < y-2*x ∧ y-2*x < y-x ∧ y-x < y ∧ y ≤ g := by
+  omega
+
+theorem shortest_step (g h x a s : ℤ) (hh : 21 < h) (hg : 15 < g)
+    (hs : 2*s=h+1) (hx : 0 < x) (ha : 0 < a) (h0 : 24*x<g)
+    (he : a*g+(s-4*a)*x<h+g) : x=1 ∨ x=2 ∧ a=1 := by
+  have h1 := mul_le_mul_of_nonneg_right (show 1 ≤ a by omega)
+    (show 0 ≤ g-4*x by omega)
+  have h2 : (s-4)*x<h := by nlinarith
+  by_cases hc : 3 ≤ x
+  · have h3 := mul_le_mul_of_nonneg_left hc (show 0 ≤ s-4 by omega)
+    nlinarith
+  by_cases hd : x=1
+  · exact Or.inl hd
+  have hx2 : x=2 := by omega
+  subst x
+  by_contra! hb
+  have h3 := mul_le_mul_of_nonneg_right (show 2 ≤ a by omega)
+    (show 0 ≤ g-8 by omega)
+  nlinarith
+
+theorem inverse_range (p q a : ℤ) (hp : 79 ≤ p) (hq : p+2 ≤ q)
+    (h : 2*a*(q*(q-p)-4)+p*q+1<2*q^2) :
+    a<p ∧ 2*(p+1)*a ≤ p*q+1 := by
+  have h0 : 0 < q := by omega
+  have h1 : 0 < q*(q-p)-4 := by nlinarith
+  have h2 : 3*a < p := by
+    by_contra! hc
+    have h3 := mul_le_mul_of_nonneg_right hc h1.le
+    have h4 : 3*p+8 ≤ 2*(p-3)*(q-p) := by nlinarith
+    have h5 := mul_le_mul_of_nonneg_right h4 h0.le
+    nlinarith
+  constructor
+  · omega
+  · nlinarith
+
+theorem geometry_square (p q P x : ℤ) (hp : 7 ≤ p) (hq : 0 < q)
+    (hP : q ≤ P) (hx : 1 < x) (he : p*q*P=2*x^2-1) : q < x := by
+  have h1 := mul_le_mul_of_nonneg_left hP hq.le
+  have h2 := mul_le_mul_of_nonneg_left h1 (show 0 ≤ p by omega)
+  have h3 := mul_le_mul_of_nonneg_right hp (sq_nonneg q)
+  by_contra! hc
+  nlinarith
+
+theorem geometric_half (h P x : ℤ) (hh : 0<h) (hP : h<P)
+    (hx : 1<x) (he : h*P=2*x^2-1) : h+1 ≤ 2*x := by
+  by_contra! hc
+  nlinarith
+
+end Endpoints
+
+
+section Pairing
+
+variable {S : Type*} [CommRing S]
+
+theorem divided_coordinates (a b c d x y : S)
+    (h : a*x+b*y=0) (k : c*x+d*y=0) :
+    (a*d-b*c)*x=0 ∧ (a*d-b*c)*y=0 := by
+  constructor
+  · linear_combination d*h-b*k
+  · linear_combination a*k-c*h
+
+theorem residual_minor (u v w h a b c d p q X Y x y : S)
+    (h11 : u*a+v*c=X-p*y) (h12 : u*b+v*d=p*x)
+    (h21 : w*a+h*c= -q*y) (h22 : w*b+h*d=Y+q*x) :
+    (u*h-v*w)*(a*d-b*c)=X*Y+q*(x*X)-p*(y*Y) := by
+  calc
+    _ = (u*a+v*c)*(w*b+h*d)-(u*b+v*d)*(w*a+h*c) := by ring
+    _ = _ := by rw [h11,h12,h21,h22]; ring
+
+theorem nonzero_socle (u v w h a b c d p q X Y x y : S)
+    (h11 : u*a+v*c=X-p*y) (h12 : u*b+v*d=p*x)
+    (h21 : w*a+h*c= -q*y) (h22 : w*b+h*d=Y+q*x)
+    (hx : x*X=0) (hy : y*Y=0) (hn : X*Y ≠ 0) :
+    ¬ ∃ i j : S, a*d-b*c=i*(a*x+b*y)+j*(c*x+d*y) := by
+  rintro ⟨i, j, hij⟩
+  have r1 : u*(a*x+b*y)+v*(c*x+d*y)=0 := by
+    linear_combination x*h11+y*h12+hx
+  have r2 : w*(a*x+b*y)+h*(c*x+d*y)=0 := by
+    linear_combination x*h21+y*h22+hy
+  obtain ⟨l1,l2⟩ := divided_coordinates _ _ _ _ _ _ r1 r2
+  have hd := residual_minor _ _ _ _ _ _ _ _ _ _ _ _ _ _ h11 h12 h21 h22
+  apply hn
+  rw [hx,hy,hij] at hd
+  linear_combination i*l1+j*l2-hd
+
+theorem conductor_difference (J k c a tau delta : ℤ)
+    (h : J=k+c+a) (k' : J=k+2*delta+tau) (le : tau ≤ a) :
+    a-tau=2*delta-c ∧ c≤2*delta := by omega
+
+theorem quotient_correction (j k l : ℤ) (h : l ≤ j) :
+    j*k-l=j*(k-1)+(j-l) ∧ 0 ≤ j-l := by
+  constructor
+  · ring
+  · omega
+
+theorem thick_axis (r e b h : ℤ) (hb : b=(r-1)*(e-1)) :
+    h*r*(e-1)=h*(h-1)+h*(b+e-h) := by rw [hb]; ring
+
+end Pairing
+
 #print axioms slope_injective
 #print axioms slope_no_opposite
 #print axioms slope_step
@@ -187,5 +372,25 @@ end Match
 #print axioms increasing_match
 #print axioms interval_identity
 #print axioms equal_slopes
+#print axioms support_product
+#print axioms factor_gap
+#print axioms row_scale
+#print axioms sign_range
+#print axioms upper_residue
+#print axioms second_row
+#print axioms separated_third
+#print axioms small_tail
+#print axioms small_gap
+#print axioms last_four
+#print axioms shortest_step
+#print axioms inverse_range
+#print axioms geometry_square
+#print axioms geometric_half
+#print axioms divided_coordinates
+#print axioms residual_minor
+#print axioms nonzero_socle
+#print axioms conductor_difference
+#print axioms quotient_correction
+#print axioms thick_axis
 
 end SliceDifferences
