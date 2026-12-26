@@ -1,0 +1,106 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 极轴分离与本原单值群},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}极轴分离与本原单值群}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第二十一卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 极轴分离与本原单值群\par}
+\vspace{5mm}
+{\Large 边界换图、无穷远根组与匹配交数\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+取复仿射平面上的多项式对 $F=(U,V)$，假定雅可比行列式为非零常数。本卷研究非固有值、有限正规化的平面开集及一般中间域。记矩形归约后的共同顶点因子为 $(A,B)$，两项的顶点分别为 $p(A,B),q(A,B)$，其中 $A>B>0$，$p>q>1$ 互素。
+
+\medskip
+\noindent\textbf{无穷远。}
+对固定目标上的平面开集比较纤维坐标。把无穷远展开写成逐轴的有限截断，推导两个方向的边界曲线在目标中的像必须不同，再研究循环商上仍有分歧的极轴。
+
+\medskip
+\noindent\textbf{本原作用。}
+从相交的局部分析支产生两个支撑不交的置换。结合本原群分类、欧拉数及指标定理，推导本原中间覆盖的群包含交错群。该结论为有待进一步复查的手证。
+
+\medskip
+\noindent\textbf{匹配交数。}
+在一条像的经线置换全由换位和不动点组成时，分别按移动端点和换位配对赋权，给出二阶矩阵必要条件。另复查上一卷三次扩张与矩形下降中的隐含条件。
+
+\medskip
+\noindent\textbf{证据范围。}
+G 表示列明前提并给出推导，包含待独立复查的手证。Q 表示未决问题。有限计算及形式化只覆盖指定步骤。尚无一般证明或真实反例。
+
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.93}\selectfont\tableofcontents\endgroup
+\mainmatter
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\backmatter
+\chapter*{外部输入与复算}
+\addcontentsline{toc}{chapter}{外部输入与复算}
+\section*{外部输入及对照}
+边界的局部循环图与单支性，参阅
+\href{https://www.math.univ-toulouse.fr/~orevkov/jc86.pdf#page=2}{\textcolor{pine}{Orevkov，引理 2.1 与第 5 节}}。目标参数次数比见
+\href{https://www.impan.pl/shop/en/publication/transaction/download/product/85283#page=2}{\textcolor{pine}{Nguyen Van Chau，定理 1}}。仿射平面中可缩曲线的分类见
+\href{https://arxiv.org/pdf/1405.5391#page=1}{\textcolor{pine}{Palka，定理 A 所述的 Lin–Zaidenberg 定理}}。
+
+本原置换群含单轮换的判据见
+\href{https://arxiv.org/pdf/1209.5169#page=2}{\textcolor{pine}{Jones，推论 1.3}}，含两个不交支撑的非恒等置换时的分类见
+\href{https://arxiv.org/pdf/math/0503015#page=10}{\textcolor{pine}{Guralnick 与 Perkinson，定理 2.17}}。指标定理可对照
+\href{https://www.math.ucsd.edu/~jmckerna/Teaching/20-21/Spring/206A/l_7.pdf#page=8}{\textcolor{pine}{McKernan，曲面讲义}}。
+
+纤维化存在性及局部平凡性可对照
+\href{https://arxiv.org/pdf/1408.1328#page=1}{\textcolor{pine}{Dubouloz 与 Kishimoto，导言}}和
+\href{https://arxiv.org/pdf/2002.12838#page=2}{\textcolor{pine}{Dubouloz，命题 3}}。完备底的排除步骤另见第十八卷及 G378。
+
+\section*{如何核验}
+在仓库根运行 \texttt{python -B research/orbits-20261220/replay21.py}，按验证说明配置 Python、FLINT、NumPy、Lean 与 Mathlib。用 \texttt{--large} 加入前卷 $r=8$ 大矩阵，用 \texttt{--previous} 递归核验第十至第二十卷的常规输出。程序和实测记录保存在本卷目录，正文源文件保留到前卷的相对链接。
+
+\medskip
+\texttt{Orbits.lean} 列出 48 个命题的公理依赖。程序对若干局部差商、仿射超平面、匹配和根差交长作精确检验。手证范围和依赖见末章。即使必要条件全部满足，仍须证明实际存在多项式实现。
+\end{document}

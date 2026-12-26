@@ -1,0 +1,96 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 边界极阶与亏格六},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}边界极阶与亏格六}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第十七卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 边界极阶与亏格六\par}
+\vspace{5mm}
+{\Large 全负边界、分叉树和一般紧纤维的条件下界\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+设 $F$ 为复平面 Keller 映射。取目标多项式坐标 $X,Y$，使 $\deg(X\circ F)\ge\deg(Y\circ F)$。中间正规化对目标的次数记为 $m$，可取整个源函数域。
+
+\medskip
+\noindent\textbf{条件下界。}
+当 $m\ge6$，在本卷列出的几何和枚举前提下，$X$ 的一般紧纤维亏格至少为七。对整数倒数次数比，先在加权射影正规化上比较整幂消项前后的亏格。未获得统一的亏格上界。
+
+\medskip
+\noindent\textbf{核心方法。}
+从外片的极阶分拆构造无穷交图，以正算术亏格除子和仿射直线纤维化限制边界。对亏格一内片，先证明链长上界，再逐轴检查接入节点、有限商点和共同解消。最后的二次覆盖用换底后的两个端点计算留数。
+
+\medskip
+\noindent\textbf{交叉复核。}
+以整数伴随矩阵和另一种伴随公式枚举核对两份余表，并以同一套几何条件重算亏格二至五。另有一章研究特定多项式恒等式的二进初值，不参与亏格下界。
+
+\medskip
+\noindent\textbf{状态。}
+G 表示在列明前提下已有推导，Q 为待复核草案。一般二维雅可比猜想仍未解决。
+
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.95}\selectfont\tableofcontents\endgroup
+\mainmatter
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\backmatter
+\chapter*{输入、证书与复核}
+\addcontentsline{toc}{chapter}{输入、证书与复核}
+\section*{外部输入}
+原正规化边界、统一化图与中间曲面下降依第六卷 G44–53。参见
+\href{https://www.math.univ-toulouse.fr/~orevkov/jc86.pdf#page=2}{\textcolor{pine}{Orevkov，引理 2.1 与第 5 节}}。
+非固有值集的参数次数比见
+\href{https://www.impan.pl/shop/en/publication/transaction/download/product/85283#page=2}{\textcolor{pine}{Nguyen Van Chau，定理 1}}。
+曲面 Euler 数与典范自交参见
+\href{https://www.i2m.univ-amu.fr/perso/frederic.mangolte/VAR-ENGLISH-2019-12-11.pdf#page=223}{\textcolor{pine}{Mangolte，定理 4.1.19 和 4.1.24}}，收缩参见
+\href{https://stacks.math.columbia.edu/tag/0C2N}{\textcolor{pine}{Stacks，引理 54.16.9}}。
+
+
+G227 的仿射直线纤维化使用 Miyanishi--Sugie 定理，参见
+\href{https://arxiv.org/pdf/1408.1328#page=1}{\textcolor{pine}{Dubouloz 与 Kishimoto，第 1、3 页和文献 14}}。
+
+\section*{怎样复核}
+本卷目录为 \texttt{research/tails-20261219}。各章对应的中文推导、程序、两份完整数据表和逐项输出随仓库保存。按 \texttt{research/VERIFICATION.md} 配置依赖，从仓库根执行本卷的 \texttt{replay17.py --previous}。它先对十八份程序的输出和两份表作精确比较，再核验 \texttt{Tails.lean} 的二十项公理依赖，最后调用上卷的复算入口。旧卷完整依赖仍须分别审查。
+
+\medskip
+核对一条具体记录时，先固定亏格、两组极阶分拆和外片分配。单看粗行号会混淆不同亏格下的表。交图中分量从零编号，亏格一内片的有界树表行号则从一开始。表内类型标记和单位按各章定义。
+
+\section*{证据范围}
+输入、消去和检查给出必要条件下的排除。交叉计算共用某些几何输入，不能视为独立的完整证明。任何上游输入若被推翻，均应恢复相关记录并重算。没有给出一般情形的解答。
+\end{document}

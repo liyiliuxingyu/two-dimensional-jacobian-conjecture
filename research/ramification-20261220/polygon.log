@@ -1,0 +1,37 @@
+checks 99
+(5, 15, 2) distinct sums 0 in group 1 survive 0
+(6, 18, 2) distinct sums 0 in group 1 survive 0
+(8, 14, 4) distinct sums 0 in group 2 survive 0
+(8, 20, 4) distinct sums 0 in group 1 survive 0
+(12, 21, 4) distinct sums 0 in group 6 survive 0
+(12, 30, 4) distinct sums 0 in group 2 survive 0
+(16, 28, 4) distinct sums 0 in group 5 survive 0
+(18, 34, 9) distinct sums 0 in group 3 survive 0
+(18, 42, 9) distinct sums 0 in group 1 survive 0
+(20, 35, 4) distinct sums 0 in group 6 survive 0
+(20, 35, 8) distinct sums 0 in group 2 survive 0
+(20, 50, 4) distinct sums 7 in group 1 survive 0
+(20, 50, 8) distinct sums 0 in group 1 survive 0
+(20, 50, 12) distinct sums 0 in group 1 survive 0
+(24, 42, 4) distinct sums 0 in group 2 survive 0
+(27, 39, 9) distinct sums 0 in group 8 survive 0
+(27, 51, 9) distinct sums 0 in group 6 survive 0
+(27, 63, 9) distinct sums 0 in group 1 survive 0
+(28, 49, 4) distinct sums 2 in group 3 survive 0
+(32, 56, 4) distinct sums 2 in group 5 survive 0
+(32, 56, 8) distinct sums 0 in group 1 survive 0
+(32, 56, 12) distinct sums 0 in group 1 survive 0
+(32, 62, 16) distinct sums 0 in group 5 survive 0
+(32, 72, 16) distinct sums 0 in group 2 survive 0
+(36, 52, 9) distinct sums 0 in group 7 survive 0
+(36, 63, 4) distinct sums 4 in group 2 survive 0
+(36, 68, 9) distinct sums 0 in group 7 survive 0
+(40, 70, 4) distinct sums 1 in group 3 survive 0
+(44, 77, 4) distinct sums 1 in group 1 survive 0
+(48, 84, 4) distinct sums 9 in group 1 survive 0
+(48, 93, 16) distinct sums 0 in group 4 survive 0
+(60, 105, 4) distinct sums 16 in group 1 survive 0
+(64, 84, 16) distinct sums 0 in group 2 survive 0
+(64, 124, 16) distinct sums 0 in group 2 survive 0
+(75, 147, 25) distinct sums 0 in group 2 survive 0
+remaining 0

@@ -1,0 +1,102 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 临界轨道与 Abel 方程},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}临界轨道与 Abel 方程}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第十一卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 临界轨道与 Abel 方程\par}
+\vspace{5mm}
+{\Large 亏格五的特殊纤维、赋值约束和多分量截断\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+设 $F$ 为复平面 Keller 映射。中间正规化相对目标次数记为 $m$，目标坐标 $X,Y$ 的复合次数比为 $p/q>1$，约成互素。第十卷以较高方向一般紧纤维亏格五为条件，留下二十九行、六十条记录。
+
+\medskip
+\noindent\textbf{几何筛选。}
+在原有输入下排除第六行。横向二重的特殊环带在换底后给出节点，两个可能的末端分别归于有理函数的立方及三次曲面上的临界曲线。另对第二、三十一行的平面中央曲线，利用典范交数、Weierstrass 伸缩及局部与全局的亏格差，排除两种首层。双支的一种非平面情形仍开放。
+
+\medskip
+\noindent\textbf{单轴与算术。}
+从带初值的 Abel 恒等式复核逆构造，求出其条件单值群。把第六至九卷的次数排除转回这个系统，得 $n=\deg E\ge11$。在 $n=11$，三个模四十一的行组合迫使剩余次数为十。另给出不限次数的二进及三进必要条件。
+
+\medskip
+\noindent\textbf{多分量。}
+用定根平面树数出固定末系数的全部幂差中心。研究多种子共同变形和完整漏片标签的连通性。排除依赖所列截断与几何条件。
+
+\medskip
+\noindent\textbf{研究状态。}
+本卷区分条件论证、手证、有限证书与 Lean 核验。一般二维雅可比猜想仍未解决。
+
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.93}\selectfont\tableofcontents\endgroup
+\mainmatter
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\backmatter
+\chapter*{输入、证书与复核}
+\addcontentsline{toc}{chapter}{输入、证书与复核}
+\section*{外部输入}
+原正规化边界、统一化图与中间曲面下降依第六卷 G44–53。参见
+\href{https://www.math.univ-toulouse.fr/~orevkov/jc86.pdf#page=2}{\textcolor{pine}{Orevkov，引理 2.1 与第 5 节}}。
+非固有值集的参数次数比见
+\href{https://www.impan.pl/shop/en/publication/transaction/download/product/85283#page=2}{\textcolor{pine}{Nguyen Van Chau，定理 1}}。
+曲面 Euler 数与典范自交参见
+\href{https://www.i2m.univ-amu.fr/perso/frederic.mangolte/VAR-ENGLISH-2019-12-11.pdf#page=223}{\textcolor{pine}{Mangolte，定理 4.1.19 和 4.1.24}}，收缩参见
+\href{https://stacks.math.columbia.edu/tag/0C2N}{\textcolor{pine}{Stacks，引理 54.16.9}}。
+
+加性纤维的分量数和极小方程见
+\href{https://arxiv.org/pdf/0907.0298#page=14}{\textcolor{pine}{Schütt 与 Shioda，第 4 节表 1}}。
+平面二色图的实现见
+\href{https://pakovich.github.io/book.pdf#page=22}{\textcolor{pine}{Pakovich 与 Zvonkin，第 2 章}}，
+计数对照同书第十一章定理 11.22。
+
+Abel 方程的初值对照见
+\href{https://arxiv.org/pdf/1310.8249v3#page=7}{\textcolor{pine}{Valqui、Guccione 与 Guccione，式 (3.8)–(3.9)}}。
+另见
+\href{https://www.sciencedirect.com/science/article/pii/S0040938308000207}{\textcolor{pine}{Żołądek 的论文摘要}}。本卷未采用其中的次数排除作为前提。
+
+\section*{复核入口}
+本卷目录为 \texttt{research/abel-20261215}。运行 \texttt{python -B verify.py}，与 \texttt{verify.log} 逐行比较。三份行组合只需标准库即可用 \texttt{verify\_rows11.py} 单独检验。直接秩检验 \texttt{direct11.py} 需要 python-flint，单列输出于 \texttt{direct.log}。Lean 声明及其公理依赖见 \texttt{Abel.lean} 和 \texttt{lean.log}。上一卷入口的重跑结果见 \texttt{previous.log}。完整依赖、条件与失败记录见仓库根目录与研究目录的九份入口文件。
+
+所有章节由同目录中文原稿生成，修改原稿后先运行 \texttt{make\_chapters.py}，再用 XeLaTeX 编译两遍。带编号的旧卷命题可按仓库依赖表定位。
+
+\end{document}

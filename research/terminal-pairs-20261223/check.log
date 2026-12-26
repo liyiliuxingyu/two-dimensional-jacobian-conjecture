@@ -1,0 +1,4 @@
+two scales L and h in the linearized Jacobian: exact
+strict real-part comparison and rotation: polynomial identities
+rotation and integer bounds in the stated box: 14348 including L>1: 628
+first nonzero power sums in Z[X]/Phi, D<=13: 16369 index >1: 172

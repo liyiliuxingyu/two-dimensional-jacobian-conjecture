@@ -1,0 +1,140 @@
+All 24 current volume checksums matched.
+Dependency checks passed.
+Running verify_delta_projection.py
+Origin jet columns and ranks [68, 58, 68, 58] [62, 52, 62, 52] total length 24
+150 rows. Spanning bounds 416 and 104.
+Characteristic polynomial up to a nonzero factor: (U-1)^6 K98.
+K98 irreducible modulo 757. Leading coefficient 111251944868187033853572321437534895795374652307399018198400566846507145925985835983458621564750000
+Running verify_delta_ray.py
+Contraction, nonzero V, U-1 and c4, unique (2,5) singular parameter verified.
+One transverse crossing and isolated matched heights for |t| >= 18.
+Running verify_two_projection.py
+203 rows, spanning bounds 484 and 128. Characteristic factors (U-1)^37 K8 K83.
+K83 irreducible modulo 227; leading coefficient 263173016709347881154106695685178239392072750121836999772156533998717600164
+Running verify_two_rays.py
+U=1, contact at least 4: only B has a common quadratic factor.
+Two ordinary cusps, no other common derivative roots, c4 != 0, V != 0, U != 1.
+Paired ray certified: 1 Bernstein intervals, depth 0
+All 10 fourth-project hashes matched.
+Integral projection to q established by pure leading powers.
+100019 [1, 62, 81, 85, 267]
+100049 [2, 4, 5, 8, 8, 196, 273]
+Only common subset degrees: 0, 496. Irreducible fiber polynomial over Q.
+All 27 SHA-256 checksums matched.
+Running verify_even_fifth_rays.py
+Starting ray 0
+Case 0 certified 5 intervals at depth 4
+Starting ray 1
+Case 1 certified 6 intervals at depth 5
+Running verify_fifth_degree_eight.py
+Fourth-contact equations, irreducibility witnesses, exceptional charts, escape and immersion checks passed.
+Fifth-contact principal and even curves, exceptional loci and escaping slices verified.
+Modular resultants and exceptional-chart gcds exclude non-even K4 and K8 points.
+K4 has one ordinary cusp parameter; K8 has two, and all remaining finite parameters immerse.
+Running verify_fifth_non_even.py
+Fixed point, V != 0, U != 1, c5 != 0 and ordinary cusp verified.
+Non-even fifth contact certified: 6 Bernstein intervals, depth 4
+Running verify_fifth_projection.py
+143 rows. Spanning bounds 496 and 128.
+Primitive characteristic polynomial (U-1)^34 K4 K8^2 K74.
+K74 leading coefficient 41619830248770432596691378228727755767697966808357685797213675274667726768
+Running verify_first_contact_delta.py
+Verified marked r=1,2 equations, absolute irreducibility inputs, and both separating rays.
+Verified irreducibility data, separating rays, and cusp jets for degree-two delta.
+Running verify_low_contact_all_degrees.py
+Verified 4 affine and sparse Laurent systems and 20 immersed examples by exact resultants.
+Running verify_sextic_one_cusp.py
+Verified marked r=1,2 equations, absolute irreducibility inputs, and both separating rays.
+Running verify_sextic_one_cusp_three.py
+Verified marked r=1,2 equations, absolute irreducibility inputs, and both separating rays.
+Verified third-order marked incidence, degree-20 elimination and mod-5 certificates.
+Running verify_U_one_nonimmersion.py
+U=1: the equal-curve solution is B; every other height-contact candidate
+of order at least five in this chart is immersed at every finite parameter.
+All 27 SHA-256 checksums matched.
+Running verify_all_sextic_contact.py
+Open chart: final resultant degrees 198, 251; GCD X^21(4X+3)^6.
+Checked U=1, U=-1/3, p=0 and 4p^2=-3.
+At 4p^2=3 the equations force V=0.
+V=0, C!=0 forces U=1, hence C=0, a contradiction.
+Even stratum: resultant GCD (U-1)^10; sharp finite order 7.
+All normalised sextic charts checked; sharp order 7 for distinct curves.
+Running verify_cusp_index_compatibility.py
+Checked 1575 finite arithmetic samples, the exact four-cusp example, and the degree bound.
+Running verify_dstar_paired_meridians.py
+Verified one simple crossing, the marked positive ray, and both off-axis collisions.
+Verified the signed gap coefficient 1/72 for the two marked heights.
+Running verify_even_seven_marked_ray.py
+Verified all crossing signs, degree-15 cutoff, and seven strict negative signs.
+Verified the real ray and mod-11 irreducibility of the degree-seven parameter polynomial.
+Running verify_fifth_residual.py
+Weighted bounds and nonimmersed fifth-order family verified.
+Running verify_real_ray_31.py
+Contraction test passed. U lies in (-1,0), V positive, c_7 nonzero.
+Discriminant positive on [0.35,infinity).
+Unique simple positive-ray crossing with t between 0.61 and 0.62.
+Running verify_seven_orbits.py
+Local quotient by the seventh power: 462 - 414 = 48.
+1985 pivot rows, 47 minimal leading terms, at most 187 standard monomials.
+U relation: degrees 1 + 16 + 7 + 31. Degree 31 irreducible modulo 29.
+Running verify_sextic_contact_five.py
+Fourth-contact equations, irreducibility witnesses, exceptional charts, escape and immersion checks passed.
+Fifth-contact principal and even curves, exceptional loci and escaping slices verified.
+Running verify_sextic_contact_four.py
+Fourth-contact equations, irreducibility witnesses, exceptional charts, escape and immersion checks passed.
+All 22 SHA-256 checksums matched.
+Running verify_companion_Taylor_normal_form.py
+Taylor coefficients and the four quadratic strata checked over Q(A,b,c).
+m=1, Delta=1: deg R=34
+m=1, Delta=t: deg R=36
+m=1, Delta=t**2 + 1: deg R=36
+m=1, Delta=t**2 + 2*t - 2: deg R=35
+m=1, Delta=t**2: deg R=34
+m=1, Delta=-2*t**2: deg R=30
+m=2, Delta=t**2 + 2: deg R=72
+Running verify_cyclic_chart_cusps.py
+Verified 5 arithmetic tables, Euler count, Jacobian, finite fiber, and cyclic invariance.
+Running verify_degree_six_immersed_contact.py
+Verified Laurent coefficients, elimination, three separating families, and an immersed r=3 example.
+Running verify_linear_first_order_companions.py
+Verified ordinary and (2,5) cusp jets, including all eight exceptions.
+Verified infinity resultant over the rationals and modulo 7.
+Running verify_sextic_contact_bounds.py
+Even stratum: resultant GCD (U-1)^10; sharp finite order 7.
+Affine-remainder stratum: both generic and exceptional charts checked; sharp order 5.
+Running verify_simple_contact_clusters.py
+m=1, degrees=(6,9), resultant degree=36
+m=2, degrees=(12,18), resultant degree=73
+m=3, degrees=(18,27), resultant degree=110
+m=4, degrees=(24,36), resultant degree=147
+m=5, degrees=(30,45), resultant degree=184
+m=6, degrees=(36,54), resultant degree=221
+mutual substitution, slopes 1 and 2: 36
+mutual substitution, slopes 1 and -1: 27
+Running verify_torus_branch_degree.py
+Verified five rows, five local models, and the quotient invariance.
+All SHA-256 checksums matched.
+Sample passes. Reduced derivative resultant = 41472.
+Three-parameter family passes over Q(a,b,c,s).
+Degrees after a nonzero vertical shift and after first-order correction: 37 34
+Reference coefficients: [1, -9/10, 3/8]
+Matching cubic root: eta=1. Coefficient of a^2/s^3: 3/8.
+Critical values of f: (0, 40, 16, 256, -8192)
+0: deg(discriminant)=43, cusps=0, folds=5, nodes=19
+1: deg(discriminant)=43, cusps=1, folds=4, nodes=18
+2: deg(discriminant)=43, cusps=2, folds=3, nodes=17
+3: deg(discriminant)=43, cusps=3, folds=2, nodes=16
+4: deg(discriminant)=43, cusps=4, folds=1, nodes=15
+5: deg(discriminant)=43, cusps=5, folds=0, nodes=14
+Escape identity, differential identity and second/third derivatives verified.
+Different squared shifts separate at order s^-3; opposite shifts at s^-9.
+quartic fibers: two double H values, two simple H values; both contacts transverse
+first/second node discs and each required free word verified (lassos 2,3,4)
+Verified Artin relations, commuting pairs, and both final exponent equations.
+Verified the three-cycle counterexample to the weaker support test.
+Rebuilt the full 5115-piece certificate and matched every field.
+Verification complete.
+Verification complete.
+Verification complete.
+Verification complete.
+Verification complete.

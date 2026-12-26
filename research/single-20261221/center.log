@@ -1,0 +1,10 @@
+p, recurrence 3 (4, 4, 1)
+p, recurrence 5 (8, 12, 6, 1)
+p, recurrence 7 (16, 32, 24, 8, 1)
+p, recurrence 9 (32, 80, 80, 40, 10, 1)
+p, recurrence 11 (64, 192, 240, 160, 60, 12, 1)
+100 recurrences; 11 independent diagonal projections
+coefficients before and after changing the center: p=3..23 odd
+nonzero effective pole: zero of G880a checked with symbolic data
+power and leading term transport 59 parameter pairs
+OK

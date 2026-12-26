@@ -1,0 +1,4 @@
+Scaled equation including mixed terms verified
+Critical residue identity verified
+Bounded F3 checks {'homogeneous': 88, 'endpoint': 666, 'b0': 2}
+Unrestricted P_1 in homogeneous test and degree-nine boundary passed

@@ -1,0 +1,111 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 分歧支的局部实现与根分裂},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}分歧支的局部实现与根分裂}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{1mm}
+{\large\color{pine}二维雅可比猜想研究\quad 2026 年 12 月 14 日第三卷\par}
+\vspace{5mm}
+{\Huge\bfseries\color{ink} 分歧支的局部实现与根分裂\par}
+\vspace{5mm}
+{\Large 有限判定、几何次数与伴随分量的共同经线\par}
+\vspace{6mm}
+{\color{pine}\hrule height 1pt}
+\vspace{5mm}
+\begingroup\small
+设 $F$ 为复平面上雅可比行列式为非零常数的多项式映射。
+沿逃向无穷的源点列所得的全部有限像极限组成非固有值集。
+本卷研究其奇异像支、局部覆盖次数和指定分量的拓扑限制。
+一般二维雅可比猜想仍未解决。
+
+\medskip
+\noindent\textbf{局部判定。}
+在光滑统一化上，把横向解析存在问题化为有限个 Laurent 系数条件。
+切片方程各次根分裂的标号沿树严格下降。
+由此固定目标重数和横向指数后，可以限制边界标记次数，并给出有限判定。
+两类秩一切片都能实现指定的收敛目标支。
+
+\medskip
+\noindent\textbf{全局限制。}
+在前卷的边界几何和求和公式下，若同一非固有值分量上有 $h\ge1$
+个不同正规化参数的重数为四、首特征指数为十，则几何次数至少 $9+17h$。
+这一假设未从一般反例推出。
+
+\medskip
+\noindent\textbf{指定曲线。}
+末两章固定 $B=(s^6+s^2,s^9+3s^5/5)(\mathbb C)$。
+整数证书验证十二次局部解与六次射线符号。
+经线输送、边界几何及根分裂的论证为手证。Lean 只核验四条算术推论。
+章节间符号按各自的局部约定使用。\par
+\endgroup
+\begingroup
+\small
+\let\clearpage\relax
+\tableofcontents
+\endgroup
+\mainmatter
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\begingroup
+\linespread{1.23}\selectfont
+\input{part8}
+\par\clearpage
+\endgroup
+\input{part9}
+\chapter*{引用与复算索引}
+\markboth{引用与复算索引}{引用与复算索引}
+\noindent 本文与程序均位于仓库 \texttt{research/slices-20261214}。
+第一至四、七、八章的局部推导可直接对满足第一章假设的有限解析芽使用。
+以下列出跨卷依赖，程序不能替代这些输入。\par
+\section*{局部与全局几何}
+局部记号取自仓库前卷，见 \texttt{research/contact-20261214}。
+其中 \texttt{general.md}、
+\texttt{corank.md} 和 \texttt{realization.md} 分别给出 C1--C5、C6、C7。
+由 Keller 映射得到局部输入的证明沿用仓库旧卷。
+从 \texttt{baseline/prior-source} 内的第四阶工程起，每次进入下一层
+\texttt{prior-source}。第四层的 \texttt{JC-plane-cyclic-chart-cusps.md}
+第一节说明循环商图。第五层的 \texttt{JC-plane-immersed-branches.md}
+式 (1) 给出边界次数求和。第二个文件还解释了局部次数差非负，
+允许有光滑分析支和横向指数为一的其他边界。
+
+解消链的输入见
+\href{https://www.math.univ-toulouse.fr/~orevkov/jc86.pdf}{\textcolor{pine}{S.~Yu.~Orevkov,
+On three-sheeted polynomial mappings of the complex plane}}，
+引理 2.1 和引理 4.2。循环商收缩见
+\href{https://www.numdam.org/item/AFST_2014_6_23_4_797_0.pdf}{\textcolor{pine}{Favre--Ruggiero，
+第 5.1 节，第 812 页}}。这些文献输入的适用范围仍按前卷 C0 处理。
+\section*{伴随分量}
+第九章对应前卷 \texttt{degree12.tex}、\texttt{seeds.txt}。
+第十章接续 \texttt{companions.md} 及 \texttt{companions\_extra.md}。
+第三层旧工程中的 \texttt{paired-move.md} 提供局部分块、
+三个指定结点和有限区域拼合的输入。同层的七阶分类及射线证书的具体文件名
+列于前卷多穿孔盘主文。两个拓扑章节均以这些输入成立为条件。
+\section*{核验入口}
+仓库根目录下运行
+\texttt{python -B research/slices-20261214/verify.py}。
+另用同一版本的 Lean 与 Mathlib 检查 \texttt{Arithmetic.lean}。
+证书范围、前卷逐层核对、日志和工具版本见 \texttt{research/VERIFICATION.md}。
+阅读最新状态时以 \texttt{research/STATUS.md} 与命题依赖表为准。
+\end{document}
