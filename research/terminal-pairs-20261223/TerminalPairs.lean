@@ -311,6 +311,61 @@ theorem rational_lift {K : Type*} [CommRing K] (s x y t k q : K)
 
 end Inverses
 
+section Projections
+
+theorem short_residue (a b T : ℤ) (hlo : -T < a-b) (hhi : a-b < T)
+    (hd : T ∣ a-b) : a=b := by
+  obtain ⟨n,hn⟩ := hd
+  have ht : 0 < T := by omega
+  rcases lt_trichotomy n 0 with he | he | he
+  · have h1 := mul_le_mul_of_nonneg_left (show n ≤ -1 by omega) ht.le
+    nlinarith
+  · rw [he, mul_zero] at hn
+    omega
+  · have h1 := mul_le_mul_of_nonneg_left (show 1 ≤ n by omega) ht.le
+    nlinarith
+
+theorem convolution_lift (a b r h T : ℤ)
+    (ha : -r ≤ a ∧ a ≤ r) (hb : -r ≤ b ∧ b ≤ r)
+    (hr : 2*r ≤ h) (ht : h < T) (he : T ∣ a-b) : a=b :=
+   short_residue a b T (by omega) (by omega) he
+
+theorem slice_projection (v w p : ℤ) (hv : 1 ≤ v ∧ v < p)
+    (hw : 1 ≤ w ∧ w < p) (he : p ∣ v-w) : v=w :=
+   short_residue v w p (by omega) (by omega) he
+
+theorem matrix_binary (a b c d : ℤ) (ha : 0 ≤ a ∧ a ≤ 1)
+    (hb : 0 ≤ b ∧ b ≤ 1) (hc : 0 ≤ c ∧ c ≤ 1) (hd : 0 ≤ d ∧ d ≤ 1)
+    (he : a-b=c-d) (h : a ≠ b) : a=c ∧ b=d := by omega
+
+theorem coprime_sizes (P Q u v : ℕ) (hg : P.Coprime Q)
+    (he : u*Q+v*P=P*Q) (hu : 0<u) (hb : u<P) : False := by
+  have hd : P ∣ u*Q := by
+    have he1 : P ∣ u*Q+v*P := by rw [he]; exact dvd_mul_right P Q
+    exact (Nat.dvd_add_left (dvd_mul_left P v)).mp he1
+  exact (not_le.mpr hb) (Nat.le_of_dvd hu (hg.dvd_of_dvd_mul_right hd))
+
+theorem gcd_cutoff (m L k c i j : ℤ)
+    (hm : L*m ≤ c-1) (hl : 0 < L) (hk : k=2*c-1)
+    (hj : k < (i+1)*L) (hp : 0 < c)
+    (h : j ≤ m) : j ≤ i := by
+  by_contra! hc
+  have h0 := mul_le_mul_of_nonneg_left (show i+1 ≤ m by omega) hl.le
+  nlinarith
+
+theorem cross_terms {K : Type*} [CommRing K] (a b c d : K) :
+    (a+b)*(c+d)-a*c-b*d=a*d+b*c := by ring
+
+theorem descent_scaling (a t D S T j : ℚ) (ha : a ≠ 0) :
+    (a*t)/(a*D)*(a*S*(a*T)/(a*j))=a*(t/D*(S*T/j)) := by
+  by_cases hD : D=0
+  · simp [hD]
+  by_cases hj : j=0
+  · simp [hj]
+  field_simp
+
+end Projections
+
 #print axioms endpoint_layer
 #print axioms no_resonance
 #print axioms linearized
@@ -354,5 +409,13 @@ end Inverses
 #print axioms inverse_exchange
 #print axioms fourth_factor
 #print axioms rational_lift
+#print axioms short_residue
+#print axioms convolution_lift
+#print axioms slice_projection
+#print axioms matrix_binary
+#print axioms coprime_sizes
+#print axioms gcd_cutoff
+#print axioms cross_terms
+#print axioms descent_scaling
 
 end TerminalPairs
