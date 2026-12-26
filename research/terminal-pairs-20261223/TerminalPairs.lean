@@ -365,6 +365,45 @@ theorem descent_scaling (a t D S T j : ℚ) (ha : a ≠ 0) :
   field_simp
 
 end Projections
+section HigherOrder
+
+theorem root_move (D n a b e W : ℚ)
+    (hb : D*b=D*(D+1)*a^2/2+a*e-W) :
+    D*(b+(n-1)*a^2/2)=D*(D+n)*a^2/2+a*e-W := by
+  linear_combination hb
+
+theorem lower_pair_weight (D n r t : ℚ) (hr : 0 < r) (ht : 0 < t) :
+    (D+n)/(2*r*t)+(1/r+1/t)/2-D*(1/r+1/t)/(2*(r+t))=
+       (n+r+t)/(2*r*t) := by
+  have hrt := add_pos hr ht
+  field_simp
+  ring
+
+theorem upper_pair_weight (D n r t : ℚ) (hr : 0 < r) (ht : 0 < t) :
+    (D+n)/(2*r*t)+(1/r+1/t)/2=(n+r+t+D)/(2*r*t) := by
+  field_simp
+  ring
+
+theorem mixed_difference (a b c d r P T : ℤ)
+    (ha : -r ≤ a ∧ a ≤ r) (hb : -r ≤ b ∧ b ≤ r)
+    (hc : -r ≤ c ∧ c ≤ r) (hd : -r ≤ d ∧ d ≤ r)
+    (hr : 2*r ≤ P-1) (ht : 2*(P-1) < T)
+    (he : T ∣ a-b-c+d) : a-b-c+d=0 := by
+  exact short_residue (a-b-c+d) 0 T (by omega) (by omega) (by simpa using he)
+
+theorem pole_pair (a b r t : ℕ) (ha : 0 < a) (hb : 0 < b)
+    (hr : r=0 ∨ r=a) (ht : t=0 ∨ t=b)
+    (he : a+b ≤ r+t) : r=a ∧ t=b := by omega
+
+theorem tensor_coeff (a b d : ℤ) (P : ℤ) (hp : Prime P)
+    (ha : ¬ P ∣ a) (hb : ¬ P ∣ b) (hd : ¬ P ∣ d) :
+    ¬ P ∣ a*b*d := by
+  intro h0
+  rcases hp.dvd_or_dvd h0 with h1 | h2
+  · exact (hp.dvd_or_dvd h1).elim ha hb
+  · exact hd h2
+
+end HigherOrder
 
 #print axioms endpoint_layer
 #print axioms no_resonance
@@ -417,5 +456,11 @@ end Projections
 #print axioms gcd_cutoff
 #print axioms cross_terms
 #print axioms descent_scaling
+#print axioms root_move
+#print axioms lower_pair_weight
+#print axioms upper_pair_weight
+#print axioms mixed_difference
+#print axioms pole_pair
+#print axioms tensor_coeff
 
 end TerminalPairs

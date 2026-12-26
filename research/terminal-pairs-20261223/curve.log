@@ -1,0 +1,5 @@
+D 27 three sizes, all indices 1..D-1 agree
+D 35 three sizes, all indices 1..D-1 agree
+D, prime, image of primitive root, s: 1001 2003 25 6
+common first variation mod p [1316, 1138, 1940, 465, 1227, 25]
+quadratic coefficient differences mod p [1561, 884, 950, 1438, 1307, 958]
