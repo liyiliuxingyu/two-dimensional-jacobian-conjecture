@@ -1,5 +1,17 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第四十七卷 · 终点分离与反演参数
+
+[中文论文，95 页](research/terminal-pairs-20261223/book.pdf) · [排版源](research/terminal-pairs-20261223/book.tex) · [证明依赖](research/PROOF_DEPENDENCIES.md) · [复算](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
+
+**一般二维雅可比猜想仍未解决。** 本卷在两个高重底值均首次分裂为 (1,2c−1)、没有低重根的图上得到以下必要条件。
+
+- 严格宽度下，L>1 或 4≤c≤2000000 或 c 充分大时，反演参数 η 必为一。分别见 [G1889](research/terminal-pairs-20261223/two47.md)、[G1901](research/terminal-pairs-20261223/twomillion47.md)、[G1900](research/terminal-pairs-20261223/finite47.md)。渐近起点未知。
+- 对每个固定 c，若 2(c−1)²−1 有大于 2c−1 的素因子，则所有反演下宽度参数 r₀ 只有有限种可能。满足宽度参数有限性的高度集合的下自然密度至少为一半，见 [G1884](research/terminal-pairs-20261223/both47.md)、[G1880](research/terminal-pairs-20261223/density47.md)。还有[次数比较](research/terminal-pairs-20261223/explicit47.md)和[按素因子分解](research/terminal-pairs-20261223/threefactors47.md)的判据。仍允许孤立正参数。
+- 脱离双底值图，[G1917](research/terminal-pairs-20261223/criterion47.md) 给出一元方程族在指定次数、长度范围的充要条件。[G1920](research/terminal-pairs-20261223/touch47.md) 给出一阶变化无法分开的两组子集，[G1929](research/terminal-pairs-20261223/residue47.md) 以二阶变化排除一类素数周期。
+
+当前分支 research/20261223-terminal-pairs 接续 PR #45。在仓库根运行 python -B research/terminal-pairs-20261223/replay47.py。
+
 ## 第四十六卷 · 端点共振与分圆特化
 
 [中文论文，92 页](research/critical-axis-20261223/book.pdf) · [排版源](research/critical-axis-20261223/book.tex) · [依赖](research/PROOF_DEPENDENCIES.md) · [验证](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)

@@ -1,5 +1,13 @@
 # 下一轮起点
 
+## 第四十七卷之后 · 2026-12-26
+
+从 research/20261223-terminal-pairs 的最新可复核提交接续。读 [AGENTS](../AGENTS.md)、[依赖](PROOF_DEPENDENCIES.md)、[验证](VERIFICATION.md)与 [G1931](./terminal-pairs-20261223/audit47.md)。
+
+- 路线 A 复核 G1886–1889 的早层转移、G1896–1899 的逆元和、G1913–1916 的重复素因子和 G1922 的三种分界权。用原方程与卷积两种算法核对二阶差，特别注意 P 的高次幂。
+- 路线 B 先取 [G1930](./terminal-pairs-20261223/otherperiod47.md) 的剩余最小周期 pq。分别处理 P 大于、小于 pq，在足够长的行区间上重做 G1870–1872 的切片差。回到正参数时保留 G1804–1806 的分数次空缺。并行核查一般无穷远图中的匹配分量与高次伴随分量。
+- 路线 C 以任意 Keller 对的有限正规化、目标代数与非固有曲线为起点，避免预设两个底值。另可对 G1903 在 θ=0 或 θ=l/m 的退化重新分析尺度和分支。任何结论都要标明是否使用了固定图。
+
 ## 第四十六卷之后 · 2026-12-23
 
 从 research/20261223-critical-axis 最新可复核提交接续。读 [AGENTS](../AGENTS.md)、[依赖](PROOF_DEPENDENCIES.md)、[验证](VERIFICATION.md)、[G1832](./critical-axis-20261223/dependence46.md) 与 [G1841](./critical-axis-20261223/evidence46.md)。

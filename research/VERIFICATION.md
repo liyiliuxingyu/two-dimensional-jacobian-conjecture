@@ -1,5 +1,15 @@
 # 验证记录 · 2026-12-14
 
+## 第四十七卷 · 2026-12-26
+
+在仓库根运行 python -B research/terminal-pairs-20261223/replay47.py。Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 及相配 Mathlib，开启断言。
+
+- [重放记录](./terminal-pairs-20261223/replay.log)比对 [11 个程序](./terminal-pairs-20261223/verify.log)与 [57 条 Lean 声明](./terminal-pairs-20261223/lean.log)。[形式化源码](./terminal-pairs-20261223/TerminalPairs.lean)仅涉及局部代数、整数界、投影及二阶权等。没有证明占位或自添公理，整卷手证未全部形式化。
+- [开区间覆盖](./terminal-pairs-20261223/cover.log)以整数交叉相乘。[逐高度](./terminal-pairs-20261223/pole.log)与[独立低阶及高精度递推](./terminal-pairs-20261223/leading.log)核对 G1889–1902。有限范围与渐近证明分别记录。
+- [二阶变分](./terminal-pairs-20261223/curve47.py)直接解微分方程并对照卷积。[辅助素数](./terminal-pairs-20261223/isolate.log)验证 27462 个余项。有限算例只用于列出的命题。
+- 重跑第四十六卷常规验证。[历史串联摘要](./terminal-pairs-20261223/previous.log)按上卷所存前序记录和本轮复算结果生成，未重跑全部历史可选长算例。
+- 从各节 Markdown 用 make_chapters.py 生成正文。XeLaTeX 编译，SOURCE_DATE_EPOCH=1797951600。[中文论文](./terminal-pairs-20261223/book.pdf) 95 页，检查目录、章节、缺字、溢出与抽样排版。
+
 ## 第四十六卷 · 2026-12-23
 
 运行 python -B research/critical-axis-20261223/replay46.py。使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 及相配的 Mathlib，开启断言。

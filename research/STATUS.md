@@ -1,5 +1,14 @@
 # 续研记录
 
+## 第四十七卷 · 2026-12-26
+
+从 3955c9b 接续至 research/20261223-terminal-pairs。[论文](./terminal-pairs-20261223/book.pdf) G1842–1931。没有一般证明或反例。
+
+- Q46.3 在 η=1 时得到解答。[G1846](./terminal-pairs-20261223/distinct47.md) 证明终点首式必不同，[G1848](./terminal-pairs-20261223/remove47.md)、[G1849](./terminal-pairs-20261223/half47.md) 给公共截断长度与覆盖一半的充分条件。允许 r₀=0。严格宽度且 η≠1 时首式相同须另用 [G1877](./terminal-pairs-20261223/radial47.md)。
+- Q46.2 的一个替代方向已推进。覆盖实区间的检验见 [G1866](./terminal-pairs-20261223/bounds47.md)，高度范围见 [G1867](./terminal-pairs-20261223/explicit47.md)。未处理所有小素位上的合并与降次。
+- 严格宽度下，[G1889](./terminal-pairs-20261223/two47.md) 排除 L>1 且 η≠1。其余由 [G1900](./terminal-pairs-20261223/finite47.md)、[G1901](./terminal-pairs-20261223/twomillion47.md) 处理充分大及二百万以内的高度。没有推出 r₀=0 时 η=1。
+- 一元方程在 [G1917](./terminal-pairs-20261223/criterion47.md) 下参数集有限当且仅当 gcd(m,D)≤s。首个未处理的交叉周期见 [G1930](./terminal-pairs-20261223/otherperiod47.md)。这些结论仍依赖无限参数假设，Q46.1 和 Q46.4 保留。
+
 ## 第四十六卷 · 2026-12-23
 
 从 3dda604 接续至 research/20261223-critical-axis。[论文](./critical-axis-20261223/book.pdf) G1755–1841。一般猜想仍开放。
