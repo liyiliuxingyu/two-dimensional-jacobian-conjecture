@@ -619,6 +619,43 @@ theorem distinct_slopes_three (i j r n : ℤ)
     omega
   · linear_combination -i*hf - 12*he
 
+theorem width_change (j f u v M J L t W V D N : ℤ)
+    (hw : W = j*M-f*J) (hv : V = u*M-v*J)
+    (hd : D = j*v-f*u) (hm : M = L+v*t) (hn : N = J-u*t) :
+    f*V = v*W-D*M ∧ j*L-f*N = W-D*t ∧
+    v*(j*L-f*N) = f*V+D*L := by
+  rw [hw, hv, hd, hm, hn]
+  constructor
+  · ring
+  constructor <;> ring
+
+theorem step_drop (v f D L V W t : ℤ)
+    (hv : 0 < v) (hf : 0 < f) (hd : 0 < D)
+    (hl : 0 ≤ L) (hV : 0 < V) (he : v*(W-D*t) = f*V+D*L) :
+    D*t ≤ W-1 := by
+  have hg : 0 < v*(W-D*t) := by
+    rw [he]
+    exact add_pos_of_pos_of_nonneg (mul_pos hf hV) (mul_nonneg hd.le hl)
+  by_contra h
+  have := mul_nonpos_of_nonneg_of_nonpos hv.le (show W-D*t ≤ 0 by omega)
+  omega
+
+theorem second_width (j f : ℤ)
+    (hj : 2 ≤ j) (hl : j < f) (hf : f ≤ 3) :
+    j = 2 ∧ f = 3 := by omega
+
+theorem mass_fifteen (M W m : ℤ)
+    (he : W = 2*M-3*(M-6)) (hw : W = 3 ∨ W = 6)
+    (hm : W < m) (hs : 3*m ≤ M) :
+    W = 3 ∧ M = 15 ∧ (m = 4 ∨ m = 5) := by omega
+
+theorem profile_bound (B s t n : ℤ)
+    (hb : B = 15*t+3*n) (hs : B = 6*(s+1)) (ht : 0 < t) :
+    (s ≤ 3*t ↔ n ≤ t+2) ∧ (s ≤ 3*t → t+n-1 ≤ s) := by omega
+
+theorem other_zero (j f M : ℤ) (he : f*(2*M-3) = j*M-6*j) :
+    (j-2*f)*(M-6) = 9*f := by linear_combination -he
+
 #print axioms active_euler
 #print axioms active_genus
 #print axioms active_projection
@@ -675,5 +712,11 @@ theorem distinct_slopes_three (i j r n : ℤ)
 #print axioms four_width_two
 #print axioms distinct_slopes_two
 #print axioms distinct_slopes_three
+#print axioms width_change
+#print axioms step_drop
+#print axioms second_width
+#print axioms mass_fifteen
+#print axioms profile_bound
+#print axioms other_zero
 
 end LocalFibres
