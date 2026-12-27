@@ -29,6 +29,7 @@ parser.add_argument("--direct", action="store_true", help="G947 polynomial deter
 parser.add_argument("--eliminate", action="store_true", help="G974 polynomial elimination, 55 columns (long)")
 parser.add_argument("--isolate", action="store_true", help="G996 row normalization over Z[m] (long)")
 parser.add_argument("--extended", action="store_true", help="also repeat the shear certificate r=41..128")
+parser.add_argument("--independent", action="store_true", help="recheck all G2705 prime witnesses in scalar arithmetic")
 args = parser.parse_args()
 os.environ["PYTHONUTF8"] = "1"
 os.environ["SYMPY_GROUND_TYPES"] = "python"
@@ -47,6 +48,9 @@ def check(folder, log, cmd):
     return actual
 
 
+if args.independent:
+    check(here, "independent.log", python + [here / "inequalities54.py","--full"])
+    check(here, "auditpairs.log", python + [here / "auditpairs54.py"])
 if args.matrix:
     for name in ("rank","border"):
         check(matrices, name+"large.log", python + [matrices / (name+"28.py"),"--large"])

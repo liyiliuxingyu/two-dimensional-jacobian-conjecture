@@ -1,0 +1,4 @@
+small direct modular gcd 17726 prime 4294967291
+large rows 6488 pairs 74639453 scalar comparisons 5267
+first successful prime index and counts [(1, 74602778), (2, 34145), (3, 2347), (4, 169), (5, 12), (6, 2)]
+All bounded pairs verified.

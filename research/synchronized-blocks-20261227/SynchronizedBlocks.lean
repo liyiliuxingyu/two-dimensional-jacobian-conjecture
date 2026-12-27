@@ -575,6 +575,102 @@ theorem power_obstruction {P : K[X]} {x : K} (n : ℕ) (hx : P.eval x = 0) :
 
 end Poles
 
+
+section Pairing
+
+variable {K : Type*} [Field K]
+
+/-- G2699: a relation and its inverse-character companion, after reduction. -/
+theorem reciprocal_sign {x y a b : K} (hx : x ≠ 0) (hy : y ≠ 0)
+    (r : a*x + b*y = 0) (s : a*x⁻¹ + b*y⁻¹ = 0) :
+    a=b ∨ a= -b := by
+  have t : a*y+b*x = 0 := by
+    field_simp at s
+    linear_combination s
+  have h : (a-b)*(a+b)*x=0 := by
+    linear_combination a*r-b*t
+  rcases mul_eq_zero.mp ((mul_eq_zero.mp h).resolve_right hx) with e|e
+  · exact Or.inl (sub_eq_zero.mp e)
+  · exact Or.inr (eq_neg_of_add_eq_zero_left e)
+
+theorem reciprocal_denominators {x y a b : K} (hx : x ≠ 0) (hy : y ≠ 0)
+    (r : a⁻¹*x + b⁻¹*y = 0) (s : a⁻¹*x⁻¹ + b⁻¹*y⁻¹ = 0) :
+    a=b ∨ a= -b := by
+  rcases reciprocal_sign hx hy r s with e|e
+  · exact Or.inl (inv_injective e)
+  · rw [← inv_neg] at e
+    exact Or.inr (inv_injective e)
+
+/-- If the two denominators reduce to opposite or equal units, a square divides. -/
+theorem sum_square {a b e : ℤ} (h : e ∣ a+b) :
+    e^2 ∣ e*a + e*b := by
+  obtain ⟨x,hx⟩ := h
+  refine ⟨x,?_⟩
+  rw [← mul_add,hx,pow_two,mul_assoc]
+
+theorem diff_square {a b e : ℤ} (h : e ∣ a-b) :
+    e^2 ∣ e*a - e*b := by
+  obtain ⟨x,hx⟩ := h
+  refine ⟨x,?_⟩
+  rw [← mul_sub,hx,pow_two,mul_assoc]
+
+theorem same_small_square {p a b : ℕ} [Fact p.Prime]
+    (ha : 2*a < p) (hb : 2*b < p)
+    (he : (a:ZMod p)^2 = (b:ZMod p)^2) : a = b := by
+  rcases sq_eq_sq_iff_eq_or_eq_neg.mp he with h|h
+  · have H := congrArg ZMod.val h
+    rw [ZMod.val_natCast_of_lt (by omega : a<p),
+      ZMod.val_natCast_of_lt (by omega : b<p)] at H
+    exact H
+  · have hz : ((a+b:ℕ):ZMod p)=0 := by rw [Nat.cast_add,h,neg_add_cancel]
+    have H := congrArg ZMod.val hz
+    rw [ZMod.val_natCast_of_lt (by omega : a+b<p),ZMod.val_zero] at H
+    omega
+
+end Pairing
+
+
+section Congruences
+
+variable {R : Type*} [CommRing R]
+
+theorem product_congruence {x y h e : R} (hx : x*e=1) (hh : h*e=x+y) (hy : y=0) :
+    h=x^2 := by
+  rw [hy,add_zero] at hh
+  linear_combination x*hh-h*hx
+
+theorem product_congruence_signed {x y h e s : R} (hy : y*e=1) (hh : h*e=x+s*y)
+    (hx : x=0) : h=s*y^2 := by
+  rw [hx,zero_add] at hh
+  linear_combination y*hh-h*hy
+
+theorem recover_cofactor {p a b : ℕ} [Fact p.Prime] {u h : ZMod p}
+    (hu : u ≠ 0) (ha : 2*a<p) (hb : 2*b<p)
+    (h1 : h=u*(a : ZMod p)^2) (h2 : h=u*(b : ZMod p)^2) : a=b :=
+  same_small_square ha hb (mul_left_cancel₀ hu (h1.symm.trans h2))
+
+theorem same_large_prime {p q a b c d : ℕ} [Fact p.Prime] [Fact q.Prime]
+    {u : ZMod q} {v : ZMod p} (hu : u ≠ 0) (hv : v ≠ 0)
+    (ha : 2*a<q) (hb : 2*b<p) (hc : 2*c<q) (hd : 2*d<p)
+    {h s e f : ℤ} (hh : h ≠ 0)
+    (qa : (h:ZMod q)=u*(a:ZMod q)^2) (qc : (h:ZMod q)=u*(c:ZMod q)^2)
+    (pb : (h:ZMod p)=v*(b:ZMod p)^2) (pd : (h:ZMod p)=v*(d:ZMod p)^2)
+    (he : h*e=p*a+s*(q*b)) (hf : h*f=p*c+s*(q*d)) : e=f := by
+  have ac := recover_cofactor hu ha hc qa qc
+  have bd := recover_cofactor hv hb hd pb pd
+  rw [ac,bd] at he
+  exact mul_left_cancel₀ hh (he.trans hf.symm)
+
+theorem uniform_large_bound {s x : ℚ} (h : (11:ℚ) ≤ x)
+    (h3 : s ≤ 3) (y : ℚ)
+    (ym : (s-1)/2 ≤ y) :
+    (745:ℚ)/100 < (1-s/9)*x + y - (23/10)*s/9 := by
+  have hr : (0:ℚ) ≤ (1-s/9)*(x-11) :=
+    mul_nonneg (by linarith) (by linarith)
+  linarith
+
+end Congruences
+
 #print axioms step_iterate
 #print axioms steps_from_zero
 #print axioms rectangular_obstruction
@@ -630,5 +726,15 @@ end Poles
 #print axioms pole_at_direction
 #print axioms two_distinct_values
 #print axioms power_obstruction
+#print axioms reciprocal_sign
+#print axioms reciprocal_denominators
+#print axioms sum_square
+#print axioms diff_square
+#print axioms same_small_square
+#print axioms product_congruence
+#print axioms product_congruence_signed
+#print axioms recover_cofactor
+#print axioms same_large_prime
+#print axioms uniform_large_bound
 
 end SynchronizedBlocks

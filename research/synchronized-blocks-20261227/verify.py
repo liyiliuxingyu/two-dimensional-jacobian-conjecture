@@ -16,7 +16,7 @@ if not __debug__:
 base=Path(__file__).resolve().parent
 os.environ["PYTHONUTF8"]="1"
 os.environ["SYMPY_GROUND_TYPES"]="python"
-checks=("sync","phase","joint","integer","families")
+checks=("sync","phase","joint","integer","families","pairs","inequalities")
 print("Python",platform.python_version(),"SymPy",sympy.__version__,
       "mpmath",mpmath.__version__,"python-flint",flint.__version__,"numpy",numpy.__version__,flush=True)
 for name in checks:
