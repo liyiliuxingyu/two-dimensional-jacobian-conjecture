@@ -6,7 +6,7 @@
 $$
  \begin{gathered}
   N=d(n+1)+2,\quad m=dn+2,\quad i+j=n+1,\quad h=mr+1,\\
-  a=mi,\quad b=mj-1,\quad p=ih,\quad q=jh-r,\quad
+  a=mi,\quad b=mj-1,\quad p=ih,\quad q=jh-r,\,
          K=a+b=Nn+1,\quad M=aq=bp+i .
  \end{gathered}
 $$
