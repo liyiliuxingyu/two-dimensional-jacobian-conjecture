@@ -1,0 +1,5 @@
+G2339 checked r in [1,32767] with both signs.
+Square values of 3r+3: 104
+Removed the unique nonzero c=1 solution only for (r,u)=(2,-3).
+Successful prime counts: [(101, 14615), (103, 7900), (107, 4510), (109, 2439), (113, 1464), (127, 897), (131, 413), (137, 218), (139, 139), (149, 77), (151, 47), (157, 16), (163, 16), (167, 12), (173, 1), (179, 2), (181, 1)]
+Coprime reductions: 65534
