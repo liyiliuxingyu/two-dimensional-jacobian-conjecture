@@ -1,0 +1,109 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 中间覆盖与矩形下降},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}中间覆盖与矩形下降}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第二十卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 中间覆盖与矩形下降\par}
+\vspace{5mm}
+{\Large 有限曲面、伴随分量与短边六的精确计算\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+取复仿射平面上的多项式对 $F=(U,V)$，假定雅可比行列式为非零常数。本卷从一般的函数域扩张及若干可反向构造的方程出发。记矩形归约后的共同顶点因子为 $(A,B)$，两项的顶点分别为 $p(A,B),q(A,B)$，其中 $A>B>0$，$p>q>1$ 互素。
+
+\medskip
+\noindent\textbf{一般中间域。}
+按中间曲面上方是否仍有仿射原像区分两类边界，得到推前和拉回的整数矩阵关系。对三次扩张，分析穿孔直线和光滑三次曲线的商。固定 $p,q$ 后若有反例，在 $A+B$ 最小者中，推导每个真中间域上方的扩张必须为循环扩张。
+
+\medskip
+\noindent\textbf{有限曲面。}
+对满足两图条件的多项式，求出分歧曲线、伴随分量的无穷端及有限交长。用单位根引理处理一般整数的首项相消。另给出开根后的置换群和全部中间域。
+
+\medskip
+\noindent\textbf{短边六。}
+独立复核四重组分裂、强制对合和逆图正则性。对三十重根的甲行，求出首项五次方程及各层唯一性，用两个素域上的子式在特征零中排除 $1\le r\le8$。
+
+\medskip
+\noindent\textbf{证据范围。}
+G 表示在列明前提下给出了推导，包含待独立复查的手证。Q 表示未决问题。有限计算及形式化只覆盖指定步骤。尚无一般证明或真实反例。
+
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.93}\selectfont\tableofcontents\endgroup
+\mainmatter
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\begingroup\small\input{part9}\clearpage\endgroup
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\begingroup\small\input{part20}\clearpage\endgroup
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\begingroup\small\input{part25}\clearpage\endgroup
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\begingroup\small\input{part34}\clearpage\endgroup
+\begingroup\small\input{part35}\clearpage\endgroup
+\backmatter
+\chapter*{外部输入与复算}
+\addcontentsline{toc}{chapter}{外部输入与复算}
+\section*{外部输入及对照}
+原边界的循环图与单支性，参阅
+\href{https://www.math.univ-toulouse.fr/~orevkov/jc86.pdf#page=2}{\textcolor{pine}{Orevkov，引理 2.1 与第 5 节}}。目标参数次数比见
+\href{https://www.impan.pl/shop/en/publication/transaction/download/product/85283#page=2}{\textcolor{pine}{Nguyen Van Chau，定理 1}}。
+
+仿射直线嵌入使用
+\href{https://arxiv.org/abs/1405.5391}{\textcolor{pine}{Abhyankar–Moh–Suzuki 定理}}。仿射曲面上的纤维化存在性及局部平凡性可对照
+\href{https://arxiv.org/pdf/1408.1328#page=1}{\textcolor{pine}{Dubouloz 与 Kishimoto，导言}}和
+\href{https://arxiv.org/pdf/2002.12838#page=2}{\textcolor{pine}{Dubouloz，命题 3}}。从可能的完备底转到仿射底另用第十八卷 G239–241 的论证。
+
+置换群结论可对照
+\href{https://arxiv.org/pdf/1209.5169#page=2}{\textcolor{pine}{Jones，推论 1.3}}。光滑三次曲线的显式商可对照
+\href{https://math.colgate.edu/~integers/w108/w108.pdf#page=3}{\textcolor{pine}{Groen 与 Top，第 2.1 节}}。本卷分别给出所用条件下的论证。
+
+\section*{如何核验}
+在仓库根运行 \texttt{python -B research/contact-20261220/replay20.py}，按验证说明配置 Python、FLINT、NumPy、Lean 与 Mathlib。用 \texttt{--large} 加入 $r=8$ 大矩阵，用 \texttt{--previous} 递归核验第十至第十九卷的常规输出。程序和实测记录保存在本卷目录，正文源文件保留到前卷的相对链接。
+
+\medskip
+\texttt{Contacts.lean} 列出 79 个命题的实际公理依赖。它覆盖 G328 的整系数原函数和单位根结论、G340 的四行整数筛选、G341 的代数恒等式以及 G344–346 所用的多项式迭代次数界等。几何输入、换底和域格仍为手证。任何依赖被推翻时，应按卷末说明重新开放对应候选。
+\end{document}

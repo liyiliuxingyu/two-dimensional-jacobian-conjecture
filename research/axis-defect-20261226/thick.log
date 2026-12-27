@@ -1,0 +1,43 @@
+binomial lattice cases 2184
+two cusps: s, rho, tau 1 (1, 4) (2, 5)
+two cusps: s, rho, tau 2 (2, 8) (4, 10)
+two cusps: s, rho, tau 3 (3, 12) (6, 15)
+two cusps: s, rho, tau 4 (4, 16) (8, 20)
+six: g, rho, tau 3 30 60
+six: g, rho, tau 5 60 120
+six: g, rho, tau 7 90 180
+six: g, rho, tau 9 120 240
+six: g, rho, tau 11 150 300
+six: g, rho, tau 15 210 420
+seven: g, m, h, rho, tau 4 1 4 45 90
+seven: g, m, h, rho, tau 4 2 2 35 63
+seven: g, m, h, rho, tau 5 1 5 65 130
+seven: g, m, h, rho, tau 8 1 8 126 252
+seven: g, m, h, rho, tau 8 2 4 108 209
+seven: g, m, h, rho, tau 9 1 9 147 294
+seven: g, m, h, rho, tau 9 3 3 111 208
+seven: g, m, h, rho, tau 10 1 10 168 336
+seven: g, m, h, rho, tau 10 2 5 149 291
+seven: g, m, h, rho, tau 12 1 12 210 420
+seven: g, m, h, rho, tau 12 2 6 190 373
+seven: g, m, h, rho, tau 12 3 4 171 328
+seven: g, m, h, rho, tau 12 6 2 127 219
+seven: g, m, h, rho, tau 15 1 15 273 546
+seven: g, m, h, rho, tau 15 3 5 233 452
+seven: g, m, h, rho, tau 18 1 18 336 672
+seven: g, m, h, rho, tau 18 2 9 315 623
+seven: g, m, h, rho, tau 18 3 6 295 576
+seven: g, m, h, rho, tau 18 6 3 237 439
+seven: g, m, h, rho, tau 24 1 24 462 924
+seven: g, m, h, rho, tau 24 2 12 441 875
+seven: g, m, h, rho, tau 24 3 8 420 826
+seven: g, m, h, rho, tau 24 6 4 360 685
+seven: g, m, h, rho, tau 36 1 36 714 1428
+seven: g, m, h, rho, tau 36 2 18 693 1379
+seven: g, m, h, rho, tau 36 3 12 672 1330
+seven: g, m, h, rho, tau 36 6 6 610 1185
+seven: g, m, h, rho, tau 42 1 42 840 1680
+seven: g, m, h, rho, tau 42 2 21 819 1631
+seven: g, m, h, rho, tau 42 3 14 798 1582
+seven: g, m, h, rho, tau 42 6 7 735 1435
+sevenfold jets verified 62

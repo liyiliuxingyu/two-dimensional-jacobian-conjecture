@@ -1,0 +1,5 @@
+groups [(-2, 1, 2), (1, 2, 4)] alpha 1/2 t through 18 moments 5 nonzero coefficients 79
+groups [(-2, 1, 2), (1, 2, 4)] alpha 7/2 t through 24 moments 5 nonzero coefficients 85
+groups [(-1, 2, 4), (1, 1, 4)] alpha 5/4 t through 24 moments 7 nonzero coefficients 126
+groups [(-3, 2, 3), (1, 1, 3), (2, 3, 3)] alpha 4/3 t through 21 moments 8 nonzero coefficients 136
+groups [(-4, 1, 2), (0, 2, 4), (4, 1, 2)] alpha 3/2 t through 19 moments 7 nonzero coefficients 80

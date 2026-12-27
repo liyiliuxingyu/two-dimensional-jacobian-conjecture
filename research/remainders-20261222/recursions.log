@@ -1,0 +1,4 @@
+G1599 check: cubic leading coefficient -m**3/3 right multiplier (j + 1)*(2*d*f*m + d*k - f*h)/d
+G1600 elimination o.k. including j=-1; degrees 6 or 5 from cubic and quadratic
+G1598 derivative cancellation o.k.
+G1595 and G1600: J=(p+2)N-1, terminal numerator 2K

@@ -1,0 +1,6 @@
+Exact rectangular chains 108 verified steps 850 longest 21
+first nonpolynomial x projection (3, 1, 2) 5 (0, -1)
+first nonpolynomial x projection (4, 2, 3) 11 (0, -2)
+first nonpolynomial x projection (6, 3, 5) 29 (0, -3)
+first nonpolynomial x projection (7, 4, 2) 13 (0, -4)
+All tests passed.

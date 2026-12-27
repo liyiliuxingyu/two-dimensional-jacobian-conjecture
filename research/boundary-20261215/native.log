@@ -1,0 +1,30 @@
+F37 update, panel and free-coordinate tests passed.
+layer 40 new 34 rank 28 basis 46 constraints 23
+layer 44 new 44 rank 41 basis 49 constraints 49
+s 6 D 44 rows 151 columns 151 constraints 49 temporary basis 49
+constraints sha256 603f5bddd03089687e73458f008c00d13337bc275a8c86ab7f689a7161e73b66
+rank 36 nullity 13 power 11 vanishes True
+layer 42 new 126 rank 107 basis 186 constraints 3
+layer 45 new 156 rank 148 basis 194 constraints 24
+layer 48 new 210 rank 202 basis 202 constraints 72
+layer 51 new 254 rank 251 basis 205 constraints 182
+layer 54 new 333 rank 331 basis 207 constraints 365
+s 7 D 54 rows 1609 columns 1410 constraints 365 temporary basis 207
+constraints sha256 1b817ed3deade6d6e68db9bae2ad71f1d0fb80d4f2642770453e742ff27cb187
+rank 200 nullity 7 power 18 vanishes True
+layer 40 new 372 rank 195 basis 1141 constraints 0
+layer 42 new 457 rank 274 basis 1324 constraints 0
+layer 44 new 559 rank 378 basis 1505 constraints 0
+layer 46 new 680 rank 511 basis 1674 constraints 0
+layer 48 new 823 rank 679 basis 1818 constraints 0
+layer 50 new 989 rank 889 basis 1918 constraints 0
+layer 52 new 1183 rank 1145 basis 1956 constraints 0
+layer 54 new 1410 rank 1403 basis 1963 constraints 55
+layer 56 new 1671 rank 1666 basis 1968 constraints 228
+layer 58 new 1974 rank 1972 basis 1970 constraints 563
+layer 60 new 2322 rank 2321 basis 1971 constraints 1107
+layer 62 new 2719 rank 2718 basis 1972 constraints 1922
+layer 64 new 3175 rank 3174 basis 1973 constraints 3110
+s 8 D 64 rows 23698 columns 19679 constraints 3110 temporary basis 1973
+constraints sha256 553ae9786577b4056aae71f983e881d3369d15b9d444ec5774932e318964ce35
+rank 1971 nullity 2 power 32 vanishes True

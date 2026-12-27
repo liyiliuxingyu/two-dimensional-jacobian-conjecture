@@ -1,0 +1,9 @@
+indeterminate n, x=1, y = 0 l=0..7 checked
+indeterminate n, x=1, y = 1 l=0..7 checked
+indeterminate n, x=1, y = 2 l=0..7 checked
+indeterminate n, x=1, y = 3 l=0..7 checked
+indeterminate n, x=1, y = 4 l=0..7 checked
+indeterminate n, x=1, y = 5 l=0..7 checked
+indeterminate n, x=1, y = 6 l=0..7 checked
+indeterminate n, x=1, y = 7 l=0..7 checked
+four curved residuals, 8 by 8, and both straight ones at l=0 over Q(n)

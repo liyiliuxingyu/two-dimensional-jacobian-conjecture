@@ -1,0 +1,3 @@
+Phase tests, counted with stabilizers: [('exact', 2450), ('strict', 11830)]
+Independent polynomial norms with negative Laurent exponents: 24
+Frozen prefix (not invariant): three degrees [0, 1, 1].

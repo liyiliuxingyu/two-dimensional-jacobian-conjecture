@@ -1,0 +1,118 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 纵纤维的亏格与六片覆盖},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}纵纤维的亏格与六片覆盖}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第八卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 纵纤维的亏格与六片覆盖\par}
+\vspace{5mm}
+{\Large 极点截面、曲面方程与多分量分歧\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+设 $F$ 是复平面上的多项式自映射，且雅可比行列式为非零常数。本卷研究函数域中相对目标次数 $m>1$ 的任一中间域，允许取原源函数域。以目标坐标 $x$ 的一般纤维的光滑完备模型为对象，记其亏格为 $g$。配套坐标 $y$ 经消项后令
+\[
+           \frac{\deg(y\circ F)}{\deg(x\circ F)}=\frac qp ,
+           \qquad (p,q)=1,\quad p>1 .
+\]
+
+\noindent\textbf{一般纵纤维。}
+纵无穷处给出互不相交的极点截面。临界值簇随横轴绕行时，簇外的有限阶作用给出亏格下界。结合二形式在极点附近的积分估计，手证稿得到 $g\ge1$，并在 $q<p$ 时得到 $g\ge2$。
+
+\medskip
+\noindent\textbf{六片的两种投影。}
+若 $q<p,\ m\ge6$ 且 $g=2$，整数条件只留下六片及次数比 $4/5$。在另一投影上取亏格一的微分，利用两个方向的固定展开恢复曲面。三次临界方程给出不相容的系数条件。由此在所列几何输入下，$q<p,\ m\ge6$ 蕴含 $g\ge3$。
+
+\medskip
+\noindent\textbf{亏格三的加权边界。}
+对 $g=3$ 的十三行必要数据，分别用加权紧化、交数、留数与线性系给出排除稿。双外片另用节点模型。在上述条件及几何输入下得到 $g\ge4$。一般更高亏格仍开放。
+
+\medskip
+\noindent\textbf{独立检验。}
+复核五片的端部整数格，计算多条曲线对应的填充关系。另对公因数十六的一元系统做素域检验，并处理指定六次表中的五伴随组合。
+
+\vfill
+\noindent\small 2026 年 12 月 15 日\quad 第八卷研究稿\quad 一般二维雅可比猜想仍未解决
+\tableofcontents
+\mainmatter
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\backmatter
+\chapter{输入与复核范围}
+\section*{有限正规化与端部}
+原边界的链及循环统一化见
+\href{https://www.math.univ-toulouse.fr/~orevkov/jc86.pdf#page=2}{\textcolor{pine}{Orevkov，引理 2.1 与第 5 节}}。中间域使用第六卷 G44–53。五片表取第七卷 G64，填充与紧核交型取 G65–68。端部群的整数程序在这些输入下运行。端部作用不一定延伸为指定类型的仿射覆盖。
+
+\section*{亏格与典范系}
+非固有值分量的参数首项使用
+\href{https://www.impan.pl/shop/en/publication/transaction/download/product/85283#page=2}{\textcolor{pine}{Nguyen Van Chau，定理 1，第 203–204 页}}。
+亏格一用
+\href{https://www.mat.univie.ac.at/~armin/lect/Riemann_surfaces.pdf#page=86}{\textcolor{pine}{复环面的积分模型}}及
+\href{https://sites.math.washington.edu/~rohde/583/Geometric.pdf#page=2}{\textcolor{pine}{Koebe 失真定理}}。
+典范方程恢复的背景见
+\href{https://www-math.mit.edu/~poonen/papers/finiteness.pdf#page=5}{\textcolor{pine}{Baker 等，引理 2.2、定理 2.3 和命题 2.8}}。
+六片的曲面推导使用 G87 的固定展开，不依赖 G88 的高亏格截断界，也不依赖端部类型的逐项排除。
+
+\section*{紧化和交数}
+曲面公式参阅
+\href{https://www.i2m.univ-amu.fr/perso/frederic.mangolte/VAR-ENGLISH-2019-12-11.pdf#page=223}{\textcolor{pine}{Mangolte，定理 4.1.19 和 4.1.24}}，收缩用
+\href{https://stacks.math.columbia.edu/tag/0C2N}{\textcolor{pine}{Stacks，引理 54.16.9}}。G103 的十三行仅是整数条件。G105 的光滑性要求单外片和文中指定的亏格等式，双外片采用 G113 的双分量模型。G116b 列出各行的依赖。末尾的二次投影演算未用于证明。
+
+\section*{算术及伴随分量}
+素域方程来自第六卷 A42 和第七卷 A51–62。群、数域、区间及组合程序只认证指定计算，局部同痕和全局拼合仍需几何证明。指定表外的曲线不能由表内组合计数排除。
+
+\section*{复算索引}
+\texttt{research/boundary-20261215/verify.py} 依次调用十五个常规程序。
+\texttt{lift8.py} 另调用整数运算库。\texttt{Bounds.lean} 检查十九条代数和算术引理。完整的几何论证尚未形式化。各节原始链接、使用条件、日志和下一卷入口均在仓库内，详见
+\begin{quote}\small\ttfamily research/PROOF\_DEPENDENCIES.md\\research/VERIFICATION.md\\research/NEXT\_TASK.md\end{quote}
+\end{document}
