@@ -148,6 +148,203 @@ theorem no_constant_positive_kernel (v : ℕ → ℕ) (h : ∀ i, v (i+1) < v i)
 
 end ConstantDerivative
 
+
+section Supports
+
+/-- The two counting arguments in G2762. Variables are integers to avoid
+    truncated differences. -/
+theorem block_support_bound (n k b v total moved : ℤ)
+    (hn : n = k*b) (hk : 2 ≤ k)
+    (hm : b-1 ≤ moved-v) (hs : k*moved-2*v ≤ total) :
+    n-2+(k-2)*(v-1) ≤ total := by
+  have hh := mul_le_mul_of_nonneg_left hm (show 0 ≤ k by omega)
+  nlinarith
+
+theorem strict_support_no_blocks (n k b v total moved : ℤ)
+    (hn : n = k*b) (hk : 2 ≤ k) (hv : 1 ≤ v)
+    (hm : b-1 ≤ moved-v) (hs : k*moved-2*v ≤ total)
+    (ht : total < n-2) : False := by
+  have hb := block_support_bound n k b v total moved hn hk hm hs
+  nlinarith
+
+theorem boundary_split (n k b v total moved : ℤ)
+    (hn : n = k*b) (hk : 2 ≤ k) (hv : 1 ≤ v)
+    (hm : b-1 ≤ moved-v) (hs : k*moved-2*v ≤ total)
+    (ht : total = n-2) : k = 2 ∨ v = 1 := by
+  have hb := block_support_bound n k b v total moved hn hk hm hs
+  by_cases he : k = 2
+  · exact Or.inl he
+  right
+  by_contra h
+  have hp := mul_pos (show 0 < k-2 by omega) (show 0 < v-1 by omega)
+  omega
+
+theorem surface_support (genus boundary n moved cycles values : ℤ)
+    (rh : moved-cycles = n + 2*genus + boundary - 2)
+    (strict : 2*values-cycles > 2*genus+boundary) :
+    moved-2*values < n-2 := by omega
+
+end Supports
+
+section PairTransport
+
+variable {D : Type*} [AddCommGroup D]
+
+/-- Relative displacement on common fixed points telescopes. -/
+theorem common_fixed_shift (a b c t : D)
+    (h : a-b=t) (k : b-c=t) (r : a-c=t) : t = 0 := by
+  have hh : t+t = t := calc
+    t+t = (a-b)+(b-c) := by rw [h,k]
+    _ = a-c := by abel
+    _ = t := r
+  exact add_left_cancel (show t+t = t+0 by simpa using hh)
+
+theorem triangle_transport (a b c x y z u v w : D)
+    (e : x-a = u-v) (f : y-b = v-w) (g : z-c = u-w) :
+    x+y-z = a+b-c := by
+  have eq : x+y-z-(a+b-c) = (x-a)+(y-b)-(z-c) := by abel
+  rw [e,f,g] at eq
+  exact sub_eq_zero.mp (eq.trans (by abel))
+
+theorem normalize_defect (a b c t : D) (h : a+b-c = t) :
+    (a-t)+(b-t) = c-t := by
+  rw [← h]
+  abel
+
+theorem skew_difference (x y z w : D) (h : x + y = z) (k : w + z = y) :
+    x = -w := by
+  rw [← h] at k
+  have eq : w+x = 0 := add_right_cancel (show w+x+y = 0+y by rw [add_assoc,k,zero_add])
+  exact eq_neg_of_add_eq_zero_left ((add_comm x w).trans eq)
+
+theorem gauge_independent (b₁ b₂ a₁ a₂ v w : D)
+    (h : (b₁ - b₂) - (a₁ - a₂) = v - w) :
+    v + a₁ - b₁ = w + a₂ - b₂ := by
+  apply sub_eq_zero.mp
+  calc
+    _ = (v-w) - ((b₁-b₂) - (a₁-a₂)) := by abel
+    _ = 0 := by rw [h, sub_self]
+
+theorem kill_constant (b b' v t : D) (h : v+b-b' = t)
+    (fix : b' = b) (zero : v = 0) : t = 0 := by
+  rw [← h, fix, zero, zero_add, sub_self]
+
+theorem sum_of_adjusted_steps (x y z r s : D)
+    (h : r+x-y=0) (k : s+y-z=0) : r+s+x-z=0 := by
+  calc
+    _ = (r+x-y)+(s+y-z) := by abel
+    _ = 0 := by rw [h,k,zero_add]
+
+end PairTransport
+
+
+section Bidegree
+
+/-- Local contributions from G2799-G2801 versus the global bidegree.
+    On each side take the union of any disjoint subcollection of components.
+    The multiplicity k at the third chart has been cleared. -/
+theorem intersection_gap (q k x y u v : ℤ) :
+    k*((q*x+u)*y + (q*y+v)*x) - ((1+q)*k+1)*x*y =
+    ((q-2)*k+(k-1))*x*y + k*(u*y+v*x) := by ring
+
+theorem intersection_equal (q k x y u v : ℤ)
+    (hq : 2 ≤ q) (hk : 1 ≤ k) (hx : 1 ≤ x) (hy : 1 ≤ y)
+    (hu : 0 ≤ u) (hv : 0 ≤ v)
+    (h : k*((q*x+u)*y + (q*y+v)*x) = ((1+q)*k+1)*x*y) :
+    q = 2 ∧ k = 1 ∧ u = 0 ∧ v = 0 := by
+  have zero := intersection_gap q k x y u v
+  rw [h, sub_self] at zero
+  have hk' : 0 < k := by omega
+  have hx' : 0 < x := by omega
+  have hy' : 0 < y := by omega
+  have hq' : 0 ≤ q-2 := by omega
+  have hkk : 0 ≤ k-1 := by omega
+  have za : 0 ≤ ((q-2)*k+(k-1))*x*y := by positivity
+  have zb : 0 ≤ k*(u*y+v*x) := by positivity
+  have za' : ((q-2)*k+(k-1))*x*y = 0 := by omega
+  have zb' : k*(u*y+v*x) = 0 := by omega
+  have band := (mul_eq_zero.mp ((mul_eq_zero.mp za').resolve_right
+    hy'.ne')).resolve_right hx'.ne'
+  have rem := (mul_eq_zero.mp zb').resolve_left hk'.ne'
+  have pos := mul_nonneg hq' hk'.le
+  have eqk : k = 1 := by omega
+  rw [eqk] at band
+  have pu := mul_nonneg hu hy'.le
+  have pv := mul_nonneg hv hx'.le
+  have zu := (mul_eq_zero.mp (show u*y = 0 by omega)).resolve_right hy'.ne'
+  have zv := (mul_eq_zero.mp (show v*x = 0 by omega)).resolve_right hx'.ne'
+  exact ⟨by omega, eqk, zu, zv⟩
+
+/-- G2802, including the last possible equality case. -/
+theorem no_bidegree_split (p q l k x y u v : ℤ)
+    (hp : 1 ≤ p) (hq : 2 ≤ q) (hl : 1 ≤ l) (hk : 1 ≤ k)
+    (hx : 1 ≤ x) (hy : 1 ≤ y) (hu : 0 ≤ u) (hv : 0 ≤ v)
+    (sum : x+y = p*k) (extra : u+v = (q-1)*(p*l)-1)
+    (h : k*((q*x+u)*y + (q*y+v)*x) = ((1+q)*k+1)*x*y) : False := by
+  obtain ⟨rfl,rfl,rfl,rfl⟩ := intersection_equal q k x y u v hq hk hx hy hu hv h
+  nlinarith
+
+theorem genus_by_singularities (p q m k : ℤ) :
+    let h := p*k
+    let M := m+h
+    let D := q*M-m-1
+    let t := (q-1)*M-p-1
+    h*((q-1)*(m+1)+t) + 2 - 2*D =
+      2*(D-1)*(h-1)-(q+1)*h*(h-1)-k*p*(p-1) := by
+  dsimp
+  ring
+
+theorem genus_after_root (p q m h : ℤ) :
+    let D := q*(m+h)-m-1
+    let t := (q-1)*(m+h)-p-1
+    let δ := (q-1)*m-1
+    q*h*((q-1)*m+t) - 2*D =
+      q*(-2*D+h*((q-1)*(m+1)+t)) + (D+δ)*(q-1) := by
+  dsimp
+  ring
+
+theorem total_divisor (p q l k : ℤ) :
+    let m := p*l
+    let h := p*k
+    let D := q*(m+h)-m-1
+    let t := (q-1)*(m+h)-p-1
+    let δ := (q-1)*m-1
+    h-(D-h)*(q*(l+k)-1)+δ*(q*l-1)+q*h*(q-1)*l+q*t*k = 0 := by
+  dsimp
+  ring
+
+end Bidegree
+
+
+section AxisEquations
+
+variable {L : Type*} [Field L] [CharZero L]
+
+theorem self_discriminant (b c : L) :
+    (4*b/3)^2-4*(8*c/5)
+        = 16/45*(5*b^2-18*c) := by ring
+
+theorem plane_discriminant (b c : L) :
+    (2*b^2/3-16*c/5)^2-4*(b^2/9-4*c/5)*(b^2-4*c)
+         = 32*c/225*(5*b^2-18*c) := by ring
+
+theorem same_zero (b c : L) (hc : c ≠ 0) :
+    ((2*b^2/3-16*c/5)^2-4*(b^2/9-4*c/5)*(b^2-4*c) = 0) ↔
+    ((4*b/3)^2-4*(8*c/5) = 0) := by
+  rw [plane_discriminant, self_discriminant]
+  have nz : (32*c/225 : L) ≠ 0 := div_ne_zero (mul_ne_zero (by norm_num) hc) (by norm_num)
+  rw [mul_eq_zero, mul_eq_zero, or_iff_right nz, or_iff_right (by norm_num : (16/45 : L) ≠ 0)]
+
+theorem two_factors {K : Type*} [CommRing K] (i x u : K) (hi : i^2 = -1) :
+    -1 + 2*(x+3)*u - 2*(x^2+4*x+5)*u^2 =
+      -(1-((1+i)*x+3+i)*u)*(1-((1-i)*x+3-i)*u) := by
+  linear_combination -(x+1)^2*u^2 * hi
+
+theorem open_factor_genus (a e : ℤ) :
+    -2*a + 5*(a-1) + a-e+2 = 4*a-3-e := by ring
+
+end AxisEquations
+
 #print axioms derivative_factor
 #print axioms cancel_unit_at
 #print axioms reverse_derivative
@@ -160,5 +357,27 @@ end ConstantDerivative
 #print axioms reverse_coeff
 #print axioms forcing_from_primitive
 #print axioms no_constant_positive_kernel
+#print axioms block_support_bound
+#print axioms strict_support_no_blocks
+#print axioms boundary_split
+#print axioms surface_support
+#print axioms common_fixed_shift
+#print axioms triangle_transport
+#print axioms normalize_defect
+#print axioms skew_difference
+#print axioms gauge_independent
+#print axioms kill_constant
+#print axioms sum_of_adjusted_steps
+#print axioms intersection_gap
+#print axioms intersection_equal
+#print axioms no_bidegree_split
+#print axioms genus_by_singularities
+#print axioms genus_after_root
+#print axioms total_divisor
+#print axioms self_discriminant
+#print axioms plane_discriminant
+#print axioms same_zero
+#print axioms two_factors
+#print axioms open_factor_genus
 
 end LaurentMoments
