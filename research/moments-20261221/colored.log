@@ -1,0 +1,25 @@
+d,colors 2 1 all,half-turn 0 0 full,short orbits 0 0
+d,colors 2 2 all,half-turn 3 0 full,short orbits 1 0
+d,colors 2 3 all,half-turn 9 0 full,short orbits 3 0
+d,colors 2 4 all,half-turn 18 0 full,short orbits 6 0
+d,colors 3 1 all,half-turn 0 0 full,short orbits 0 0
+d,colors 3 2 all,half-turn 4 4 full,short orbits 0 2
+d,colors 3 3 all,half-turn 28 12 full,short orbits 4 6
+d,colors 3 4 all,half-turn 88 24 full,short orbits 16 12
+d,colors 4 1 all,half-turn 0 0 full,short orbits 0 0
+d,colors 4 2 all,half-turn 5 0 full,short orbits 1 0
+d,colors 4 3 all,half-turn 90 0 full,short orbits 18 0
+d,colors 4 4 all,half-turn 455 0 full,short orbits 91 0
+d,colors 5 1 all,half-turn 0 0 full,short orbits 0 0
+d,colors 5 2 all,half-turn 6 6 full,short orbits 0 2
+d,colors 5 3 all,half-turn 297 45 full,short orbits 42 15
+d,colors 5 4 all,half-turn 2448 144 full,short orbits 384 48
+d,colors 6 1 all,half-turn 0 0 full,short orbits 0 0
+d,colors 6 2 all,half-turn 7 0 full,short orbits 1 0
+d,colors 6 3 all,half-turn 1001 0 full,short orbits 143 0
+d,colors 6 4 all,half-turn 13566 0 full,short orbits 1938 0
+r,k,N 2 3 2 orbit integrality and upper bound through d=80
+r,k,N 2 5 3 orbit integrality and upper bound through d=80
+r,k,N 3 4 5 orbit integrality and upper bound through d=80
+r,k,N 3 5 7 orbit integrality and upper bound through d=80
+r,k,N 4 5 14 orbit integrality and upper bound through d=80

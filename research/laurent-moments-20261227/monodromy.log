@@ -1,0 +1,20 @@
+four 1 1 12
+four 2 2 24
+four 3 27 324
+four 4 32 384
+four 5 625 7500
+four 6 54 648
+four 7 2401 28812
+four 8 512 6144
+four 9 2187 26244
+four 10 1250 15000
+four 11 14641 175692
+four 12 864 10368
+six 1 120
+six 2 3840
+six 3 29160
+six 4 245760
+supports 3 [('equality', 6), ('strict', 3)]
+supports 4 [('equality', 72), ('strict', 24)]
+supports 5 [('equality', 840), ('strict', 180)]
+supports 6 [('equality', 9900), ('pair system', 540), ('strict', 1440)]

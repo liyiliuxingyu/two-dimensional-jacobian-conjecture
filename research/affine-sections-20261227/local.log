@@ -1,0 +1,8 @@
+sixth germ: local degree 9, ordinary degree 3, generic contact 3*t**2*(9*a**3*t - b**3)
+vertical 3 2 degree 2 sign -1
+vertical 4 3 degree 6 sign 1
+vertical 5 3 degree 8 sign -1
+vertical 3 5 degree 8 sign 1
+vertical 4 2 degree 2 sign 1
+integer endpoints 33280
+first-split spacing > 1 candidates [(6, 2, 3, Fraction(3, 2))]

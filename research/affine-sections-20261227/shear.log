@@ -1,0 +1,4 @@
+r range 1 40 signs 80
+successful primes with counts [(1000003, 20), (1000033, 13), (1000039, 3), (1000081, 3), (1000117, 1)]
+total algebra dimensions 9680 total solved or tested layers 1640
+All shear residuals are units; no nonzero affine translation in this range.

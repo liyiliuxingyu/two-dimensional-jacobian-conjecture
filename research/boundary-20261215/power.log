@@ -1,0 +1,26 @@
+s 6 weights (4, 5, 6, 7, 8, 10, 19) terms 207
+  D=40 rows=84 cols=107 null=24
+  D=44 rows=151 cols=151 null=13
+vanishing power 11 det 8 sha256 15c56195cda3e572129848877aeb8e86930ec86a4a8e84005f7b62f6f8db4114
+s 7 weights (3, 4, 5, 6, 7, 8, 10, 19) terms 740
+  D=42 rows=277 cols=457 null=183
+  D=45 rows=451 cols=613 null=173
+  D=48 rows=708 cols=823 null=144
+  D=51 rows=1082 cols=1077 null=67
+  D=54 rows=1609 cols=1410 null=7
+vanishing power 18 det 7 sha256 ccef73d0da6ce7b9544db291813f3d60dfd7af49227e0e4c69bedd6380f253af
+s 8 weights (2, 3, 4, 5, 6, 7, 8, 10, 19) terms 3258
+  D=40 rows=577 cols=1717 null=1141
+  D=42 rows=854 cols=2174 null=1324
+  D=44 rows=1239 cols=2733 null=1505
+  D=46 rows=1765 cols=3413 null=1674
+  D=48 rows=2473 cols=4236 null=1818
+  D=50 rows=3415 cols=5225 null=1918
+  D=52 rows=4652 cols=6408 null=1956
+  D=54 rows=6261 cols=7818 null=1910
+  D=56 rows=8330 cols=9489 null=1756
+  D=58 rows=10969 cols=11463 null=1470
+  D=60 rows=14305 cols=13785 null=1027
+  D=62 rows=18489 cols=16504 null=403
+  D=64 rows=23698 cols=19679 null=2
+vanishing power 32 det 21 sha256 39e33615af3f14e034414d8aa897dd1b816bd75b0ecd8d5a30bb27d7b5a7a6d3

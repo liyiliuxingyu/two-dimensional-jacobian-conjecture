@@ -1,0 +1,5 @@
+N M P Q slope depth 3 2 3 2 1 8 boundary index 2 extra levels [1] final nonzeros 5 5
+N M P Q slope depth 4 3 4 3 2 10 boundary index 2 extra levels [1, 2, 3] final nonzeros 3 3
+N M P Q slope depth 5 4 5 4 3 12 boundary index 2 extra levels [1, 2, 3, 4, 5] final nonzeros 3 3
+N M P Q slope depth 6 5 6 5 4 14 boundary index 2 extra levels [1, 2, 3, 4, 5, 6, 7] final nonzeros 2 2
+N M P Q slope depth 4 6 2 3 1/2 7 boundary index 9/4 extra levels [1, 2] final nonzeros 17 20

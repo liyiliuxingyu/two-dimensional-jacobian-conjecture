@@ -1,0 +1,5 @@
+p>q>=2, p<=9, gcd=1; 1<=m,L<=10; all admissible g,d
+angular systems 4228 quotient points 887862
+g>1 1435 d>1 1320 both 427 multiple D-cycles 1320
+admissible (system,D0) square tests 5859
+OK: finite checks of the monomial model and arithmetic only

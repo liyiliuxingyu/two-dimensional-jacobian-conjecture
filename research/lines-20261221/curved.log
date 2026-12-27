@@ -1,0 +1,18 @@
+equation 4 total terms 15 denominator degree 44
+equation 5 total terms 21 denominator degree 52
+equation 6 total terms 28 denominator degree 69
+equation 7 total terms 36 denominator degree 78
+eliminated column 0 pivot degree 40
+eliminated column 5 pivot degree 240
+eliminated column 10 pivot degree 465
+eliminated column 15 pivot degree 688
+eliminated column 20 pivot degree 894
+eliminated column 25 pivot degree 1127
+eliminated column 30 pivot degree 1355
+eliminated column 35 pivot degree 1604
+eliminated column 40 pivot degree 1965
+eliminated column 45 pivot degree 2319
+last row supported only at x^9
+degree 2632 small signs [0, 0, 1, 1, 1, 1, -1]
+positive/zero/negative 0 0 2633
+sha256 signed lower hex differences with LF c41f8427789be6d1013210ad92249f2099d51c8ca53983acf4666f5d30192802

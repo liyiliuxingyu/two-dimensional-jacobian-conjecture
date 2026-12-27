@@ -1,0 +1,4 @@
+Weights 2-4: [('all', 179264), ('equal', 2406), ('negative', 177892), ('new gcd case', 33104), ('not positive definite', 6760), ('one', 1220), ('positive', 1220), ('strict', 176858), ('zero', 152)]
+Allowing weight 1: [('all', 17383), ('equal', 4326), ('negative', 5980), ('new gcd case', 648), ('not positive definite', 8877), ('one', 363), ('positive', 363), ('strict', 13057), ('zero', 39)]
+Complete residue tuples by arity 1 to 4: [('equal', 7997), ('strict', 157231)]
+All rooted tree checks passed.

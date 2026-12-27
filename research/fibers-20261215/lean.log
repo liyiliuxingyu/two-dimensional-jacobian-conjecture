@@ -1,0 +1,6 @@
+'Fibers.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fibers.clifford' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fibers.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fibers.norm4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fibers.contribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fibers.concentration' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,18 @@
+phase (2,) (1,) N (3, 2) H (1,) SNF () roots 3 classes 1
+phase (4, 2) (2, 3) N (63, 35, 20) H (7, 5) SNF (1,) roots 63 classes 1
+phase (4, 2) (2, 7) N (27, 15, 8) H (3, 1) SNF (5,) roots 135 classes 5
+phase (8, 4, 2) (4, 6, 25) N (2475, 1275, 663, 338) H (75, 51, 13) SNF (1, 17) roots 42075 classes 17
+noncyclic (27, 9, 3) (9, 15, 17) (1768, 1066, 943) SNF (2, 2)
+M (2,) tests=120 smith=2 rejected=0 unique=120 noncyclic=0
+M (3,) tests=160 smith=3 rejected=0 unique=160 noncyclic=0
+M (4, 2) tests=720 smith=12 rejected=0 unique=607 noncyclic=0
+M (6, 3) tests=557 smith=10 rejected=83 unique=346 noncyclic=0
+M (8, 4, 2) tests=1430 smith=24 rejected=0 unique=933 noncyclic=0
+M (12, 6, 3) tests=728 smith=12 rejected=112 unique=435 noncyclic=0
+M (18, 9, 3) tests=550 smith=10 rejected=170 unique=258 noncyclic=78
+M (27, 9, 3) tests=940 smith=16 rejected=0 unique=446 noncyclic=112
+M (16, 8, 4, 2) tests=1005 smith=17 rejected=0 unique=497 noncyclic=13
+M (24, 12, 6, 3) tests=311 smith=6 rejected=49 unique=163 noncyclic=0
+M (36, 18, 9, 3) tests=119 smith=2 rejected=41 unique=54 noncyclic=17
+M (32, 16, 8, 4, 2) tests=180 smith=3 rejected=0 unique=93 noncyclic=0
+Integer models only. No Keller realization is claimed.

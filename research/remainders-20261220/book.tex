@@ -1,0 +1,97 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 矩形余式与辅助多项式},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}矩形余式与辅助多项式}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第二十六卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 矩形余式与辅助多项式\par}
+\vspace{5mm}
+{\Large 根组的局部商、分数幂截断与有理表示的排除\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+从复平面上的多项式对 $U,V$ 出发，假设 $U_xV_y-U_yV_x=1$。目标是判定映射是否一定有多项式逆。
+
+\medskip
+\noindent\textbf{固定递推。}
+先独立复查任意首坐标的归零判据。随后利用归约矩形的两个方向，证明每层余式有严格的支撑限制，逐行计入不同首系数根所能容纳的极阶。
+
+\medskip
+\noindent\textbf{辅助多项式。}
+若两次数之比为 $q:p$，取 $Np-Mq=1$。证明 $V^N/(U-s)^M$ 在一个方向上的多项式部分没有隐含分母，求出它在全部平行线上及移动中心的首式。再将分数幂截断放入共同的线性递推。
+
+\medskip
+\noindent\textbf{有理表示。}
+用极根处的横向导数排除两个有理函数域的包含关系，给出次数与边长必须满足的不等式。高次代数扩张仍未排除。
+
+\medskip
+\noindent\textbf{证据范围。}
+G 标出列明条件的推导，Q 标出待解问题。局部算例、有限计算和形式化各有明确范围。一般猜想尚未解决。
+
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.93}\selectfont\tableofcontents\endgroup
+\mainmatter
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\backmatter
+\chapter*{文献对照与复算}
+\addcontentsline{toc}{chapter}{文献对照与复算}
+\section*{输入及对照}
+矩形归约引用第十八卷 G247 的证明。相关的极小对归约可对照
+\href{https://arxiv.org/pdf/1401.1784#page=16}{\textcolor{pine}{Guccione、Guccione 与 Valqui，命题 4.7}}。
+次数整除性质见
+\href{https://gasiull.webs.ull.es/2018-GB-Ploski-RACC.pdf#page=9}{\textcolor{pine}{García Barroso 与 Płoski，命题 4.7}}。
+
+\medskip
+矩形顶角的预生成元与内多项式参见
+\href{https://arxiv.org/pdf/2408.01279#page=8}{\textcolor{pine}{K. Lee 与 L. Li，On the two-dimensional Jacobian conjecture: Magnus' formula revisited, IV，引理 4.12 和定义 4.13}}，另见该文定理 5.8 及推论 5.10。本卷对分式投影及平行直线的结论由根上求导和插值给出。
+
+\section*{核验命令}
+在仓库根运行 \texttt{python -B research/remainders-20261220/replay26.py}。配置见研究核验记录。附加 \texttt{--previous} 核对第十至第二十五卷常规输出，附加 \texttt{--large} 另算第二十卷大矩阵。六项 Python 源码和逐项记录均保存在本卷目录。
+
+\medskip
+\texttt{Remainders.lean} 输出 59 条声明的依赖。本卷各一般性命题仍须按正文核查，特别是最后几章的几何论证。
+\end{document}

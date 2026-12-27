@@ -1,0 +1,5 @@
+symbolic surface, plane, polarization, pair OK for sigma 1
+symbolic surface, plane, polarization, pair OK for sigma N
+integer tests axis 73393
+integer tests branch 781168
+The integer data only test identities and inequalities.

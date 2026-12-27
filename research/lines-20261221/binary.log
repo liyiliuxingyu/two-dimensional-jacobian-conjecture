@@ -1,0 +1,21 @@
+removed common factor (3*n + 1)**4*(3*n**2 + 5*n - 1)**3*(6*n**2*y + 10*n*y - 3*n - 1)
+degrees in y 3 4
+resultant degree 221
+linear root, multiplicity -2 1
+linear root, multiplicity 1/3 1
+linear root, multiplicity -4/3 3
+linear root, multiplicity -1 9
+linear root, multiplicity 0 14
+linear root, multiplicity -1/3 16
+degree, multiplicity, no residue root modulo 2 1 2
+degree, multiplicity, no residue root modulo 2 1 7
+degree, multiplicity, no residue root modulo 2 2 5
+degree, multiplicity, no residue root modulo 2 6 2
+degree, multiplicity, no residue root modulo 3 2 7
+degree, multiplicity, no residue root modulo 3 12 5
+degree, multiplicity, no residue root modulo 4 3 11
+degree, multiplicity, no residue root modulo 4 5 5
+degree, multiplicity, no residue root modulo 7 1 13
+degree, multiplicity, no residue root modulo 8 1 17
+degree, multiplicity, no residue root modulo 68 1 47
+product verified, no positive integer root
