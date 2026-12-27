@@ -14,8 +14,8 @@ $$
 $$
 由于 $n\ge4$，$m=dn+2>3d$，
 $$
-         f(u+1)=(3d-m)u^2+(d-m-4)u<0,\qquad
-               f(A+1)-f(A)=2(du-1-mA)<0\quad(A\ge u).
+         \begin{aligned}f(u+1)&=(3d-m)u^2+(d-m-4)u<0,\\
+               f(A+1)-f(A)&=2(du-1-mA)<0\quad(A\ge u).\end{aligned}
 $$
 故 $A\le u$，于是 $H_*+1\le3B_0$。若 $A=0$ 则上界为 $2B_0$。
 

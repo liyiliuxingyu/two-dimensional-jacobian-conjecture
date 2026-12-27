@@ -1,5 +1,16 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第五十卷 · 无穷远端点与伴随分量
+
+[中文论文，106 页](research/boundary-orders-20261226/book.pdf) · [一百章推导与计算](research/boundary-orders-20261226/) · [验证记录](research/VERIFICATION.md) · [下一轮起点](research/NEXT_TASK.md)
+
+**一般二维雅可比猜想仍未解决。** 本卷接续 [PR #48](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/48) 的 db41d90。主要进展有两项。
+
+1. 在 [G317 两图模型](research/contact-20261220/cover20.md) 中，删去两条指定像的已知解后，[每条不可约分量都必须有远支](research/boundary-orders-20261226/both50.md)。临界像上的每一普通分量还须有[至少 r+1 的次数](research/boundary-orders-20261226/degrees50.md)。没有假定普通分量的次数上界。尚未排除该模型，也没有得到任意潜在反例到它的归约。
+2. 在一般局部图中，计算[普通原像数](research/boundary-orders-20261226/numbers50.md)与[回到原图的周期](research/boundary-orders-20261226/descent50.md)，并证明[首次分裂迫使不同目标像出现的两个充分条件](research/boundary-orders-20261226/distinct50.md)。这里的像可能包括原平面直线的像。
+
+验证包含六项精确计算及 51 条 Lean 声明。几何论证的主体仍为手证。
+
 ## 第四十九卷 · 正规化后的交长与二阶变分
 
 [中文论文，100 页](research/axis-defect-20261226/book.pdf) · [九十五节推导与计算](research/axis-defect-20261226/) · [验证记录](research/VERIFICATION.md) · [下一轮起点](research/NEXT_TASK.md)

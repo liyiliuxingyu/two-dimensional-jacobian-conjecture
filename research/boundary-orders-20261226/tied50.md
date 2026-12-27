@@ -4,7 +4,7 @@
 
 考虑临界像的任一普通近支。若 $w=-\Phi(t)$ 在该支上恒成立，令
 $$
- H_X=\min_{\substack{i>0\\[L^i w^j]X\ne0}}
+ H_X=\min_{\substack{i>0\\{}[L^i w^j]X\ne0}}
                             (i+N(p-j)),\qquad H_Y\text{ 类同}.
 $$
 则

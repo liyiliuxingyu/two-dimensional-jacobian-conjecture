@@ -1,5 +1,15 @@
 # 验证记录 · 2026-12-14
 
+## 第五十卷 · 2026-12-27
+
+确保 lean 可执行，LEAN_PATH 含相应 Mathlib 与依赖。在仓库根运行 python -B research/boundary-orders-20261226/replay50.py，保留断言。Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5 和 Lean 4.37.1 配套 Mathlib。
+
+- [重放](./boundary-orders-20261226/replay.log)逐字核对[六组计算](./boundary-orders-20261226/verify.log)及[依赖输出](./boundary-orders-20261226/lean.log)。[Lean 文件](./boundary-orders-20261226/BoundaryOrders.lean)含 51 条声明，覆盖若干次数、分裂、极阶、奇偶、赋值界、首一除法插值等步骤。未把整卷几何论证形式化。
+- [单轴](./boundary-orders-20261226/branches.log)查 5544 组图及 29250 个提升置换。[多轴](./boundary-orders-20261226/height.log)检查 126 个接触矩阵、7632 组有理模型与目标、1763688 个普通解及 204893 个周期。
+- [根](./boundary-orders-20261226/roots.log)含两个严格圆盘、1900 对倒数方程与 66 组素数幂分解。[换图与对合](./boundary-orders-20261226/bridge.log)含 126 个对数导数、二重及三重公共根等。[精确计算](./boundary-orders-20261226/exact.log)含 720 个首一余式、25344 个圆盘和、24 个有理系数和 4410 组参数。[另一消元](./boundary-orders-20261226/independent.log)核对 d=1 的符号结式及小 N。有限算例不证明一般实现。
+- 本轮已重放第四十九卷常规验证。[前序记录](./boundary-orders-20261226/previous.log)包含此前保存的摘要，未声称重跑全部历史长计算。
+- [中文论文](./boundary-orders-20261226/book.pdf) 由 make_chapters.py 与 XeLaTeX 编译，SOURCE_DATE_EPOCH=1798329600。106 页，逐页检出 G2117a–G2216a，日志无缺字或溢出，抽查封面、目录、公式、结论及重放页。
+
 ## 第四十九卷 · 2026-12-26
 
 仓库根运行 python -B research/axis-defect-20261226/replay49.py，保留断言。Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 及配套 Mathlib。

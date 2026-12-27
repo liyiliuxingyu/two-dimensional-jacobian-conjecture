@@ -9,9 +9,9 @@ $$
 因为异像项 $H_i$ 为正，同像项由 (2128a) 至少为 $f_i(w-1)-1/j_i\ge0$。所以 $\zeta_b\ge w>0$，由 (2130a) 得证。对 $w=1$ 的像，取满时有两式
 $$
  \begin{aligned}
-    \sum_{\rm 同像}r_i/j_i&=1+\sum_{\rm 异像}r_i f_i\mathcal B(\Gamma_i,\Gamma),\\
-    \sum_{\rm 同像}s_i/j_i&=1-\mathbf1_{\Gamma_0=\Gamma}
-                         +\sum_{\rm 异像}s_i f_i\mathcal B(\Gamma_i,\Gamma).
+    \sum_{\text{同像}}r_i/j_i&=1+\sum_{\text{异像}}r_i f_i\mathcal B(\Gamma_i,\Gamma),\\
+    \sum_{\text{同像}}s_i/j_i&=1-\mathbf1_{\Gamma_0=\Gamma}
+                         +\sum_{\text{异像}}s_i f_i\mathcal B(\Gamma_i,\Gamma).
  \end{aligned}                                                 \tag{2131a}
 $$
 其中只对本底值的 $\mathcal D_b$ 求和。若仅有一条轴给出该像而原线异像，则 $s_i\ge j_i$ 且 $r_i\ge 2 j_i$。若还有别的异像轴，两界都严格。

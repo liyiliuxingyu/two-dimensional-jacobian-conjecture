@@ -1,5 +1,12 @@
 # 二维雅可比猜想研究
 
+## 第五十卷后的研究指令
+
+- 唯一持久化研究工作区为本 GitHub 仓库。第五十卷 research/20261226-boundary-orders 接续 PR #48 的 db41d90。从最新可复核提交开始，核对工作树、历史、分支、标签、Releases、开放 PR 和历史压缩包。先读[下一轮](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)和[失败记录](research/FAILED_APPROACHES.md)。保留全部原件与提交，另建分支向 main 提交 PR，未经授权不合并。
+- 仓库根运行 python -B research/boundary-orders-20261226/replay50.py。分别记录本轮实跑项目和来自前卷的存档。优先复查 G2165–2176 的换底和周期、G2183 的积分估计、G2191–2194 的素位与插值、G2197–2206 的两种对合。G2207 只适用于 G317，不能当作一般归约。
+- 路线 A 独立查错与找反例。路线 B 研究非固有值集、无穷远展开、Newton 多边形、分歧曲线、拓扑单值群、多条匹配与高次伴随分量。路线 C 从一般 Keller 对出发，不固定曲线。
+- 每轮保存新推导、复算源码、日志和中文 ctexbook 论文，维护本文件、README 及七项研究记录。明确手证范围、形式化范围、猜想、未决与失败。禁止以证明占位、未证公理或有限实验冒充证明。只有一般情形的完整证明或真实二维多项式反例经严格独立复核后才可宣布解决。
+
 ## 第四十九卷后的研究指令
 
 - 唯一持久化研究区为本 GitHub 仓库。第四十九卷 research/20261226-axis-defect 接续 PR #47 的 7f36040。先核对最新提交、分支、完整目录、标签、Releases、历史压缩包和开放 PR。读[下一轮](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)及[失败记录](research/FAILED_APPROACHES.md)。保留原件、历史和其他分支，每轮另建分支向 main 提交 PR，不自行合并。

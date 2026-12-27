@@ -1,5 +1,15 @@
 # 下一轮起点
 
+## 第五十卷之后 · 2026-12-27
+
+从 research/20261226-boundary-orders 的最新可复核提交接续。读 [AGENTS](../AGENTS.md)、[依赖](PROOF_DEPENDENCIES.md)、[验证](VERIFICATION.md)与[未决问题](OPEN_PROBLEMS.md)。仓库根先重放 python -B research/boundary-orders-20261226/replay50.py。
+
+- 路线 A 逐项重查 [G2199](./boundary-orders-20261226/logder50.md) 的次数、[G2200](./boundary-orders-20261226/disks50.md) 权重、G2201–2203 的赋值余量与 [G2205](./boundary-orders-20261226/common50.md) 的固定点重数。另检验 G2166–2169 是否遗漏旋转或普通解。
+- 路线 B 从 [G2185–2186](./boundary-orders-20261226/tangent50.md)、[G2208–2210](./boundary-orders-20261226/traces50.md) 起。对混合临界像分量先算近支最低权修正，保留全部相消项，再与每个远标号的首值合并。另一像先处理纯远仿射式 w=ct+b，利用有限点 T=0 与极点处的行为。
+- 路线 C 从 [G2215–2216](./boundary-orders-20261226/earliest50.md) 回到一般局部组。在第一处分裂后逐节点跟踪共同截断的稳定子，比较真实原像数与首项微分方程，继续寻求无指定曲线的全局限制。
+
+保存证明和失败记录，独立分支新开 PR。局部条件和有限实验均不能代替一般性证明。
+
 ## 第四十九卷之后 · 2026-12-26
 
 从 research/20261226-axis-defect 的最新可复核提交接续。读 [AGENTS](../AGENTS.md)、[依赖](PROOF_DEPENDENCIES.md)、[验证](VERIFICATION.md)与[未决问题](OPEN_PROBLEMS.md)。优先从以下三个相互独立的入口继续。
