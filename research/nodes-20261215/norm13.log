@@ -1,0 +1,8 @@
+n 2 inverse row [6/5, 3/5, 4/5, 2/5] fiber solutions [((0, 1, 0, 1), (1, 1, 1, 1))]
+n 3 inverse row [3/2, 3/4, 1, 1/2, 5/4] fiber solutions [((0, 0, 0, 2, 0), (2, 1, 2, 2, 1)), ((0, 0, 1, 0, 0), (2, 1, 2, 1, 1))]
+n 4 inverse row [2, 1, 4/3, 2/3, 5/3, 4/3] fiber solutions [((0, 1, 0, 0, 0, 0), (3, 2, 2, 1, 2, 1))]
+n 5 inverse row [3, 3/2, 2, 1, 5/2, 2, 3/2] fiber solutions [((0, 0, 0, 1, 0, 0, 0), (4, 2, 3, 2, 3, 2, 1))]
+n 6 inverse row [6, 3, 4, 2, 5, 4, 3, 2] fiber solutions []
+b_R,delta,degree ceilings 1 14 [2, 0, -1]
+b_R,delta,degree ceilings 2 13 [3, 1, -1]
+G189 all coefficient checks passed

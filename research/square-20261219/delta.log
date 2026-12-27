@@ -1,0 +1,12 @@
+order 3 pivots 46 free 15 total degree 91 z degree 75
+delta determinant degree 166 linear [(-86, 29, 1), (-8, 3, 15), (-6, 1, 2), (-4, 1, 11), (-4, 3, 15), (-2, 1, 30), (-2, 3, 15)]
+other irreducible factors (degree, exponent) [(77, 1)]
+r polynomial degree 151
+constant sign from 1 earlier positive integers nonzero
+order 4 pivots 219 free 30 total degree 256 z degree 180
+delta determinant degree 376 linear [(-4949, 2308, 2), (-183, 86, 2), (-49, 23, 1), (-7, 2, 1), (-7, 3, 8), (-7, 4, 30), (-5, 2, 12), (-5, 3, 14), (-4, 1, 30), (-4, 3, 5), (-3, 1, 48), (-3, 2, 30), (-2, 1, 60), (-1, 2, 10)]
+other irreducible factors (degree, exponent) [(2, 1), (121, 1)]
+r polynomial degree 346
+constant sign from 1 earlier positive integers nonzero
+order 3 pivots 46 free 15 total degree 91 z degree 75
+G273 all 35 extra coefficient tests for r=2,4,6,8,10 passed

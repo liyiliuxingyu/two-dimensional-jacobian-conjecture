@@ -1,0 +1,2 @@
+Coprime h,w0 with 2<=h<=18 and up to four rows: [('chains', 101), ('low', 702), ('pole', 2330), ('raw', 158328), ('rows 1', 111), ('rows 2', 1027), ('rows 3', 1143), ('rows 4', 751), ('with finite quotient order', 2256)]
+All fibre identity checks passed.

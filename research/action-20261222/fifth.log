@@ -1,0 +1,5 @@
+non-axis pole arithmetic (finite cross-check) degrees 2..16
+inertia image counts (finite cross-check) degrees 2..60
+zero orders 1 4 residue -2*A*a*u + B*b*u - 2*B*b
+zero orders 2 3 residue -2*A*a*u - B*b
+angular exponent identities

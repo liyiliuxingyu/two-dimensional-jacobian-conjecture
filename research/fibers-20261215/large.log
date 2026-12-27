@@ -1,0 +1,82 @@
+layer 40 new 1717 rank 576 basis 10457 constraints 0
+layer 41 new 1900 rank 705 basis 11652 constraints 0
+layer 42 new 2174 rank 850 basis 12976 constraints 0
+layer 43 new 2403 rank 1028 basis 14351 constraints 0
+layer 44 new 2733 rank 1228 basis 15856 constraints 0
+layer 45 new 3016 rank 1468 basis 17404 constraints 0
+layer 46 new 3413 rank 1739 basis 19078 constraints 0
+layer 47 new 3759 rank 2058 basis 20779 constraints 0
+layer 48 new 4236 rank 2418 basis 22597 constraints 0
+layer 49 new 4656 rank 2836 basis 24417 constraints 0
+layer 50 new 5225 rank 3307 basis 26335 constraints 0
+layer 51 new 5733 rank 3846 basis 28222 constraints 0
+layer 52 new 6408 rank 4452 basis 30178 constraints 0
+layer 53 new 7019 rank 5138 basis 32059 constraints 0
+layer 54 new 7818 rank 5908 basis 33969 constraints 0
+layer 55 new 8549 rank 6769 basis 35749 constraints 0
+layer 56 new 9489 rank 7733 basis 37505 constraints 0
+layer 57 new 10359 rank 8801 basis 39063 constraints 0
+layer 58 new 11463 rank 9993 basis 40533 constraints 0
+layer 59 new 12493 rank 11302 basis 41724 constraints 0
+layer 60 new 13785 rank 12758 basis 42751 constraints 0
+layer 61 new 14998 rank 14342 basis 43407 constraints 0
+layer 62 new 16504 rank 16101 basis 43810 constraints 0
+layer 63 new 17930 rank 17928 basis 43812 constraints 93
+layer 64 new 19679 rank 19677 basis 43814 constraints 585
+layer 65 new 21346 rank 21343 basis 43817 constraints 1756
+layer 66 new 23372 rank 23370 basis 43819 constraints 3553
+layer 67 new 25315 rank 25311 basis 43823 constraints 6147
+layer 68 new 27654 rank 27652 basis 43825 constraints 9666
+layer 69 new 29910 rank 29906 basis 43829 constraints 14251
+layer 70 new 32604 rank 32601 basis 43832 constraints 20170
+layer 71 new 35213 rank 35209 basis 43836 constraints 27419
+layer 72 new 38307 rank 38304 basis 43839 constraints 35920
+layer 73 new 41317 rank 41313 basis 43843 constraints 46966
+layer 74 new 44859 rank 44857 basis 43845 constraints 59720
+layer 75 new 48322 rank 48318 basis 43849 constraints 74591
+s 9 D 75 rows 737079 columns 577227 constraints 74591 temporary basis 43849
+constraints sha256 28dda3a0fcdd9c9301b18c6a31bb34f84bf7a5f1bee375719480d774b7cf9ae2
+rank 43844 nullity 5
+constraint coefficients 74591 nonzero 21314
+reverse 75 rows 81740 nonzero 24671
+reverse 74 rows 73596 nonzero 25583
+reverse 73 rows 66208 nonzero 23469
+reverse 72 rows 59435 nonzero 21549
+reverse 71 rows 53312 nonzero 19591
+reverse 70 rows 47709 nonzero 17883
+reverse 69 rows 42660 nonzero 16271
+reverse 68 rows 38049 nonzero 14793
+reverse 67 rows 33910 nonzero 13374
+reverse 66 rows 30138 nonzero 12055
+reverse 65 rows 26765 nonzero 10863
+reverse 64 rows 23698 nonzero 9796
+reverse 63 rows 20967 nonzero 8760
+reverse 62 rows 18489 nonzero 7826
+reverse 61 rows 16293 nonzero 6989
+reverse 60 rows 14305 nonzero 6225
+reverse 59 rows 12553 nonzero 5490
+reverse 58 rows 10969 nonzero 4869
+reverse 57 rows 9581 nonzero 4280
+reverse 56 rows 8330 nonzero 3764
+reverse 55 rows 7241 nonzero 3300
+reverse 54 rows 6261 nonzero 2879
+reverse 53 rows 5413 nonzero 2501
+reverse 52 rows 4652 nonzero 2167
+reverse 51 rows 4000 nonzero 1867
+reverse 50 rows 3415 nonzero 1621
+reverse 49 rows 2918 nonzero 1381
+reverse 48 rows 2473 nonzero 1172
+reverse 47 rows 2099 nonzero 998
+reverse 46 rows 1765 nonzero 845
+reverse 45 rows 1487 nonzero 718
+reverse 44 rows 1239 nonzero 603
+reverse 43 rows 1036 nonzero 500
+reverse 42 rows 854 nonzero 411
+reverse 41 rows 708 nonzero 344
+reverse 40 rows 577 nonzero 284
+reverse 0 rows 0 nonzero 0
+power9.rows rows 737079 used 280777 sha256 cf763c7c4ac14fd202bc8d0fec276e4ce3a24aef54ec69694bd4ca9b28eb30b0
+
+Independent standard-library verification
+s 9 D 75 rows 737079 used 280777 term products 204339100 sum = b_9^75
+sha256 cf763c7c4ac14fd202bc8d0fec276e4ce3a24aef54ec69694bd4ca9b28eb30b0
