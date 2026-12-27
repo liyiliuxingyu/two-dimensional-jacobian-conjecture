@@ -10,8 +10,8 @@ $$
 
 给上组的块作用和下组的 $O$ 上作用分别用归纳，得
 $$
-            u\ge\prod_{\rm 上}w_i,\qquad
-            v\ge |O|\ge\prod_{\rm 下}w_i .
+            u\ge\prod_{\text{上组}}w_i,\qquad
+            v\ge |O|\ge\prod_{\text{下组}}w_i .
 $$
 若下组为空，直接用 $v\ge1$。这同时传递 G2537 的严格性。
 
