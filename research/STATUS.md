@@ -1,5 +1,14 @@
 # 续研记录
 
+## 第五十四卷 · 2026-12-27
+
+从 PR #52 的 6135681 接续至 research/20261227-synchronized-blocks。本文使用的证明分为可独立阅读的几组。
+
+- 单轴块上给定自然标号双射后，[G2583](./synchronized-blocks-20261227/lifting54.md) 将其提升到任一公共循环层。[G2621](./synchronized-blocks-20261227/scalar54.md) 在同高度、同 J 时给出首系数判据。[G2631](./synchronized-blocks-20261227/incidence54.md) 从各类的交换化和高度关联恢复整个联合像。
+- [G2638](./synchronized-blocks-20261227/normalcycle54.md) 在指定共轭下给出唯一标号，异核次数两两互素。对承担同一指定自然商的实际块，[G2661](./synchronized-blocks-20261227/multiplicity54.md) 给 m=mₛ+nβz，z 为非负整数。等号时用 G2667 的循环覆盖，严格时沿 G2674 跟踪各处分裂并用 G2681 的整数限制。G2695 的有理模型在有限处失效。
+- 两图首式的 P²Q 情形由 [G2706](./synchronized-blocks-20261227/twoquads54.md) 及有限证书补全。对两个不同奇素因子的无周期集合，固定一侧子群阶或分组数时只可能有有限多个指标，见 [G2719](./synchronized-blocks-20261227/fixpower54.md)、[G2728](./synchronized-blocks-20261227/extremes54.md)。G2721 在千万以内作独立有限判定。
+- 未解决严格增量在完整局部图上是否存在、一般高次伴随分量、全部分圆指标和一般二维雅可比猜想。[限制和待证连接](./synchronized-blocks-20261227/bridges54.md)。
+
 ## 第五十三卷 · 2026-12-27
 
 从 PR #51 的 f69bfb8 接续至 research/20261227-affine-sections。[论文](./affine-sections-20261227/book.pdf) 与笔记 G2443–2571 同源。未取得一般证明或真实反例。

@@ -1,5 +1,16 @@
 # 验证记录 · 2026-12-14
 
+## 第五十四卷 · 2026-12-27
+
+仓库根运行 `python -B research/synchronized-blocks-20261227/replay54.py`。启用断言，设置匹配 Mathlib 的 LEAN_PATH。本轮为 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1。
+
+- [合并重放](./synchronized-blocks-20261227/replay.log) 比较 [九个程序](./synchronized-blocks-20261227/verify.log) 和 [Lean 的逐条输出](./synchronized-blocks-20261227/lean.log)。见 [70 项定理源码](./synchronized-blocks-20261227/SynchronizedBlocks.lean)。公理依赖限于标准逻辑基础。G2697、G2707、G2730 分述范围。未将分析、分类定理与整点论证冒充为形式化证明。
+- [循环位移](./synchronized-blocks-20261227/sync.log)、[相位与 Smith 标准形](./synchronized-blocks-20261227/phase.log)、[联合群](./synchronized-blocks-20261227/joint.log) 和 [396 个有理模型](./synchronized-blocks-20261227/integer.log)、[600 个多项式代换模型](./synchronized-blocks-20261227/families.log) 对照理论中的阶、截距、极点和分裂数据。模型不能用于反驳原题。
+- [循环矩阵与素数见证](./synchronized-blocks-20261227/pairs.log) 核验 17726 对小参数与 74639453 对较大参数。[端点及抽查](./synchronized-blocks-20261227/inequalities.log) 用有理数。`--independent` 追加 [逐对标量复核](./synchronized-blocks-20261227/independent.log) 和 [六处分歧核查](./synchronized-blocks-20261227/auditpairs.log)，两项均运行完毕，见 G2707。
+- [整数消元](./synchronized-blocks-20261227/higher.log) 默认 K≤1000000，`--tenmillion` 对应 [千万区间](./synchronized-blocks-20261227/higherbig.log) 的 242670 个指标和 350596 种分组。两次均另按整数逐一筛分以核对覆盖。[分圆坐标](./synchronized-blocks-20261227/directbits.log) 在 210 个实际零一集合上直接取余验证 2050 个乘积。
+- 第十至第五十三卷的常规串联已完整通过，输出与 [previous.log](./synchronized-blocks-20261227/previous.log) 逐字相符。 `--previous` 调用上卷的串联入口，`--extended` 保留上卷的剪切选项。旧卷可选的长计算没有一概重跑。
+- [中文论文](./synchronized-blocks-20261227/book.pdf) 为 167 页，由 make_chapters.py 和 XeLaTeX 生成，SOURCE_DATE_EPOCH=1798329600。已修复末页复算命令的行宽，重编无缺字、越界与未决引用，逐页核对 160 章并抽查封面、G2638、G2694、G2724 和末页。[扩展合并重放](./synchronized-blocks-20261227/extendedcheck.log) 已通过。
+
 ## 第五十三卷 · 2026-12-27
 
 在仓库根运行 `python -B research/affine-sections-20261227/replay53.py`。启用断言与配套 Mathlib 的 LEAN_PATH。使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5 和 Lean 4.37.1。结果按完整文本比较。

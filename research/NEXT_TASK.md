@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 第五十四卷之后 · 2026-12-27
+
+从 research/20261227-synchronized-blocks 的最新可复核提交接续，核对独立 PR 和树哈希。先运行 `python -B research/synchronized-blocks-20261227/replay54.py`。读 [卷末复查](./synchronized-blocks-20261227/bridges54.md)、研究状态、依赖、验证和失败记录。
+
+1. 路线 A 重新核对 G2641 在同一层恢复核的论证、G2657 的共轭绕数及 G2724–2725 中两条纯幂式的极点输入。分别检查有限群分类、实际盘、曲线整点与整数端点。
+2. 路线 B 从 G2680 的两式提取下一阶，保留 U 的全部余项。在 Z=P(X)+Xᵈz 后，比较给定分支的 V 与 U 的分数幂之差在各子方向的极点。先证明能覆盖 G2696 之外哪些情形，再把 G2646 的异核互素性接回多分量和高次补集。
+3. 路线 C 在 [G2720](./synchronized-blocks-20261227/prune54.md) 用 dⱼ=uⱼvⱼ 研究首组的必要整除。若所有首组都不能第一轮删除，同一大素因子要么配对、要么受分母长度限制。结合 G2729 的 A、B、L 同时增长尝试统一排除。另用 G2709 检查更多素因子。保持一般 Keller 对路线，不把两图条件当成原题必然输入。
+4. 维护全部记录、精确程序和中文论文，向 main 提交独立分支 PR，保留已有历史，不合并。
+
 ## 第五十三卷之后 · 2026-12-27
 
 从 research/20261227-affine-sections 的最新可复核提交接续，先查 [AGENTS](../AGENTS.md)、[状态](STATUS.md)、[依赖](PROOF_DEPENDENCIES.md)、[验证](VERIFICATION.md)与[未决](OPEN_PROBLEMS.md)。在仓库根重放 `python -B research/affine-sections-20261227/replay53.py`。长计算另加 `--extended` 或 `--previous`。

@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第五十四卷 · 同步单值作用与分圆整除
+
+[中文论文，167 页](research/synchronized-blocks-20261227/book.pdf) · [ctexbook 源文件](research/synchronized-blocks-20261227/book.tex) · [研究状态](research/STATUS.md) · [证明依赖](research/PROOF_DEPENDENCIES.md) · [验证](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
+
+- G2572–2637 对实际单轴块给出循环提升、相位拼接和同盘联合群。G2638–2668 对正规化传递作用的整轮换恢复自然标号，推出实际多轴组承担指定商时的首项重数下界及等号结构。G2669–2697 研究严格增量和局部代换，有理例子具有有限极点。
+- G2698–2707 补全所有互异奇素数的 P²Q 分圆矩阵。G2708–2729 在两素数幂情形证明固定一侧幂或固定分组数的有限例外结论，并检验一千万以内的相应整数。G2730–2731 给出复核与范围。
+- 九个常规程序与七十条 Lean 定理均有源码和日志。曲线、复分析和群分类仍含手证与外部引理。**二维雅可比猜想未解决，尚无经独立验证的一般证明或多项式反例。**
+
 ## 第五十三卷 · 仿射截面与多商亏格
 
 [中文论文，135 页](research/affine-sections-20261227/book.pdf) · [129 章推导与源码](research/affine-sections-20261227/) · [验证记录](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
