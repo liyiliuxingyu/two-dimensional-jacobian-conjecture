@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第五十一卷 · 首式本原性与单轴覆盖
+
+[中文论文，106 页](research/mixed-traces-20261227/book.pdf) · [一百章推导与源码](research/mixed-traces-20261227/) · [重放入口](research/mixed-traces-20261227/replay51.py) · [下一轮](research/NEXT_TASK.md)
+
+- 在 G317 两图假设下，比较混合分量的近支和远支，排除首式的非平凡公共旋转。[G2269](research/mixed-traces-20261227/theorem51.md) 给出证明依赖，[G2276](research/mixed-traces-20261227/alternating51.md) 确定首式有理函数的几何单值群为交错群。
+- 在三类局部图上，[G2284](research/mixed-traces-20261227/transfer51.md) 逐层恢复轴点系数，[G2293](research/mixed-traces-20261227/shortest51.md) 在整除条件下给出最短旋转轨道，[G2306](research/mixed-traces-20261227/localgroup51.md) 计算单原始轴块的完整单值群。
+- [Lean](research/mixed-traces-20261227/MixedTraces.lean) 验证 53 条定理，包括一元积分多项式不可分解性。六个程序与日志重放通过。尚无一般二维雅可比猜想的完整证明或真实反例。
+
 ## 第五十卷 · 无穷远端点与伴随分量
 
 [中文论文，106 页](research/boundary-orders-20261226/book.pdf) · [一百章推导与计算](research/boundary-orders-20261226/) · [验证记录](research/VERIFICATION.md) · [下一轮起点](research/NEXT_TASK.md)

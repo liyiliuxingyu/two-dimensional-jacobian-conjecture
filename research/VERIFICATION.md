@@ -1,5 +1,14 @@
 # 验证记录 · 2026-12-14
 
+## 第五十一卷 · 2026-12-27
+
+在仓库根运行 python -B research/mixed-traces-20261227/replay51.py，保持断言启用。使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 与配套 Mathlib，设置 LEAN_PATH。
+
+- [重放日志](./mixed-traces-20261227/replay.log) 逐字核对[计算日志摘要](./mixed-traces-20261227/verify.log)和[公理依赖](./mixed-traces-20261227/lean.log)。[形式文件](./mixed-traces-20261227/MixedTraces.lean) 的 53 条定理包括 integral_indecomposable、rotation_obstruction、fixed_direction。仅有标准依赖 propext、Classical.choice、Quot.sound 的子集，未引入证明占位或自设公理。
+- [素数与矩](./mixed-traces-20261227/cycles.log) 验算 93 个素数。[迹配对](./mixed-traces-20261227/fiber.log) 在四个首式纤维上核对 378 条低权及顶权等式。[旋转](./mixed-traces-20261227/rotation.log) 含 59 个精确结式和 28236 个有限差分。
+- [分裂点](./mixed-traces-20261227/node.log) 检查 140 个有理模型及 114532 个相位轨道。[路径](./mixed-traces-20261227/paths.log) 含 1366 个单轴整数输入、297 个多轴输入。[置换](./mixed-traces-20261227/groups.log) 含 48 个分层构造，直接比较群阶、分块与旋转。测试数据未声称来自 Keller 反例。
+- [前序记录](./mixed-traces-20261227/previous.log) 按存档链构造，已另实跑前卷常规重放，未重跑全部历史长实验。[论文](./mixed-traces-20261227/book.pdf) 由 make_chapters.py 和 XeLaTeX 编译，SOURCE_DATE_EPOCH=1798329600。逐页检出 G2217a–2316a，无缺字或越界，抽查封面、目录、公式和复算页。
+
 ## 第五十卷 · 2026-12-27
 
 确保 lean 可执行，LEAN_PATH 含相应 Mathlib 与依赖。在仓库根运行 python -B research/boundary-orders-20261226/replay50.py，保留断言。Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5 和 Lean 4.37.1 配套 Mathlib。

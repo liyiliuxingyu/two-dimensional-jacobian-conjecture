@@ -1,5 +1,15 @@
 # 下一轮起点
 
+## 第五十一卷之后 · 2026-12-27
+
+从 research/20261227-mixed-traces 的最新可复核提交接续。先读 [AGENTS](../AGENTS.md)、[状态](STATUS.md)、[依赖](PROOF_DEPENDENCIES.md)、[验证](VERIFICATION.md)和[未决](OPEN_PROBLEMS.md)。仓库根重放 python -B research/mixed-traces-20261227/replay51.py。
+
+- 路线 A 重新核对 [G2254](./mixed-traces-20261227/change51.md) 至 G2259 的形式复合和支撑，比较 G2270–2272。审查 G2284 边界估计是否覆盖所有相位，并另从完整小盘的边界轮换复查 [G2299](./mixed-traces-20261227/assemble51.md) 至 G2306，特别是不同尺度的标号重叠。
+- 路线 B 先处理 Q51.1。在另一像参数 t 上取满足 w=ct+b 的全部纯远分量之并。由 G2061–2070 的图交数、T=0 与有限极点、G2210 的首值限制及 G2269 的首式本原性检查一次覆盖，再处理任意次数。保留未覆盖的其他远支。
+- 路线 C 从 [G2290](./mixed-traces-20261227/orbitinput51.md) 的共同整除条件与 [G2309](./mixed-traces-20261227/isolate51.md) 的同步判据出发，分别考察不同次数多轴组和同像多块。比较实际经线的关系与单群商，勿将局部群先验嵌入全局。
+
+同步保存推导、源码、失败和下一步，另建分支向 main 提交 PR。
+
 ## 第五十卷之后 · 2026-12-27
 
 从 research/20261226-boundary-orders 的最新可复核提交接续。读 [AGENTS](../AGENTS.md)、[依赖](PROOF_DEPENDENCIES.md)、[验证](VERIFICATION.md)与[未决问题](OPEN_PROBLEMS.md)。仓库根先重放 python -B research/boundary-orders-20261226/replay50.py。
