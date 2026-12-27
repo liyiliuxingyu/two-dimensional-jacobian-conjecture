@@ -1,0 +1,4 @@
+with index 3: parent and child orders, degrees -65 65 -22 43
+without index 3: child degree 22 exceeds bound 21
+endpoint inequalities 77760
+direct cap tests 23089 strict divisor steps 253251

@@ -1,0 +1,172 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 首式本原性与单轴覆盖},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}首式本原性与单轴覆盖}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第五十一卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 首式本原性与单轴覆盖\par}
+\vspace{5mm}
+{\Large 混合分量的迹、分裂系数与局部单值群\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+取复仿射平面上的多项式对，假设雅可比行列式为非零常数。若映射不固有，无穷远的不同分支能在目标上保持多久的一致？本卷从两个方向研究这个问题。
+
+\medskip
+\noindent\textbf{两图模型与无穷远首式。}
+在 G317 的方程下，分别计算混合分量的近支修正与纯远分量的迹。假设两个首式多项式有公共旋转，沿两个坐标图求同一形式换元，再对一元积分的全部逆支取范数，得到不相容的次数界。由此确定首式有理函数的几何单值群为交错群，并计算标量开根后的群。
+
+\medskip
+\noindent\textbf{一般局部图与单轴覆盖。}
+回到 G468 的三类局部图。在任一次真分裂处，固定先前的展开项，用一个多项式计算各方向轴点的新系数。在整除条件下得到最短旋转轨道的长度。若组内只有一条原始轴，则由目标共轭差反演全部分裂深度，逐层求出局部盘的分块和单值群。
+
+\medskip
+\noindent\textbf{范围与核查。}
+本卷给出的是带有明确前提的推导。六个程序检验有限实例，Lean 覆盖积分多项式不可分解性等步骤。多轴块的全局拼合仍然未决，二维雅可比猜想尚无一般证明或真实反例。\par
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.855}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{0.955}\selectfont
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+\input{part80}
+\input{part81}
+\input{part82}
+\input{part83}
+\input{part84}
+\input{part85}
+\input{part86}
+\input{part87}
+\input{part88}
+\input{part89}
+\input{part90}
+\input{part91}
+\input{part92}
+\input{part93}
+\input{part94}
+\input{part95}
+\input{part96}
+\input{part97}
+\input{part98}
+\input{part99}
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{两图模型}
+G2217 至 G2236 从两个目标的共同最低权出发，比较混合与纯远分量的迹。G2237 至 G2248 用分次二形式及点上的配对确定生成元判别式的最高权。G2269 列出了首式本原性证明的最短依赖，G2270 至 G2272 给出部分步骤的替代证明。G2273 至 G2280 在这个基础上确定两个首式单值群。
+
+\section*{一般局部图}
+先读第五十卷的 G2141、G2151、G2165 和 G2166。G2281 至 G2289 确定临界阶系数及同像限制，G2290 至 G2297 转为轨道长度、接触阶和亏格。G2298 至 G2306 逐层计算单轴局部置换群，G2307 至 G2311 判断其他轨道是否必须同步。最后五章复查赋值、固定点、形式化和计算实例。
+
+\section*{所用事实}
+G2227 用到完备域上绝对值延拓的唯一性，可对照
+\href{https://math.mit.edu/classes/18.785/2016fa/LectureNotes10.pdf}{MIT 18.785 第十讲，注 10.8}。
+G2276 的独立群论核对见 G. A. Jones，
+\href{https://arxiv.org/pdf/1209.5169}{Primitive permutation groups containing a cycle}，推论 1.3。正文另给适用于本卷数值范围的证明。其他前卷依赖见各章对应的 Markdown 笔记。
+
+\section*{复算}
+在仓库根运行 \texttt{python -B research/mixed-traces-20261227/replay51.py}，
+核对六个程序及 \texttt{MixedTraces.lean}。追加 \texttt{--previous} 可串联前卷。
+用本目录的 \texttt{make\_chapters.py} 生成正文，再以 XeLaTeX 编译至目录稳定。
+\end{document}

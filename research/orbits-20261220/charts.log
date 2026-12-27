@@ -1,0 +1,10 @@
+choices (0, 0, 0) poles [-1, 0, 1] orbit classes 2
+choices (0, 0, 1) poles [0] orbit classes 1
+choices (0, 1, 0) poles [-1, 0, 1] orbit classes 2
+choices (0, 1, 1) poles [0] orbit classes 1
+choices (1, 0, 0) poles [0] orbit classes 1
+choices (1, 0, 1) poles [-1, 0, 1] orbit classes 2
+choices (1, 1, 0) poles [0] orbit classes 1
+choices (1, 1, 1) poles [-1, 0, 1] orbit classes 2
+three levels, 8 leaves, residual degrees 1 and 2
+unresolved algebraic coefficients correctly rejected

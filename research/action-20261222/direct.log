@@ -1,0 +1,7 @@
+c 4 evaluation 10 mod 41 residue 35
+c 5 evaluation 45 mod 71 residue 44
+c 6 evaluation 8 mod 73 residue 1
+c 6 evaluation 2 mod 73 residue 67
+c 7 evaluation 64 mod 89 residue 82
+c 8 evaluation 107 mod 131 residue 121
+Direct rational recurrence, constant shifts and inverse-series residues agree.

@@ -1,0 +1,4 @@
+G765, G765a, G766, G769, G769a identities checked
+GF(2) nonzero z^2 multiples of degree <=15: 16383
+pass counts (interval, endpoint, outer): 127 22 70
+mixed example z^4*(1+z)^5 passes the outer layer

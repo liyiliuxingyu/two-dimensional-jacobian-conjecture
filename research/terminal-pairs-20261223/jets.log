@@ -1,0 +1,6 @@
+h P at y=1, ordered sign configurations, counts by j_y: 5 11 18 [16, 2, 0, 0]
+h P at y=1, ordered sign configurations, counts by j_y: 7 29 140 [134, 6, 0, 0, 0, 0]
+h P at y=1, ordered sign configurations, counts by j_y: 9 19 1106 [1044, 58, 4, 0, 0, 0, 0, 0]
+h P at y=1, ordered sign configurations, counts by j_y: 11 23 8952 [8560, 374, 18, 0, 0, 0, 0, 0, 0, 0]
+special example at y=1 (3, 7, 10) (1, 4, 8) J [0, 12, 16, 7, 19, 10, 13, 4, 16, 7, 11] T0..T4 [0, 0, 0, 10, 13]
+integer triples (h,r,a) up to 300: 2238725

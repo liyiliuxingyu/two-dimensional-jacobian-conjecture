@@ -1,0 +1,56 @@
+7 (1, 6) n 1 g b_R=23
+7 (1, 6) n 2 g b_R=19
+7 (1, 6) n 3 g b_R=15
+7 (1, 6) n 4 g b_R=11
+7 (1, 6) n 5 g b_R=7
+7 (1, 6) n 6 h  tree
+7 (3, 4) n 1 g b_R=20
+7 (3, 4) n 2 g b_R=13
+7 (3, 4) n 3 g b_R=6
+9 (1, 6) n 1 g b_R=18
+9 (1, 6) n 2 g b_R=14
+9 (1, 6) n 3 g b_R=10
+9 (1, 6) n 4 H b_R=6 tree
+9 (1, 6) n 5 h  tree
+9 (1, 6) n 6 h  tree
+9 (4, 3) n 1 g b_R=15
+9 (4, 3) n 2 g b_R=8
+9 (5, 2) n 1 g b_R=16
+9 (5, 2) n 2 g b_R=10
+9 (5, 2) n 3 h  tree
+9 (2, 5) n 1 g b_R=16
+9 (2, 5) n 2 g b_R=10
+9 (2, 5) n 3 p K_B^2=-18
+13 (3, 5) n 1 g b_R=18
+13 (3, 5) n 2 h  tree
+16 (4, 4) n 1 i integer scale=2
+16 (4, 4) n 2 i integer scale=4
+23 (5, 4) n 1 f fiber
+23 (2, 7) n 1 g b_R=13
+23 (2, 7) n 2 f fiber
+29 (2, 2) n 1 i integer scale=1
+29 (2, 2) n 2 i integer scale=2
+29 (2, 2) n 3 i integer scale=3
+29 (2, 2) n 4 i integer scale=4
+29 (2, 2) n 5 i integer scale=5
+29 (2, 2) n 6 i integer scale=6
+29 (2, 2) n 7 i integer scale=7
+34 (2, 3) n 1 g b_R=22
+34 (2, 3) n 2 g b_R=18
+34 (2, 3) n 3 g b_R=14
+34 (2, 3) n 4 g b_R=10
+34 (2, 3) n 5 i integer scale=6
+34 (2, 3) n 6 P K_B^2=-14
+34 (2, 3) n 7 P K_B^2=-32
+34 (3, 2) n 1 g b_R=22
+34 (3, 2) n 2 g b_R=18
+34 (3, 2) n 3 g b_R=14
+34 (3, 2) n 4 g b_R=10
+34 (3, 2) n 5 i integer scale=6
+37 (2, 3) n 1 g b_R=15
+37 (2, 3) n 2 g b_R=11
+37 (2, 3) n 3 d b_R=7
+37 (2, 3) n 4 d b_R=3
+37 (2, 3) n 5 i integer scale=6
+G185 verified numerical inputs 14 allocations, 54 bridge lengths
+d = separate geometry in G185d (row 37, n=3,4)

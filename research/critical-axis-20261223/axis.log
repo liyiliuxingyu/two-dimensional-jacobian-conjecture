@@ -1,0 +1,5 @@
+six exact identities in Z[c,r]
+order-h linearization with variable h: exact
+reciprocal polynomial Wronskian: exact
+c=6..105, r=1..32, coprime pairs: 1600
+endpoint checks at first/last permitted j for each tested v: 1338992

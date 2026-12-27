@@ -1,0 +1,5 @@
+'JCAudit.poleSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JCAudit.doubleStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JCAudit.chainGrowth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JCAudit.chainDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JCContact.uniqueRoot' depends on axioms: [propext, Classical.choice, Quot.sound]

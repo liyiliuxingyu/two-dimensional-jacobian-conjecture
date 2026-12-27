@@ -1,0 +1,141 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 根组、余式与两层变形},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}根组、余式与两层变形}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第四十三卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 根组、余式与两层变形\par}
+\vspace{5mm}
+{\Large 偏次数十八与总次数九十的必要条件\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+设复仿射平面上的多项式映射具有非零常雅可比行列式。若它不可逆，任取源多项式坐标 $x,y$，再取目标代数中任一非常数元素的拉回 $f$。本卷基于前卷归约和逐项核验，推得必要条件
+\[
+    \deg_x f\ge18,\qquad \deg_y f\ge18,\qquad\deg f\ge90 .
+\]
+
+\medskip
+\noindent\textbf{根组。}
+在任意多个分离根组上计算分数幂开根的全部负次系数。低阶变形将两个不同的代数数域联系起来。对两个三重方向，再消去一次最高齐次式，避免把可能互相抵消的贡献分别当成零。
+
+\medskip
+\noindent\textbf{抛物线。}
+在三个小次数模型中，分别使用按总次的线性方程、移动一次余式的坐标和两层外积的比较。独立命题见 G1572、G1575 和 G1585。
+
+\medskip
+\noindent\textbf{三层比较。}
+当另一次数不固定时，用相邻的 Laurent 系数构造一个次数至多六的非零多项式。G1595 至 G1600 排除两参数首边族中的 $K\ge2$ 情形。
+
+\medskip
+\noindent\textbf{证据范围。}
+结论包含手证、精确有限表和部分形式化证明。一般二维雅可比猜想仍未解决。
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.855}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{0.955}\selectfont
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\backmatter
+\chapter*{输入与复算}
+\addcontentsline{toc}{chapter}{输入与复算}
+\section*{阅读入口}
+G1533 给出分离根组公式。总次数界分两段，前段到 G1556，后段见 G1570 至 G1588。偏次数部分见 G1557 至 G1569。若只关心双三重组的抵消，见 G1566 至 G1568。矩形归约见 G247，任意坐标见 G1415 至 G1419、G1436。三层变形见 G1589 至 G1594，首边应用见 G1595 至 G1600。G1601 至 G1604 给出复核、依赖及未决问题。
+
+\section*{复算命令}
+在仓库根运行 \texttt{python -B research/remainders-20261222/replay43.py}，重算九个程序并重放 \texttt{RootBounds.lean}。追加 \texttt{--previous} 可以串联前卷。所需版本见仓库验证记录。
+
+\medskip
+用本目录的 \texttt{make\_chapters.py} 从各节 Markdown 生成正文，再用 XeLaTeX 编译两次。
+\end{document}
