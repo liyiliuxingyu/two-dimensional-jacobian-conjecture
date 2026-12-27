@@ -514,6 +514,58 @@ theorem first_shift_identity (p q n r j : ℤ)
 
 end FormalLayer
 
+
+/- Arithmetic of (2873)–(2891).  The annular model and the geometric
+hypotheses on g and the active components are inputs to these lemmas. -/
+
+theorem terminal_coprime (a m r : ℕ) (hr : r + 1 = a * m) : r.Coprime m := by
+  let c := r.gcd m
+  have hr' : c ∣ r := Nat.gcd_dvd_left _ _
+  have hm : c ∣ m := Nat.gcd_dvd_right _ _
+  have h : c ∣ r + 1 := hr.symm ▸ dvd_mul_of_dvd_right hm a
+  have h1 := Nat.dvd_sub h hr'
+  rw [Nat.add_sub_cancel_left] at h1
+  exact Nat.eq_one_of_dvd_one h1
+
+theorem terminal_rotation (a m r L g : ℕ) (hr : r + 1 = a * m)
+    (hg : g ∣ r * L) (hf : g.Coprime L) : g ∣ r ∧ g.Coprime m := by
+  have h : g ∣ r := hf.dvd_of_dvd_mul_left (by rw [Nat.mul_comm]; exact hg)
+  exact ⟨h, (terminal_coprime a m r hr).of_dvd_left h⟩
+
+theorem terminal_boundary_gcd (a m r L g ell : ℕ) (hr : r + 1 = a * m)
+    (he : g * ell = r * L) (hf : g.Coprime L) : ell.gcd m = L.gcd m := by
+  have hg := (terminal_rotation a m r L g hr (by rw [← he]; exact dvd_mul_right _ _) hf).2
+  calc
+    ell.gcd m = (g * ell).gcd m := (hg.gcd_mul_left_cancel ell).symm
+    _ = L.gcd m := by rw [he]; exact (terminal_coprime a m r hr).gcd_mul_left_cancel L
+
+theorem terminal_cycles (d ell m : ℕ) (he : d ∣ ell) (hm : d ∣ m) :
+    d * (ell / d).gcd (m / d) = ell.gcd m := by
+  rw [← Nat.gcd_mul_left, Nat.mul_div_cancel' he, Nat.mul_div_cancel' hm]
+
+theorem active_component_index {D b : ℕ} (hu : b ∣ D) (hl : D ≤ b) (hp : 0 < D) :
+    b = D := by
+  exact Nat.le_antisymm (Nat.le_of_dvd hp hu) hl
+
+theorem terminal_square (p q m r L g ell D : ℕ) (hr : r + 1 = (p + q) * m)
+    (he : g * ell = r * L) (hf : g.Coprime L) (hpq : g ∣ p ∨ g ∣ q)
+    (hd : D ∣ ell.gcd m) : D ∣ L ∧ D ^ 2 ∣ p * q * m * L / g := by
+  rw [terminal_boundary_gcd (p + q) m r L g ell hr he hf] at hd
+  have hm := hd.trans (Nat.gcd_dvd_right L m)
+  have hl := hd.trans (Nat.gcd_dvd_left L m)
+  have hg : g ∣ p * q := hpq.elim (fun h => dvd_mul_of_dvd_left h _)
+    (fun h => dvd_mul_of_dvd_right h _)
+  refine ⟨hl, Nat.dvd_div_of_mul_dvd ?_⟩
+  rw [pow_two, Nat.mul_assoc (p * q) m L]
+  exact Nat.mul_dvd_mul hg (Nat.mul_dvd_mul hm hl)
+
+theorem terminal_sheet_difference (p q m L g ell k b r : ℤ)
+    (he : g * ell = r * L) (hk : g * k = p * q * m * L)
+    (hb : g * b = L * (p * q * m - r)) (hg : g ≠ 0) : k = b + ell := by
+  apply mul_left_cancel₀ hg
+  rw [hk, mul_add, hb, he]
+  ring
+
 #print axioms derivative_factor
 #print axioms cancel_unit_at
 #print axioms reverse_derivative
@@ -561,5 +613,12 @@ end FormalLayer
 #print axioms boundary_coefficient
 #print axioms matching_high_term
 #print axioms first_shift_identity
+#print axioms terminal_coprime
+#print axioms terminal_rotation
+#print axioms terminal_boundary_gcd
+#print axioms terminal_cycles
+#print axioms active_component_index
+#print axioms terminal_square
+#print axioms terminal_sheet_difference
 
 end LaurentMoments
