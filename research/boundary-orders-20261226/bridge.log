@@ -1,0 +1,7 @@
+G2184 exact highest pole and coefficient on and off Z=0: 10 cases
+G2195 residue, constant and first coefficients: N=7..44
+G2196, G2198 involution identities; G2202 linear terms: N=20,24,30
+G2199 logarithmic numerator reproduced from short jets: 126
+G2205 common root of order 2 : (z - 1)**2*(2*z - 3)/(2*z*(z - 3))
+G2205 common root of order 3 : (z - 1)**3/(z*(z - 2))
+G2186, G2208 first nonintegral term in 12 test jets. No realization inferred.

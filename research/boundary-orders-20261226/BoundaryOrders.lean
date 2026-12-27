@@ -156,6 +156,276 @@ theorem two_orders_one_period {A n c l s : ℕ}
 
 end LocalNorm
 
+section Heights
+
+theorem normalizing_product (n N : ℚ) :
+    (N+1)*(N*n+1)-2*N*(n+1)=(N-1)*(N*n-1) := by ring
+
+theorem positive_step {n N : ℚ} (hn : 1 ≤ n) (hN : 2 ≤ N) :
+    0 < (N+1)*(N*n+1)-2*N*(n+1) := by
+  rw [normalizing_product]
+  have : 0 ≤ (N-2)*(n-1) := mul_nonneg (by linarith) (by linarith)
+  exact mul_pos (by linarith) (by nlinarith)
+
+theorem second_radius {N : ℚ} (hN : 5 ≤ N) : 1+N < (N-1)^2/2 := by
+  nlinarith [sq_nonneg (N-5)]
+
+theorem divided_gap {l n s e b : ℤ}
+    (hs : s-1 < l*n) (he : 0 < e) :
+    -l*(n*e+b) < -l*b-(s-1)*e := by
+  nlinarith [mul_lt_mul_of_pos_right hs he]
+
+theorem tied_block {n N H lam r s : ℤ}
+    (hn : 0 < N) (hr : 0 < r)
+    (hx : H ≤ lam*(N*r+1))
+    (hl : (s*N+1)*(N*r+1) ≤ H)
+    (ht : 3*lam ≤ N*n+1) : 3*s < n := by
+  have mulh : 0 < N*r+1 := by positivity
+  have h : s*N+1 ≤ lam := le_of_mul_le_mul_right (hl.trans hx) mulh
+  by_contra! hns
+  nlinarith [mul_le_mul_of_nonneg_right hns hn.le]
+
+theorem genus_at_successor (d m u : ℤ) :
+    (u-1)*(d*u-2)+2*(u+1)*(d*u-1)-m*(u+1)*u =
+    (3*d-m)*u^2+(d-m-4)*u := by ring
+
+theorem finite_pole_cap {d m u A : ℤ}
+    (hd : 0 < d) (hm : 3*d < m) (hu : 0 < u)
+    (hf : 0 ≤ (u-1)*(d*u-2)+2*A*(d*u-1)-m*A*(A-1)) :
+    A ≤ u := by
+  by_contra! h
+  have h1 : (3*d-m)*u^2 ≤ 0 :=
+    mul_nonpos_of_nonpos_of_nonneg (by linarith) (sq_nonneg _)
+  have h2 : (d-m-4)*u < 0 := mul_neg_of_neg_of_pos (by linarith) hu
+  have hm' : 0 < m := by omega
+  have h3 : 0 ≤ (A-u-1)*(m*(A+u)-2*(d*u-1)) := by
+    apply mul_nonneg (by omega)
+    nlinarith [mul_nonneg (show 0 ≤ m-2*d by omega) hu.le,
+      mul_nonneg hm'.le (show 0 ≤ A-u by omega)]
+  nlinarith [genus_at_successor d m u]
+
+theorem global_pole_bound {A u H B : ℤ}
+    (hu : 0 < u) (hb : 0 ≤ B) (ha : A ≤ u)
+    (he : (H+1)*u ≤ B*(2*u+A)) : H+1 ≤ 3*B := by
+  apply le_of_mul_le_mul_right _ hu
+  nlinarith [mul_le_mul_of_nonneg_left ha hb]
+
+theorem far_primitive {u v K n r B H : ℤ}
+    (hu : 0 < u) (hv : 0 ≤ v) (hr : 1 ≤ r) (hn : 0 ≤ n)
+    (he : r*v ≤ u) (hb : B ≤ K)
+    (hp : (H+1)*u ≤ B*(u-r*v)+(r*K+n)*v) : H+1 ≤ K+n := by
+  have h1 : v ≤ u := by nlinarith [mul_nonneg (show 0 ≤ r-1 by omega) hv]
+  apply le_of_mul_le_mul_right _ hu
+  nlinarith [mul_le_mul_of_nonneg_left h1 hn,
+    mul_le_mul_of_nonneg_right hb (show 0 ≤ u-r*v by omega)]
+
+theorem required_far {N n r : ℤ} (hn : 1 ≤ n) (hr : 1 ≤ r) (hs : n+3 ≤ N) :
+    N*n+1+n < (N+1)*(N*r+1)+1 := by
+  have hN : 0 < N := by omega
+  have h : n+3 ≤ N*r := by nlinarith
+  nlinarith [mul_le_mul_of_nonneg_left h hN.le]
+
+end Heights
+
+section TwoCharts
+
+theorem aggregate_height {N n r s d : ℤ}
+    (hn : 1 ≤ n) (hr : 1 ≤ r) (hd : 1 ≤ d)
+    (hs : 1 ≤ s) (he : N = d*(n+1)+2)
+    (hc : 3 ≤ d*r*s) :
+    3*(N*n+1) < (s*N+1)*(N*r+1)+1 := by
+  have hN : 0 < N := by nlinarith
+  have h1 : 3*(n+1) ≤ N*r*s := by
+    rw [he]
+    nlinarith [mul_le_mul_of_nonneg_right hc (show 0 ≤ n+1 by omega),
+      mul_nonneg (show 0 ≤ r by omega) (show 0 ≤ s by omega)]
+  nlinarith [mul_le_mul_of_nonneg_left h1 hN.le]
+
+theorem one_finite_pole_threshold {n N : ℤ}
+    (hn : 4 ≤ n) (he : N=2*n+4)
+    (hc : (N+1)^2+1 ≤ 3*(n*(N-1)+1)) : 20 ≤ N ∧ 8 ≤ n := by
+  subst N
+  have : 8 ≤ n := by
+    by_contra! h
+    nlinarith [mul_nonneg (show 0 ≤ n-4 by omega) (show 0 ≤ 7-n by omega)]
+  omega
+
+theorem logarithmic_degree {N d j : ℤ} :
+    (1-(N-d)) + (2*d+3) + (N-j-1) = 3*d+3-j := by ring
+
+theorem log_error {A B T R Rd J Jd D Dd : ℚ}
+    (ha : A*Jd=B*J)
+    (hd : D=J-T*R) (hdd : Dd=Jd-T*Rd) :
+    A*Dd-B*D=T*(B*R-A*Rd) := by
+  rw [hd,hdd]
+  linear_combination ha
+
+theorem disk_weight {m N d j u w : ℤ}
+    (hd : 0 < d) (hm : 2*d < m) (hN : 2*d < N)
+    (hj : j=0 ∨ j=1)
+    (hu : u ≤ 2*d)
+    (hw : N+m ≤ w)
+    (he : w=j*m+u) : False := by
+  rcases hj with h|h <;> rw [h] at he <;> linarith
+
+theorem tail_margin {M L J x t : ℚ} (hm : M = L+x) (hx : t < x)
+    (hj : 0 < J) : L/J < (M-t)/J := by
+  exact (div_lt_div_iff_of_pos_right hj).mpr (by linarith)
+
+theorem nonintegral_exclusion {L B k : ℚ}
+    (hb : k < B) (hl : L ≤ B+k) : L < 2*B := by linarith
+
+theorem tail_index {n N J s : ℤ} (hn : J ≤ n+2) (hs : s ≤ n*(N-1)) :
+    J ≤ N*n+2-s := by nlinarith
+
+theorem double_conic {n N H B : ℤ} (hn : 0 < n)
+    (he : N=n+3) (hb : B ≤ n*N+1)
+    (hh : (2*N+1)*(N+1) ≤ H) :
+    4*B < 2*(H+1) := by
+  subst N
+  nlinarith
+
+theorem odd_pole {n k l : ℤ} (hl : l%2=1) (hk : (k*l)%2=0)
+    (hp : (l*(n*(n+3-k)+1))%2=0) : False := by
+  obtain ⟨x,hx⟩ : ∃ x : ℤ, l=2*x+1 := ⟨l/2,by omega⟩
+  have hk' : k*l=2*(k*x)+k := by rw [hx]; ring
+  rw [hk'] at hk
+  obtain ⟨y,hy⟩ : ∃ y : ℤ, k=2*y := ⟨k/2,by omega⟩
+  have h : n%2=0 ∨ n%2=1 := by omega
+  rcases h with h|h
+  · obtain ⟨z,hz⟩ : ∃ z : ℤ, n=2*z := ⟨n/2,by omega⟩
+    have e : l*(n*(n+3-k)+1)=2*(l*z*(n+3-k)+x)+1 := by rw [hx,hz]; ring
+    rw [e] at hp
+    omega
+  · obtain ⟨z,hz⟩ : ∃ z : ℤ, n=2*z+1 := ⟨n/2,by omega⟩
+    have e : l*(n*(n+3-k)+1)=2*(l*n*(z+2-y)+x)+1 := by rw [hx,hz,hy]; ring
+    rw [e] at hp
+    omega
+
+end TwoCharts
+
+section RationalOrders
+
+theorem weighted_span {N n H r s : ℤ} (hN : n+3 ≤ N) (hn : 1 ≤ n)
+    (hs : 1 ≤ s) (hr : 1 ≤ r) (hh : (s*N+1)*(N*r+1) ≤ H)
+    (ht : 2*n+2 ≤ N*r*s) : 2*(N*n+1) < H+1 := by
+  have h0 : 0 < N := by linarith
+  nlinarith [mul_le_mul_of_nonneg_left ht h0.le]
+
+theorem ball_threshold {d J M T F a : ℚ} (h : d=J+1)
+    (h2 : a ≤ d*T) (h3 : M+T-a ≤ F) : M-J*T ≤ F := by
+  subst d
+  nlinarith
+
+theorem one_ball {m d : ℤ} (hm : 2*d < m)
+    {n : ℤ} (hn : n ≤ 2*d) (he : m ≤ n) : False := by omega
+
+theorem fraction_identity {a l μ y : ℚ}
+    (hl : 1-l*y ≠ 0) (hm : 1-μ*y ≠ 0) :
+    (1-a*y)/((1-l*y)*(1-μ*y)) =
+      1/(1-μ*y)+(l-a)*y/((1-l*y)*(1-μ*y)) := by
+  have hp := mul_ne_zero hl hm
+  rw [div_eq_iff hp, add_mul, div_mul_cancel₀ _ hp, mul_comm (1-l*y),
+      ← mul_assoc, div_mul_cancel₀ _ hm]
+  ring
+
+theorem first_conic_difference {z x e d r s b l c : ℚ}
+    (h : z*x=c) (h1 : z-e ≠ 0) (h2 : x-e ≠ 0)
+    (hd : d = r-s-l/(c-e*(z+x)+e^2)) :
+    z*r+b+x*s+l/(z-e)-(x*r+b+z*s+l/(x-e)) =
+      (z-x)*d := by
+  have hx : c-e*(z+x)+e^2=(z-e)*(x-e) := by rw [← h]; ring
+  rw [hd,hx]
+  field_simp
+  ring
+
+theorem aggregate_strict {n x k j : ℤ}
+    (hn : 4 ≤ n) (hx : n ≤ x) (hk : 1 ≤ k)
+    (hj : j ≤ k) : 0 < k*x-j := by
+  nlinarith [mul_le_mul_of_nonneg_left hx (show 0 ≤ k by omega)]
+
+theorem degree_count {v u H N R L : ℤ}
+    (he : L=u+v) (hh : (H-N)*u ≤ N*(v-R)) :
+    H*u + N*R ≤ N*L := by
+  rw [he]
+  linarith
+
+theorem weighted_first_term {α β h s : ℚ} (hh : h ≠ 0) (hs : s ≠ 0)
+    (he : α=h*s*β) (ha : α=0) : β=0 := by
+  exact (mul_eq_zero.mp (he.symm.trans ha)).resolve_left (mul_ne_zero hh hs)
+
+end RationalOrders
+
+section Interpolation
+open Polynomial
+
+variable {R K : Type} [CommRing R] [IsDomain R] [Field K]
+variable {ι : Type} [Fintype ι]
+
+theorem monic_interpolant (f : R →+* K) (u : ι → R)
+    (hu : Function.Injective (fun i => f (u i)))
+    (D : R[X]) (J : K[X]) (hj : J.natDegree < Fintype.card ι)
+    (he : ∀ i, J.eval (f (u i)) = f (D.eval (u i))) :
+    ∃ V : R[X], V.natDegree < Fintype.card ι ∧ J = V.map f := by
+  classical
+  let B : R[X] := ∏ i, (X - C (u i))
+  have hm : B.Monic := monic_prod_X_sub_C u univ
+  have hn : B.natDegree = Fintype.card ι := by
+    dsimp [B]
+    rw [natDegree_prod_of_monic _ _ (fun i _ => monic_X_sub_C (u i))]
+    simp
+  have hb (i : ι) : B.eval (u i) = 0 := by
+    dsimp [B]
+    rw [eval_prod]
+    exact Finset.prod_eq_zero (mem_univ i) (by simp)
+  let V := D %ₘ B
+  have hd : V.natDegree < Fintype.card ι := by
+    by_cases hv : V = 0
+    · rw [hv,natDegree_zero]
+      omega
+    apply (natDegree_lt_iff_degree_lt hv).mpr
+    rw [← hn, ← degree_eq_natDegree hm.ne_zero]
+    exact degree_modByMonic_lt _ hm
+  refine ⟨V,hd,?_⟩
+  apply eq_of_natDegree_lt_card_of_eval_eq J (V.map f) hu
+  · intro i
+    change eval (f (u i)) J = eval (f (u i)) (V.map f)
+    rw [he, eval_map, eval₂_at_apply]
+    have h := congrArg (eval (u i)) (modByMonic_add_div D B)
+    rw [eval_add, eval_mul, hb,zero_mul,add_zero] at h
+    exact congrArg f h.symm
+  exact max_lt hj (lt_of_le_of_lt natDegree_map_le hd)
+
+omit [IsDomain R] in
+theorem scaled_integral_evaluation (f : R →+* K) (x y : R) (hy : f y ≠ 0)
+    (D : R[X]) (k : ℕ) (hd : D.natDegree ≤ k) :
+    ∃ a : R, f a = (f y)^k * eval (f x / f y) (D.map f) := by
+  refine ⟨∑ i ∈ range (k+1), D.coeff i * x^i * y^(k-i),?_⟩
+  have hdm : (D.map f).natDegree < k+1 :=
+    Nat.lt_succ_of_le (natDegree_map_le.trans hd)
+  rw [map_sum, eval_eq_sum_range' hdm, Finset.mul_sum]
+  apply Finset.sum_congr rfl
+  intro i hi
+  have hi' : i ≤ k := Nat.le_of_lt_succ (mem_range.mp hi)
+  rw [map_mul,map_mul,map_pow,map_pow,coeff_map,div_pow,
+    ← pow_sub_mul_pow (f y) hi']
+  field_simp
+
+theorem outside_interpolation (f : R →+* K) (u : ι → R)
+    (hu : Function.Injective (fun i => f (u i))) (x y : R) (hy : f y ≠ 0)
+    (D : R[X]) (value : K)
+    (hout : ∀ a : R, f a ≠ (f y)^(Fintype.card ι - 1) * value) :
+    ¬ ∃ J : K[X], J.natDegree < Fintype.card ι ∧
+      (∀ i, J.eval (f (u i)) = f (D.eval (u i))) ∧
+      J.eval (f x / f y) = value := by
+  rintro ⟨J,hj,he,hx⟩
+  obtain ⟨V,hv,rfl⟩ := monic_interpolant f u hu D J hj he
+  obtain ⟨a,ha⟩ := scaled_integral_evaluation f x y hy V (Fintype.card ι - 1) (by omega)
+  rw [hx] at ha
+  exact hout a ha
+
+end Interpolation
+
 #print axioms degree_rows
 #print axioms surplus_height
 #print axioms positive_residual
@@ -176,5 +446,36 @@ end LocalNorm
 #print axioms split_contribution
 #print axioms first_binary
 #print axioms two_orders_one_period
+#print axioms normalizing_product
+#print axioms positive_step
+#print axioms second_radius
+#print axioms divided_gap
+#print axioms tied_block
+#print axioms genus_at_successor
+#print axioms finite_pole_cap
+#print axioms global_pole_bound
+#print axioms far_primitive
+#print axioms required_far
+#print axioms aggregate_height
+#print axioms one_finite_pole_threshold
+#print axioms logarithmic_degree
+#print axioms log_error
+#print axioms disk_weight
+#print axioms tail_margin
+#print axioms nonintegral_exclusion
+#print axioms tail_index
+#print axioms double_conic
+#print axioms odd_pole
+#print axioms weighted_span
+#print axioms ball_threshold
+#print axioms one_ball
+#print axioms fraction_identity
+#print axioms first_conic_difference
+#print axioms aggregate_strict
+#print axioms degree_count
+#print axioms weighted_first_term
+#print axioms monic_interpolant
+#print axioms scaled_integral_evaluation
+#print axioms outside_interpolation
 
 end BoundaryOrders

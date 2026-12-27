@@ -1,0 +1,6 @@
+d=1 symbolic resultant: N**2*(N - 3)*(N - 2)**3*(N - 1)**5*(2*N - 1)*(4*N**4 - 47*N**3 + 129*N**2 - 128*N + 40)/1728
+quartic shifted to 10: 4*N**4 + 113*N**3 + 1119*N**2 + 4352*N + 4660
+N = 7 prime = 7 valuation = 2
+N = 8 prime = 2 valuation = 6
+N = 9 prime = 3 valuation = 2
+All independent checks passed.
