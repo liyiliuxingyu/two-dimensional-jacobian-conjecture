@@ -444,6 +444,76 @@ theorem no_small_long_cycle (m p h b D Z : ℤ)
 
 end BlockBounds
 
+
+section FormalLayer
+
+open Polynomial
+
+variable {k : Type*} [Field k]
+
+/-- G2837, directly with polynomial differentiation. -/
+theorem jet_linearization (H K u v : k[X]) (p q j χ : k)
+    (h : C p * H * derivative K - C q * derivative H * K = C χ) :
+    let A := C p * H * u + derivative H * v
+    let B := C q * K * u + derivative K * v
+    (C p-C j)*A*derivative K + C p*H*derivative B -
+      C q*K*derivative A - (C q-C j)*derivative H*B =
+      C χ * ((C p + C q - C j)*u + derivative v) := by
+  have dh := congrArg derivative h
+  simp only [derivative_sub, derivative_mul, derivative_C, zero_mul, zero_add] at dh
+  dsimp only
+  simp only [derivative_add, derivative_mul, derivative_C, zero_mul, zero_add]
+  linear_combination ((C p + C q - C j)*u + derivative v)*h + v*dh
+
+variable {L : Type*} [CommRing L]
+
+theorem log_residue_change (p q H K H' K' u v : L) :
+    q*K*(p*H*u + H'*v)-p*H*(q*K*u + K'*v) =
+      -(p*H*K'-q*H'*K)*v := by ring
+
+theorem jet_residue_change (p q H K H' K' u v : L) :
+    H'*(q*K*u + K'*v)-K'*(p*H*u + H'*v) =
+      -(p*H*K'-q*H'*K)*u := by ring
+
+theorem infinitesimal_invariance (p q F G Fw Gw dF dG u v : L) :
+    Fw*((q*G+dG)*u+Gw*v)-Gw*((p*F+dF)*u+Fw*v) =
+     -((p*F+dF)*Gw-Fw*(q*G+dG))*u := by ring
+
+/-- G2839 before taking w-residue. D is s d/ds, W is d/dw,
+    and L0 has the two derivative identities of F^a. -/
+theorem residue_divergence [IsDomain L] (D W : L →+ L)
+    (mD : ∀ x y, D (x*y) = D x*y+x*D y)
+    (mW : ∀ x y, W (x*y) = W x*y+x*W y)
+    (F G L0 p q a : L) (hF : F ≠ 0) (hp : W p = 0)
+    (comm : W (D F) = D (W F))
+    (hW : F * W L0 = a * L0 * W F) (hD : F * D L0 = a * L0 * D F) :
+    ((p*F+D F)*W G - W F*(q*G+D G))*L0 =
+      W ((p*F+D F)*G*L0) - D (G*L0*W F) -
+       (p+q+p*a)*G*L0*W F := by
+  have cross : D F * W L0 = W F * D L0 := by
+    apply mul_left_cancel₀ hF
+    linear_combination (D F)*hW - (W F)*hD
+  simp only [mW, mD, map_add, hp, comm]
+  linear_combination -(p*G)*hW - G*cross
+
+/-- The free boundary coefficient of G2846, with denominators cleared. -/
+theorem boundary_coefficient (n θ E a b r k : L)
+    (h : (a+b*θ)*r = E-θ) :
+    n*(E-a*k)-n*θ*(b*k+1) = n*(a+b*θ)*(r-k) := by
+  linear_combination -n*h
+
+theorem matching_high_term (H K H' K' p q T v v' : L)
+    (hv : p * H * v' = T * H' * v) :
+    p*H*(T*K'*v-q*K*v') = T*(p*H*K'-q*H'*K)*v := by
+  linear_combination -(q*K)*hv
+
+theorem first_shift_identity (p q n r j : ℤ)
+    (h : n*(p+q-j) = p*r) :
+    j+p*(r-1) = q+(n-1)*(p+q-j) := by
+  linear_combination -h
+
+end FormalLayer
+
 #print axioms derivative_factor
 #print axioms cancel_unit_at
 #print axioms reverse_derivative
@@ -483,5 +553,13 @@ end BlockBounds
 #print axioms small_bucket_gap
 #print axioms no_small_short_cycle
 #print axioms no_small_long_cycle
+#print axioms jet_linearization
+#print axioms log_residue_change
+#print axioms jet_residue_change
+#print axioms infinitesimal_invariance
+#print axioms residue_divergence
+#print axioms boundary_coefficient
+#print axioms matching_high_term
+#print axioms first_shift_identity
 
 end LaurentMoments
