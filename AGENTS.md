@@ -1,5 +1,12 @@
 # 二维雅可比猜想研究
 
+## 第五十五卷后的研究指令
+
+- 本 GitHub 仓库是唯一持久化研究工作区。第五十五卷 research/20261227-laurent-moments 从 PR #53 的 e43035d 接续。每轮先查分支、PR、历史、目录、Releases、标签和压缩包，定位最新可复核的研究分支。读[下一轮](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)和[失败方法](research/FAILED_APPROACHES.md)。保留旧卷与全部历史，独立分支和 PR 交付，不自动合并。
+- 在仓库根运行 python -B research/laurent-moments-20261227/replay55.py。--previous 检查前卷常规验证链。读 G2893 的三个对象和 G2892 的验证边界，重点复核 G2875–2891 的图类、两圈作用、有限轴与开根。对柱面例子要检查定义域及正则性。
+- 路线 A 审查命题依赖、隐藏条件和反例，路线 B 研究非固有值曲线、Newton 多边形、无穷远分裂、同盘多块、拓扑单值群与高次伴随分量，路线 C 寻找适用于全部 Keller 对的证明或真实反例。不能预设固定曲线、单轴、特定分裂数或 G317。
+- 保存全部新增推导、精确源码、重放日志、中文 ctexbook 论文，维护本文件、README 和七项研究记录。区分手证、引用、有限证书、部分形式化、待证和错误。禁止用占位符或未证公理冒充证明。未完整独立复核适用于一般情形的解答前，明确保留猜想未解决的状态。
+
 ## 第五十四卷后的研究指令
 
 - 本 GitHub 仓库是唯一持久化研究工作区。第五十四卷 research/20261227-synchronized-blocks 从 PR #52 的 6135681 接续。每轮先查分支、PR、历史、目录、Releases、标签和压缩包，定位最新可复核的研究分支。读[下一轮](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)和[失败方法](research/FAILED_APPROACHES.md)。保留旧卷与全部历史，独立分支和 PR 交付，不自动合并。

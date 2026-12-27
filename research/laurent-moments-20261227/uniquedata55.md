@@ -6,8 +6,8 @@
 $$
  \begin{array}{ll}
    F_j(0) & (j\ge1),\\
-   [w^i]G_j & (j\ge1,\quad 0\le i<j/\lambda),\\
-   [w^{b k_0}]G_{a k_0} & (k_0\text{ 为整数时}).
+   {}[w^i]G_j & (j\ge1,\quad 0\le i<j/\lambda),\\
+   {}[w^{b k_0}]G_{a k_0} & (k_0\text{ 为整数时}).
  \end{array}                                                  \tag{2849}
 $$
 所有这些复数可以独立指定。则有且仅有一个满足 G2835 的形式解实现它们。若另给 $\mathcal R$，必须且只须满足

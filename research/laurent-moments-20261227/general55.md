@@ -4,10 +4,12 @@
 
 固定 $q,p,a$，$R$ 的一个根平移到零，重数 $l$，另有 $v\ge1$ 个不同的非零根 $\beta_j$，重数 $k_j$。置
 $$
+      \begin{gathered}
       m=pl,\quad h_j=pk_j,\quad h=\sum h_j,\quad
-      M=m+h,\quad D=qM-m-1,\quad
+      M=m+h,\quad D=qM-m-1,\\
        Q(w)=\prod_{j=1}^v(1-w/\beta_j)^{h_j}
                                   =\sum_{i=0}^h c_i w^i .
+      \end{gathered}
 $$
 $R$ 的首系数可吸收到常数中。在 G2781 取 $S=\lambda=s^q,\ t=sx$，用 G2793 的 $P_j$ 得到
 $$

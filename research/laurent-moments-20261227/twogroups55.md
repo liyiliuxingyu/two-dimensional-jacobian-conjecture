@@ -5,7 +5,7 @@
 接回 G2792 至 G2806 的两根模型，沿第一条轴像的正规化取普通原像。先不作最后的 $X^a=Y$ 开根。记
 $$
  \begin{gathered}
- m=pl,\quad h=pk,\quad D=qh+(q-1)m-1,\quad
+ m=pl,\quad h=pk,\quad D=qh+(q-1)m-1,\\
  \nu=D-h-p,\quad q\ge2,\quad(p,q)=1,\quad l,k,p\ge1 .
  \end{gathered}
 $$

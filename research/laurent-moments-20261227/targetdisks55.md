@@ -4,7 +4,7 @@
 
 在 G2875 的图类中取
 $$
-       \beta_0=\max_{\rm 图}\tau(r_1)<S_* .
+       \beta_0=\max_{\text{图}}\tau(r_1)<S_* .
 $$
 固定有理数 $\beta_0<\beta<S_*$，避开所有非零 $c_\rho$ 的下标，令
 $$

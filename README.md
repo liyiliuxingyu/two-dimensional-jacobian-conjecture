@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第五十五卷 · Laurent 矩与终式边界
+
+[中文论文，169 页](research/laurent-moments-20261227/book.pdf) · [结论范围](research/laurent-moments-20261227/scope55.md) · [复算入口](research/laurent-moments-20261227/replay55.py) · [下一轮](research/NEXT_TASK.md)
+
+假设存在矩形平面反例。将所有外端按同一截断的旋转合组，记每组的首式次数为 pm、qm，权为 pL、qL。把全部 m 与每条边界轴的 U 次数除以 p 后所得的整数一起取最大公因数 D₀。[活动分量计数](research/laurent-moments-20261227/globalindex55.md)给出总数 pD₀，[逐端整除](research/laurent-moments-20261227/squaredegree55.md)表明每组都有 D₀ 整除 L，且 D₀² 整除该组对域次数的贡献。这里计入所有轴，允许不同轴同像和横截指数一。
+
+另证明[单侧形式延拓](research/laurent-moments-20261227/jettheorem55.md)，并在柱面构造[多条像的高次伴随曲线](research/laurent-moments-20261227/simultaneous55.md)及[同一像的分裂实例](research/laurent-moments-20261227/three55.md)。[中间层排除](research/laurent-moments-20261227/obstruction55.md)说明这些柱面参数不能直接出现在平面反例的函数域内。上述推导均有适用条件，尚无一般证明或平面多项式反例。
+
 ## 第五十四卷 · 同步单值作用与分圆整除
 
 [中文论文，167 页](research/synchronized-blocks-20261227/book.pdf) · [ctexbook 源文件](research/synchronized-blocks-20261227/book.tex) · [研究状态](research/STATUS.md) · [证明依赖](research/PROOF_DEPENDENCIES.md) · [验证](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)

@@ -1,5 +1,14 @@
 # 验证记录 · 2026-12-14
 
+## 第五十五卷 · 2026-12-27
+
+仓库根运行 python -B research/laurent-moments-20261227/replay55.py，启用断言并设置匹配 Mathlib 的 LEAN_PATH。环境为 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1。
+
+- [合并重放](./laurent-moments-20261227/replay.log)通过，比较 [九程序结果](./laurent-moments-20261227/verify.log) 及 [形式化日志](./laurent-moments-20261227/lean.log)。[54 条 Lean 定理](./laurent-moments-20261227/LaurentMoments.lean)覆盖受迫尾项、有限群位移、块大小不等式、形式层微分与留数恒等式、逐端公因数和平方整除等。只用标准逻辑基础。覆盖空间、解析极限、有限群分类与一般形式延拓的全部步骤仍需手证。
+- [381024 组两项测试](./laurent-moments-20261227/edges.log)、[置换及提升](./laurent-moments-20261227/monodromy.log)、[154 个柱面样本](./laurent-moments-20261227/cylinder.log)与 [单根侧伴随](./laurent-moments-20261227/companion.log) 检查原函数、群阶和亏格。[两根双次数](./laurent-moments-20261227/double.log)、[三根分裂](./laurent-moments-20261227/splitting.log)、[342490 次块大小检验](./laurent-moments-20261227/blocks.log) 检查交数、分裂位置和同块条件。
+- [五组 51 层](./laurent-moments-20261227/jets.log)独立解原始线性系统。[4228 个角度系统](./laurent-moments-20261227/terminal.log)在商前解同余，商后跟踪 887862 个点。相应程序均为有限检验。本轮先单独核对第五十四卷常规重放，与既存输出一致。前卷串联的新一轮重放另行计时，不计入本卷已通过项目。 --previous 调用上卷的串联入口，--independent 和 --tenmillion 保留第五十四卷的附加计算。--extended 保留第五十三卷选项。
+- [中文论文](./laurent-moments-20261227/book.pdf)为 169 页，由 make_chapters.py 和 XeLaTeX 生成，SOURCE_DATE_EPOCH=1798329600。全部 162 章核查文本，检查封面、系数表、两处修正下标、整除公式及卷末页面。未见缺字、未定义引用或溢出。
+
 ## 第五十四卷 · 2026-12-27
 
 仓库根运行 `python -B research/synchronized-blocks-20261227/replay54.py`。启用断言，设置匹配 Mathlib 的 LEAN_PATH。本轮为 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1。

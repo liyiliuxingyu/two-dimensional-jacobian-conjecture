@@ -13,4 +13,4 @@ $$
 
 在 G2742 将 $W_1$ 重编号为首项，递推中的非零乘子和至少二重根分别给出上述两个假设。首项导数为零，代回受迫等式并消去非零多项式 $B$，得到 $H' C_0$ 为非零常数，故两个因子均为常数。
 
-本卷 Lean 文件中 `polynomial_tail_from_factors` 及 `force_constant_multiplier` 在一元多项式环中实现这一论证。已给出递推、整除和受迫式时，结论由内核验证。由实际 Laurent 图推得这些输入，以及此前的形式反演及覆盖空间论证，仍是手证。
+Lean 定理 `polynomial_tail_from_factors` 给出尾项消失。另一个定理 `force_constant_multiplier` 处理受迫方程中的乘子。已给出递推、整除和受迫式时，结论由内核验证。由实际 Laurent 图推得这些输入，以及此前的形式反演及覆盖空间论证，仍是手证。

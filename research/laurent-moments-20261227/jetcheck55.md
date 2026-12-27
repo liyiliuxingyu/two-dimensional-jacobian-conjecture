@@ -4,8 +4,10 @@
 
 [jets55.py](jets55.py) 在有理数上取四组
 $$
-   N=P=m+1,\quad M=Q=m,\quad H=w^{m+1}+w,\quad
+   \begin{gathered}
+   N=P=m+1,\quad M=Q=m,\quad H=w^{m+1}+w,\\
    K=w^m+\frac m{m+1},\quad \lambda=m-1,\quad 2\le m\le5 .
+   \end{gathered}
 $$
 分别计算到 $2m+4$ 层，保留 $m$ 次旋转。取 $\phi=(1+Z+2Z^2)^N$，$\psi=(1+Z+2Z^2)^M$。此时 $k_0=2,\ \mu=3$，而 $(1+Z+2Z^2)^{-3}$ 的二次系数确为零。
 
