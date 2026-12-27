@@ -345,6 +345,105 @@ theorem open_factor_genus (a e : ℤ) :
 
 end AxisEquations
 
+
+section BlockBounds
+
+/-- G2824: the inequality follows from counting the diagonals at
+    lambda = 0 and infinity and at the single-cycle branch values. -/
+theorem no_large_blocks (q m p h n b D t : ℤ)
+    (hq : 2 ≤ q) (hp : 1 ≤ p) (hm : p ≤ m) (hh : p ≤ h)
+    (hn : 3 ≤ n) (hb : h+1 ≤ b)
+    (d : D = q*h+(q-1)*m-1) (de : D = b*n)
+    (tv : t = D-h-p) (ht : 0 < t)
+    (bound : n*t ≤ 2*D-(q+1)*h) : False := by
+  have cap : (q-1)*(2*h+m) ≤ 3*p+1 := by
+    linarith [mul_le_mul_of_nonneg_right hn ht.le]
+  by_cases eq : q = 2
+  · subst q
+    have step := mul_le_mul_of_nonneg_left hn (show 0 ≤ b by omega)
+    linarith
+  · linarith [mul_le_mul_of_nonneg_right (show 2 ≤ q-1 by omega)
+        (show 0 ≤ 2*h+m by omega)]
+
+/-- G2825a: the cast to integers keeps the strict endpoint. -/
+theorem no_small_high_q (q m p h b D t Z : ℤ)
+    (hq : 3 ≤ q) (hp : 1 ≤ p) (hm : p ≤ m) (hh : p ≤ h)
+    (hb : 2 ≤ b) (d : D = q*h+(q-1)*m-1)
+    (tv : t = D-h-p) (hz : 0 ≤ Z)
+    (pos : D < q*h*b → 0 < Z)
+    (bound : t*(b-1)+Z ≤ 2*h*(b-1)) : False := by
+  have ge : 2*h ≤ t := by
+    linarith [mul_le_mul_of_nonneg_right hq (show 0 ≤ h by omega),
+      mul_le_mul_of_nonneg_right hq (show 0 ≤ m by omega)]
+  have t' : t ≤ 2*h := le_of_mul_le_mul_right
+    (show t*(b-1) ≤ 2*h*(b-1) by omega) (show 0 < b-1 by omega)
+  have qh : h*3 ≤ q*h := by nlinarith
+  have l := mul_le_mul_of_nonneg_left hb (show 0 ≤ q*h by omega)
+  have pos' := pos (by omega)
+  have te : t = 2*h := by omega
+  rw [te] at bound
+  omega
+
+/-- G2825b, after multiplying the pole contribution by D. -/
+theorem small_bucket_gap (m h b : ℤ) :
+    let D := 2*h+m-1
+    D*((h-1)*(b-1)+h*m-2*h*(b-1))+h*(2*h*b-D) =
+      D*(h-b+1)+h*(m-1)*(D-b) := by
+  dsimp
+  ring
+
+theorem no_small_short_cycle (m h b D t Z : ℤ)
+    (hm : 1 ≤ m) (hh : b ≤ h) (hb : 2 ≤ b)
+    (d : D = 2*h+m-1) (ht : h-1 ≤ t)
+    (pole : h*(2*h*b-D) ≤ D*Z)
+    (bound : t*(b-1)+h*m+Z ≤ 2*h*(b-1)) : False := by
+  have hd : 0 < D := by omega
+  have upper : (h-1)*(b-1)+h*m-2*h*(b-1) ≤ -Z := by
+    linarith [mul_le_mul_of_nonneg_right ht (show 0 ≤ b-1 by omega)]
+  have nonpos := mul_le_mul_of_nonneg_left upper hd.le
+  have pos := mul_pos hd (show 0 < h-b+1 by omega)
+  have rem := mul_nonneg (mul_nonneg (show 0 ≤ h by omega)
+    (show 0 ≤ m-1 by omega)) (show 0 ≤ D-b by omega)
+  have gap := small_bucket_gap m h b
+  subst D
+  dsimp at gap
+  linarith only [nonpos, pole, pos, rem, gap]
+
+theorem no_small_long_cycle (m p h b D Z : ℤ)
+    (hp : 1 ≤ p) (hm : p ≤ m) (hh : p ≤ h)
+    (hb : 2 ≤ b) (hd : 2*b-1 ≤ h) (d : D = 2*h+m-1)
+    (hz : 0 ≤ Z) (pole : h*(2*h*b-D) ≤ D*Z)
+    (bound : Z ≤ (p+1-m)*(b-1)) : False := by
+  have ge : m ≤ p+1 := by
+    by_contra! bad
+    have neg := mul_neg_of_neg_of_pos (show p+1-m < 0 by omega)
+      (show 0 < b-1 by omega)
+    omega
+  have hb' : 0 < 2*b-3 := by omega
+  have step := mul_le_mul_of_nonneg_right hd hb'.le
+  have gap := mul_nonneg (show 0 ≤ b-2 by omega) (show 0 ≤ 4*b-3 by omega)
+  have base : 3*(b-1) ≤ h*(2*b-3) := by linarith
+  have main : D*(2*b-3) < 3*(2*h*b-D) := by
+    by_cases eq : m = p
+    · linarith [mul_lt_mul_of_pos_right (show D < 3*h by omega)
+        (show 0 < b by omega)]
+    · have lo := mul_le_mul_of_nonneg_left hb (show 0 ≤ h by omega)
+      have zero : Z = 0 := by
+        rw [show p+1-m = 0 by omega, zero_mul] at bound
+        omega
+      rw [zero, mul_zero] at pole
+      exfalso
+      linarith [mul_pos (show 0 < h by omega) (show 0 < 2*h*b-D by linarith)]
+  have cap : Z ≤ b-1 := by
+    linarith [mul_le_mul_of_nonneg_right (show p+1-m ≤ 1 by omega)
+      (show 0 ≤ b-1 by omega)]
+  have lower := mul_lt_mul_of_pos_left main (show 0 < h by omega)
+  have upper := mul_le_mul_of_nonneg_left (show 3*Z ≤ h*(2*b-3) by omega)
+    (show 0 ≤ D by omega)
+  linarith only [lower, upper, pole]
+
+end BlockBounds
+
 #print axioms derivative_factor
 #print axioms cancel_unit_at
 #print axioms reverse_derivative
@@ -379,5 +478,10 @@ end AxisEquations
 #print axioms same_zero
 #print axioms two_factors
 #print axioms open_factor_genus
+#print axioms no_large_blocks
+#print axioms no_small_high_q
+#print axioms small_bucket_gap
+#print axioms no_small_short_cycle
+#print axioms no_small_long_cycle
 
 end LaurentMoments

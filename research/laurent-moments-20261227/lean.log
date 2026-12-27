@@ -32,3 +32,8 @@
 'LaurentMoments.same_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LaurentMoments.two_factors' depends on axioms: [propext, Quot.sound]
 'LaurentMoments.open_factor_genus' depends on axioms: [propext, Quot.sound]
+'LaurentMoments.no_large_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaurentMoments.no_small_high_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaurentMoments.small_bucket_gap' depends on axioms: [propext, Quot.sound]
+'LaurentMoments.no_small_short_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaurentMoments.no_small_long_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
