@@ -1,0 +1,13 @@
+b sign, min(f,2), all, with explicit mate
+-1 0 12960 1440
+-1 1 12960 1440
+-1 2 90720 313
+0 0 1728 384
+0 1 1728 192
+0 2 12096 183
+1 0 27648 2970
+1 1 27648 3072
+1 2 193536 1234
+Total 381024 positive 11228
+Longest constructed mate (53, (10, 12, -1, 8, 1))
+Congruences 92160 positive 54685
