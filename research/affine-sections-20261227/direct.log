@@ -1,0 +1,17 @@
+Q case r=2 u -3 degree 10
+Q case r=2 u 3 degree 10
+r 1 second prime 2000039 degrees [4, 4]
+r 2 second prime 2000003 degrees [10, 10]
+r 3 second prime 2000003 degrees [16, 16]
+r 4 second prime 2000029 degrees [22, 22]
+r 5 second prime 2000039 degrees [28, 28]
+r 6 second prime 2000003 degrees [34, 34]
+r 7 second prime 2000039 degrees [40, 40]
+r 8 second prime 2000003 degrees [46, 46]
+r 9 second prime 2000003 degrees [52, 52]
+r 10 second prime 2000029 degrees [58, 58]
+r 11 second prime 2000003 degrees [64, 64]
+r 12 second prime 2000081 degrees [70, 70]
+r 16 second prime 2000003 degrees [94, 94]
+r 20 second prime 2000003 degrees [118, 118]
+The first r-1 matrices are invertible; the final coefficient and augmented ranks are 5, 6.

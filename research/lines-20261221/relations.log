@@ -1,0 +1,6 @@
+G933, G934 pole cancellation and square root equation: exact
+G935, G936 recurrence multipliers: exact
+No second integral exponent: polynomial checks
+G932 and fixed endpoints, m=2..17
+G940 to G942: cubic term (m=2..17), rational regularization and projection exact
+G944: degenerate direction exact

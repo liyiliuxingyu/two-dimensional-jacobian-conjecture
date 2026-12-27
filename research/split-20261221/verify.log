@@ -1,0 +1,6 @@
+Python 3.12.16 SymPy 1.14.0 mpmath 1.3.0 python-flint 0.9.0 numpy 2.3.5
+profiles.log 649ba92813f580dcbfbb9fd845d1f7fe1bc312b7fe08ea7c0cfa266b140c5a93
+orbits.log d022cbfb34149ba998dfc9b0c7a1d0d03c56dd69d80bb1716779e85e9fe8e7d3
+lifts.log 7e389ee3cd0fcf829df8c3fd63c9935950794bb196f2c1d6c3861568a0f712a4
+periods.log 0236b3f5bdb3b29856f03513f4d1409b79b8959728dde5cb6cb3d1b8d03ee64e
+Passed 4 programs.

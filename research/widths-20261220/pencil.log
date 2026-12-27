@@ -1,0 +1,7 @@
+2 4 x + y**2 ideal generator 1 solution y
+3 14 x + y**3 ideal generator 1 solution y
+4 37 x**2 + 2*x*y**2 + y**4 + y ideal generator 1 solution -x - y**2
+3 14 x**2*y + 2*x*y**2 + x + y**3 + y ideal generator T solution y*(x + y)
+4 37 x**3*y + 3*x**2*y**2 + 3*x*y**3 + x + y**4 + y ideal generator T**2 solution y*(x + y)**2*(x**2*y + 2*x*y**2 + y**3 + 2)/2
+4 37 x**2*y**2 + 2*x*y**3 + x + y**4 + y no rational solution
+Zero fiber check passed.

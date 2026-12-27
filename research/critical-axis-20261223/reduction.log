@@ -1,0 +1,10 @@
+c 6 missing [21, 35, 42] opposite also missing [] longest run 27
+c 7 missing [] opposite also missing [] longest run 71
+c 8 missing [] opposite also missing [] longest run 97
+c 9 missing [] opposite also missing [] longest run 127
+c 10 missing [23, 46, 69, 92, 115, 138] opposite also missing [23, 46, 69, 92, 115, 138] longest run 45
+rows and Frobenius powers [(1, 0), (2, 6), (3, 48), (4, 12), (6, 54), (8, 18), (9, 30), (12, 60), (13, 42), (16, 24), (18, 36)]
+minor [1, 2, 3, 4, 6] common factor after removing primes <=160 27221
+primitive coefficients 1728305652085595069974635224250281 187918133365214362874121823337539 -1352469385355166344226391577575203 375836266730428725748243646675078 1095561733790005992323405391663867 -719725467059577266575161744988789
+second minor [2, 3, 4, 6, 8] remaining common divisor 27221
+no remaining divisor congruent to 17 mod 161

@@ -1,0 +1,6 @@
+G316 direct determinant, total resultant degree 80
+G316 h + 1 136 strictly negative coefficients -72290921472
+G316 2*h + l + 2 121 strictly negative coefficients -114322752
+G316 forced matrix at 2r+1, resultant degree 80
+G316 Wronskian columns, resultant degree 40 exception 9/7 2/7 1/49 minor -54/117649
+G316 at q, common factor of minor resultants 32*(z - 2)*(z - 1)**5*(2*z - 3)**2*(3*z - 4)**2

@@ -1,0 +1,9 @@
+exponents [2, 3] cutoff 9 last 4 one two length 0 3 3
+exponents [2, 5] cutoff 11 last 6 one two length 0 4 4
+exponents [6, 7] cutoff 21 last 16 one two length 3 20 23
+exponents [6, 9] cutoff 23 last 18 one two length 3 24 27
+exponents [6, 11] cutoff 25 last 20 one two length 3 28 31
+exponents [10, 11] cutoff 33 last 28 one two length 13 63 76
+exponents [10, 13] cutoff 35 last 30 one two length 13 72 85
+exponents [14, 15] cutoff 45 last 40 one two length 34 144 178
+exponents [6, 13, 10, 15] cutoff 27 last 22 one two length 3 32 35

@@ -1,0 +1,7 @@
+layer 1 determinant -N*p - N + 2
+layer 2 determinant -N*p + 2
+layer 3 determinant -N*p + N + 2
+c positive
+delta positive
+P3 positive
+Affine variation exact identities passed.

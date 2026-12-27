@@ -1,0 +1,13 @@
+Volume, inverse, Jacobian and both limits checked.
+Even Jacobian coefficients, sign and L^5 checked.
+Discriminant: -518400*n**2*(3*n - 1)*(4*n - 3)
+c1*c2=1 before relaxation and top cubic checked.
+(j - 4)*(j - 3)/4
+2 rhs Matrix([[-5*b2], [3*b2/2 + 2], [-b2/16]])
+solved [5, -1/4, 1 - b2]
+3 rhs Matrix([[-5*b3], [-3*S + 3*b3/2], [3*S/4 - b3/16]])
+solved [a3, -3*(-20*S + a3)/20, (3*a3 - 5*b3)/5]
+4 rhs Matrix([[15*b2**2 - 5*b4], [-9*S*a3/5 - 3*b2**2/2 + 9*b2 + 3*b4/2 - 15], [3*S*a3/20 - b2**2/16 - 3*b2/4 - b4/16 + 5/4]])
+solved [a4, (12*S*a3 - 5*a4 - 20*b2**2 - 60*b2 + 100)/20, a4 + 3*b2**2 - b4]
+8 [b2, c3, c4, S]
+n=2 saturation over QQ: [1]

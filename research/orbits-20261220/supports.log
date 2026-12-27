@@ -1,0 +1,12 @@
+F2 2 elements 6 complementary ordered 6 S3 unordered 12
+F2 3 elements 42 complementary ordered 126 S3 unordered 336
+F2 4 elements 210 complementary ordered 1470 S3 unordered 6720
+F2 5 elements 930 complementary ordered 13950 S3 unordered 119040
+m 4 partitions 3 height candidates [6]
+m 8 partitions 35 height candidates []
+m 12 partitions 462 height candidates []
+m 16 partitions 6435 height candidates []
+m 20 partitions 92378 height candidates []
+m 24 partitions 1352078 height candidates []
+product support bounds: 25 sizes
+ordered root differences s=3..16, cost normalization exact

@@ -1,0 +1,7 @@
+period, coprime complementary order, nonzero rows: 7 11 [[1], [1], [1]]
+period, coprime complementary order, nonzero rows: 11 7 [[1], [1], [1]]
+period, coprime complementary order, nonzero rows: 7 143 [[1, 11, 13], [1, 11, 13], [1, 11, 13]]
+repeated period, mode, cardinality, S_1 and S_R nonzero: 7 0 275 True True
+repeated period, mode, cardinality, S_1 and S_R nonzero: 7 1 109 False True
+repeated period, mode, cardinality, S_1 and S_R nonzero: 7 2 98 False False
+binary matrices with all mixed differences zero: 22

@@ -1,0 +1,4 @@
+primitive and double-zero identities 4
+inverse-series perturbations 352
+all integer tuples 86245 endpoint exclusions 1847 pass necessary tests 81591
+All exact checks passed. Existence of a global pair is not tested.

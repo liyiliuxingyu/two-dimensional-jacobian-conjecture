@@ -1,0 +1,53 @@
+Python 3.12.16 SymPy 1.14.0 mpmath 1.3.0
+Running verify_rows11.py
+terms 468 columns 637
+s 7 D 56 rows 720 used 266 term products 4541 sum = b_7^14
+sha256 fdd704f3d9db1e32efc68603c06f869c16760c0663207b3ec0169e210b4c902e
+terms 1675 columns 6190
+s 8 D 66 rows 7363 used 2858 term products 146182 sum = b_8^22
+sha256 3377e11d3bf6d12e8ea5762d2ebf11a6a10338da4cd56b857fa4ff1a48b23ac0
+terms 7438 columns 87341
+s 9 D 76 rows 106326 used 42550 term products 9172715 sum = b_9^38
+sha256 89834a60febe89f7bdc2bf79f74ac35a53fa4eb94b291f5684629c11de9a7fc2
+Running phase11.py
+p v 2 3 R[1..8] [2, 3, 7, 19, 56, 174, 561, 1859]
+p v 2 5 R[1..8] [3, 13, 94, 810, 7667, 76998, 805560, 8684533]
+p v 3 4 R[1..8] [5, 52, 880, 17856, 399296, 9491008, 235274240, 6014201600]
+p v 8 3 R[1..8] [15, 1029, 116780, 15987658, 2419116228, 389675345280, 65522390473038, 11367668160552093]
+Ordered coprime exponent pairs tested: 44
+m=2,3 example: [7048, 962444, 64840878810561516]
+Six degrees, K=8190, a=4097, ell=2731, w=1,2,6
+bits 3966 sha256(unsigned big endian) e6662951704fa5adfeb671ca001f717fefd38078b4127a28089d686cf284721b
+bits 7942 sha256(unsigned big endian) 194196a7b43edad61f4a09a69a1cccdd4d4b120767aa7002904bbf35c9788b5c
+bits 23850 sha256(unsigned big endian) dfb79f98a5df6d3d754beb5b6aa7ccb6f333e1345f21d1861e7c2f832c494beb
+Running adic11.py
+G155: both normal forms and the shift by r*w^2 checked
+G155d: cusp residual and all first variations checked
+G156a: all three components sum to the original polynomial
+G156c: Riccati equation implies quadratic and square test in characteristic 3
+G158b: general scaling for U checked
+G160a--b: eta nonzero and parity formulas checked
+G160d--e: both residuals and divisibility by 2 checked
+G160f: nonzero constant and the adjusted cusp remainder checked
+G160g: congruences at full precision modulo 2 checked
+Running end11.py
+direction 0 constraints [0, -12*a + 4*l, 6*e, -9*e]
+solution {a: l/3, e: 0} Jacobian -6*K**3 - 6*K*d
+direction sqrt(6)*I/2 constraints [-3*sqrt(6)*I*a/2 + 2*sqrt(6)*I*l, -12*a + 4*l - 891/32, 6*e + 3*sqrt(6)*I*l/2, -27*sqrt(6)*I*a/8 + 3*sqrt(6)*I*d/2 - 63*e/4 + 27*sqrt(6)*I*l/16]
+solution {a: -99/32, l: -297/128, d: 891/512, e: 297*sqrt(6)*I/512} Jacobian -6*K**3 + 189*sqrt(6)*I*K**2/32 - 2673*K/64 + 9*sqrt(6)*I*f/2 - 184437*sqrt(6)*I/32768
+direction -sqrt(6)*I/2 constraints [3*sqrt(6)*I*a/2 - 2*sqrt(6)*I*l, -12*a + 4*l - 891/32, 6*e - 3*sqrt(6)*I*l/2, 27*sqrt(6)*I*a/8 - 3*sqrt(6)*I*d/2 - 63*e/4 - 27*sqrt(6)*I*l/16]
+solution {a: -99/32, l: -297/128, d: 891/512, e: -297*sqrt(6)*I/512} Jacobian -6*K**3 - 189*sqrt(6)*I*K**2/32 - 2673*K/64 - 9*sqrt(6)*I*f/2 + 184437*sqrt(6)*I/32768
+Running dual11.py
+G157e Laurent coefficients -3*b*(a**2 - 4*c)/16 -b**3/16
+G157j Jacobian determinant coefficients [(0, 0), (0, 1), (1, 0), (1, 1), (2, 0), (3, 0)]
+G157k coefficient of T^2 R^2 before and after reduction -3*alpha**2/4
+Running polar11.py
+G159g p,k 3 1 (lambda, exceptional count) [('1/2', 4), ('2/3', 6), ('5/6', 8)]
+G159g p,k 3 2 (lambda, exceptional count) [('2/3', 5), ('3/4', 6)]
+G159g p,k 4 1 (lambda, exceptional count) [('3/4', 7), ('5/6', 8)]
+G159f quartic-to-cubic identity checked
+G159g critical equations and discriminants checked
+G159h [0, 10, 15, 20, 25, 35] ord 35 delta 15 global [18, 17]
+G159h [0, 6, 9, 15] ord 15 delta 6 global [16]
+G159i correction 3 and genus checks passed
+Passed 6 programs.

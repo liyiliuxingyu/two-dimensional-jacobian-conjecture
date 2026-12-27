@@ -1,0 +1,26 @@
+edge 6 8 2 1 2 4 6 4 (1,)
+node 6 4 ell,f,fD,fT = 9 4 3 2 pass []
+edge 6 9 2 1 3 3 6 3 (2,)
+node 6 3 ell,f,fD,fT = 4 3 2 3 pass []
+edge 6 15 3 2 3 5 6 3 (1,)
+edge 6 12 2 1 6 2 9 3 (3,)
+node 9 3 ell,f,fD,fT = 3 2 1 3 pass []
+node 9 3 ell,f,fD,fT = 6 5 2 3 pass []
+edge 8 10 2 1 2 5 6 4 (4, 3, 1)
+edge 8 10 2 1 2 5 8 6 (1,)
+edge 8 12 2 1 4 3 8 4 (3, 2)
+node 8 4 ell,f,fD,fT = 4 3 2 4 pass []
+node 8 4 ell,f,fD,fT = 6 5 3 4 pass []
+edge 8 12 2 1 4 3 10 6 (2,)
+node 6 3 ell,f,fD,fT = 4 3 2 3 pass []
+node 10 6 ell,f,fD,fT = 5 4 3 6 pass []
+node 10 6 ell,f,fD,fT = 25 8 5 2 pass []
+edge 8 20 3 2 4 5 8 4 (2,)
+edge 8 4 4 1 4 3 3 5 (1,)
+edge 8 28 4 3 4 7 8 4 (1,)
+edge 8 16 2 1 8 2 12 4 (4,)
+node 12 4 ell,f,fD,fT = 3 2 1 4 pass []
+node 12 4 ell,f,fD,fT = 6 5 2 4 pass []
+node 12 4 ell,f,fD,fT = 9 8 3 4 pass []
+first filter 12 recursive survivors [(8, 4, 4, 1, 4, 3, 3, 5, (1,))]
+All checks passed for incoming differences 1 through 8.

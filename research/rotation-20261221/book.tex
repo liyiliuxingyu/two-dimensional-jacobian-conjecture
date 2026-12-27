@@ -1,0 +1,116 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 分离树的轨道与水平系数},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}分离树的轨道与水平系数}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第三十三卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 分离树的轨道与水平系数\par}
+\vspace{5mm}
+{\Large 有限支撑、四次与五次参数及二进端点\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+设复仿射平面上两个多项式的雅可比行列式为非零常数。本文继续研究假想非可逆映射所满足的必要条件。二维雅可比猜想仍未解决。
+
+\medskip
+\noindent\textbf{同一水平展开控制多张图。}
+将分离图上的开根按旋转合并。在相邻两张图上比较一个普通多项式的次数，证明每个非终点都在同一份有限的系数表上留下非零项。由除数严格下降限制分离的深度，并对给定纤维参数限制目标次数所在的直线族。
+
+\medskip
+\noindent\textbf{小参数下的必要条件与反向构造。}
+在所列一般归约下排除三次参数。四次参数归结为一组单变量恒等式。五次参数保留四种分拆，其中带一条普通线的一种给出第二组低次数恒等式。两组反向构造均单独核对雅可比行列式和非可逆性。
+
+\medskip
+\noindent\textbf{二进约化。}
+对第一组恒等式作两次约化，区分不同半径上的支撑。末尾回到端点，用两种论证消去奇次项，并标明尚不能处理的等号情形。
+
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.855}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{0.955}\selectfont
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\backmatter
+\chapter*{输入与复算}
+\addcontentsline{toc}{chapter}{输入与复算}
+\section*{入口}
+一般情形沿用 G660、G716 和 G735--744 的记号。先看 G747--751 的分离整数，再读 G773--784 的整除和深度界。只研究单变量方程时，可从 G762 的两式开始，续读 G765--772 和 G793--795。各部分的独立复核顺序见 G798。
+
+\section*{复算命令}
+在仓库根运行 \texttt{python -B research/rotation-20261221/replay33.py}。默认范围限于本卷。选择先前各卷及大矩阵的方式见同目录程序和研究验证记录。
+
+\medskip
+用同目录下的 \texttt{make\_chapters.py} 从各章 Markdown 文件重建正文。目录内还附有四项 Python 检验、\texttt{Rotation.lean} 和逐项日志。形式化只涵盖所列代数和数值推论，不能替代曲面归约、局部开根及解析估计。
+\end{document}
