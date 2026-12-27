@@ -671,6 +671,58 @@ theorem uniform_large_bound {s x : ℚ} (h : (11:ℚ) ≤ x)
 
 end Congruences
 
+
+section LastTwo
+
+theorem integer_gap {x h c : ℚ} (hc : 0<c) (hx : 2*c≤x)
+    (caseh : h=1 ∨ h=2 ∧ c<2) :
+    0 < c^2/(x-c) - c^2/(x+h-c) ∧
+    c^2/(x-c) - c^2/(x+h-c)<1 := by
+  have hp : 0<h := by rcases caseh with a|⟨a,_⟩ <;> linarith
+  have hu : 0 < x-c := by linarith
+  have hv : 0 < x+h-c := by linarith
+  have hmul := mul_le_mul (show c ≤ x-c by linarith)
+    (show c+h ≤ x+h-c by linarith) (show 0 ≤ c+h by linarith) hu.le
+  have hs : h*c^2 < c*(c+h) := by
+    rcases caseh with e|⟨e,f⟩
+    · rw [e]; nlinarith
+    · rw [e]; nlinarith
+  rw [div_sub_div _ _ hu.ne' hv.ne']
+  constructor
+  · apply div_pos _ (mul_pos hu hv)
+    convert mul_pos hp (sq_pos_of_pos hc) using 1
+    ring
+  · rw [div_lt_iff₀ (mul_pos hu hv), one_mul]
+    linear_combination hs + hmul
+
+theorem gap_contradiction {x h c b : ℚ} (hc : 0<c) (hx : 2*c≤x)
+    (caseh : h=1 ∨ h=2 ∧ c<2) (m n : ℤ)
+    (hm : (m:ℚ) = b+c^2/(x-c)) (hn : (n:ℚ) = b+c^2/(x+h-c)) : False := by
+  obtain ⟨p,q⟩ := integer_gap hc hx caseh
+  have h1 : (n:ℚ) < (m:ℚ) := by linarith
+  have h2 : (m:ℚ) < (n:ℚ)+1 := by linarith
+  have h3 : n<m := by exact_mod_cast h1
+  have h4 : m<n+1 := by exact_mod_cast h2
+  omega
+
+theorem gap_rewrite {x c : ℚ} (hp : c<x) :
+    x^2/(x-c) = x+c+c^2/(x-c) := by
+  have h : x-c≠0 := (sub_pos.mpr hp).ne'
+  field_simp
+  ring
+
+theorem extreme_zero {α c : ℚ} (h0 : 0 ≤ α) (h1 : α ≤ 1)
+    (h : c ≤ α+α^2/2) :
+    c<2 ∧ 2*c ≤ 2+α := by
+  constructor <;> nlinarith
+
+theorem extreme_one {α c : ℚ} (h0 : 0 ≤ α) (h1 : α ≤ 1)
+    (h : c ≤ 1+α+(1+α)^2/4) :
+    2*c ≤ 5+α := by
+  nlinarith
+
+end LastTwo
+
 #print axioms step_iterate
 #print axioms steps_from_zero
 #print axioms rectangular_obstruction
@@ -736,5 +788,10 @@ end Congruences
 #print axioms recover_cofactor
 #print axioms same_large_prime
 #print axioms uniform_large_bound
+#print axioms integer_gap
+#print axioms gap_contradiction
+#print axioms gap_rewrite
+#print axioms extreme_zero
+#print axioms extreme_one
 
 end SynchronizedBlocks

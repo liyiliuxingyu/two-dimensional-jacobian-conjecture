@@ -30,6 +30,7 @@ parser.add_argument("--eliminate", action="store_true", help="G974 polynomial el
 parser.add_argument("--isolate", action="store_true", help="G996 row normalization over Z[m] (long)")
 parser.add_argument("--extended", action="store_true", help="also repeat the shear certificate r=41..128")
 parser.add_argument("--independent", action="store_true", help="recheck all G2705 prime witnesses in scalar arithmetic")
+parser.add_argument("--tenmillion", action="store_true", help="recompute G2721 through K=10000000")
 args = parser.parse_args()
 os.environ["PYTHONUTF8"] = "1"
 os.environ["SYMPY_GROUND_TYPES"] = "python"
@@ -48,6 +49,8 @@ def check(folder, log, cmd):
     return actual
 
 
+if args.tenmillion:
+    check(here, "higherbig.log", python + [here / "higher54.py","--bound","10000000"])
 if args.independent:
     check(here, "independent.log", python + [here / "inequalities54.py","--full"])
     check(here, "auditpairs.log", python + [here / "auditpairs54.py"])
