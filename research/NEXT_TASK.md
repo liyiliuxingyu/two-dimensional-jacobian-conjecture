@@ -1,5 +1,15 @@
 # 下一轮起点
 
+## 第五十三卷之后 · 2026-12-27
+
+从 research/20261227-affine-sections 的最新可复核提交接续，先查 [AGENTS](../AGENTS.md)、[状态](STATUS.md)、[依赖](PROOF_DEPENDENCIES.md)、[验证](VERIFICATION.md)与[未决](OPEN_PROBLEMS.md)。在仓库根重放 `python -B research/affine-sections-20261227/replay53.py`。长计算另加 `--extended` 或 `--previous`。
+
+- 路线 A 独立复核 G2465 的单位判据、G2495 的判别式差、G2511 的秩零参数和 G2522 的外部定理假设。对 G2537 检查限制后异核的保持，复核 G2551、G2557、G2559 中每个非恒等幂和边界圈。
+- 路线 B 从 [G2463](./affine-sections-20261227/shear53.md) 的第 r 层误差出发，先尝试把前面各层的消元写成一个常次数曲线上的单一留数或微分方程。另从 [G2495](./affine-sections-20261227/unified53.md) 对比高次分量的导子和交长，查缺额集中于少数轴参数时的额外整除。
+- 路线 C 优先处理 [G2565](./affine-sections-20261227/classes53.md) 同一核内的平移。统一自然标号，取各轴经线的 E 次幂，在各块的循环位移直积上比较坐标差。检验这些经线是否已生成全部平移，若有额外关系，先判定它来自同一标号群上的截面还是来自高度相位。再用 [G2567](./affine-sections-20261227/tight53.md) 研究实际多轴盘及单次分裂。
+
+保留所有卷及历史，另立分支保存推导、计算和论文，向 main 提交 PR，未经授权不合并。
+
 ## 第五十二卷之后 · 2026-12-27
 
 从 research/20261227-far-orbits 的最新可复核提交接续，先读 [AGENTS](../AGENTS.md)、[状态](STATUS.md)、[依赖](PROOF_DEPENDENCIES.md)、[验证](VERIFICATION.md)和[未决](OPEN_PROBLEMS.md)。在仓库根运行 `python -B research/far-orbits-20261227/replay52.py`。

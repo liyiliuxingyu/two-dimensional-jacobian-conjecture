@@ -1,5 +1,15 @@
 # 验证记录 · 2026-12-14
 
+## 第五十三卷 · 2026-12-27
+
+在仓库根运行 `python -B research/affine-sections-20261227/replay53.py`。启用断言与配套 Mathlib 的 LEAN_PATH。使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5 和 Lean 4.37.1。结果按完整文本比较。
+
+- [八项常规计算](./affine-sections-20261227/verify.log) 与 [Lean 输出](./affine-sections-20261227/lean.log) 已复算。[Lean 源码](./affine-sections-20261227/AffineSections.lean) 的 67 项定理逐条打印依赖，只有标准逻辑基础。具体覆盖范围见 [G2571](./affine-sections-20261227/formal53.md)。没有将整篇论证标成形式化证明。
+- [常规剪切](./affine-sections-20261227/shear.log) 的 r 为 1 至 40。[扩展剪切](./affine-sections-20261227/extended.log) 的 r 为 41 至 128，用 `--extended`，[合并重放](./affine-sections-20261227/extendedcheck.log) 已逐字通过。两个符号总计 256 组、商代数维数合计 98560，层数合计 16512。[独立六列消元](./affine-sections-20261227/direct.log) 另用有理数和不同的分裂素数。force、plane、budget、local 各自核对强制层、两图消元、交长和局部临界模型。
+- [分圆矩阵](./affine-sections-20261227/fourier.log) 对 107803 个素数对验证有理满秩，87 对另做有理行列式。[置换](./affine-sections-20261227/permutation.log) 检查 392542 项子集计数、10529 项分块上界、128 项直接枚举与 13689 个乘积置换。
+- [历史串联](./affine-sections-20261227/history.log) 对应前卷 replay52.py 加 `--previous`，本轮已跑完至第五十二卷的常规串联。当前卷的 [重放入口](./affine-sections-20261227/replay53.py) 以 `--previous` 调用它。旧卷可选长计算未一概重跑。
+- [中文论文](./affine-sections-20261227/book.pdf) 用 make_chapters.py 和 XeLaTeX 生成，SOURCE_DATE_EPOCH=1798329600。共 135 页，逐页检出 G2443a 至 G2571a。初版 G2540 乘积下标两个中文字缺字已修复，重编无缺字和越界，抽查封面、表格、算术、修订页、G2562 和末页。
+
 ## 第五十二卷 · 2026-12-27
 
 在仓库根运行 `python -B research/far-orbits-20261227/replay52.py`，保留断言，设置配套 Mathlib 的 LEAN_PATH。使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5 和 Lean 4.37.1。检查以逐字比较为准。

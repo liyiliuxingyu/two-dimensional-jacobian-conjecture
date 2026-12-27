@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第五十三卷 · 仿射截面与多商亏格
+
+[中文论文，135 页](research/affine-sections-20261227/book.pdf) · [129 章推导与源码](research/affine-sections-20261227/) · [验证记录](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
+
+**二维雅可比猜想仍未解决。** 本卷分别处理两图方程和一般有限置换作用。
+
+- 在 G317 的四次两图系统中，轴像上的普通仿射式 w=ct 全部排除，且在 1≤r≤128 也排除非零平移。见 [G2471](research/affine-sections-20261227/origin53.md)。对任意两图参数，由差商交数得 [G2521](research/affine-sections-20261227/height53.md) 的 nH₀≤M−n−1。另在固定 d,n,i,j 且 r 充分大时证明首式首个非常数项次数至多为 gcd(a,b)。
+- 在同一个穿孔目标盘，若一条轨道同时承担两套异核的多次真分裂商，片数 m 至少为两个商的自然次数之积，且 [G2562](research/affine-sections-20261227/twokernels53.md) 给出补齐亏格 2g−2>3m/5。[G2566](research/affine-sections-20261227/charges53.md) 可按核合计外部轨道的分歧与亏格。
+- 八个精确计算程序、扩展参数证书及 67 个 Lean 定理只验证所列范围。高次普通分量、同核块之间的位移关系和一般 Keller 对的统一排除仍未完成。
+
 ## 第五十二卷 · 远支次数与商曲面亏格
 
 [中文论文，132 页](research/far-orbits-20261227/book.pdf) · [126 章推导与源码](research/far-orbits-20261227/) · [复算](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
