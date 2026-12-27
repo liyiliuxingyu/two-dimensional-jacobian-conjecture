@@ -509,6 +509,116 @@ theorem split_denominator (F M j f D : ℤ)
   · have h' := mul_le_mul_of_nonneg_left (show 1 ≤ f-j*c by omega) hF.le
     omega
 
+theorem first_edge_den_bound (u a j f t d e : ℤ)
+    (hu : 0 < u) (hf : 0 < f) (hd : 0 < d) (ht : 0 < t)
+    (ha : d*t ≤ a) (hj : j = u*d) (he : e = u*a + f*t) :
+    (j+f)*t ≤ e ∧ j+f ≤ e ∧ (e = j+f → t = 1 ∧ a = d) := by
+  have hjp : 0 < j := by rw [hj]; exact mul_pos hu hd
+  have h₁ : (j+f)*t ≤ e := by
+    rw [he, hj, add_mul, mul_assoc]
+    exact add_le_add (mul_le_mul_of_nonneg_left ha hu.le) le_rfl
+  have h₂ : j+f ≤ (j+f)*t := by
+    simpa only [mul_one] using
+      mul_le_mul_of_nonneg_left (show 1 ≤ t by omega) (add_pos hjp hf).le
+  refine ⟨h₁, h₂.trans h₁, ?_⟩
+  intro h
+  have ht' : t = 1 := by
+    by_contra hn
+    have := mul_lt_mul_of_pos_left (show 1 < t by omega) (add_pos hjp hf)
+    omega
+  have ha' : u*a = u*d := by rw [ht', mul_one] at he; omega
+  exact ⟨ht', mul_left_cancel₀ hu.ne' ha'⟩
+
+theorem width_three (j f e : ℤ)
+    (hb : j+f ≤ e) (hj : 1 < j) (hf : 0 < f) (he : e ≤ 3) :
+    e = 3 ∧ j = 2 ∧ f = 1 := by omega
+
+theorem width_three_mass (u a : ℤ)
+    (hu : 0 < u) (ha : 0 < a) (hj : u*a = 2) :
+    a = 1 ∨ a = 2 := by
+  have := mul_le_mul_of_nonneg_right (show 1 ≤ u by omega) ha.le
+  omega
+
+theorem width_two_multiplier (m l J W : ℤ)
+    (hm : 0 < m) (hl : 0 < l) (hw : 0 < W)
+    (hj : J = 2*m-W) (hs : m*l < J) : l = 1 := by
+  by_contra hn
+  have := mul_le_mul_of_nonneg_left (show 2 ≤ l by omega) hm.le
+  omega
+
+theorem width_two_rotation (p q m g J W : ℤ)
+    (hq : 1 < q) (hp : q < p) (hm : 0 < m) (hg : 0 < g) (hw : 0 < W)
+    (hj : J = 2*m-W) (he : J*g = (p+q)*m-1)
+    (hcase : g = p ∨ g ≤ q ∨ 2*g ≤ p) :
+    g = p ∧ (p-q)*m = W*p-1 := by
+  have h : (p+q)*m-1 < 2*g*m := by
+    nlinarith [mul_pos hw hg]
+  have hgp : g = p := by
+    rcases hcase with h0 | h0 | h0
+    · exact h0
+    · have h₁ : 2*g + 1 ≤ p+q := by omega
+      nlinarith [mul_le_mul_of_nonneg_right h₁ hm.le]
+    · have h₁ : 2*g + 1 ≤ p+q := by omega
+      nlinarith [mul_le_mul_of_nonneg_right h₁ hm.le]
+  subst g
+  exact ⟨rfl, by nlinarith⟩
+
+theorem common_divisor_one (r m W p a : ℤ) (ha : 0 < a)
+    (hm : a ∣ m) (hw : a ∣ W) (he : r*m = W*p-1) :
+    a = 1 := by
+  have h : a ∣ W*p-r*m := dvd_sub (dvd_mul_of_dvd_left hw p) (dvd_mul_of_dvd_right hm r)
+  rw [show W*p-r*m = 1 by omega] at h
+  exact le_antisymm (Int.le_of_dvd (by omega) h) (by omega)
+
+theorem three_terminal_identities (p q m L d : ℤ)
+    (hd : d = m-3*L) (he : (p-q)*m = 3*L*p-1) :
+    (p-q)*d = 3*L*q-1 ∧ q*m = p*d+1 ∧ 2*m-3*L = m+d := by
+  refine ⟨?_, ?_, ?_⟩
+  · rw [hd]; nlinarith
+  · rw [hd]; nlinarith
+  · omega
+
+theorem three_genus (m L d t n z B phi g : ℤ)
+    (hd : d = m-3*L) (hb : B = m*t + L*n + z)
+    (hg : 2*g = 2-phi-t+2*B-3*L-t*(m+d)+3*z) :
+    2*g = 2-phi+(3*L-1)*t+2*L*n+5*z-3*L := by
+  rw [hd, hb] at hg
+  rw [hg]
+  ring
+
+
+theorem smaller_step (j f W L J : ℤ)
+    (hj : j ≤ f) (hf : 0 < f) (hW : 0 < W) (hL : 0 < L)
+    (he : f*J = j*L-W) : J < L := by
+  apply lt_of_mul_lt_mul_left _ hf.le
+  have := mul_le_mul_of_nonneg_right hj hL.le
+  omega
+
+theorem four_cases (j f : ℤ) (hj : 2 ≤ j) (hf : 1 ≤ f)
+    (he : j+f ≤ 4) (hc : j = 2 → f ≠ 2) :
+    (j = 2 ∧ f = 1) ∨ (j = 3 ∧ f = 1) := by omega
+
+theorem four_width_two (L F : ℤ) (hf : 0 < F) (hl : F ≤ L)
+    (he : F = 8-2*L) : L = 3 ∧ F = 2 ∧ L-F = 1 := by omega
+
+theorem distinct_slopes_two (a q m : ℤ)
+    (he : m*((8-a)*q-1) = 12*(a+8)*q-12-2*a) :
+    (8-a)*q-1 ∣ 2*a*(a+4) := by
+  use (8-a)*m-12*(a+8)
+  linear_combination -(8-a)*he
+
+theorem distinct_slopes_three (i j r n : ℤ)
+    (hj : 0 < j) (hr : 0 < r)
+    (he : i*r = 8*n-1) (hf : j*n = 12*r-1) :
+    i*j < 96 ∧ (96-i*j)*r = 8+j ∧ (96-i*j)*n = 12+i := by
+  have h : (96-i*j)*r = 8+j := by linear_combination -j*he - 8*hf
+  refine ⟨?_, h, ?_⟩
+  · by_contra hn
+    have ho : 96-i*j ≤ 0 := by omega
+    have := mul_nonpos_of_nonpos_of_nonneg ho hr.le
+    omega
+  · linear_combination -i*hf - 12*he
+
 #print axioms active_euler
 #print axioms active_genus
 #print axioms active_projection
@@ -552,5 +662,18 @@ theorem split_denominator (F M j f D : ℤ)
 #print axioms terminal_strict
 #print axioms residual_bounds
 #print axioms split_denominator
+#print axioms first_edge_den_bound
+#print axioms width_three
+#print axioms width_three_mass
+#print axioms width_two_multiplier
+#print axioms width_two_rotation
+#print axioms common_divisor_one
+#print axioms three_terminal_identities
+#print axioms three_genus
+#print axioms smaller_step
+#print axioms four_cases
+#print axioms four_width_two
+#print axioms distinct_slopes_two
+#print axioms distinct_slopes_three
 
 end LocalFibres
