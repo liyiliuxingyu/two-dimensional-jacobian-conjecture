@@ -1,0 +1,11 @@
+G2114 direct prime witnesses: 24
+G2107 matrix entries mod p^3: 507668
+G2104/11 p,e,P (7, 2, 11) triples, rows (42, 7)
+G2104/11 p,e,P (7, 2, 13) triples, rows (42, 7)
+G2104/11 p,e,P (11, 2, 13) triples, rows (110, 11)
+G2104/11 p,e,P (7, 3, 11) triples, rows (2646, 98)
+G2104/11 p,e,P (7, 3, 13) triples, rows (2646, 98)
+G2104/11 p,e,P (5, 4, 7) triples, rows (19000, 375)
+G2104/11 p,e,P (3, 5, 7) triples, rows (9396, 324)
+G2113 deletions checked: 470474
+All integer, rational and residue checks passed.

@@ -1,0 +1,28 @@
+e c L above c/2 7 128 []
+e c L above c/2 8 256 []
+e c L above c/2 9 512 [367]
+e c L above c/2 10 1024 []
+e c L above c/2 11 2048 []
+e c L above c/2 12 4096 []
+e c L above c/2 13 8192 []
+e c L above c/2 14 16384 [10481]
+Step bounds, ratios and central binomials passed.
+m s u n k 1 8 5 225 3
+m s u n k 3 8 5 737 3
+m s u n k 9 8 5 2273 3
+m s u n k 1 9 6 449 3
+m s u n k 3 9 6 1473 3
+m s u n k 5 9 6 2497 4
+m s u n k 7 9 6 3521 6
+m s u n k 1 10 6 961 4
+m s u n k 3 10 6 3009 4
+m s u n k 1 10 7 897 3
+m s u n k 3 10 7 2945 3
+m s u n k 1 11 6 1985 5
+m s u n k 1 11 7 1921 4
+m s u n k 1 11 8 1793 3
+m s u n k 1 12 6 4033 6
+m s u n k 1 12 7 3969 5
+m s u n k 1 12 8 3841 4
+m s u n k 1 12 9 3585 3
+Compared 18 valuations and all odd coefficients through 4095

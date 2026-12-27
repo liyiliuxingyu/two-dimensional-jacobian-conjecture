@@ -1,5 +1,7 @@
 # 从这里开始
 
+本轮之后先读 [当前状态](research/STATUS.md) 和 [下一轮任务](research/NEXT_TASK.md)，核对远端尚未合并的研究 PR。以下首次提示词所列第一、二章已在 [A 路复核](research/01-scale-audit.md) 中处理。新增验证命令见 [VERIFICATION](research/VERIFICATION.md)。
+
 在 Codex 中选择本仓库，或检出仓库后从根目录运行 `codex`。先读 [研究约定](AGENTS.md) 和 [续研记录](research/STATUS.md)，再看 [本卷说明](baseline/README.md)。仓库已包含复算所需的前卷，使用本卷时无需单独下载历史发布。
 
 ## 首次提示词
