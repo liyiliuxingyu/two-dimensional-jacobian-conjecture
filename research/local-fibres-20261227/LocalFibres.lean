@@ -350,6 +350,165 @@ theorem split_power_impossible (F G H : K[X]) (a b : ℕ) (c x y : K)
 
 end PowerObstruction
 
+/- Congruence elimination for G2961--G2963, specialized to ZMod h
+   by reducing a primitive integral relation. -/
+
+theorem root_congruence {R : Type*} [CommRing R] {ι : Type*} [Fintype ι]
+    (M : ι → R) (i₀ : ι) (N C j D : R)
+    (prim : ∃ (u v : R) (w : ι → R), u*N + v*C + ∑ i, w i * M i = 1) :
+    (∃ b : R, b*N = j ∧ b*C = D ∧ ∀ i, b*M i = 1) ↔
+      N = j*M i₀ ∧ C = D*M i₀ ∧ ∀ i, M i = M i₀ := by
+  constructor
+  · rintro ⟨b, hN, hC, hm⟩
+    refine ⟨?_, ?_, ?_⟩
+    · linear_combination M i₀ * hN - N * hm i₀
+    · linear_combination M i₀ * hC - C * hm i₀
+    · intro i
+      linear_combination M i₀ * hm i - M i * hm i₀
+  · rintro ⟨hN, hC, hm⟩
+    obtain ⟨u, v, w, huv⟩ := prim
+    let b := u*j + v*D + ∑ i, w i
+    have inv : b * M i₀ = 1 := by
+      rw [← huv]
+      have he : ∑ i, w i * M i = (∑ i, w i) * M i₀ := by
+        rw [Finset.sum_mul]
+        exact Finset.sum_congr rfl fun i _ => by rw [hm i]
+      rw [he, hN, hC]
+      dsimp [b]
+      ring
+    refine ⟨b, ?_, ?_, ?_⟩
+    · rw [hN]
+      linear_combination j * inv
+    · rw [hC]
+      linear_combination D * inv
+    · intro i
+      rw [hm i]
+      exact inv
+
+theorem endpoint_transform {R : Type*} [CommRing R]
+    (r k a b N C M : R) (det : r*b - k*a = 1) :
+    (r*C + a*N = M ∧ k*C + b*N = M) ↔
+      (C = (b-a)*M ∧ N = (r-k)*M) := by
+  constructor
+  · rintro ⟨h₁, h₂⟩
+    constructor
+    · linear_combination b*h₁ - a*h₂ - C*det
+    · linear_combination r*h₂ - k*h₁ - N*det
+  · rintro ⟨rfl, rfl⟩
+    constructor <;> linear_combination M*det
+
+theorem class_order_bound {R : Type*} [CommRing R]
+    (N M L C D j g u v : R)
+    (hN : N = j*M) (hL : N = j*L) (hC : j*C = D*N)
+    (hg : g = u*j + v*N) :
+    g*(L-M) = 0 ∧ g*(C-D*M) = 0 := by
+  have hg' : g = (u+v*M)*j := by rw [hg, hN]; ring
+  have hl : j*(L-M) = 0 := by linear_combination hN - hL
+  have hc : j*(C-D*M) = 0 := by linear_combination hC + D*hN
+  rw [hg', mul_assoc, hl, mul_zero, mul_assoc, hc, mul_zero]
+  exact ⟨rfl, rfl⟩
+/- Arithmetic consequences of the winding computations of G2983--G2995. -/
+
+theorem signed_direction (J K R B gamma chi phi H : ℤ)
+    (hl : B * chi = -J + K - R)
+    (ht : B * chi = 2*B - 2*B*gamma - phi - H) :
+    2*B*gamma = 2*B - phi - H + J - K + R := by omega
+
+theorem terminal_direction (J K a : ℤ)
+    (hcap : 0 < J → J ≤ a*K)
+    (hexcl : J ≤ 0 → K = 0) (ha : 0 < a) :
+    0 < K ↔ 0 < J := by
+  constructor
+  · intro h
+    by_contra h'
+    have := hexcl (le_of_not_gt h')
+    omega
+  · intro h
+    by_contra h'
+    have hk : a*K ≤ 0 := mul_nonpos_of_nonneg_of_nonpos ha.le (le_of_not_gt h')
+    have := hcap h
+    omega
+
+theorem fixed_orbit (J K a B phi : ℤ)
+    (hcap : J ≤ a*K) (hbound : K ≤ J)
+    (ht : K = J → B = phi) (hd : B = phi → a = 1) :
+    (a = 1 ↔ K = J) ∧ (K = J ↔ B = phi) := by
+  have h : a = 1 → K = J := by
+    intro ha
+    rw [ha, one_mul] at hcap
+    exact le_antisymm hbound hcap
+  exact ⟨⟨h, fun e => hd (ht e)⟩, ⟨ht, fun e => h (hd e)⟩⟩
+
+theorem negative_direction (F phi B R g : ℤ) (hB : 0 < B)
+    (h₁ : B ≤ phi) (h₂ : phi ≤ F) (hg : 0 ≤ g)
+    (h : R = F + phi - 2*B + 2*B*g) (hr : R = 0) :
+    F = phi ∧ phi = B ∧ g = 0 := by
+  rw [mul_assoc] at h
+  have hp := mul_nonneg hB.le hg
+  have h0 : B*g = 0 := by omega
+  exact ⟨by omega, by omega, (mul_eq_zero.mp h0).resolve_left hB.ne'⟩
+
+theorem full_sector_sum {ι : Type*} [Fintype ι]
+    (J K A X : ι → ℤ) (N D W : ℤ)
+    (hc : ∀ i, X i = J i - K i + A i)
+    (hj : ∑ i, J i = D - W)
+    (hn : N = D - (∑ i, K i) + ∑ i, A i) :
+    N = W + ∑ i, X i := by
+  simp only [hc, Finset.sum_add_distrib, Finset.sum_sub_distrib, hj]
+  omega
+
+
+theorem first_split_forced (M A L J : ℤ)
+    (ha : 0 ≤ A) (hl : L < M) (hJ : M < J) (h : A - L + J = 0) :
+    False := by omega
+
+theorem terminal_strict (p q g m L J : ℤ) (hp : g ≤ p) (hq : 1 < q)
+    (hg : 0 < g) (hm : 0 < m) (hl : 0 < L)
+    (he : J*g = ((p+q)*m-1)*L) :
+    m*L < J := by
+  have hv : 1 < q*m := by nlinarith
+  have hw : m*g < (p+q)*m-1 := by nlinarith [mul_le_mul_of_nonneg_left hp hm.le]
+  have hn := mul_lt_mul_of_pos_right hw hl
+  apply lt_of_mul_lt_mul_right _ hg.le
+  rw [he]
+  calc
+    m*L*g = m*g*L := by ring
+    _ < _ := hn
+
+theorem residual_bounds {ι : Type*} [Fintype ι]
+    (J K a : ι → ℚ) (A : ℚ) (hp : ∀ i, 0 < J i)
+    (ha : ∀ i, 0 < a i) (hb : ∀ i, a i ≤ A)
+    (hk : ∀ i, J i / a i ≤ K i) :
+    (0 ≤ ∑ i, (K i - J i / A)) ∧
+    ((∑ i, (K i - J i / A)) = 0 ↔ ∀ i, K i = J i / a i ∧ a i = A) := by
+  have bound (i : ι) : J i / A ≤ J i / a i :=
+    div_le_div_of_nonneg_left (hp i).le (ha i) (hb i)
+  have hnonneg (i : ι) (_ : i ∈ (univ : Finset ι)) : 0 ≤ K i - J i / A :=
+    sub_nonneg.mpr ((bound i).trans (hk i))
+  refine ⟨sum_nonneg hnonneg, ?_⟩
+  rw [sum_eq_zero_iff_of_nonneg hnonneg]
+  constructor
+  · intro h i
+    have hie := sub_eq_zero.mp (h i (mem_univ i))
+    have heq : a i = A := by
+      by_contra hne
+      have step := div_lt_div_of_pos_left (hp i) (ha i) ((hb i).lt_of_ne hne)
+      exact (not_lt_of_ge (hk i)) (by rw [hie]; exact step)
+    exact ⟨by rw [heq]; exact hie, heq⟩
+  · intro h i _
+    rw [(h i).1, (h i).2, sub_self]
+
+theorem split_denominator (F M j f D : ℤ)
+    (hF : 0 < F) (he : D = f*F - j*M) (hD : 0 < D) (hs : D < F) :
+    ¬ F ∣ M := by
+  rintro ⟨c, rfl⟩
+  have hv : D = F*(f-j*c) := by rw [he]; ring
+  by_cases h : f-j*c ≤ 0
+  · have h' := mul_nonpos_of_nonneg_of_nonpos hF.le h
+    omega
+  · have h' := mul_le_mul_of_nonneg_left (show 1 ≤ f-j*c by omega) hF.le
+    omega
+
 #print axioms active_euler
 #print axioms active_genus
 #print axioms active_projection
@@ -381,5 +540,17 @@ end PowerObstruction
 #print axioms derivative_times_base
 #print axioms log_power_relation
 #print axioms split_power_impossible
+#print axioms root_congruence
+#print axioms endpoint_transform
+#print axioms class_order_bound
+#print axioms signed_direction
+#print axioms terminal_direction
+#print axioms fixed_orbit
+#print axioms negative_direction
+#print axioms full_sector_sum
+#print axioms first_split_forced
+#print axioms terminal_strict
+#print axioms residual_bounds
+#print axioms split_denominator
 
 end LocalFibres
