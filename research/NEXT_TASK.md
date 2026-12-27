@@ -1,5 +1,15 @@
 # 下一轮起点
 
+## 第五十二卷之后 · 2026-12-27
+
+从 research/20261227-far-orbits 的最新可复核提交接续，先读 [AGENTS](../AGENTS.md)、[状态](STATUS.md)、[依赖](PROOF_DEPENDENCIES.md)、[验证](VERIFICATION.md)和[未决](OPEN_PROBLEMS.md)。在仓库根运行 `python -B research/far-orbits-20261227/replay52.py`。
+
+- 路线 A 复核 [G2347](./far-orbits-20261227/logarithm52.md) 的留数次序、G2360 的修正、G2385 的归纳与 G2393 的分母。独立检查 G2429–2432 的极小正规子群和补齐曲面的边界计数。
+- 路线 B 先处理 Q52.1。令 w=ct+b 且 b 非零，L=g(w)+η/w。由 G2389 推广到权降 1 至 r，利用 G2390 在单一标号上的二阶以上位移全为零，逐层决定共同自由参数。将 r+1 层的两条最高系数同 η 为零或负一次系数的条件比较。保留低层消元分母为零的情形。
+- 路线 C 从 [G2439](./far-orbits-20261227/total52.md) 出发，按实际高度集分配一般纤维亏格，区分本来同像的多块和额外轨道。多次分裂的同亏格支只剩同构或环面无分歧覆盖。单次分裂须另找支撑或边界限制。独立研究多轴块的局部群。
+
+保留全部前卷和历史，另立分支提交推导、计算与中文论文，向 main 提交 PR，未经授权不合并。
+
 ## 第五十一卷之后 · 2026-12-27
 
 从 research/20261227-mixed-traces 的最新可复核提交接续。先读 [AGENTS](../AGENTS.md)、[状态](STATUS.md)、[依赖](PROOF_DEPENDENCIES.md)、[验证](VERIFICATION.md)和[未决](OPEN_PROBLEMS.md)。仓库根重放 python -B research/mixed-traces-20261227/replay51.py。

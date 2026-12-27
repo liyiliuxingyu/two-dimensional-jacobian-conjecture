@@ -1,5 +1,14 @@
 # 验证记录 · 2026-12-14
 
+## 第五十二卷 · 2026-12-27
+
+在仓库根运行 `python -B research/far-orbits-20261227/replay52.py`，保留断言，设置配套 Mathlib 的 LEAN_PATH。使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5 和 Lean 4.37.1。检查以逐字比较为准。
+
+- [重放](./far-orbits-20261227/replay.log)、[计算摘要](./far-orbits-20261227/verify.log)、[Lean 日志](./far-orbits-20261227/lean.log)。[FarOrbits.lean](./far-orbits-20261227/FarOrbits.lean) 含 64 条定理，63 条依赖 propext、Classical.choice、Quot.sound 的子集，一条无公理依赖。覆盖所选路径的整数归纳、导数不整除、差商消元、交换子支撑、标号唯一性和部分亏格算术。未形式化完整几何论证和外部分类结果。
+- [两图](./far-orbits-20261227/affine.log) 检验 86245 个整数元组和 352 个逆级数扰动。[倒数](./far-orbits-20261227/reciprocal.log) 检查 402 类单位根余数。[有限段](./far-orbits-20261227/finite.log) 核对 r 从 1 至 32767 的两种符号，共 65534 个互素约化。大参数另用 G2336–2338。
+- [三阶展开](./far-orbits-20261227/jets.log) 在素域上把 552 个逆解代回原式，检验六组输入各 40 个重复取点行列式。[分裂树](./far-orbits-20261227/path.log) 覆盖 454 个算术模型。[置换](./far-orbits-20261227/index.log) 检验 14400 个交换子、1197 个点对指数及有限群例。没有把这些模型当作多项式反例。
+- 已实跑前卷常规重放，另启动 `--previous` 历史串联，未将未完成的长重放计作通过。[论文](./far-orbits-20261227/book.pdf) 由 make_chapters.py 和 XeLaTeX 编译，SOURCE_DATE_EPOCH=1798329600。共 132 页，逐页检出 G2317a 至 G2442a，未见缺字或越界，抽查封面、公式、外部输入和末页。
+
 ## 第五十一卷 · 2026-12-27
 
 在仓库根运行 python -B research/mixed-traces-20261227/replay51.py，保持断言启用。使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1 与配套 Mathlib，设置 LEAN_PATH。

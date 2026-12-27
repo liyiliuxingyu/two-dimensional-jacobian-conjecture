@@ -1,5 +1,12 @@
 # 二维雅可比猜想研究
 
+## 第五十二卷后的研究指令
+
+- 唯一持久化研究工作区为本 GitHub 仓库。第五十二卷 research/20261227-far-orbits 从 PR #50 的 ca828fc 接续。每轮从最新可复核提交开始，先查[下一轮](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)和[失败记录](research/FAILED_APPROACHES.md)，核对历史、分支、PR、标签、Releases、目录及压缩包。保留原件和历史，另建分支向 main 提交 PR，未经授权不合并。
+- 在仓库根重放 python -B research/far-orbits-20261227/replay52.py。先复核 G2346–2349 的局部展开、G2356–2366 的相对次数、G2385–2395 的乘积曲线与迹、G2411–2439 的满射和亏格。G2396 只在 G317 固定 d,n,i,j 且 r 充分大时成立。G2400 的上界限所选路径。G2422 依赖多次真分裂和给定商，G2431 引用了有限单群分类推论。
+- 路线 A 独立查错、检验隐含条件、寻找潜在反例。路线 B 研究非固有值、无穷远展开、Newton 多边形、分歧曲线、拓扑单值群、多条匹配分量与高次伴随分量。路线 C 独立处理一般 Keller 对，不预设曲线。
+- 保存推导、精算源码、日志和中文 ctexbook 论文，维护本文件、README 和七项研究记录。标明手证、形式化、待验证、猜想和错误。禁止证明占位与未证公理。只有一般证明或真实多项式反例经严格独立复核后才可宣布解决。
+
 ## 第五十一卷后的研究指令
 
 - 唯一持久化研究工作区为本 GitHub 仓库。第五十一卷 research/20261227-mixed-traces 从 PR #49 的 2f93fbe 接续。每轮从最新可复核提交开始，先查[下一轮](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)和[失败记录](research/FAILED_APPROACHES.md)，核对历史、分支、PR、标签、Releases、目录及压缩包。保留原件和历史，另建分支向 main 提交 PR，未经授权不合并。

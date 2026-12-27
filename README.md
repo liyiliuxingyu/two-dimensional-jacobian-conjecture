@@ -1,5 +1,16 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第五十二卷 · 远支次数与商曲面亏格
+
+[中文论文，132 页](research/far-orbits-20261227/book.pdf) · [126 章推导与源码](research/far-orbits-20261227/) · [复算](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
+
+**二维雅可比猜想仍未解决。** 本卷有两项主要的条件性结论。
+
+- 在 G317 的两图模型中，固定 d,n,i,j 后让 r 增大。对任意预先固定的次数上界，另一像 E 的普通分量中至多一条仍在界内，若存在只能是有非零平移的一次分量。见 [G2396](research/far-orbits-20261227/large52.md)。允许随 r 增长的高次分量，尚无统一的有效阈值。
+- 在一般局部图中，[G2400](research/far-orbits-20261227/path52.md) 给出多轴树的选择路径。单轴有至少两次真分裂时，任何承担指定单值商的补集轨道，补齐后亏格都不低于商曲面的亏格，见 [G2422](research/far-orbits-20261227/compare52.md)。[同亏格情形](research/far-orbits-20261227/samegenus52.md) 除亏格一的无分歧覆盖外必须同步。
+
+本轮复核修正了 [G2360 的行列式估计](research/far-orbits-20261227/correction52.md)。六个精算程序和 64 条 Lean 定理只覆盖标明的步骤。[依赖图](research/PROOF_DEPENDENCIES.md) 列明前卷结果及外部定理。
+
 ## 第五十一卷 · 首式本原性与单轴覆盖
 
 [中文论文，106 页](research/mixed-traces-20261227/book.pdf) · [一百章推导与源码](research/mixed-traces-20261227/) · [重放入口](research/mixed-traces-20261227/replay51.py) · [下一轮](research/NEXT_TASK.md)
