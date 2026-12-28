@@ -335,6 +335,68 @@ theorem sweep_exclusion (n a B M H : ℤ) (hn : 0 < n) (hm : 0 < M)
 
 end Tangents
 
+section AllIndices
+
+theorem high_index_comparison (n a B D V N : ℤ)
+    (hn : 0 < n) (ha : 0 < a) (hb : 0 < B)
+    (hd : n*D ≤ B) (hv : 1 ≤ V) (low : 1 ≤ D)
+    (rel : N=a*D-B*V) : n*(a+B+N) ≤ 2*a*B := by
+  have h1 : n ≤ B := by nlinarith only [mul_le_mul_of_nonneg_left low hn.le,hd]
+  have h2 : B+N ≤ a*D := by nlinarith only [rel,mul_le_mul_of_nonneg_left hv hb.le]
+  nlinarith only [mul_le_mul_of_nonneg_left h1 ha.le, mul_le_mul_of_nonneg_left h2 hn.le,
+    mul_le_mul_of_nonneg_left hd ha.le]
+
+theorem critical_fibres (r m n : ℤ)
+    (h : m+n ≤ r-1) (hm : r ≤ 2*m) (hn : r ≤ 2*n) : False := by omega
+
+theorem final_endpoint (n K B L s D : ℤ)
+    (hk : 2 ≤ K) (hkn : K ≤ n) (hs : 0 ≤ s)
+    (hD : 1 ≤ D) (hL : D ≤ L)
+    (hb : B=n*L+s)
+    (hd : K*(2*(B-(K-1)*L)-1-D) < B) :
+    K=n ∧ B=n*L ∧ D=L := by
+  let T := (n-K)*L+s
+  have hL1 : 1 ≤ L := by omega
+  have hnk : 0 ≤ n-K := by omega
+  have ht : 0 ≤ T := add_nonneg (mul_nonneg hnk (by omega : 0 ≤ L)) hs
+  have he : K*(2*(B-(K-1)*L)-1-D)-B =
+      (2*K-1)*T+K*(L-D-1) := by
+    unfold T
+    rw [hb]
+    ring
+  have hp : 0 ≤ (2*K-1)*T := mul_nonneg (by omega) ht
+  have ee : D=L := by
+    by_contra bad
+    have hq : 0 ≤ K*(L-D-1) := mul_nonneg (by omega) (by omega)
+    linarith only [he,hp,hq,hd]
+  have hz : T=0 := by
+    by_contra bad
+    have hq := mul_le_mul_of_nonneg_left (show 1 ≤ T by omega) (show 0 ≤ 2*K-1 by omega)
+    rw [ee] at he hd
+    nlinarith only [he,hd,hq,hk]
+  have ht2 : n-K ≤ (n-K)*L := by nlinarith only [mul_le_mul_of_nonneg_left hL1 hnk]
+  unfold T at hz
+  exact ⟨by omega,by omega,ee⟩
+
+theorem final_divisibility (n a D L : ℤ)
+    (hn : 2 ≤ n) (ha : 0 < a) (hl : 1 ≤ L)
+    (rel : D=n*L+L) (ha₁ : n ∣ a)
+    (ha₂ : a*L ∣ a) (ha₃ : a*L ∣ D) : False := by
+  have le : a*L ≤ a := Int.le_of_dvd ha ha₂
+  have eq : L=1 := by
+    by_contra bad
+    nlinarith only [mul_le_mul_of_nonneg_left (show 2 ≤ L by omega) ha.le, le,ha]
+  rw [eq,mul_one] at ha₃
+  rw [eq,mul_one] at rel
+  have one : n ∣ 1 := by
+    have d := dvd_sub (dvd_trans ha₁ ha₃) (dvd_refl n)
+    rw [rel,add_sub_cancel_left] at d
+    exact d
+  have neg := Int.le_of_dvd (by decide : (0:ℤ)<1) one
+  omega
+
+end AllIndices
+
 #print axioms projection_comparison
 #print axioms weight_cost
 #print axioms weight_converse
@@ -375,5 +437,9 @@ end Tangents
 #print axioms edge_resonance
 #print axioms gradient_cost
 #print axioms sweep_exclusion
+#print axioms high_index_comparison
+#print axioms critical_fibres
+#print axioms final_endpoint
+#print axioms final_divisibility
 
 end ProjectionGap

@@ -38,3 +38,7 @@
 'ProjectionGap.edge_resonance' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ProjectionGap.gradient_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ProjectionGap.sweep_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectionGap.high_index_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectionGap.critical_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectionGap.final_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectionGap.final_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
