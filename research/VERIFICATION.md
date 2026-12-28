@@ -1,5 +1,15 @@
 # 验证记录 · 2026-12-14
 
+## 第五十六卷 · 2026-12-28
+
+在仓库根使用 python -B research/local-fibres-20261227/replay56.py。所需版本为 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5，Lean 4.37.1 及对应 Mathlib。开启断言，设置 LEAN_PATH 使其能找到 Mathlib 及依赖。
+
+- [常规检查](./local-fibres-20261227/verify.py)逐字比较九个输出，摘要见 [验证日志](./local-fibres-20261227/verify.log)。incidence 检查 8445 个拼接图，edgecoeff 检查 13959 组系数，lifted 复算置换词，powers 和 directions 检查不同幂、分区和严格损失。
+- nodes 与 signednodes 对 G3034 所列范围的 42255 组进行检查。其中 1089 组不满足次数界，154 组进一步被公因数排除，41012 组通过单层条件。smallbase 复算小分母表，crosswidth 检查 42555 个宽度恒等式样本及第二层表。原输出各自单列。有限表只说明指定范围，手证消元见 G3060–3061、G3064–3067。
+- [形式证明](./local-fibres-20261227/LocalFibres.lean)有 62 条定理，[逐项依赖](./local-fibres-20261227/lean.log)仅涉及 propext、Classical.choice、Quot.sound 的子集。复核包括多项式分裂、代数消元、整除和次数关系，未形式化整个猜想。
+- 加 --previous 串联第十至五十五卷。本轮另从第五十五卷重放含前卷的整条常规验证链，记录在 [previous.log](./local-fibres-20261227/previous.log)。 加长计算、历史上的大矩阵和全部外部输入没有全部重跑。
+- 在本卷目录运行 python -B make_chapters.py，再用 XeLaTeX 编译 book.tex 两次。最终 PDF 为 183 页，逐项检查 G2894–3068 的编号并抽查封面、长公式、含数学符号的章名和卷末。未见缺字或公式越出行框。
+
 ## 第五十五卷 · 2026-12-27
 
 仓库根运行 python -B research/laurent-moments-20261227/replay55.py，启用断言并设置匹配 Mathlib 的 LEAN_PATH。环境为 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5、Lean 4.37.1。

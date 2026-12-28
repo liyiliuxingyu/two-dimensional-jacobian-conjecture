@@ -1,5 +1,12 @@
 # 二维雅可比猜想研究
 
+## 第五十六卷后的研究指令
+
+- 本 GitHub 仓库是唯一持久化研究工作区。本卷 research/20261227-local-fibres 从 PR #54 的 99d6a19 接续。每轮核对目录、历史、所有分支、PR、Releases、标签及压缩包，确定最新可复核提交。先读[下一轮](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)和[失败方法](research/FAILED_APPROACHES.md)。保留已有研究和全部历史，以独立分支向 main 提交 PR，不自动合并。
+- 在仓库根运行 python -B research/local-fibres-20261227/replay56.py。加 --previous 串联前卷常规检查。读 [本卷的验证边界](research/local-fibres-20261227/twostepaudit56.md)。复核 G2896–2904 的局部开根和拼接，G3018–3027 的真实分裂，G3035–3038 的根位置量词，G3050–3054 的三个整数和转动轨道。区分同一指数上的最小公倍数和互异指数上的乘积。
+- 路线 A 独立审查、找漏项和潜在反例。路线 B 研究非固有值集、无穷远展开、Newton 多边形、分歧、真实单值群、多个匹配分量和高次伴随分量。路线 C 从任意 Keller 对出发，不假定某个分母、特定曲线、单轴或单次分裂。
+- 维护本文件、README 及研究目录七项记录，保存新推导、源码、精确输出、验证范围与中文 ctexbook 论文。区分手证、引用、有限精算、部分形式化、待证和错误。不得凭证明占位或未证公理宣布完成。一般结论或真实平面反例经完整独立复核之前，继续标为未解决。
+
 ## 第五十五卷后的研究指令
 
 - 本 GitHub 仓库是唯一持久化研究工作区。第五十五卷 research/20261227-laurent-moments 从 PR #53 的 e43035d 接续。每轮先查分支、PR、历史、目录、Releases、标签和压缩包，定位最新可复核的研究分支。读[下一轮](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)和[失败方法](research/FAILED_APPROACHES.md)。保留旧卷与全部历史，独立分支和 PR 交付，不自动合并。

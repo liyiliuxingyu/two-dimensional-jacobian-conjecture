@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第五十六卷 · 局部纤维与分裂指数
+
+**二维雅可比猜想仍未解决。** 从 PR #54 的 99d6a19 继续。假设存在反例，研究一个特殊底值邻域中的所有纤维片，以及相邻各层如何共同限制一对多项式。
+
+- [局部连通数](research/local-fibres-20261227/localroot56.md)给出每个特殊底值的精确数目。[亏格公式](research/local-fibres-20261227/decomposition56.md)将各片内部的亏格与拼接产生的圈分开。
+- [首面方程](research/local-fibres-20261227/signedode56.md)允许正负方向并存。给定整数而可选择根位置时，判据为两列次数除去公因数后的总和至少为 s。这个条件只处理一层。
+- [分母乘积](research/local-fibres-20261227/patheproducts56.md)同时适用于不同底值上互不相同的指数。公共分母至少为三。分母三或四时，每个高重根只分裂一次。[十七行表](research/local-fibres-20261227/slopetable56.md)只涉及分母四且两种指定斜率并存的整数条件。[分母六的两层限制](research/local-fibres-20261227/sixwidth56.md)另要求第一边分子为一。
+
+[中文论文，183 页](research/local-fibres-20261227/book.pdf) · [ctexbook 源文件](research/local-fibres-20261227/book.tex) · [重放程序](research/local-fibres-20261227/replay56.py) · [验证记录](research/VERIFICATION.md) · [下一轮](research/NEXT_TASK.md)
+
 ## 第五十五卷 · Laurent 矩与终式边界
 
 [中文论文，169 页](research/laurent-moments-20261227/book.pdf) · [结论范围](research/laurent-moments-20261227/scope55.md) · [复算入口](research/laurent-moments-20261227/replay55.py) · [下一轮](research/NEXT_TASK.md)
