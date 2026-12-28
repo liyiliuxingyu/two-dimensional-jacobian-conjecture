@@ -280,6 +280,61 @@ theorem prefix_equality (t n k b i : ℤ)
 
 end Fibres
 
+section Tangents
+
+theorem tangent_jacobian (f w g u v x y : ℤ) :
+    (u + f*x)*(w*v + (w*f + g)*y) -
+    (v + f*y)*(w*u + (w*f + g)*x) = g*(u*y-v*x) := by ring
+
+theorem right_inverse (a b c d i j s t : ℤ)
+    (e : a*i+b*s=1) (h : a*j+b*t=0)
+    (p : c*i+d*s=0) (q : c*j+d*t=1) :
+    (a*d-b*c)*(i*t-j*s)=1 := by
+  calc
+    _ = (a*i+b*s)*(c*j+d*t)-(a*j+b*t)*(c*i+d*s) := by ring
+    _ = 1 := by rw [e,h,p,q]; norm_num
+
+theorem nonconstant_residue (a b c d n : ℤ)
+    (det : a*d-b*c ≠ 0) (res : n*c=(n+1)*a) :
+    n*d ≠ (n+1)*b := by
+  intro bd
+  have eq₁ : n*(a*d-b*c)=0 := by linear_combination a*bd-b*res
+  have eq₂ : (n+1)*(a*d-b*c)=0 := by linear_combination d*(-res)+c*bd
+  apply det
+  linear_combination eq₂-eq₁
+
+theorem edge_resonance (k a c s : ℤ) (hk : 0 < k)
+    (limit : k*c ≤ (k+1)*a)
+    (one : (k+1)*s=c ∨ (k+1)*s=a+s ∧ (k+1)*s ≤ c ∨
+           a+s=c ∧ c ≤ (k+1)*s) :
+    (k+1)*s=c ∧ k*s ≤ a := by
+  rcases one with left | ⟨same,low⟩ | ⟨same,low⟩
+  · refine ⟨left, ?_⟩
+    apply le_of_mul_le_mul_left _ (by omega : 0 < k+1)
+    nlinarith only [limit, congrArg (fun z : ℤ => k*z) left]
+  · constructor
+    · apply le_antisymm low
+      apply le_of_mul_le_mul_left _ hk
+      nlinarith only [limit, congrArg (fun z : ℤ => (k+1)*z) same]
+    · linarith
+  · have b : k*s ≤ a := by nlinarith only [limit,congrArg (fun z : ℤ => k*z) same]
+    exact ⟨by nlinarith only [same,low,b], b⟩
+
+theorem gradient_cost (n a B : ℤ) (hn : 0 < n)
+    (ha : n+1 ≤ a) (hb : n ≤ B) :
+    n*(a+B+1) ≤ 2*a*B := by
+  nlinarith only [mul_nonneg (sub_nonneg.mpr (show n ≤ a by omega)) (sub_nonneg.mpr hb),
+    mul_le_mul ha hb hn.le (by omega : 0 ≤ a)]
+
+theorem sweep_exclusion (n a B M H : ℤ) (hn : 0 < n) (hm : 0 < M)
+    (ha : n+1 ≤ a) (hb : n ≤ B)
+    (divisors : a*B*M ≤ n*H)
+    (jac : 2*H+2 ≤ (a+B+1)*M) : False := by
+  nlinarith only [mul_le_mul_of_nonneg_right (gradient_cost n a B hn ha hb) hm.le,
+    divisors, mul_le_mul_of_nonneg_left jac hn.le, hn]
+
+end Tangents
+
 #print axioms projection_comparison
 #print axioms weight_cost
 #print axioms weight_converse
@@ -314,5 +369,11 @@ end Fibres
 #print axioms genus_comparison
 #print axioms carry_exponent
 #print axioms prefix_equality
+#print axioms tangent_jacobian
+#print axioms right_inverse
+#print axioms nonconstant_residue
+#print axioms edge_resonance
+#print axioms gradient_cost
+#print axioms sweep_exclusion
 
 end ProjectionGap
