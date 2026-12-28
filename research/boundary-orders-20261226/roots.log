@@ -1,0 +1,6 @@
+G2177, G2180 coefficients and radical-free estimates: 780
+G2177 reciprocal gcd pairs: 1900 G2191 prime-power factorizations: 66
+G2192 injective quotient tests via square-free resultants: 32
+N,n = 2 6 center numerators -717712524 -684206350 q,r = 1000000000 10 linear lower bound / remainder upper bound > 16
+N,n = 9 6 center numerators 589081399 -784035238 q,r = 1000000000 10 linear lower bound / remainder upper bound > 13
+Both rational disks are strictly inside |x|<1, with one root each.

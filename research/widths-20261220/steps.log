@@ -1,0 +1,11 @@
+(2, 1) rank(L1) 1 zero independent solved vectors 1
+(4, 1) rank(L1) 24 zero independent solved vectors 1
+(3, 1) rank(L1) 7 dependent independent solved vectors 1
+(4, 1) rank(L1) 24 dependent independent solved vectors 2
+(4, 1) rank(L1) 24 stopped independent solved vectors 0
+(2, 2) rank(L1) 1 zero independent solved vectors 1
+(4, 2) rank(L1) 24 zero independent solved vectors 1
+(3, 2) rank(L1) 7 dependent independent solved vectors 1
+(4, 2) rank(L1) 24 dependent independent solved vectors 2
+(4, 2) rank(L1) 24 stopped independent solved vectors 0
+Synthetic chain lengths 1 through 12 passed.

@@ -1,0 +1,12 @@
+n, subsets, ordered pairs, distinct (size,loss) 2 4 16 3
+n, subsets, ordered pairs, distinct (size,loss) 3 8 64 4
+n, subsets, ordered pairs, distinct (size,loss) 4 16 256 6
+  E, b, rho, loss, tau (0,) 8 0 8 10
+  E, b, rho, loss, tau (0, 1) 14 2 12 12
+  E, b, rho, loss, tau (0, 2) 16 0 16 8
+  E, b, rho, loss, tau (0, 1, 2) 16 8 8 10
+n, subsets, ordered pairs, distinct (size,loss) 5 32 1024 6
+n, subsets, ordered pairs, distinct (size,loss) 6 64 4096 8
+n, subsets, ordered pairs, distinct (size,loss) 7 128 16384 8
+n, subsets, ordered pairs, distinct (size,loss) 8 256 65536 13
+n, subsets, ordered pairs, distinct (size,loss) 9 512 262144 12

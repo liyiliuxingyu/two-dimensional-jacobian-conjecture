@@ -1,0 +1,9 @@
+projected monomials 2 7 96
+projected monomials 3 8 144
+projected monomials 5 12 312
+projected monomials 8 25 936
+curve d K n cutoff 1 5 3 27 H[0..2] 1 -55/4 939/8
+curve d K n cutoff 2 45 7 27 H[0..2] 1 -90 4140
+curve d K n cutoff 2 45 13 27 H[0..2] 1 -90 4140
+curve d K n cutoff 3 45 8 27 H[0..2] 1 -90 53424/13
+curve d K n cutoff 5 57 11 27 H[0..2] 1 -6707/46 277413903/25484

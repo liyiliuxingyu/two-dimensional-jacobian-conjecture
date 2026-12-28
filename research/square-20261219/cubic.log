@@ -1,0 +1,8 @@
+G265 degrees (v,t,z,w) (15, 18, 0, 0) (19, 21, 5, 0)
+G265 exact resultant: 658 x 76 grid, 2 additional rows
+content degree 287
+irreducible (degree, exponent) [(13, 4)] linear factors [(-86, 29), (-17, 6), (-8, 3), (-7, 2), (-7, 3), (-6, 1), (-5, 1), (-5, 2), (-5, 3), (-4, 1), (-4, 3), (-3, 2)]
+primitive 85 86
+G265 primitive array sha256 2e47f7e62ae9d33be0604be5326f900b23bd42e52b2aa849019e25878fa8626f
+G265 r>=12 positive coefficients 3686
+G265 r=2,4,6,8,10 exact integer tests 60

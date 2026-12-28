@@ -1,0 +1,4 @@
+Exact cubic remainder identity and initial constraints passed
+Parity identity and odd restriction passed
+Pairs tested over F2 65536 solutions of the reduced identity 33
+Boundary A=z^8+z^3, I=z^5 verified

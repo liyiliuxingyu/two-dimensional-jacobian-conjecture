@@ -1,0 +1,9 @@
+e d n beta 4 2 7 1 weight 2 unit[1] -7/2 y-cutoff 30 residual terms beyond cutoff 1
+e d n beta 6 3 8 3 weight 9 unit[1] -4 y-cutoff 31 residual terms beyond cutoff 2
+e d n beta 8 4 29 1 weight 4 unit[1] -29/2 y-cutoff 196 residual terms beyond cutoff 3
+e d n beta 46 2 7 25 weight 50 unit[1] -1155/29 y-cutoff 114 residual terms beyond cutoff 22
+e d n beta 46 2 13 13 weight 26 unit[1] -2145/29 y-cutoff 162 residual terms beyond cutoff 22
+e d n beta 46 3 8 33 weight 99 unit[1] -396/13 y-cutoff 151 residual terms beyond cutoff 22
+e d n beta 46 3 17 15 weight 45 unit[1] -1683/26 y-cutoff 223 residual terms beyond cutoff 22
+e d n beta 46 3 34 7 weight 21 unit[1] -1683/13 y-cutoff 359 residual terms beyond cutoff 22
+e d n beta 58 5 11 51 weight 255 unit[1] -1463/46 y-cutoff 293 residual terms beyond cutoff 28

@@ -1,0 +1,9 @@
+4+4+1: [20*(7*a**4 - 18*a**2 + 27)/81] 40*a*(a - 3)*(a + 3)/81 gcd 1
+7+1+1: [4*(35*a**4 - 126*a**2 + 54)/81] 22*a*(7*a**2 - 18)/81
+Triple Wronskian 189*h**7/64
+Two triples, doubles 0 condition degree 1 basis length 7 remainder 0
+Two triples, doubles 0 condition degree 2 basis length 10 remainder 0
+Two triples, doubles 1 condition degree 3 basis length 7 remainder 0
+Two triples, doubles 1 condition degree 6 basis length 7 remainder 0
+Three triples, eliminant 107811*b**30 - 3054645*b**28 + 4851495*b**26 + 390698715*b**24 - 836451385*b**22 - 9233131369*b**20 + 88231333995*b**18 - 417719503145*b**16 + 1289472185785*b**14 - 2680112829215*b**12 + 3636753718117*b**10 - 2771180119055*b**8 + 236189672605*b**6 + 1774122121085*b**4 - 1696252393015*b**2 + 581579740573
+Resultant terms 36 reduced degree 28 gcd 1

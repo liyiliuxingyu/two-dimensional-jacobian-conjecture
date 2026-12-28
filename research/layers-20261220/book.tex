@@ -1,0 +1,104 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 极轴分层与临界轴的参数次数},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}极轴分层与临界轴的参数次数}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第二十四卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 极轴分层与临界轴的参数次数\par}
+\vspace{5mm}
+{\Large 片集交数、循环曲线与有限像支的特征指数\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+取复仿射平面上的多项式对 $F=(U,V)$，假设雅可比行列式是非零常数。本卷在一般纤维的无穷远和有限像支上分别寻找必要条件。用到矩形归约时，顶点为 $p(A,B),q(A,B)$，其中 $A>B>0$，$p>q>1$ 互素。
+
+\medskip
+\noindent\textbf{多条极轴。}
+当极轴横截指数都是二时，按极阶分层，逐层确定首差多项式及其活动片。用同一批标号改进交数不等式。高指数时以循环同余类记录同一高度的多个原像点。
+
+\medskip
+\noindent\textbf{一般外盘。}
+允许首系数有多个根，计算外盘的连通部分、亏格与边界转角。按分数幂截断的每一次分裂建立一条循环曲线，对外盘次数不超过三的情形给出极轴表。
+
+\medskip
+\noindent\textbf{有限参数。}
+用例外曲线和局部反演两种方法限制参数次数。多个特征对时，首次分裂可以选中后面的特征指数。横截指数不超过五时推出整条光滑图上的参数多项式为幂形，指数六时构造检验适用范围的局部例子和形式解。
+
+\medskip
+\noindent\textbf{证据范围。}
+G 表示在文中假设下给出推导，Q 表示未决问题。计算、手证与形式化的范围分别标明。尚无二维雅可比猜想的一般证明或真实反例。
+
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.93}\selectfont\tableofcontents\endgroup
+\mainmatter
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\backmatter
+\chapter*{外部输入与复算}
+\addcontentsline{toc}{chapter}{外部输入与复算}
+\section*{外部输入及对照}
+无穷远边界的局部图及其链结构见前卷及
+\href{https://www.math.univ-toulouse.fr/~orevkov/jc86.pdf#page=2}{\textcolor{pine}{Orevkov，引理 2.1 与第 5 节}}。目标参数的次数比参见
+\href{https://www.impan.pl/shop/en/publication/transaction/download/product/85283#page=2}{\textcolor{pine}{Nguyen Van Chau，定理 1}}。
+
+曲面上的指标定理见
+\href{https://www.math.ucsd.edu/~jmckerna/Teaching/20-21/Spring/206A/l_7.pdf#page=8}{\textcolor{pine}{McKernan，曲面讲义}}，正规曲面数值拉回及交数见
+\href{https://chenjiangfudan.github.io/home/pdf/kawamata-book-final-2023-8.pdf#page=80}{\textcolor{pine}{Kawamata，第一章}}。
+正规二维概形间的固有双有理态射分解可对照
+\href{https://stacks.math.columbia.edu/tag/0C5R}{\textcolor{pine}{Stacks Project，引理 54.17.1}}。
+这里的 G455 在光滑模型上作点爆破计算，G456 用到可支配正规修改的光滑模型。
+
+\medskip
+单支分歧的局部映射问题可对照
+\href{https://www.math.univ-toulouse.fr/~orevkov/k-en.pdf#page=1}{\textcolor{pine}{Orevkov，On germs of mappings}}。该文第一节另有逆像各分量双射等假设。特征指数的约定参见
+\href{https://www.math.univ-toulouse.fr/~orevkov/cusp.pdf#page=5}{\textcolor{pine}{Orevkov，On rational cuspidal curves，第 3 节}}，本卷使用依次降低最大公因数的原指数。G456 的第一证明用第二十二卷 G386，G458 的幂级数证明独立。
+
+\section*{如何核验}
+在仓库根运行 \texttt{python -B research/layers-20261220/replay24.py}。按验证记录配置 Python、FLINT、NumPy、Lean 与 Mathlib。附加 \texttt{--large} 复算第二十卷大矩阵，附加 \texttt{--previous} 递归核验第十至第二十三卷的常规输出。五项 Python 源码及实测记录与本卷的中文推导源保存在同一目录。
+
+\medskip
+\texttt{Layers.lean} 输出 60 条命题的依赖，含分层和交数的代数恒等式、节点亏格计算、爆破不等式的归纳步骤、整除检验下的唯一性、多项式微分方程的次数与整次幂障碍、部分局部例的计算。尚未形式化全部几何及解析论证。
+\end{document}

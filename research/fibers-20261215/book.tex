@@ -1,0 +1,100 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 亏格四的分歧与边界},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}亏格四的分歧与边界}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第九卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 亏格四的分歧与边界\par}
+\vspace{5mm}
+{\Large 两方向典范系、无穷交数与共同截断\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+设 $F$ 为复平面的多项式自映射，雅可比行列式是非零常数。取其函数域扩张的任一中间域，包括原源函数域，相对目标次数记作 $m>1$。研究目标上多项式坐标 $X,Y$，在消项后取
+\[
+ \deg(Y\circ F)/\deg(X\circ F)=q/p<1,\qquad (p,q)=1 .
+\]
+两方向一般紧纤维的亏格记作 $G,H$。
+
+\noindent\textbf{两方向的约束。}
+从无穷远截面的消失阶与典范除子的维数得到极阶总和的限制。以 $m\ge6$ 为范围，先从两个方向的分歧数反推第八卷的十三行，再对 $G=4$ 列出三十七行，检验各外片的分配、接触和群作用。行号一律据本卷 G118a。在所列手证与计算输入下，G132 只余第四行的六组数值，均有 $m=7$，尚未排除或实现。
+
+\medskip
+\noindent\textbf{分歧组和边界。}
+在加权无穷线的逐片参数一般约化时，分歧轴按无穷接入点分组，每组最小总重数由伴随和负定交型约束。对于三支相遇的中央纤维，用解消后的交数重建三叉图，再在中心曲线上限制局部映射次数。
+
+\medskip
+\noindent\textbf{独立计算和多分量。}
+对特定剩余方程给出可从原始行直接核对的组合。对固定六次曲线构造若干横次数无界的共同截断族，并研究多组经线能否在同一组生成元下删除。
+
+\medskip
+\noindent\textbf{结论范围。}
+几何部分为有明确前置输入的手证稿，尚待独立复核。有限计算只检验列出的约束。尚未证明或否定一般二维雅可比猜想。
+
+\tableofcontents
+\mainmatter
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\backmatter
+\chapter*{输入、证书与复核}
+\addcontentsline{toc}{chapter}{输入、证书与复核}
+\section*{外部输入}
+原正规化边界、统一化图与中间曲面下降依第六卷 G44–53。参见
+\href{https://www.math.univ-toulouse.fr/~orevkov/jc86.pdf#page=2}{\textcolor{pine}{Orevkov，引理 2.1 与第 5 节}}。
+非固有值集的参数次数比见
+\href{https://www.impan.pl/shop/en/publication/transaction/download/product/85283#page=2}{\textcolor{pine}{Nguyen Van Chau，定理 1}}。
+曲面 Euler 数与典范自交参见
+\href{https://www.i2m.univ-amu.fr/perso/frederic.mangolte/VAR-ENGLISH-2019-12-11.pdf#page=223}{\textcolor{pine}{Mangolte，定理 4.1.19 和 4.1.24}}，收缩参见
+\href{https://stacks.math.columbia.edu/tag/0C2N}{\textcolor{pine}{Stacks，引理 54.16.9}}。
+
+\section*{计算的覆盖范围}
+本卷目录中 \texttt{verify.py} 是常规复算入口，\texttt{verify\_rows9.py 9} 独立核对最大行组合。几何前提、数域提升、截断族的拓扑延拓都不由这些计算推出。\texttt{Witness.lean} 仅核对六条局部代数与整数结论。
+
+\section*{逐项核查}
+原文链接、逐行依赖、运算环境、风险与续研入口均在仓库中。不同卷的行号不能直接互换。
+\begin{quote}\small\ttfamily research/PROOF\_DEPENDENCIES.md\\research/VERIFICATION.md\\research/FAILED\_APPROACHES.md\\research/NEXT\_TASK.md\end{quote}
+\end{document}

@@ -1,0 +1,11 @@
+u 3 A,C,W,U: 3*(18*B**3 - 55*B**2 + 128*B - 135)/(8*B*(B - 2)*(B + 1)*(3*B - 4)) -3*(B - 3)*(2*B + 1)/(8*(B - 2)*(3*B - 4)) 3*(4*B**3 - 23*B**2 + 34*B - 23)/(4*(B - 2)*(B + 1)*(3*B - 4)) 0
+A positive shifted numerator/denominator [[54, 1293, 10536, 29052], [24, 808, 10136, 56152, 115920]]
+2C+W+U positive shifted numerator/denominator [[3, 30, 42], [6, 106, 460]]
+C+W-A positive shifted numerator/denominator [[18, 465, 4200, 14580, 12312], [24, 808, 10136, 56152, 115920]]
+inversion and exponent checks passed
+u 4 A,C,W,U: 8*(48*B**4 - 194*B**3 + 501*B**2 - 1009*B + 768)/(5*B*(B + 1)*(2*B - 5)*(3*B - 5)*(4*B - 5)) -4*(6*B**3 - 34*B**2 - 9*B + 76)/(5*(2*B - 5)*(3*B - 5)*(4*B - 5)) 4*(6*B**4 - 52*B**3 + 150*B**2 - 203*B + 93)/((B + 1)*(2*B - 5)*(3*B - 5)*(4*B - 5)) -16*(B - 2)*(B + 2)/((2*B - 5)*(3*B - 5)*(4*B - 5))
+A positive shifted numerator/denominator [[384, 16880, 279912, 2071864, 5767200], [120, 6670, 147835, 1633280, 8994815, 19755060]]
+2C+W+U positive shifted numerator/denominator [[72, 2560, 33216, 184652, 364980], [120, 5230, 85075, 612380, 1646255]]
+2C+W+2U positive shifted numerator/denominator [[72, 2480, 30256, 148492, 219380], [120, 5230, 85075, 612380, 1646255]]
+inversion and exponent checks passed
+two orbit identities passed

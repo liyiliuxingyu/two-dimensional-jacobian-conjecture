@@ -1,0 +1,483 @@
+(1, 1) 2 integral 3
+  (1, 0, 1, (3, 1)) n 9 det 36 proj -2 rank 4 4 H 2 next
+  (5, 0, 5, (3, 5)) n 12 det -18 proj -3 rank 2 4 H 2 next
+  (7, 0, 7, (3, 7)) n 13 det 9 proj -3 rank 1 4 H 2 next
+(2, 1) 2 integral 5
+  (1, 0, 1, (6, 1)) n 8 det -7 proj -4 rank 7 4 H 1 projection
+  (11, 0, 11, (6, 11)) n 14 det -5 proj -8 rank 5 4 H 1 projection
+  (16, 0, 16, (3, 8)) n 12 det -4 proj -5 rank 4 4 H 2 next
+  (21, 0, 21, (2, 7)) n 12 det -3 proj -4 rank 3 4 H 3 next
+  (26, 0, 26, (3, 13)) n 14 det -2 proj -5 rank 2 4 H 2 next
+(3, 1) 1 integral 1
+  ('single', 6) n 10 det -1 proj 0 rank 1 5 H None next
+(7, 2) 2 integral 5
+  (1, 0, 1, (7, 6)) n 17 det 162 proj -6 rank 1 5 H 1 single
+  (2, 0, 2, (7, 12)) n 16 det -135 proj -4 rank 1 5 H 1 single
+  (3, 0, 3, (7, 18)) n 17 det 108 proj -4 rank 1 5 H 1 single
+  (4, 0, 4, (7, 24)) n 18 det -81 proj -4 rank 1 5 H 1 single
+  (5, 0, 5, (7, 30)) n 19 det 54 proj -4 rank 1 5 H 1 single
+(7, 4) 2 integral 3
+  (1, 0, 1, (7, 2)) n 15 det 144 proj -4 rank 1 5 H 1 single
+  (2, 0, 2, (7, 4)) n 16 det -99 proj -4 rank 1 5 H 1 single
+  (3, 0, 3, (7, 6)) n 19 det 54 proj -6 rank 1 5 H 1 single
+(8, 1) 2 integral 3
+  (1, 0, 1, (7, 2)) n 10 det -36 proj -4 rank 5 5 H 1 single
+  (3, 0, 3, (7, 6)) n 14 det -24 proj -7 rank 4 5 H 1 single
+  (5, 0, 5, (7, 10)) n 13 det 12 proj -5 rank 3 5 H 1 single
+(11, 1) 2 integral 3
+  (1, 0, 1, (7, 2)) n 9 det 15 proj -17/5 rank 5 6 H 1 single
+  (3, 0, 3, (7, 6)) n 13 det 9 proj -7 rank 5 6 H 1 single
+  (5, 0, 5, (7, 10)) n 12 det -3 proj -8 rank 7 6 H 1 projection
+(12, 1) 2 integral 3
+  (1, 0, 1, (7, 1)) n 7 det 3 proj -13/3 rank 8 6 H 1 projection
+  (6, 0, 6, (7, 6)) n 12 det -2 proj -9 rank 8 6 H 1 projection
+  (11, 0, 11, (7, 11)) n 11 det 1 proj -9 rank 9 6 H 1 projection
+(19, 4) 2 integral 5
+  (1, 0, 1, (8, 7)) n 17 det 164 proj -7 rank 1 6 H 1 single
+  (2, 0, 2, (4, 7)) n 14 det -136 proj -3 rank 1 6 H 2 next
+  (3, 0, 3, (8, 21)) n 16 det -108 proj -4 rank 1 6 H 1 single
+  (4, 0, 4, (2, 7)) n 14 det -80 proj -1 rank 1 6 H 4 next
+  (5, 0, 5, (8, 35)) n 18 det -52 proj -4 rank 1 6 H 1 single
+(19, 7) 2 integral 2
+  (1, 0, 1, (8, 5)) n 14 det -132 proj -4 rank 1 6 H 1 single
+  (2, 0, 2, (4, 5)) n 14 det -72 proj -3 rank 1 6 H 2 next
+(19, 8) 2 integral 2
+  (1, 0, 1, (4, 1)) n 13 det 144 proj -3 rank 1 6 H 2 next
+  (3, 0, 3, (4, 3)) n 15 det 48 proj -3 rank 1 6 H 2 next
+(19, 9) 2 integral 0
+(22, 3) 2 integral 5
+  (1, 0, 1, (8, 7)) n 16 det -69 proj -146/23 rank 1 7 H 1 single
+  (2, 0, 2, (4, 7)) n 13 det 57 proj -45/19 rank 1 7 H 2 next
+  (3, 0, 3, (8, 21)) n 15 det 45 proj -17/5 rank 1 7 H 1 single
+  (4, 0, 4, (2, 7)) n 13 det 33 proj -5/11 rank 1 7 H 4 next
+  (5, 0, 5, (8, 35)) n 17 det 21 proj -25/7 rank 1 7 H 1 single
+(22, 5) 2 integral 1
+  (1, 0, 1, (4, 3)) n 12 det -54 proj -3 rank 2 7 H 2 next
+(22, 6) 2 integral 2
+  (1, 0, 1, (8, 3)) n 13 det 51 proj -65/17 rank 1 7 H 1 single
+  (2, 0, 2, (4, 3)) n 13 det 21 proj -33/7 rank 2 7 H 2 next
+(22, 7) 2 integral 2
+  (1, 0, 1, (4, 1)) n 12 det -60 proj -12/5 rank 1 7 H 2 next
+  (3, 0, 3, (4, 3)) n 14 det -18 proj -3 rank 1 7 H 2 next
+(22, 8) 1 integral 1
+  ('single', 0) n 8 det -81 proj 2/3 rank 2 7 H 8 next
+(28, 1) 2 integral 0
+(34, 1) 2 integral 1
+  (5, 0, 5, (4, 5)) n 11 det 6 proj -2 rank 2 9 H 2 next
+(38, 2) 2 integral 0
+(40, 2) 2 integral 5
+  (1, 0, 1, (9, 8)) n 16 det -68 proj -126/17 rank 2 8 H 1 single
+  (2, 0, 2, (9, 16)) n 14 det -56 proj -31/7 rank 1 8 H 1 single
+  (3, 0, 3, (3, 8)) n 12 det -44 proj -16/11 rank 1 8 H 3 next
+  (4, 0, 4, (9, 32)) n 16 det -32 proj -9/2 rank 1 8 H 1 single
+  (5, 0, 5, (9, 40)) n 17 det 20 proj -23/5 rank 1 8 H 1 single
+(40, 6) 2 integral 0
+(40, 7) 2 integral 0
+(40, 8) 1 integral 1
+  ('single', 0) n 7 det 80 proj 3/5 rank 3 8 H 9 next
+(40, 9) 2 integral 2
+  (1, 0, 1, (9, 2)) n 13 det 52 proj -67/13 rank 3 8 H 1 single
+  (2, 0, 2, (9, 4)) n 14 det -24 proj -23/3 rank 4 8 H 1 single
+(40, 10) 2 integral 2
+  (1, 0, 1, (9, 5)) n 13 det 48 proj -14/3 rank 2 8 H 1 single
+  (2, 0, 2, (9, 10)) n 17 det 16 proj -9 rank 3 8 H 1 single
+(43, 2) 2 integral 5
+  (1, 0, 1, (9, 8)) n 15 det 28 proj -41/7 rank 1 9 H 1 single
+  (2, 0, 2, (9, 16)) n 13 det 23 proj -67/23 rank 1 9 H 1 single
+  (3, 0, 3, (3, 8)) n 11 det 18 proj 0 rank 1 9 H 3 next
+  (4, 0, 4, (9, 32)) n 15 det 13 proj -41/13 rank 1 9 H 1 single
+  (5, 0, 5, (9, 40)) n 16 det -8 proj -7/2 rank 1 9 H 1 single
+(43, 5) 2 integral 2
+  (1, 0, 1, (9, 7)) n 12 det -21 proj -22/7 rank 2 9 H 1 single
+  (2, 0, 2, (9, 14)) n 13 det 9 proj -13/3 rank 2 9 H 1 single
+(43, 6) 2 integral 2
+  (1, 0, 1, (9, 4)) n 12 det -18 proj -13/3 rank 3 9 H 1 single
+  (2, 0, 2, (9, 8)) n 16 det -3 proj -24 rank 19 9 H 1 projection
+(43, 7) 2 integral 0
+(43, 8) 2 integral 3
+  (1, 0, 1, (9, 2)) n 12 det -24 proj -3 rank 2 9 H 1 single
+  (2, 0, 2, (9, 4)) n 13 det 15 proj -17/5 rank 1 9 H 1 single
+  (3, 0, 3, (3, 2)) n 11 det 6 proj -2 rank 2 9 H 3 next
+(43, 9) 1 integral 1
+  ('single', 0) n 6 det -33 proj 24/11 rank 2 9 H 9 next
+(52, 1) 2 integral 2
+  (2, 0, 2, (9, 4)) n 11 det 8 proj -4 rank 4 10 H 1 single
+  (5, 0, 5, (9, 10)) n 15 det 4 proj -9 rank 5 10 H 1 single
+(56, 1) 2 integral 5
+  (1, 0, 1, (9, 4)) n 9 det 6 proj -2/3 rank 2 11 H 1 single
+  (3, 0, 3, (3, 4)) n 7 det 5 proj 11/5 rank 1 11 H 3 next
+  (5, 0, 5, (9, 20)) n 11 det 4 proj -1 rank 1 11 H 1 single
+  (7, 0, 7, (9, 28)) n 15 det 3 proj -13/3 rank 1 11 H 1 single
+  (11, 0, 11, (9, 44)) n 18 det -1 proj -8 rank 1 11 H 1 single
+(58, 1) 2 integral 2
+  (2, 0, 2, (9, 4)) n 10 det -3 proj -2/3 rank 1 11 H 1 single
+  (5, 0, 5, (9, 10)) n 14 det -1 proj -4 rank 1 11 H 1 single
+(62, 1) 1 integral 1
+  ('single', 3) n 4 det -1 proj 6 rank 1 13 H None next
+(64, 2) 2 integral 2
+  (1, 0, 1, (10, 7)) n 11 det 20 proj -17/5 rank 3 10 H 1 single
+  (2, 0, 2, (5, 7)) n 10 det -8 proj -3 rank 4 10 H 2 next
+(64, 3) 2 integral 1
+  (1, 0, 1, (5, 2)) n 9 det 16 proj -3 rank 5 10 H 2 next
+(64, 4) 1 integral 1
+  ('single', 0) n 5 det 32 proj 2 rank 4 10 H 10 next
+(64, 5) 2 integral 2
+  (1, 0, 1, (5, 1)) n 10 det -20 proj -12/5 rank 3 10 H 2 next
+  (2, 0, 2, (5, 2)) n 10 det -8 proj -3 rank 4 10 H 2 next
+(64, 6) 2 integral 1
+  (1, 0, 1, (2, 1)) n 7 det 16 proj 1 rank 3 10 H 5 next
+(70, 2) 2 integral 5
+  (1, 0, 1, (10, 9)) n 14 det -11 proj -54/11 rank 1 11 H 1 single
+  (2, 0, 2, (5, 9)) n 10 det -9 proj 0 rank 1 11 H 2 next
+  (3, 0, 3, (10, 27)) n 12 det -7 proj -8/7 rank 1 11 H 1 single
+  (4, 0, 4, (5, 18)) n 11 det 5 proj 3/5 rank 1 11 H 2 next
+  (5, 0, 5, (2, 9)) n 10 det -3 proj 2 rank 1 11 H 5 next
+(70, 4) 2 integral 2
+  (1, 0, 1, (5, 4)) n 9 det 8 proj 0 rank 2 11 H 2 next
+  (2, 0, 2, (5, 8)) n 9 det 3 proj 1/3 rank 1 11 H 2 next
+(70, 5) 2 integral 1
+  (1, 0, 1, (5, 2)) n 8 det -6 proj 1/3 rank 2 11 H 2 next
+(70, 6) 2 integral 2
+  (1, 0, 1, (10, 3)) n 10 det -7 proj -6/7 rank 1 11 H 1 single
+  (2, 0, 2, (5, 3)) n 9 det 1 proj 1 rank 1 11 H 2 next
+(70, 7) 1 integral 1
+  ('single', 0) n 4 det -13 proj 54/13 rank 2 11 H 10 next
+(82, 1) 2 integral 2
+  (1, 0, 1, (5, 2)) n 5 det 2 proj 4 rank 2 13 H 2 next
+  (3, 0, 3, (5, 6)) n 7 det 1 proj 3 rank 1 13 H 2 next
+(84, 1) 2 integral 1
+  (2, 0, 2, (5, 2)) n 6 det -1 proj 4 rank 1 13 H 2 next
+(95, 2) 2 integral 2
+  (1, 0, 1, (11, 9)) n 9 det 3 proj 1/3 rank 1 13 H 1 single
+  (2, 0, 2, (11, 18)) n 9 det 1 proj 1 rank 1 13 H 1 single
+(95, 3) 2 integral 1
+  (1, 0, 1, (11, 4)) n 8 det -2 proj 1 rank 2 13 H 1 single
+(95, 4) 1 integral 1
+  ('single', 0) n 2 det -5 proj 32/5 rank 2 13 H 11 next
+(125, 2) 2 integral 7
+  (1, 0, 1, (5, 4)) n 15 det 201 proj -203/67 rank 1 4 H 1 single
+  (2, 0, 2, (5, 8)) n 15 det 186 proj -64/31 rank 1 4 H 1 single
+  (3, 0, 3, (5, 12)) n 16 det -171 proj -40/19 rank 1 4 H 1 single
+  (4, 0, 4, (5, 16)) n 18 det -156 proj -41/13 rank 1 4 H 1 single
+  (6, 0, 6, (5, 24)) n 20 det -126 proj -23/7 rank 1 4 H 1 single
+  (7, 0, 7, (5, 28)) n 20 det -111 proj -88/37 rank 1 4 H 1 single
+  (8, 0, 8, (5, 32)) n 21 det 96 proj -5/2 rank 1 4 H 1 single
+(125, 3) 1 integral 1
+  ('single', 0) n 10 det -216 proj 1 rank 1 4 H 5 next
+(126, 1) 2 integral 4
+  (1, 0, 1, (5, 3)) n 11 det 96 proj -17/8 rank 2 4 H 1 single
+  (2, 0, 2, (5, 6)) n 13 det 84 proj -23/7 rank 1 4 H 1 single
+  (3, 0, 3, (5, 9)) n 14 det -72 proj -7/2 rank 1 4 H 1 single
+  (4, 0, 4, (5, 12)) n 14 det -60 proj -14/5 rank 1 4 H 1 single
+(126, 2) 1 integral 1
+  ('single', 0) n 7 det 108 proj 1 rank 3 4 H 5 next
+(127, 1) 2 integral 7
+  (1, 0, 1, (5, 4)) n 16 det -104 proj -55/13 rank 1 5 H 1 single
+  (2, 0, 2, (5, 8)) n 16 det -96 proj -10/3 rank 1 5 H 1 single
+  (3, 0, 3, (5, 12)) n 17 det 88 proj -38/11 rank 1 5 H 1 single
+  (4, 0, 4, (5, 16)) n 19 det 80 proj -23/5 rank 1 5 H 1 single
+  (6, 0, 6, (5, 24)) n 21 det 64 proj -5 rank 1 5 H 1 single
+  (7, 0, 7, (5, 28)) n 21 det 56 proj -30/7 rank 1 5 H 1 single
+  (8, 0, 8, (5, 32)) n 22 det -48 proj -14/3 rank 1 5 H 1 single
+(127, 2) 2 integral 4
+  (1, 0, 1, (5, 3)) n 15 det 96 proj -4 rank 1 5 H 1 single
+  (2, 0, 2, (5, 6)) n 17 det 80 proj -31/5 rank 1 5 H 1 single
+  (3, 0, 3, (5, 9)) n 18 det -64 proj -8 rank 1 5 H 1 single
+  (4, 0, 4, (5, 12)) n 18 det -48 proj -10 rank 3 5 H 1 single
+(127, 3) 1 integral 1
+  ('single', 0) n 11 det 112 proj -1/7 rank 1 5 H 5 next
+(128, 1) 2 integral 7
+  (1, 0, 1, (5, 4)) n 13 det 52 proj -55/13 rank 2 5 H 1 single
+  (2, 0, 2, (5, 8)) n 13 det 48 proj -10/3 rank 1 5 H 1 single
+  (3, 0, 3, (5, 12)) n 14 det -44 proj -38/11 rank 1 5 H 1 single
+  (4, 0, 4, (5, 16)) n 16 det -40 proj -23/5 rank 1 5 H 1 single
+  (6, 0, 6, (5, 24)) n 18 det -32 proj -5 rank 1 5 H 1 single
+  (7, 0, 7, (5, 28)) n 18 det -28 proj -30/7 rank 1 5 H 1 single
+  (8, 0, 8, (5, 32)) n 19 det 24 proj -14/3 rank 1 5 H 1 single
+(128, 2) 2 integral 4
+  (1, 0, 1, (5, 2)) n 12 det -48 proj -19/6 rank 2 5 H 1 single
+  (2, 0, 2, (5, 4)) n 14 det -40 proj -21/5 rank 1 5 H 1 single
+  (3, 0, 3, (5, 6)) n 15 det 32 proj -17/4 rank 1 5 H 1 single
+  (4, 0, 4, (5, 8)) n 15 det 24 proj -10/3 rank 1 5 H 1 single
+(128, 3) 1 integral 1
+  ('single', 0) n 8 det -56 proj -1/7 rank 3 5 H 5 next
+(132, 1) 1 integral 1
+  ('single', 1) n 4 det -2 proj -1 rank 8 7 H None projection
+(133, 1) 2 integral 4
+  (1, 0, 1, (3, 1)) n 9 det 135 proj -21/5 rank 6 6 H 2 next
+  (2, 0, 2, (3, 2)) n 10 det -108 proj -6 rank 7 6 H 2 projection
+  (4, 0, 4, (3, 4)) n 12 det -54 proj -15 rank 14 6 H 2 projection
+  (5, 0, 5, (3, 5)) n 13 det 27 proj -33 rank 31 6 H 2 projection
+(133, 2) 1 integral 1
+  ('single', 0) n 6 det -162 proj -1 rank 6 6 H 6 next
+(135, 1) 2 integral 7
+  (1, 0, 1, (6, 5)) n 13 det 75 proj -153/25 rank 4 7 H 1 single
+  (2, 0, 2, (3, 5)) n 11 det 69 proj -75/23 rank 3 7 H 2 next
+  (3, 0, 3, (2, 5)) n 11 det 63 proj -17/7 rank 2 7 H 3 next
+  (4, 0, 4, (3, 10)) n 13 det 57 proj -69/19 rank 1 7 H 2 next
+  (5, 0, 5, (6, 25)) n 17 det 51 proj -117/17 rank 1 7 H 1 single
+  (7, 0, 7, (6, 35)) n 19 det 39 proj -99/13 rank 1 7 H 1 single
+  (8, 0, 8, (3, 20)) n 17 det 33 proj -57/11 rank 1 7 H 2 next
+(135, 3) 1 integral 1
+  ('single', 0) n 7 det 81 proj -1 rank 5 7 H 6 next
+(135, 4) 2 integral 4
+  (1, 0, 1, (3, 1)) n 10 det -66 proj -39/11 rank 4 7 H 2 next
+  (2, 0, 2, (3, 2)) n 11 det 51 proj -75/17 rank 4 7 H 2 next
+  (4, 0, 4, (3, 4)) n 13 det 21 proj -69/7 rank 7 7 H 2 next
+  (5, 0, 5, (3, 5)) n 14 det -6 proj -33 rank 30 7 H 2 projection
+(138, 1) 2 integral 7
+  (1, 0, 1, (6, 5)) n 14 det -37 proj -184/37 rank 1 8 H 1 single
+  (2, 0, 2, (3, 5)) n 12 det -34 proj -37/17 rank 1 8 H 2 next
+  (3, 0, 3, (2, 5)) n 12 det -31 proj -44/31 rank 1 8 H 3 next
+  (4, 0, 4, (3, 10)) n 14 det -28 proj -19/7 rank 1 8 H 2 next
+  (5, 0, 5, (6, 25)) n 18 det -25 proj -152/25 rank 1 8 H 1 single
+  (7, 0, 7, (6, 35)) n 20 det -19 proj -136/19 rank 1 8 H 1 single
+  (8, 0, 8, (3, 20)) n 18 det -16 proj -5 rank 1 8 H 2 next
+(138, 2) 2 integral 3
+  (1, 0, 1, (3, 2)) n 11 det 32 proj -2 rank 2 8 H 2 next
+  (2, 0, 2, (3, 4)) n 12 det -24 proj -7/3 rank 1 8 H 2 next
+  (4, 0, 4, (3, 8)) n 14 det -8 proj -5 rank 2 8 H 2 next
+(138, 3) 1 integral 1
+  ('single', 0) n 8 det -40 proj 1/5 rank 2 8 H 6 next
+(139, 1) 2 integral 2
+  (1, 0, 1, (2, 1)) n 7 det 16 proj -5/4 rank 5 8 H 3 next
+  (3, 0, 3, (2, 3)) n 9 det 8 proj -7/2 rank 5 8 H 3 next
+(139, 2) 2 integral 3
+  (1, 0, 1, (3, 2)) n 8 det -16 proj -2 rank 5 8 H 2 next
+  (2, 0, 2, (3, 4)) n 9 det 12 proj -7/3 rank 4 8 H 2 next
+  (4, 0, 4, (3, 8)) n 11 det 4 proj -5 rank 5 8 H 2 next
+(139, 3) 1 integral 1
+  ('single', 0) n 5 det 20 proj 1/5 rank 5 8 H 6 next
+(140, 1) 2 integral 3
+  (1, 0, 1, (3, 1)) n 8 det -21 proj -22/7 rank 6 8 H 2 next
+  (5, 0, 5, (3, 5)) n 11 det 15 proj -31/5 rank 6 8 H 2 next
+  (7, 0, 7, (3, 7)) n 12 det -12 proj -8 rank 7 8 H 2 next
+(144, 1) 2 integral 3
+  (1, 1, 1, (3, 2)) n 9 det 10 proj -4/5 rank 2 9 H 2 next
+  (5, 1, 3, (3, 4)) n 12 det -6 proj -7/3 rank 1 9 H 2 next
+  (7, 1, 4, (3, 5)) n 13 det 4 proj -3 rank 1 9 H 2 next
+(152, 1) 1 integral 1
+  ('single', 0) n 4 det -27 proj 0 rank 7 10 H 7 next
+(152, 2) 2 integral 4
+  (1, 0, 1, (7, 2)) n 9 det 21 proj -29/7 rank 6 10 H 1 single
+  (2, 0, 2, (7, 4)) n 10 det -15 proj -22/5 rank 5 10 H 1 single
+  (3, 0, 3, (7, 6)) n 13 det 9 proj -7 rank 5 10 H 1 single
+  (4, 0, 4, (7, 8)) n 14 det -3 proj -10 rank 7 10 H 1 single
+(162, 1) 2 integral 7
+  (1, 0, 1, (7, 6)) n 12 det -12 proj -4 rank 3 11 H 1 single
+  (2, 0, 2, (7, 12)) n 11 det 11 proj -25/11 rank 2 11 H 1 single
+  (3, 0, 3, (7, 18)) n 12 det -10 proj -13/5 rank 1 11 H 1 single
+  (4, 0, 4, (7, 24)) n 13 det 9 proj -3 rank 1 11 H 1 single
+  (5, 0, 5, (7, 30)) n 14 det -8 proj -7/2 rank 1 11 H 1 single
+  (6, 0, 6, (7, 36)) n 17 det 7 proj -43/7 rank 1 11 H 1 single
+  (8, 0, 8, (7, 48)) n 19 det 5 proj -41/5 rank 1 11 H 1 single
+(162, 2) 2 integral 4
+  (1, 0, 1, (7, 5)) n 10 det -10 proj -9/5 rank 2 11 H 1 single
+  (2, 0, 2, (7, 10)) n 11 det 7 proj -13/7 rank 1 11 H 1 single
+  (3, 0, 3, (7, 15)) n 14 det -4 proj -4 rank 1 11 H 1 single
+  (4, 0, 4, (7, 20)) n 15 det 1 proj -5 rank 1 11 H 1 single
+(162, 3) 1 integral 1
+  ('single', 0) n 5 det 13 proj 29/13 rank 3 11 H 7 next
+(169, 1) 2 integral 3
+  (1, 1, 1, (7, 5)) n 8 det -3 proj 0 rank 3 12 H 1 single
+  (3, 1, 2, (7, 8)) n 12 det -2 proj -3 rank 2 12 H 1 single
+  (5, 1, 3, (7, 11)) n 11 det 1 proj -1 rank 1 12 H 1 single
+(182, 1) 1 integral 1
+  ('single', 3) n 5 det 1 proj 5 rank 1 14 H None next
+(191, 1) 2 integral 2
+  (1, 0, 1, (4, 3)) n 6 det -3 proj 2 rank 3 14 H 2 next
+  (3, 0, 3, (4, 9)) n 8 det -1 proj 2 rank 1 14 H 2 next
+(191, 2) 1 integral 1
+  ('single', 0) n 2 det -4 proj 5 rank 4 14 H 8 next
+(360, 1) 2 integral 7
+  (1, 0, 1, (4, 3)) n 9 det 11 proj -27/11 rank 4 4 H 1 single
+  (2, 0, 2, (2, 3)) n 8 det -10 proj -3/5 rank 3 4 H 2 next
+  (3, 0, 3, (4, 9)) n 11 det 9 proj -25/9 rank 2 4 H 1 single
+  (5, 0, 5, (4, 15)) n 13 det 7 proj -23/7 rank 1 4 H 1 single
+  (6, 0, 6, (2, 9)) n 12 det -6 proj -5/3 rank 1 4 H 2 next
+  (7, 0, 7, (4, 21)) n 15 det 5 proj -21/5 rank 1 4 H 1 single
+  (9, 0, 9, (4, 27)) n 17 det 3 proj -19/3 rank 1 4 H 1 single
+(360, 2) 1 integral 1
+  ('single', 0) n 5 det 12 proj 2/3 rank 5 4 H 4 projection
+(361, 1) 2 integral 8
+  (1, 0, 1, (4, 3)) n 13 det 51 proj -53/17 rank 1 4 H 1 single
+  (2, 0, 2, (2, 3)) n 12 det -48 proj -5/4 rank 1 4 H 2 next
+  (3, 0, 3, (4, 9)) n 15 det 45 proj -17/5 rank 1 4 H 1 single
+  (5, 0, 5, (4, 15)) n 17 det 39 proj -49/13 rank 1 4 H 1 single
+  (6, 0, 6, (2, 9)) n 16 det -36 proj -2 rank 1 4 H 2 next
+  (7, 0, 7, (4, 21)) n 19 det 33 proj -47/11 rank 1 4 H 1 single
+  (9, 0, 9, (4, 27)) n 21 det 27 proj -5 rank 1 4 H 1 single
+  (10, 0, 10, (2, 15)) n 20 det -24 proj -7/2 rank 1 4 H 2 next
+(361, 2) 1 integral 1
+  ('single', 0) n 9 det 54 proj 0 rank 2 4 H 4 next
+(363, 1) 2 integral 8
+  (1, 0, 1, (4, 3)) n 11 det 33 proj -43/11 rank 3 5 H 1 single
+  (2, 0, 2, (2, 3)) n 10 det -31 proj -66/31 rank 3 5 H 2 next
+  (3, 0, 3, (4, 9)) n 13 det 29 proj -127/29 rank 2 5 H 1 single
+  (5, 0, 5, (4, 15)) n 15 det 25 proj -5 rank 1 5 H 1 single
+  (6, 0, 6, (2, 9)) n 14 det -23 proj -78/23 rank 1 5 H 2 next
+  (7, 0, 7, (4, 21)) n 17 det 21 proj -41/7 rank 1 5 H 1 single
+  (9, 0, 9, (4, 27)) n 19 det 17 proj -121/17 rank 1 5 H 1 single
+  (10, 0, 10, (2, 15)) n 18 det -15 proj -6 rank 1 5 H 2 next
+(363, 2) 1 integral 1
+  ('single', 0) n 7 det 35 proj -5/7 rank 4 5 H 4 next
+(368, 1) 2 integral 9
+  (1, 0, 1, (4, 3)) n 13 det 92 proj -41/23 rank 1 4 H 1 single
+  (2, 0, 2, (2, 3)) n 12 det -88 proj 1/11 rank 1 4 H 2 next
+  (3, 0, 3, (4, 9)) n 15 det 84 proj -43/21 rank 1 4 H 1 single
+  (5, 0, 5, (4, 15)) n 17 det 76 proj -45/19 rank 1 4 H 1 single
+  (6, 0, 6, (2, 9)) n 16 det -72 proj -5/9 rank 1 4 H 2 next
+  (7, 0, 7, (4, 21)) n 19 det 68 proj -47/17 rank 1 4 H 1 single
+  (9, 0, 9, (4, 27)) n 21 det 60 proj -49/15 rank 1 4 H 1 single
+  (10, 0, 10, (2, 15)) n 20 det -56 proj -11/7 rank 1 4 H 2 next
+  (11, 0, 11, (4, 33)) n 23 det 52 proj -51/13 rank 1 4 H 1 single
+(368, 2) 1 integral 1
+  ('single', 0) n 9 det 96 proj 4/3 rank 1 4 H 4 next
+(369, 1) 2 integral 9
+  (1, 0, 1, (4, 3)) n 15 det 67 proj -233/67 rank 1 5 H 1 single
+  (2, 0, 2, (2, 3)) n 14 det -64 proj -27/16 rank 1 5 H 2 next
+  (3, 0, 3, (4, 9)) n 17 det 61 proj -239/61 rank 1 5 H 1 single
+  (5, 0, 5, (4, 15)) n 19 det 55 proj -49/11 rank 1 5 H 1 single
+  (6, 0, 6, (2, 9)) n 18 det -52 proj -36/13 rank 1 5 H 2 next
+  (7, 0, 7, (4, 21)) n 21 det 49 proj -251/49 rank 1 5 H 1 single
+  (9, 0, 9, (4, 27)) n 23 det 43 proj -257/43 rank 1 5 H 1 single
+  (10, 0, 10, (2, 15)) n 22 det -40 proj -9/2 rank 1 5 H 2 next
+  (11, 0, 11, (4, 33)) n 25 det 37 proj -263/37 rank 1 5 H 1 single
+(369, 2) 1 integral 1
+  ('single', 0) n 11 det 70 proj -2/7 rank 1 5 H 4 next
+(369, 3) 2 integral 0
+(372, 1) 1 integral 1
+  ('single', 0) n 13 det 50 proj 0 rank 1 6 H 4 next
+(375, 1) 1 integral 1
+  ('single', 0) n 5 det 32 proj -2 rank 8 8 H 5 next
+(375, 2) 2 integral 6
+  (1, 0, 1, (5, 2)) n 9 det 28 proj -37/7 rank 7 8 H 1 single
+  (2, 0, 2, (5, 4)) n 11 det 24 proj -20/3 rank 6 8 H 1 single
+  (3, 0, 3, (5, 6)) n 12 det -20 proj -36/5 rank 6 8 H 1 single
+  (4, 0, 4, (5, 8)) n 12 det -16 proj -7 rank 6 8 H 1 single
+  (6, 0, 6, (5, 12)) n 14 det -8 proj -11 rank 8 8 H 1 single
+  (7, 0, 7, (5, 14)) n 16 det -4 proj -20 rank 15 8 H 1 projection
+(376, 1) 1 integral 1
+  ('single', 0) n 6 det -16 proj 0 rank 5 8 H 5 next
+(378, 1) 2 integral 9
+  (1, 0, 1, (5, 4)) n 12 det -21 proj -34/7 rank 3 9 H 1 single
+  (2, 0, 2, (5, 8)) n 12 det -20 proj -21/5 rank 3 9 H 1 single
+  (3, 0, 3, (5, 12)) n 13 det 19 proj -87/19 rank 2 9 H 1 single
+  (4, 0, 4, (5, 16)) n 15 det 18 proj -6 rank 2 9 H 1 single
+  (6, 0, 6, (5, 24)) n 17 det 16 proj -7 rank 1 9 H 1 single
+  (7, 0, 7, (5, 28)) n 17 det 15 proj -33/5 rank 1 9 H 1 single
+  (8, 0, 8, (5, 32)) n 18 det -14 proj -51/7 rank 1 9 H 1 single
+  (9, 0, 9, (5, 36)) n 20 det -13 proj -118/13 rank 1 9 H 1 single
+  (11, 0, 11, (5, 44)) n 22 det -11 proj -122/11 rank 1 9 H 1 single
+(378, 2) 1 integral 1
+  ('single', 0) n 7 det 22 proj -6/11 rank 4 9 H 5 next
+(378, 3) 2 integral 6
+  (1, 0, 1, (5, 3)) n 11 det 19 proj -69/19 rank 3 9 H 1 single
+  (2, 0, 2, (5, 6)) n 13 det 16 proj -19/4 rank 2 9 H 1 single
+  (3, 0, 3, (5, 9)) n 14 det -13 proj -64/13 rank 1 9 H 1 single
+  (4, 0, 4, (5, 12)) n 14 det -10 proj -21/5 rank 1 9 H 1 single
+  (6, 0, 6, (5, 18)) n 16 det -4 proj -6 rank 1 9 H 1 single
+  (7, 0, 7, (5, 21)) n 18 det -1 proj -16 rank 9 9 H 1 single
+(384, 1) 1 integral 1
+  ('single', 0) n 9 det 15 proj 5/3 rank 1 10 H 5 next
+(391, 1) 1 integral 1
+  ('single', 0) n 3 det 6 proj 2 rank 6 13 H 6 next
+(391, 2) 2 integral 4
+  (1, 0, 1, (3, 2)) n 6 det -5 proj 0 rank 5 13 H 2 next
+  (2, 0, 2, (3, 4)) n 7 det 4 proj 0 rank 4 13 H 2 next
+  (4, 0, 4, (3, 8)) n 9 det 2 proj 0 rank 2 13 H 2 next
+  (5, 0, 5, (3, 10)) n 10 det -1 proj 0 rank 1 13 H 2 next
+(401, 1) 1 integral 1
+  ('single', 0) n 5 det 4 proj 5 rank 1 14 H 6 next
+(411, 1) 1 integral 1
+  ('single', 0) n 4 det -1 proj 6 rank 1 16 H 2 next
+(429, 1) 1 integral 1
+  ('single', 0) n 1 det 1 proj 9 rank 1 18 H 7 next
+(456, 1) 2 integral 11
+  (1, 0, 1, (3, 2)) n 13 det 35 proj -79/35 rank 1 4 H 1 single
+  (2, 0, 2, (3, 4)) n 14 det -34 proj -43/17 rank 1 4 H 1 single
+  (4, 0, 4, (3, 8)) n 16 det -32 proj -25/8 rank 1 4 H 1 single
+  (5, 0, 5, (3, 10)) n 17 det 31 proj -107/31 rank 1 4 H 1 single
+  (7, 0, 7, (3, 14)) n 19 det 29 proj -121/29 rank 1 4 H 1 single
+  (8, 0, 8, (3, 16)) n 20 det -28 proj -32/7 rank 1 4 H 1 single
+  (10, 0, 10, (3, 20)) n 22 det -26 proj -71/13 rank 1 4 H 1 single
+  (11, 0, 11, (3, 22)) n 23 det 25 proj -149/25 rank 1 4 H 1 single
+  (13, 0, 13, (3, 26)) n 25 det 23 proj -163/23 rank 1 4 H 1 single
+  (14, 0, 14, (3, 28)) n 26 det -22 proj -85/11 rank 1 4 H 1 single
+  (16, 0, 16, (3, 32)) n 28 det -20 proj -46/5 rank 1 4 H 1 single
+(456, 2) 1 integral 1
+  ('single', 0) n 10 det -36 proj 0 rank 1 4 H 3 next
+(457, 1) 1 integral 1
+  ('single', 0) n 8 det -27 proj 0 rank 3 4 H 3 next
+(463, 1) 2 integral 0
+(463, 2) 1 integral 1
+  ('single', 0) n 5 det 11 proj -15/11 rank 7 9 H 4 next
+(474, 1) 1 integral 1
+  ('single', 2) n 5 det 1 proj 5 rank 1 16 H None next
+(481, 1) 1 integral 1
+  ('single', 0) n 10 det -16 proj 0 rank 1 5 H 3 next
+(482, 1) 1 integral 1
+  ('single', 0) n 7 det 8 proj 0 rank 4 5 H 3 next
+(483, 1) 1 integral 1
+  ('single', 0) n 5 det 8 proj -1/2 rank 6 6 H 3 next
+(484, 1) 1 integral 1
+  ('single', 0) n 4 det -3 proj 16/3 rank 1 13 H 4 next
+(485, 1) 1 integral 1
+  ('single', 0) n 5 det 36 proj -3 rank 9 5 H 3 projection
+(486, 1) 1 integral 1
+  ('single', 0) n 5 det 27 proj -1 rank 7 5 H 3 projection
+(487, 1) 2 integral 13
+  (1, 0, 1, (3, 2)) n 12 det -47 proj -336/47 rank 6 6 H 1 single
+  (2, 0, 2, (3, 4)) n 13 det 46 proj -174/23 rank 5 6 H 1 single
+  (4, 0, 4, (3, 8)) n 15 det 44 proj -93/11 rank 4 6 H 1 single
+  (5, 0, 5, (3, 10)) n 16 det -43 proj -384/43 rank 3 6 H 1 single
+  (7, 0, 7, (3, 14)) n 18 det -41 proj -408/41 rank 2 6 H 1 single
+  (8, 0, 8, (3, 16)) n 19 det 40 proj -21/2 rank 2 6 H 1 single
+  (10, 0, 10, (3, 20)) n 21 det 38 proj -222/19 rank 1 6 H 1 single
+  (11, 0, 11, (3, 22)) n 22 det -37 proj -456/37 rank 1 6 H 1 single
+  (13, 0, 13, (3, 26)) n 24 det -35 proj -96/7 rank 1 6 H 1 single
+  (14, 0, 14, (3, 28)) n 25 det 34 proj -246/17 rank 1 6 H 1 single
+  (16, 0, 16, (3, 32)) n 27 det 32 proj -129/8 rank 1 6 H 1 single
+  (17, 0, 17, (3, 34)) n 28 det -31 proj -528/31 rank 1 6 H 1 single
+  (19, 0, 19, (3, 38)) n 30 det -29 proj -552/29 rank 1 6 H 1 single
+(487, 2) 1 integral 1
+  ('single', 0) n 9 det 48 proj -19/4 rank 6 6 H 3 next
+(488, 1) 1 integral 1
+  ('single', 0) n 10 det -16 proj 1/4 rank 1 6 H 3 next
+(489, 1) 1 integral 1
+  ('single', 0) n 14 det -21 proj 0 rank 1 7 H 3 next
+(491, 1) 1 integral 1
+  ('single', 0) n 4 det -4 proj 1 rank 6 12 H 4 next
+(492, 1) 1 integral 1
+  ('single', 0) n 8 det -5 proj 14/5 rank 1 13 H 4 next
+(493, 1) 1 integral 1
+  ('single', 0) n 6 det -2 proj 3 rank 2 14 H 2 next
+(494, 1) 1 integral 1
+  ('single', 0) n 2 det -1 proj 8 rank 1 19 H 5 next
+(495, 1) 1 integral 1
+  ('single', 0) n 9 det 6 proj 0 rank 2 4 H 2 next
+(496, 1) 1 integral 1
+  ('single', 0) n 7 det 9 proj -1 rank 5 5 H 2 next
+(497, 1) 1 integral 1
+  ('single', 0) n 7 det 6 proj 2 rank 2 4 H 2 next
+(499, 1) 1 integral 1
+  ('single', 0) n 10 det -5 proj 0 rank 1 7 H 2 next
+(500, 1) 1 integral 1
+  ('single', 0) n 4 det -4 proj -7 rank 14 10 H 2 projection
+(502, 1) 1 integral 1
+  ('single', 0) n 5 det 2 proj 4 rank 2 11 H 2 next
+(503, 1) 1 integral 1
+  ('single', 0) n 6 det -3 proj 2 rank 3 11 H 2 next
+(504, 1) 1 integral 1
+  ('single', 0) n 6 det -5 proj 0 rank 5 11 H 2 next
+(506, 1) 1 integral 1
+  ('single', 0) n 4 det -4 proj -8 rank 15 11 H 2 projection
+(507, 1) 1 integral 1
+  ('single', 0) n 4 det -2 proj -1 rank 8 11 H 2 next
+(508, 1) 1 integral 1
+  ('single', 0) n 14 det -7 proj -10/7 rank 1 12 H 2 next
+(510, 1) 1 integral 1
+  ('single', 0) n 5 det 1 proj 5 rank 1 18 H 2 next
+(511, 1) 1 integral 1
+  ('single', 0) n 10 det -1 proj 0 rank 1 8 H 1 single
+[((1, 'all'), 65), ((1, 'cases'), 65), ((1, 'kept cases'), 58), ((1, 'next'), 58), ((1, 'projection'), 6), ((1, 'single'), 1), ((2, 'all'), 276), ((2, 'cases'), 76), ((2, 'kept cases'), 40), ((2, 'next'), 83), ((2, 'projection'), 12), ((2, 'single'), 181)]

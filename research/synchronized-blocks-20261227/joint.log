@@ -1,0 +1,17 @@
+all assignments 4 [(2, 4), (4, 2), (1, 4)] 1024 compatible 64
+all assignments 6 [(2, 2), (3, 2), (1, 4)] 128 compatible 32
+all assignments 6 [(2, 3), (3, 3), (1, 3)] 729 compatible 81
+all assignments 4 [(1, 6), (2, 2), (2, 3)] 216 compatible 36
+independent Smith comparisons 144
+permutations 6 letters 43 order 78364164096 derived 181398528 abelian 432 direct-derived True
+single 0 0 81
+single 1 0 96
+permutations 6 letters 62 order 1057916215296000 derived 612220032000 abelian 1728 direct-derived False
+permutations 4 letters 77 order 1147912560 derived 3542940 abelian 324 direct-derived False
+single 0 0 1
+single 0 1 27
+single 1 0 60
+permutations 6 letters 24 order 156764160 derived 9797760 abelian 16 direct-derived False
+permutations 5 letters 22 order 368640 derived 11520 abelian 32 direct-derived True
+permutations 6 letters 49 order 65825897840640 derived 457124290560 abelian 144 direct-derived False
+Abstract permutation checks only.

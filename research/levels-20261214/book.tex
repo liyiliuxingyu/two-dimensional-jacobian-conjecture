@@ -1,0 +1,85 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 中间覆盖与无穷远的根簇},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}中间覆盖与无穷远的根簇}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第六卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 中间覆盖与无穷远的根簇\par}
+\vspace{5mm}
+{\Large 三高度簇、特殊纤维与四伴随检验\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+设 $F$ 是复仿射平面到自身的多项式映射，雅可比行列式为非零常数。它是否必有多项式逆？本卷给出若干必要条件和待复审核验的手证，一般问题仍未解决。
+
+\medskip
+\noindent\textbf{中间覆盖在哪里分歧？}
+在任意中间域上比较有限正规化的局部次数，并在目标单端曲线上计普通提升的接点。若分歧像只有一条曲线，它必须有不同的有限参数重合。四次情形通过三条反射曲线的交数、线性系和商函数进一步检验。
+
+\medskip
+\noindent\textbf{无穷远的根如何贡献几何次数？}
+沿一般纤维区分两种符号的根簇。仅一侧终端贡献次数。总次数最大公因数取十六且已约化时，追踪另一侧的有界路径，得到特殊纤维及一般纤维上两个典范除子的限制。两图相容性给出四条一元多项式恒等式。系数递推对任意参数可行，前五个参数的剩余方程有满秩排除证书。
+
+\medskip
+\noindent\textbf{两条浸入分量与指定曲线。}
+对完整的非平行两浸入分量情形，尝试用尚有两个高度共用标记的紧化，比较局部轨道与整枝交数。对指定的六次七阶表，分开核验系数域作用、几何经线与计数。表内尚余 560 组，末章记录一条受阻的路径。
+
+\vfill
+\noindent\small 2026 年 12 月 14 日\quad 第六卷研究稿\quad 各章独立编号，输入及复核范围见卷末
+\tableofcontents
+\mainmatter
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\backmatter
+\chapter{输入与复核范围}
+\section*{中间域和紧化}
+G44、G50 使用原卷有限边界的单支性与 Euler 等式，紧化用第四卷 G21、第五卷 G36。Stein 分解见
+\href{https://stacks.math.columbia.edu/tag/03H0}{\textcolor{pine}{Stacks Project 37.53.4}}。
+G47–49 处理一个射影参数的方程，包括
+\href{https://arxiv.org/pdf/2608.00222\#page=5}{\textcolor{pine}{Gao 第 3 节}}启发的平面直线族。未假设每个函数域都能按相应要求表示。
+G53–56 另用原正规化的光滑循环图及 Hodge 理论。G40–43 只处理完整两分量、非平行、均浸入的情形，依赖第四卷的单值群与第五卷的末端分析，尤需复查换底和商上的交数及接入路。
+
+\section*{级数和等号}
+A28–44 的公因数下界及次数形状可与
+\href{https://arxiv.org/abs/1401.1784}{\textcolor{pine}{Guccione、Guccione 与 Valqui}} 比对。几何次数求和的文献背景见
+\href{https://arxiv.org/abs/1604.07683}{\textcolor{pine}{Xu}} 及
+\href{https://arxiv.org/abs/1708.09367}{\textcolor{pine}{Guccione 等}}。本卷中的两张平面只在指定开集上同构。特殊纤维的整除与 A39–42 的一元方程仍未解决所有参数。A43–44 采用二次数域中的系数递推及模素数矩阵满秩证书。
+
+\section*{验证}
+指定表使用前卷的分类和拼合输入。程序认证列出的代数不等式及计数，几何经线和全局拼合仍须手审。运行
+\begin{quote}\small\ttfamily python -B research/levels-20261214/verify.py\end{quote}
+另以 \texttt{Families.lean} 与 \texttt{Ends.lean} 核验十五项算术或行列式引理。几何、解析与拓扑主论证均未完成形式化。复核优先级、原稿链接与完整命令收录在
+\begin{quote}\small\ttfamily research/PROOF\_DEPENDENCIES.md\\research/VERIFICATION.md\\research/NEXT\_TASK.md\end{quote}
+\end{document}

@@ -1,0 +1,69 @@
+n 2 r 1 irreducible at 13
+field 1013 root 591
+(2,) weight 4 matrix 1 1 rank 1
+field 1019 root 992
+unshifted determinant 2 terms
+(2,) weight 4 matrix 1 1 rank 1
+excluded n 2
+n 3 r 2 irreducible at 11
+field 1013 root 778
+(1, 3) weight 8 matrix 3 3 rank 3
+(3,) weight 6 matrix 1 1 rank 1
+field 1019 root 530
+unshifted determinant 31 terms
+(1, 3) weight 8 matrix 3 3 rank 3
+(3,) weight 6 matrix 1 1 rank 1
+excluded n 3
+n 4 r 3 irreducible at 7
+field 1019 root 144
+(1, 2, 4) weight 14 matrix 20 20 rank 20
+(4,) weight 8 matrix 1 1 rank 1
+field 1021 root 104
+unshifted determinant 224 terms
+(1, 2, 4) weight 14 matrix 20 20 rank 20
+(4,) weight 8 matrix 1 1 rank 1
+excluded n 4
+n 5 r 4 irreducible at 13
+field 1009 root 761
+(1, 2, 3, 5) weight 21 matrix 108 102 rank 102
+(2, 5) weight 12 matrix 2 2 rank 2
+(5,) weight 10 matrix 1 1 rank 1
+field 1013 root 356
+unshifted determinant 1189 terms
+(1, 2, 3, 5) weight 21 matrix 108 102 rank 102
+(2, 5) weight 12 matrix 2 2 rank 2
+(5,) weight 10 matrix 1 1 rank 1
+excluded n 5
+n 6 r 5 irreducible at 19
+field 1009 root 954
+(1, 2, 3, 4, 6) weight 29 matrix 570 525 rank 525
+(2, 3, 4, 6) weight 24 matrix 44 42 rank 42
+field 1013 root 583
+unshifted determinant 5203 terms
+(1, 2, 3, 4, 6) weight 29 matrix 570 525 rank 525
+(2, 3, 4, 6) weight 24 matrix 44 42 rank 42
+excluded n 6
+n 7 r 6 irreducible at 23
+field 1013 root 100
+(1, 2, 3, 4, 5, 7) weight 38 matrix 2972 2702 rank 2702
+(3, 4, 5, 7) weight 25 matrix 17 16 rank 16
+(3, 4, 7) weight 20 matrix 4 4 rank 4
+(3, 7) weight 14 matrix 1 1 rank 1
+(3,) weight 15 matrix 1 1 rank 1
+field 1019 root 674
+unshifted determinant 20015 terms
+(1, 2, 3, 4, 5, 7) weight 38 matrix 2972 2702 rank 2702
+(3, 4, 5, 7) weight 25 matrix 17 16 rank 16
+(3, 4, 7) weight 20 matrix 4 4 rank 4
+(3, 7) weight 14 matrix 1 1 rank 1
+(3,) weight 15 matrix 1 1 rank 1
+excluded n 7
+n 8 r 7 irreducible at 11
+field 1009 root 434
+(1, 2, 3, 4, 5, 6, 8) weight 48 matrix 15355 13681 rank 13681
+(5,) weight 20 matrix 1 1 rank 1
+field 1013 root 605
+unshifted determinant 69293 terms
+(1, 2, 3, 4, 5, 6, 8) weight 48 matrix 15355 13681 rank 13681
+(5,) weight 20 matrix 1 1 rank 1
+excluded n 8
