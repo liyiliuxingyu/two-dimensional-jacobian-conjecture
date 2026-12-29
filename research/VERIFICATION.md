@@ -1,5 +1,15 @@
 # 验证记录 · 2026-12-14
 
+## 第五十七卷的核验 · 2026-12-29
+
+在仓库根执行 `python -B research/projection-gap-20261228/replay57.py`，或加 `--previous` 串联第十至第五十六卷的常规检查。沿用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5 和 Lean 4.37.1 配套 Mathlib。Lean 可执行文件须在 PATH，Mathlib 已编译并可由 LEAN_PATH 找到。勿关闭断言。
+
+- [八个脚本的输出摘要](./projection-gap-20261228/verify.log)与[69 条定理的公理报告](./projection-gap-20261228/lean.log)已实际重算并逐字比对。[Lean 源码](./projection-gap-20261228/ProjectionGap.lean) 的报告仅含 propext、Classical.choice、Quot.sound 的子集。没有对全部复曲面、外部定理或相位分析做形式化。
+- [各组极阶](./projection-gap-20261228/polecost57.py)、[终式与三次消元](./projection-gap-20261228/cubic57.py)、[小盘整数条件](./projection-gap-20261228/smalldisk57.py)及[曲面模型](./projection-gap-20261228/model57.py)核验中间计算。[多项式切线族](./projection-gap-20261228/sweep57.py)、[射影极点](./projection-gap-20261228/dual57.py)和[直线族](./projection-gap-20261228/incidence57.py)检查微分恒等式、阶及有限整数端点。
+- [两标记脚本](./projection-gap-20261228/phase57.py)在有理数域核对偶数 l=2 至 20 的互素性，模 1000003 保次数核对偶数 l=2 至 192，另检查有理三角界。全体偶数的论证见 G3154–3156。脚本只对 K=2 的 15540 组整数作有限核查。
+- 首次串联重放在后段以非零状态退出，外层异常没有保留内层原因。第 48 至 56 卷分别执行各自的重放入口均通过。将实际输出与各卷上一份记录的摘要合并，逐项核对第 49 至 56 卷中的承接文件，包含第 53 卷单独命名的 history.log。当前 previous.log 为按此方法核实的期望输出。整链重跑须取得完整成功记录后另行登记。
+- [排版脚本](./projection-gap-20261228/make_chapters.py)在本卷目录生成 115 个排版片段，随后以 XeLaTeX 编译 [ctexbook 源文件](./projection-gap-20261228/book.tex)至目录稳定。核实 115 章、229 节和 121 页，未报缺字或公式超宽。两次独立目录生成的 PDF 逐字节一致，SHA-256 为 `bd221aad0a4a92f88acb2de3bb6a4669b735060d96d1d953284ea7fc3ea10871`。检查原有七个 ZIP 与四个嵌套包的 CRC，保留原始文件。
+
 ## 第五十六卷 · 2026-12-28
 
 在仓库根使用 python -B research/local-fibres-20261227/replay56.py。所需版本为 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5，Lean 4.37.1 及对应 Mathlib。开启断言，设置 LEAN_PATH 使其能找到 Mathlib 及依赖。

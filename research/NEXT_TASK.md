@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 第五十七卷之后的起点 · 2026-12-29
+
+从 [PR #56](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/56) 的最新可复核提交接续，先核对全部分支和历史，执行 `python -B research/projection-gap-20261228/replay57.py`。读 [适用范围](./projection-gap-20261228/finalaudit57.md)、[状态](./STATUS.md)、[命题依赖](./PROOF_DEPENDENCIES.md)和[失败路径](./FAILED_APPROACHES.md)。本卷不合并。
+
+1. 路线 A 从 [两个线性方程](./projection-gap-20261228/secondderivation57.md)反算 (3178)，检查 (3177b) 在单位分母的两张图内都成立。独立审查 [极点乘积](./projection-gap-20261228/multiplepoles57.md) 对无穷处的消去、G3170–3172 的双正列与两个全重纤维，并在相位证明中核算初值、端点和严格号。
+2. 路线 B 先固定 W=3、n=2、r=2、B=3R，保留 D 的一次项重算 [第二位移矩](./projection-gap-20261228/traceshift57.md)，与 G3089 的终式系数联立。对多方向同时用 [简单极点分组](./projection-gap-20261228/severalpoles57.md)，追踪 b₁=h 的块作用和同像轴移动片数。不要将 t=1 作为无条件输入。
+3. 路线 C 在 [修正的外微分式](./projection-gap-20261228/powerexterior57.md) 中先尝试 X=P、Y=PᵘQ，再研究一般整数指数矩阵。沿 P=0 时要同时保留两个压缩项和斜率根的局部重数。检验 S 是否能写成齐次因子与 P,Q 的幂的乘积，分开非退化直线族、相交铅笔和平行铅笔。
+4. 保存每步证明和反例搜索，分清精确、有限及未决部分。更新九份入口与中文论文，建立新的独立分支及 PR。一般证明或反例完成并经严格独立复核前继续标为未解决。
+
 ## 第五十六卷之后 · 2026-12-28
 
 从 research/20261227-local-fibres 的最新可复核提交和独立 PR 接续。先运行 python -B research/local-fibres-20261227/replay56.py，读 [卷末问题](./local-fibres-20261227/twostepaudit56.md)、状态、依赖、验证与失败记录。检查所有分支和未合并提交，保留已有结果。

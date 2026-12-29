@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第五十七卷后的研究指令
+
+以本 GitHub 仓库为唯一持久化研究工作区。接续 [PR #56](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/56) 所在的 research/20261228-projection-gap，原起点为 PR #55 的 07a48ac。每轮先核实最新可复核提交、分支、目录、标签、发布、PR 和历史归档。保留各卷、原件、失败记录及全部提交。使用独立研究分支和 PR，未经明确授权不合并。
+
+1. 先读[下一轮](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)和[失败记录](research/FAILED_APPROACHES.md)。从仓库根运行 python -B research/projection-gap-20261228/replay57.py，按需要加 --previous。核对本卷的[验证边界](research/projection-gap-20261228/finalaudit57.md)。
+2. 路线 A 检验隐藏的取值、重根和坐标分母假设。逐步复核 G3151–3157、G3161–3172 与 G3177–3181，特别注意实际出现的根与给定多项式的根并非同一量词。路线 B 保留多个正方向、同像轴及高次伴随分量。路线 C 研究一般 Keller 对，不把任一固定曲线或分母视为普遍归约。
+3. 每轮维护本文件、README 和 research 下的七份入口。新增推导、反例检查、精确源码和输出须能从仓库复核，更新中文 ctexbook 及 PDF。区分手写论证、部分形式化、有限核验、猜想、错误与未决步骤。禁用证明占位和未证公理冒充证明。只有一般情形的完整独立复核或经验证的真实平面反例才可结束研究。
+
 ## 第五十六卷后的研究指令
 
 - 本 GitHub 仓库是唯一持久化研究工作区。本卷 research/20261227-local-fibres 从 PR #54 的 99d6a19 接续。每轮核对目录、历史、所有分支、PR、Releases、标签及压缩包，确定最新可复核提交。先读[下一轮](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)和[失败方法](research/FAILED_APPROACHES.md)。保留已有研究和全部历史，以独立分支向 main 提交 PR，不自动合并。

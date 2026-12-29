@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第五十七卷 · 开根纤维与切线方程
+
+**二维雅可比猜想仍未解决。** 本卷从 PR #55 的 07a48ac 接续。可直接阅读[121 页中文论文](research/projection-gap-20261228/book.pdf)、[ctexbook 源文件](research/projection-gap-20261228/book.tex)和[重放程序](research/projection-gap-20261228/replay57.py)。见 [PR #56](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/56)、[验证记录](research/VERIFICATION.md)及[下一轮](research/NEXT_TASK.md)。
+
+- 对任意复平面 Keller 对，[有理切线方程](research/projection-gap-20261228/twoexceptional57.md)排除非仿射有理函数 h 给出的 h(w) + PᵃQᵇw = PᶜQᵈ 在源函数域内的解，其中 ad − bc ≠ 0。证明使用非固有值曲线的参数化和次数比。
+- [直线族判据](research/projection-gap-20261228/familytheorem57.md)另用外微分证明，若 1、P、Q 在有理一元子域上相关，生成元只能是两个仿射线性组合之比。[分别取正整次幂](research/projection-gap-20261228/parallelpencil57.md)后允许开幂例外，生成元仍在原目标域。
+- 在矩形归约的公共分母三下，[排除 d=1](research/projection-gap-20261228/excludeone57.md)。单前缀另有[几何单值群分类](research/projection-gap-20261228/onegroup57.md)、[两标记相位排除](research/projection-gap-20261228/phasebound57.md)和[二重无穷坐标排除](research/projection-gap-20261228/parityaxis57.md)。这些单前缀假设尚未得到一般归约。
+
+没有证明任意非平凡 Keller 扩张必含上述形状的元素。形式化和计算的范围见[卷末说明](research/projection-gap-20261228/finalaudit57.md)。
+
 ## 第五十六卷 · 局部纤维与分裂指数
 
 **二维雅可比猜想仍未解决。** 从 PR #54 的 99d6a19 继续。假设存在反例，研究一个特殊底值邻域中的所有纤维片，以及相邻各层如何共同限制一对多项式。

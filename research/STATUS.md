@@ -1,5 +1,14 @@
 # 续研记录
 
+## 第五十七卷之后 · 2026-12-29
+
+**一般问题未解决。** 新增 G3069–3183 共 115 章。没有找到经验证的平面反例。下列为本卷手写结论及其适用范围，仍接受独立复核。
+
+- [G3079](./projection-gap-20261228/excludeone57.md) 排除分母三中的 d=1。d=2 由 [G3097](./projection-gap-20261228/balancedend57.md) 分成一处正方向数至少多三，或 (A,B)=(15,6) 两支。没有证明后一系统可实现。
+- [G3112](./projection-gap-20261228/onecenter57.md) 在 P(x) 仅一个不同根、无穷仅一有限值末组时给出 t=1。[G3131](./projection-gap-20261228/pointsemigroup57.md) 在 W=3、r>3 时给出单点极阶半群，[G3137](./projection-gap-20261228/modelequivalence57.md) 给出三次曲面的有条件反向构造。
+- 在上述单前缀且公共分母为三时，[G3149](./projection-gap-20261228/onegroup57.md) 得几何单值群为交错群或对称群。[G3156](./projection-gap-20261228/phasebound57.md) 排除 W=3、n=2、r>3，[G3157](./projection-gap-20261228/parityaxis57.md) 排除 W=6、K=2。保留 r=2 的二阶修正及多个正方向。
+- [G3172](./projection-gap-20261228/twoexceptional57.md) 和 [G3180](./projection-gap-20261228/parallelpencil57.md) 从任意 Keller 对出发，分别限制一类切线方程和任意有理直线族。后者允许各自取正整次幂。没有建立一般非平凡扩张到上述情形的桥梁。
+
 ## 第五十六卷之后 · 2026-12-28
 
 一般情形未解决。未得到二维多项式反例。第五十六卷 G2894–3068 研究假设平面反例经 G247 归约后的必要条件，另有若干只针对单个首面方程的存在性结果。
