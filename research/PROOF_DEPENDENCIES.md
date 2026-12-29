@@ -1,5 +1,15 @@
 # 命题依赖与证据边界
 
+## 第五十九卷 · 手写命题依赖
+
+- **共同输入**。[G3331](./five-terms-20261229/triangular59.md)–[G3333](./five-terms-20261229/affine59.md) 用面初式、奇点有限性和 Keller 对数导子。[G3334](./five-terms-20261229/facecritical59.md)–[G3335](./five-terms-20261229/radial59.md) 还用稠密像、隐函数定理、全部初值提升、整数格和 [Chau 定理 1](https://www.impan.pl/shop/en/publication/transaction/download/product/85283#page=2)。
+- **临界曲线**。[G3337](./five-terms-20261229/chain59.md)–[G3339](./five-terms-20261229/five59.md) 确定两个负向面及本原关系。[G3340](./five-terms-20261229/planecurve59.md)–[G3343](./five-terms-20261229/firstdifference59.md) 需要同一不可约提升和同一个目标无穷地方。[G3344](./five-terms-20261229/degrees59.md)–[G3347](./five-terms-20261229/generalposition59.md) 用分支交数、平面 Bézout 定理和梯度交环。[G3348](./five-terms-20261229/length59.md) 独立证明交环维数不超过三。
+- **五项一般位置**。[G3351](./five-terms-20261229/secondlayer59.md) 的第二层消去须允许重根。[G3353](./five-terms-20261229/uniform59.md)–[G3356](./five-terms-20261229/threenondegenerate59.md) 使用唯一分解和 [G3202](./contracted-lines-20261229/pencilreduction58.md) 的幂根降域。[G3357](./five-terms-20261229/endpair59.md)–[G3366](./five-terms-20261229/fiveindependent59.md) 用 [G3325](./contracted-lines-20261229/fourresult58.md)、校正后的轴外阶、总次数和两轴整数约束。[G3374](./five-terms-20261229/auditdegrees59.md) 说明末段无须先求本原系数。
+- **不限项数**。[G3367](./five-terms-20261229/budget59.md)–[G3370](./five-terms-20261229/budgettheorem59.md) 只用首尾唯一、满维、全部商正则、实际阶值和常雅可比。[G3371](./five-terms-20261229/derivativegap59.md)–[G3373](./five-terms-20261229/arbitrary59.md) 再用最高次初式的光滑性和根方向二重条件。这条证明不依赖 Chau 定理或临界平面交数。
+- **四点面**。[G3376](./five-terms-20261229/higher59.md)–[G3381](./five-terms-20261229/unitderivative59.md) 以整数阶压缩到两列，允许用 [G3176](./projection-gap-20261228/familytheorem57.md) 代替 [G3271](./contracted-lines-20261229/rectangle58.md)。[G3382](./five-terms-20261229/pyramid59.md)–[G3385](./five-terms-20261229/tworanks59.md) 另证轴上正则，按梯度和根方向 Hessian 取阶。[G3386](./five-terms-20261229/parabola59.md)–[G3389](./five-terms-20261229/cross59.md) 使用严格凸凹、三角形侧面和全部初值。[G3390](./five-terms-20261229/wronskian59.md) 直接复查 [G3177](./projection-gap-20261228/powerlines57.md)–[G3178](./projection-gap-20261228/powerexterior57.md) 的特殊应用。
+
+这些是局部排除判据的依赖。没有从一般非平凡扩张通向上述全部假设的箭头。
+
 ## 第五十八卷的命题依赖 · 2026-12-29
 
 以下按手写论证的依赖列出。Lean 和数值精算另见[验证记录](./VERIFICATION.md)。符号 $E=\mathbb C(x,y),K=\mathbb C(P,Q)$。

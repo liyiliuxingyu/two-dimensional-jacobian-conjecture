@@ -1,5 +1,29 @@
 # 验证记录 · 2026-12-14
 
+## 第五十九卷的核验 · 2026-12-29
+
+环境沿用前卷。已使用 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及对应 Mathlib。保持断言启用。在仓库根分别运行过以下三个入口，均以退出码零结束。
+
+```text
+python -B research/contracted-lines-20261229/replay58.py --previous
+python -B research/five-terms-20261229/verify.py
+python -B research/five-terms-20261229/replay59.py
+```
+
+第一条是第 10–58 卷的默认原生递归链，输出归档于 [previous.log](./five-terms-20261229/previous.log)，逐行复核其所引四个文件的 SHA-256。该文本按 UTF-8 和 LF 计的摘要为 `a40fc2fa00423e2771224ccb14125c57a7a760ef47cce585b96be4007967c341`。它与此前第 10–57 卷分段重放是两项独立的执行记录。
+
+第二条逐份重跑下表并核对每份输出，见 [verify.log](./five-terms-20261229/verify.log)。第三条另含第 58 卷的[补充脚本](./contracted-lines-20261229/supplement58.py)，其对照日志摘要为 `c35f3e74645bb66ea2cab1cdccdadfa29ed56eb6fa3aa7271eb4147252d2a634`。本卷汇总日志摘要为 `c2893510feff8f401059cc41de4127651597d38c7d08884c481a09874cb88a37`。今后可运行 `replay59.py --previous` 将第一、三条连起来。本次两段分别执行，未重复启动串联版本，未启用前卷所有可选大型实验。
+
+| 精确脚本和输出 | Lean 文件和输出 | 实际覆盖 |
+|---|---|---|
+| [intersections59.py](./five-terms-20261229/intersections59.py)、[intersections.log](./five-terms-20261229/intersections.log) | [CriticalLength.lean](./five-terms-20261229/CriticalLength.lean)、[lengthlean.log](./five-terms-20261229/lengthlean.log) | 11 条定理。梯度代数、分量交数和既约分数，含长度三的非约化例。 |
+| [endpoint59.py](./five-terms-20261229/endpoint59.py)、[endpoint.log](./five-terms-20261229/endpoint.log) | [EndpointDegrees.lean](./five-terms-20261229/EndpointDegrees.lean)、[endpointlean.log](./five-terms-20261229/endpointlean.log) | 12 条定理。端点、投影、次数和两种剩余整数情形。 |
+| [pyramid59.py](./five-terms-20261229/pyramid59.py)、[pyramid.log](./five-terms-20261229/pyramid.log) | [Pyramid.lean](./five-terms-20261229/Pyramid.lean)、[pyramidlean.log](./five-terms-20261229/pyramidlean.log) | 12 条定理。高阶递推、Hessian、消失阶不等式和交叉次数。 |
+
+逐条比对 35 个定理名及其 `#print axioms` 输出，只出现标准 Lean 基础依赖。全体程序都没有形式化 Newton 多面体、非固有值曲线和全部赋值几何。详见 [G3348](./five-terms-20261229/length59.md)、[G3375](./five-terms-20261229/checks59.md) 和 [G3391](./five-terms-20261229/pyramidcheck59.md)。
+
+运行 [make_chapters.py](./five-terms-20261229/make_chapters.py) 后，在本卷目录用 XeLaTeX 编译 [book.tex](./five-terms-20261229/book.tex) 至目录稳定。[PDF](./five-terms-20261229/book.pdf) 共 66 页，逐页核对 61 章的 122 个小节编号，抽看 7 页渲染。最终日志未见缺字、越界和未定义命令。PDF 的 SHA-256 为 `f46e716d6d5541c8005051bec12ce7f21f370df369d2f2bdb3001e5a61d1a726`。
+
 ## 第五十八卷的核验 · 2026-12-29
 
 在仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5 及 Lean 4.37.1 配套 Mathlib。保持断言启用，Lean 在 PATH 中，LEAN_PATH 指向已编译的 Mathlib。先运行以下两条命令。

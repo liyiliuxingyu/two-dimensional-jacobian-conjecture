@@ -1,5 +1,14 @@
 # 续研记录
 
+## 第五十九卷之后 · 2026-12-29
+
+**未解决。** 第 59 卷从 `cc056e9` 推进到 G3391。[论文](./five-terms-20261229/book.pdf)与 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 已保留。以下结论都有手写推导，尚待从全部前提独立复核。
+
+- 路线 A 将 [G3345](./five-terms-20261229/boundary59.md) 的内部交数至少四同 [G3346](./five-terms-20261229/cubic59.md) 的交点代数长度至多三对照。[G3348](./five-terms-20261229/length59.md) 独立处理有零因子的代数。[G3357](./five-terms-20261229/endpair59.md) 修正了端点二项式的轴外零因子处理。[G3374](./five-terms-20261229/auditdegrees59.md) 去掉最后整数估计对本原系数的依赖。
+- 路线 B 在 [G3334](./five-terms-20261229/facecritical59.md)–[G3337](./five-terms-20261229/chain59.md) 中对每个三角形面的全部初值提升使用非固有值曲线的首项。[G3341](./five-terms-20261229/twoends59.md) 仅在同一目标分量的无穷地方比较两个分支。[G3351](./five-terms-20261229/secondlayer59.md) 允许第二层方程有重根。前卷 [G3281](./contracted-lines-20261229/rankdefect58.md)、[G3285](./contracted-lines-20261229/blockdeficit58.md) 的多分量和高次伴随问题仍开放。
+- 路线 C 得到 [复合映射的分裂必要条件](./five-terms-20261229/composition59.md)、[五项一般位置结论](./five-terms-20261229/fiveindependent59.md)、[不限项数的非退化边界判据](./five-terms-20261229/arbitrary59.md)，以及 [次数互异时四点共面且无三点共线的结论](./five-terms-20261229/cross59.md)。没有得到任意反例到这些模型的归约。
+- 已运行第 10–58 卷默认递归链及第 59 卷默认入口，详见[核验](./VERIFICATION.md)。程序通过不等于整篇证明经形式化。
+
 ## 第五十八卷之后 · 2026-12-29
 
 **未解决。** 尚无经严格验证的一般证明或真实反例。[论文](./contracted-lines-20261229/book.pdf)和 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 收录 G3184–3330。下列是有逐步手写推导的阶段性命题，整体均未在 Lean 中形式化。

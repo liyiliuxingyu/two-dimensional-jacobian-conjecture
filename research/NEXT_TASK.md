@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 第五十九卷之后 · 2026-12-29
+
+继续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 的 `research/20261229-contracted-lines` 最新可复核提交。本轮按用户的分支限定操作。核对工作区和已有进程，保留原有未提交内容。先读 [G3366](./five-terms-20261229/fiveindependent59.md)、[G3373](./five-terms-20261229/arbitrary59.md)、[G3389](./five-terms-20261229/cross59.md)、[G3391](./five-terms-20261229/pyramidcheck59.md) 和[状态](./STATUS.md)、[依赖](./PROOF_DEPENDENCIES.md)、[核验](./VERIFICATION.md)。在根目录运行 `python -B research/five-terms-20261229/replay59.py`。前卷完整默认递归链已有独立记录。
+
+1. 路线 A 复核 [G3368](./five-terms-20261229/endpoint59.md) 的端点除子、[G3379](./five-terms-20261229/othercolumn59.md) 的同时取到、[G3384](./five-terms-20261229/formalorders59.md) 的形式对数和 [G3390](./five-terms-20261229/wronskian59.md) 的齐次校正。用低维退化模型测试跳过这些假设将怎样失败。
+2. 路线 B 先接续 [G3281](./contracted-lines-20261229/rankdefect58.md) 的三组无秩零点数值例外与 [G3285](./contracted-lines-20261229/blockdeficit58.md) 的多块移动量，保留同像高次伴随分量和其他分歧来源。不要因新支撑结论中断原有多分量路线。
+3. 路线 C 取五项三维指数中三点共线的情形，除去单项式后写成 $f(S)+X+Y$。先分析 $S$ 的根变量指数非零且 $f$ 有重根时轴上的最低阶抵消，再处理根次数重复。另从任意中间域检验能否构造满足 [G3370](./five-terms-20261229/budgettheorem59.md) 前提的生成元，或用分母次数替代全部商正则。
+4. 保存新推导、失败例、可复算代码和真实输出。更新九份入口、中文 ctexbook 与 PDF，分支和 PR 交付，不合并。一般证明或真实反例尚未建立。
+
 ## 第五十八卷之后 · 2026-12-29
 
 从 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 的 `research/20261229-contracted-lines` 最新可复核提交接续。按本轮的分支约定保留现有工作区和全部未提交内容。先核对 [G3330](./contracted-lines-20261229/boundaries58.md)、[状态](./STATUS.md)、[依赖](./PROOF_DEPENDENCIES.md)、[验证](./VERIFICATION.md)及[失败记录](./FAILED_APPROACHES.md)。在仓库根重放 `python -B research/contracted-lines-20261229/replay58.py` 和 `python -B research/contracted-lines-20261229/supplement58.py`。查看已有重放进程，避免重复启动。

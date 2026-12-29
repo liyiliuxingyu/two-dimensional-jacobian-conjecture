@@ -1,5 +1,14 @@
 # 二维雅可比猜想研究
 
+## 第五十九卷后的接续指令
+
+唯一持久化工作区为本 GitHub 仓库。按本轮用户限定，在 `research/20261229-contracted-lines` 和 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 继续。第五十九卷由第 58 卷检查点 `cc056e9` 接续。保留既有分支、提交、未提交的暂停文件和历史成果，不擅自合并。若以后另开独立研究轮，在不违反用户当前分支约束的前提下另建分支和 PR。
+
+1. 先核对当前分支、提交树、工作区、远端 PR、其他分支、标签、Releases 和已有压缩包。再读 [下一步](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[进度](research/PROGRESS.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[未决问题](research/OPEN_PROBLEMS.md)、[核验](research/VERIFICATION.md)和[失败记录](research/FAILED_APPROACHES.md)。从最新可核验的 PR 提交继续。旧暂停文档只作历史参照。
+2. 在仓库根运行 `python -B research/five-terms-20261229/replay59.py`。可用 `--previous` 追加重放第 10–58 卷默认递归链。区分历史摘要校验、分段重放、默认递归链和单独的大规模选项。先核实已有进程，避免重复启动。
+3. 路线 A 从 [G3366](research/five-terms-20261229/fiveindependent59.md)、[G3370](research/five-terms-20261229/budgettheorem59.md)、[G3385](research/five-terms-20261229/tworanks59.md) 和 [G3390](research/five-terms-20261229/wronskian59.md) 复核赋值、次数、局部级数与前卷输入。路线 B 保留多方向多分量、同像与高次伴随分量，尤其 [G3285](research/contracted-lines-20261229/blockdeficit58.md) 的其他来源贡献。路线 C 研究不限项数的 [G3373](research/five-terms-20261229/arbitrary59.md) 及其失效条件，不把给定 Newton 支撑或一个参数族当作一般归约。
+4. 每轮保存推导、源码及实际输出，维护九份入口和中文 ctexbook、PDF。按实际范围区分局部形式化、有限测试、手写推导和待解决问题。不得使用未经证明的公理或证明占位。直到一般证明或真实反例经过独立严格核验，始终如实标明猜想未解决。
+
 ## 第五十八卷后的研究指令
 
 唯一持久化研究工作区是本 GitHub 仓库。第五十八卷从 PR #56 的 `7161415` 接续，位于 `research/20261229-contracted-lines` 与 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。按用户指定的当前分支继续，保留历史和未提交内容。后续独立研究轮使用独立分支及 PR，未经明确授权不合并。核对远端分支头、提交树、全部分支、PR、标签、Releases、目录和历史压缩包。不要用主分支的旧内容覆盖尚未合并的成果。

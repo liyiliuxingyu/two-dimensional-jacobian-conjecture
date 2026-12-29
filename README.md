@@ -1,5 +1,21 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第五十九卷 · 五项方程与无穷远初式
+
+**二维雅可比猜想仍未解决。** 本卷讨论一个较窄的问题。对复平面 Keller 对 $P,Q$，什么样的方程 $F(P,Q,w)=0$ 可以迫使源有理函数 $w$ 已属于目标函数域？
+
+[中文论文 · 66 页](research/five-terms-20261229/book.pdf) · [ctexbook](research/five-terms-20261229/book.tex) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) · [研究状态](research/STATUS.md) · [核验范围](research/VERIFICATION.md) · [继续研究](research/NEXT_TASK.md)
+
+- [五项一般位置](research/five-terms-20261229/fiveindependent59.md) 按根次数的分布分别处理。计数包含 $w$ 的指数。[交数上界](research/five-terms-20261229/cubic59.md) 和 [另一条证明](research/five-terms-20261229/length59.md) 都计入非约化交点。
+- [两端次数下界](research/five-terms-20261229/budgettheorem59.md) 不限项数。若首尾各一项、支撑满三维，且各项除以根变量的对数导数后都是多项式，则这些商的最高次数 $L$ 满足 $2L\ge\deg P+\deg Q$。[无穷远判据](research/five-terms-20261229/arbitrary59.md) 用二阶导数排除一类允许任意内部项的方程。
+- [共面四点](research/five-terms-20261229/cross59.md) 允许四点在一个面上，要求根次数互异、无三点共线。[最后一步复核](research/five-terms-20261229/wronskian59.md) 给出使用两个正整数幂的具体条件。
+
+上述为手写推导。三份 Lean 文件核对 35 条局部定理，三份 Python 脚本验证若干恒等式和有限输入。尚未证明任一非平凡 Keller 扩张必有可由这些判据排除的方程。
+
+```text
+python -B research/five-terms-20261229/replay59.py
+```
+
 ## 第五十八卷 · 单项式关系与临界曲线
 
 **二维雅可比猜想仍未解决。** 设复平面 Keller 对为 $P,Q$，源中的有理函数 $w$ 不属于 $\mathbb C(P,Q)$。本卷询问描述这样的 $w$ 至少需要怎样的方程。没有证明任意非平凡扩张都会产生可排除的稀疏方程。

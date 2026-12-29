@@ -1,5 +1,21 @@
 # 研究进展
 
+## 第五十九卷 · G3331–3391 · 2026-12-29
+
+接续第 58 卷末 `cc056e9`。下列提交均在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 的指定分支，未合并。
+
+| 提交 | 推进内容 |
+|---|---|
+| `841cd1e` | [G3331](./five-terms-20261229/triangular59.md)–[G3338](./five-terms-20261229/manynegative59.md) 核查面不可约、奇点、所有仿射阶、临界点提升和两侧上边界链。 |
+| `ae279ef`、`8343e4e` | [G3339](./five-terms-20261229/five59.md)–[G3349](./five-terms-20261229/nilpotent59.md) 对同一分量比较两处无穷展开，分裂时用交数矛盾。另以线性张成证明交点代数的维数界。 |
+| `0d7d300`、`0a2b391` | [G3350](./five-terms-20261229/horizontal59.md)–[G3356](./five-terms-20261229/threenondegenerate59.md) 在水平棱上另取一层，提出任意复合映射的分量分配限制，应用到三个根次数。 |
+| `e30b736`、`18d1fb2` | [G3357](./five-terms-20261229/endpair59.md)–[G3366](./five-terms-20261229/fiveindependent59.md) 记入轴外额外因子，分析端点二项式和总次数，合并五项每四点仿射无关的情况。 |
+| `73a713d`、`dfd5dd3` | [G3367](./five-terms-20261229/budget59.md)–[G3375](./five-terms-20261229/checks59.md) 建立任意项数的端点次数预算及光滑二重根障碍。 |
+| `d91dc45`、`9a254bf`、`d26c653` | [G3376](./five-terms-20261229/higher59.md)–[G3391](./five-terms-20261229/pyramidcheck59.md) 迭代导数估计，核对无三点共线的四点面、奇点和交叉排列。 |
+| `adce3d2` | [61 章论文](./five-terms-20261229/book.pdf)、[第 10–58 卷默认链输出](./five-terms-20261229/previous.log)及[本卷复算摘要](./five-terms-20261229/verify.log)。 |
+
+两份不同的手写论证在根次数互异、每四点独立的五项情形重合。[G3347](./five-terms-20261229/generalposition59.md) 走临界曲线和交数，[G3373](./five-terms-20261229/arbitrary59.md) 走次数和初式。两者仍共享基础的仿射取阶输入。
+
 ## 第五十八卷 · 2026-12-29
 
 沿 PR #56 的 `7161415` 新建 `research/20261229-contracted-lines` 与 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。恢复时核对 `d70ee356`、前 125 项归档摘要及第 43 卷的输出摘要。原有成果保持原样。到 [论文定稿 b38c89a](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/commit/b38c89a22d2483cb09ed2a28c153a636208ef678) 有 478 个可达提交、5263 个跟踪文件。复核时 58 个分支与本地逐一吻合，57 个 PR 均开放，另有 3 个标签、3 组发布。仓库内七个 ZIP 及四个嵌套 ZIP 共 222 个条目通过 CRC 检查。
