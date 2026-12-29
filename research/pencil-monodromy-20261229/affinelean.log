@@ -1,0 +1,7 @@
+'AffineBudget.push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineBudget.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineBudget.heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineBudget.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineBudget.tangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineBudget.coprime_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineBudget.hodge' depends on axioms: [propext, Classical.choice, Quot.sound]
