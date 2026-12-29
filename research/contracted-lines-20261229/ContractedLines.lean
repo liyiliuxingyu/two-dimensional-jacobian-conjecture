@@ -419,6 +419,287 @@ theorem nonnegative_coefficient (n m b v k s : ℤ)
 
 end LowTie
 
+section Mixed
+
+theorem common_contact (u a r k t : ℤ)
+    (ht : 0 < t) (_hk : 0 < k) (hr : 0 < r) (ha : 0 < a)
+    (bound : (u-a)*k ≤ u*r)
+    (tie : (a+r*t=u ∧ u ≤ k*t) ∨ (u=k*t ∧ u ≤ a+r*t) ∨
+           (a+r*t=k*t ∧ k*t ≤ u)) :
+    u=k*t ∧ 0 ≤ a-(k-r)*t := by
+  rcases tie with h|h|h
+  · have e := congrArg (fun x : ℤ => k*x) h.1
+    have e₁ : r*(k*t) ≤ r*u := by nlinarith
+    have eq : u=k*t := by
+      by_contra! no
+      have gt : u<k*t := by omega
+      nlinarith [mul_lt_mul_of_pos_left gt hr]
+    exact ⟨eq,by nlinarith⟩
+  · exact ⟨h.1,by nlinarith⟩
+  · have eq : k*t=u := by
+      by_contra! no
+      have gt : k*t<u := by omega
+      have e := congrArg (fun x : ℤ => k*x) h.1
+      have z : (k-r)*t=a := by nlinarith
+      have kgt : r<k := by
+        by_contra! weak
+        nlinarith [mul_le_mul_of_nonneg_right weak ht.le]
+      have hlt := mul_lt_mul_of_pos_left gt (sub_pos.mpr kgt)
+      nlinarith
+    exact ⟨eq.symm, by nlinarith⟩
+
+theorem cost_per_root (a t p k r : ℤ) :
+    a*p-(k-1)*(t*p)=(1-r)*(t*p)+(a-(k-r)*t)*p := by
+  ring
+
+theorem outside_loss (n z r c d x k t : ℤ)
+    (_hn : 2 ≤ n) (hd : 0 < d) (ht : 0 < t) (hs : t<d)
+    (hz : 0 ≤ z) (hc : 0 ≤ c) (hx : 0 < x)
+    (hr : 2 ≤ r) (hk : k ≤ r)
+    (cost : (z+2*r-4)*d+c+x+2 ≤ (k-2)*t) : False := by
+  have h₁ := mul_le_mul_of_nonneg_right hk ht.le
+  have h₂ := mul_le_mul_of_nonneg_left hs.le (show 0 ≤ r-2 by omega)
+  nlinarith [mul_nonneg hz hd.le, mul_nonneg (show 0 ≤ r-2 by omega) hd.le]
+
+theorem repeated_bound (p q d z r K c e : ℤ)
+    (low : (z+r-2)*d+c ≤ K) (high : p+q ≤ c+z*d)
+    (cost : 2*K+e+2 ≤ p+q) (hd : 0<d) (hc : 0 ≤ c) (he : 0<e)
+    (hz : 2 ≤ z) (hr : 0 ≤ r) :
+    z ≤ 3 ∧ r=0 := by
+  have h : (z+2*r-4)*d<0 := by nlinarith
+  have cut : z+2*r<4 := by
+    by_contra! bad
+    nlinarith [mul_nonneg (show 0 ≤ z+2*r-4 by omega) hd.le]
+  omega
+
+theorem two_residual (d h c a K e : ℤ)
+    (extra : c+a ≤ K) (size : h ≤ K) (drop : d-h<e)
+    (cost : 2*K+e+2 ≤ d+c+a) : False := by
+  omega
+
+theorem gap_of_resonance (i j d h t x : ℤ)
+    (hi : 1 ≤ i) (hh : 0 ≤ h) (ht : t=d-h)
+    (xj : x=j*t) (lower : i*d ≤ x) :
+    d+t ≤ (j-i+2)*t := by
+  nlinarith [mul_nonneg (show 0 ≤ i-1 by omega) hh,
+    congrArg (fun z : ℤ => i*z) ht]
+
+theorem last_full_cost (v b q n k d t : ℤ)
+    (weight : v*q=(n-k)*d) (cut : k<n)
+    (hd : 0 < d) (ht : 0 < t) (hb : 1 ≤ b) (hq : 0 ≤ q)
+    (loss : (v+b-1)*q+t+2 ≤ d) : False := by
+  nlinarith [mul_nonneg (show 0 ≤ b-1 by omega) hq,
+    mul_nonneg (show 0 ≤ n-k-1 by omega) hd.le]
+
+end Mixed
+
+section SharedPower
+
+theorem contact_cut (k s r u t : ℤ)
+    (hk : 0<k) (hs : 0<s) (bd : r*s≤u*k)
+    (tie : ((k+s)*t=r+u ∧ r+u ≤ r+s*t) ∨
+           ((k+s)*t=r+s*t ∧ (k+s)*t ≤ r+u) ∨
+           (r+u=r+s*t ∧ r+s*t ≤ (k+s)*t)) :
+    k*t=r ∨ s*t=u := by
+  rcases tie with h|h|h
+  · by_contra! no
+    have gt : u<s*t := by omega
+    have lt : k*t<r := by nlinarith
+    nlinarith [mul_lt_mul_of_pos_left gt hk, mul_lt_mul_of_pos_right lt hs]
+  · left; nlinarith
+  · right; nlinarith
+
+theorem nonzero_limit (H p q x e t : ℤ)
+    (ht : 0<t)
+    (one : 2*H ≤ p+q-2+(e-1)*t)
+    (two : 2*H ≤ p+q-2+x-t)
+    (parts : H=e*t ∨ x≤H) : H<p+q := by
+  rcases parts with h|h <;> nlinarith
+
+theorem split_two_lines (H p q a b c d : ℤ)
+    (hp : p=a+b) (hq : q=c+d) (h₁ : b+d≤H) (h₂ : a+c≤H)
+    (low : 2*H<p+q) : False := by
+  omega
+
+theorem equal_limit (H p d x b v k q f z : ℤ)
+    (hd : p≤d) (hv : 1≤v) (hz : 0≤z)
+    (hs : q=f+z) (h : b*z=k*d) (hx : x=k*d+(v-b)*q)
+    (lo : d≤H) (hi : (1+b-v)*f≤H) : p+q≤2*H+x := by
+  nlinarith [congrArg (fun m : ℤ => (v-b)*m) hs,
+    mul_nonneg (show 0 ≤ v-1 by omega) hz]
+
+theorem negative_limit (d h H e p q f z : ℤ)
+    (hh : h<d) (hp : 0<p) (hd : p≤d) (hz : z≤h) (hs : q=f+z)
+    (he : 1≤e) (lo : e*h≤H) (hi : f≤H)
+    (loss : 2*H+e*(d-h)<p+q) : e=1 ∧ 0<h ∧ d<p+h := by
+  have pos : 0<d := by omega
+  have cut : e*d<p+h := by nlinarith
+  have ee : e=1 := by
+    by_contra! bad
+    nlinarith [mul_nonneg (show 0≤e-2 by omega) pos.le]
+  subst e
+  omega
+
+theorem last_multiplicity (d h H p q f z b v t : ℤ)
+    (hp : 0<p) (ht : 1≤t) (hd : d=t*p)
+    (hs : q=f+z) (hz : 0≤z) (hv : 1≤v)
+    (balance : d-h+(b-v)*f=v*z)
+    (lo : h≤H) (hi : (1+b-v)*f≤H)
+    (loss : 2*H+(d-h)<p+q) (cut : d<p+h) : t=1 := by
+  by_contra! bad
+  have two : 2*p≤d := by
+    nlinarith [mul_nonneg (show 0≤t-2 by omega) hp.le]
+  nlinarith [mul_nonneg (show 0≤v-1 by omega) hz]
+
+theorem cost_identity (k c v s b : ℤ) (hb : b=c+v) :
+    c*(s*b+k*v*(s-1))-k*(s*c+v)=
+    c*s*(b-k)+k*v*(c*(s-1)-1) := by
+  subst b
+  ring
+
+theorem cost_sign (k c v s b : ℤ) (hb : b=c+v) (hb' : k≤b)
+    (hk : 1≤k) (hv : 1≤v) (hs : 2≤s) (hc : 1≤c) :
+    k*(s*c+v)≤c*(s*b+k*v*(s-1)) := by
+  have e := cost_identity k c v s b hb
+  have pos : 0≤c*(s-1)-1 := by nlinarith
+  have p₁ : 0≤c*s*(b-k) := by
+    have h' : 0 ≤ b-k := by omega
+    positivity
+  have p₂ : 0≤k*v*(c*(s-1)-1) := by positivity
+  linarith
+
+theorem final_small_root (s k b : ℤ)
+    (hs : 2≤s) (hk : 0<k) (hb : b≤s) : 2*k+b≤s*(k+1) := by
+  nlinarith
+
+theorem final_three_cases (H h q f z : ℤ)
+    (hs : q=f+z) (hh : h≤H) (hf : f≤H)
+    (split : q≤H ∨ (2*z<q ∧ 2*f≤H) ∨ 2*z+h≤q) :
+    q+h≤2*H := by omega
+
+end SharedPower
+
+section PurePower
+
+theorem residual_rearrangement (T J r qf qz pv pp c e l z u d tau eps : ℤ) :
+    ((J+z+r-2)*d+c+e+l)+(u*pv+(T+J-2)*d+eps*tau)
+      -(qf+qz+pv+pp)-eps*tau =
+    (T+J+r-4)*d+(c-qf+(z*d-qz+e)+l+(u-1)*pv+(J*d-pp)) := by
+  ring
+
+theorem root_count (T J r d t R a : ℤ)
+    (hd : 0<d) (ht : 0<t) (hm : t<d) (hr : 0≤r)
+    (hR : 0≤R) (ha : a≤max (r-1) 0)
+    (cost : (T+J+r-4)*d+R+t+2 ≤ a*t) : T+J≤3 := by
+  by_contra! no
+  have h₁ := mul_nonneg (show 0≤T+J-4 by omega) hd.le
+  have h₂ := mul_le_mul_of_nonneg_right (show a≤r by omega) ht.le
+  have h₃ := mul_le_mul_of_nonneg_left hm.le hr
+  nlinarith
+
+theorem discard_empty (T r d t R a : ℤ)
+    (hd : 0<d) (ht : 0<t) (hm : t<d) (hr : 2≤r)
+    (hR : 0≤R) (ha : a≤r-1) (hT : 2≤T)
+    (cost : (T+r-4)*d+R+t+2 ≤ a*t) : False := by
+  have h₁ := mul_nonneg (show 0≤T-2 by omega) hd.le
+  have h₂ := mul_le_mul_of_nonneg_right ha ht.le
+  have h₃ := mul_le_mul_of_nonneg_left hm.le (show 0≤r-2 by omega)
+  nlinarith
+
+theorem three_roots (T J r d t R a : ℤ)
+    (hd : 0<d) (ht : 0<t) (hm : t<d) (hr : 0≤r)
+    (hR : 0≤R) (ha : a≤max (r-1) 0)
+    (hT : 2≤T) (hJ : 1≤J)
+    (cost : (T+J+r-4)*d+R+t+2 ≤ a*t) :
+    T=2 ∧ J=1 ∧ r=0 ∧ R+t+2≤d := by
+  have cut := root_count T J r d t R a hd ht hm hr hR ha cost
+  have eT : T=2 := by omega
+  have eJ : J=1 := by omega
+  subst T J
+  have er : r=0 := by
+    by_contra! bad
+    have h₁ := mul_le_mul_of_nonneg_right (show a≤r-1 by omega) ht.le
+    have h₂ := mul_le_mul_of_nonneg_left hm.le (show 0≤r-1 by omega)
+    nlinarith
+  have h₃ := mul_nonpos_of_nonpos_of_nonneg (show a≤0 by omega) ht.le
+  subst r
+  exact ⟨rfl,rfl,rfl,by nlinarith⟩
+
+theorem residual_zero (R d e q : ℤ)
+    (hq : 0≤q) (he : 0≤e) (hl : d-q+e*q≤R) (hu : R<d) :
+    e=0 := by
+  by_contra! bad
+  nlinarith [mul_nonneg (show 0≤e-1 by omega) hq]
+
+theorem both_assigned (u pv n g d : ℤ)
+    (hu : 2≤u) (h : u*pv=(n-g)*d)
+    (hg : 2≤n-g) (hd : 0<d) : d≤(u-1)*pv := by
+  have lo : 2*d≤u*pv := by
+    nlinarith [mul_le_mul_of_nonneg_right hg hd.le]
+  have pos : 0≤pv := by
+    by_contra! no
+    nlinarith [mul_neg_of_pos_of_neg (show 0<u by omega) no]
+  nlinarith [mul_le_mul_of_nonneg_right hu pos]
+
+theorem one_assigned (u g s K b v : ℤ) (hu : g≤u) (hg : g≤K)
+    (hs : 1≤s) (hK : 0≤K) (hb : 0<b) (hv : 0<v)
+    (h : b*K=(g-s)*v) : b*u≤(u-1)*v := by
+  have h₁ : b*g≤(g-1)*v := by
+    nlinarith [mul_le_mul_of_nonneg_left hg hb.le,
+      mul_nonneg (show 0 ≤ s-1 by omega) hv.le]
+  have pos : 0<g := by
+    by_contra! bad
+    have lo : b*K≥0 := by
+      exact mul_nonneg hb.le hK
+    nlinarith [mul_neg_of_neg_of_pos (show g-s<0 by omega) hv]
+  have lt : b<v := by
+    by_contra! bad
+    nlinarith [mul_le_mul_of_nonneg_right bad pos.le]
+  nlinarith [mul_nonneg (show 0≤u-g by omega) (sub_nonneg.mpr lt.le)]
+
+theorem last_constraint (u pv b qf v d g K c : ℤ)
+    (hu : 2≤u) (hq : 0≤qf) (hd : 0≤d)
+    (hb : b*u≤(u-1)*v) (hg : g≤K)
+    (h : u*pv=(K-g)*d+v*qf) (hc : c≤b*qf) :
+    c≤(u-1)*pv := by
+  have lo : v*qf≤u*pv := by nlinarith [mul_nonneg (sub_nonneg.mpr hg) hd]
+  have h₁ := mul_le_mul_of_nonneg_right hb hq
+  have h₂ := mul_le_mul_of_nonneg_left lo (show 0≤u-1 by omega)
+  by_contra! bad
+  have h₃ := mul_lt_mul_of_pos_left (lt_of_lt_of_le bad hc) (show 0<u by omega)
+  nlinarith
+
+end PurePower
+
+section Rectangle
+variable {R : Type*} [CommRing R]
+
+theorem gradient_product (A B C D X Y : R) :
+    (B+Y*D)*(C+X*D)-(B*C-A*D) = D*(A+X*B+Y*C+X*Y*D) := by
+  ring
+
+theorem mixed_elimination (A B C D a b c d X Y : R) :
+    (a+X*b+Y*c+X*Y*d)*(C+X*D)-(A+X*B+Y*C+X*Y*D)*(c+X*d) =
+    (a+X*b)*(C+X*D)-(A+X*B)*(c+X*d) := by
+  ring
+
+theorem normalized_conic (D d b c db dc H dh L : R) :
+    (d*(b*c-H)+D*(db*c+b*dc-dh)+(L-c)*(db*D+b*d))*(c*D+(L-c)*D)
+    -(D*(b*c-H)+(L-c)*b*D)*(dc*D+c*d+(L-c)*d) =
+      D^2*(db*L^2-dh*L+dc*H) := by
+  ring
+
+theorem removable_pole (A a b db D d X : R) :
+    (a+X*(db*D+b*d))*(1+X*D)-(A+X*b*D)*X*d =
+    a+X*(db*D+(b-A)*d+a*D)+X^2*db*D^2 := by
+  ring
+
+theorem only_poles (m j : ℤ) (hm : 0<m) (hj : 0<j)
+    (h : m-j=2*m-2) : m=1 ∧ j=1 := by
+  omega
+
+end Rectangle
+
 #print axioms chart_elimination
 #print axioms three_leading_terms
 #print axioms no_stationary_triple
@@ -468,5 +749,35 @@ end LowTie
 #print axioms balanced_axes
 #print axioms middle_contact
 #print axioms nonnegative_coefficient
+#print axioms common_contact
+#print axioms cost_per_root
+#print axioms outside_loss
+#print axioms repeated_bound
+#print axioms two_residual
+#print axioms gap_of_resonance
+#print axioms last_full_cost
+#print axioms contact_cut
+#print axioms nonzero_limit
+#print axioms split_two_lines
+#print axioms equal_limit
+#print axioms negative_limit
+#print axioms last_multiplicity
+#print axioms cost_identity
+#print axioms cost_sign
+#print axioms final_small_root
+#print axioms final_three_cases
+#print axioms residual_rearrangement
+#print axioms root_count
+#print axioms discard_empty
+#print axioms three_roots
+#print axioms residual_zero
+#print axioms both_assigned
+#print axioms one_assigned
+#print axioms last_constraint
+#print axioms gradient_product
+#print axioms mixed_elimination
+#print axioms normalized_conic
+#print axioms removable_pole
+#print axioms only_poles
 
 end ContractedLines
