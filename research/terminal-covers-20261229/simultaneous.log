@@ -1,0 +1,6 @@
+e_i (1,) lcm 1 total-sign image 2 order 5040
+e_i (2,) lcm 2 total-sign image 2 order 322560
+e_i (3,) lcm 3 total-sign image 6 order 11022480
+e_i (3, 6) lcm 6 total-sign image 6 order 705438720
+e_i (2, 3, 4) lcm 12 total-sign image 12 order 90296156160
+e_i (1, 2, 3, 5) lcm 30 total-sign image 30 order 55112400000000

@@ -1,0 +1,4 @@
+'TerminalShifts.base_loop' depends on axioms: [propext, Quot.sound]
+'TerminalShifts.vanish' depends on axioms: [propext]
+'TerminalShifts.full_difference' depends on axioms: [propext]
+'TerminalShifts.same_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
