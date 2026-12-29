@@ -1,0 +1,162 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 五项方程与无穷远初式},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}五项方程与无穷远初式}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第五十九卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}五项方程与无穷远初式\par}
+\vspace{4mm}
+{\Large 从临界曲线到端点次数\hfill\small G3331--G3391\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+在复平面上固定雅可比行列式为非零常数的多项式对 $(P,Q)$。考察非零有理函数 $w$ 与这两个目标坐标之间的有限关系
+\[
+                 \sum_i c_i P^{a_i}Q^{b_i}w^{k_i}=0 .
+\]
+本卷按三维整数指数点 $(a_i,b_i,k_i)$ 计数。问题是哪些支撑能迫使 $w$ 已经属于 $\mathbb C(P,Q)$。
+
+\medskip
+\noindent\textbf{五项关系。}
+每四个指数点仿射无关时，按根次数的重复位置分别处理。临界曲线若分裂，两个分量在坐标线以外的交数须至少为四。计入相切的交点代数维数却至多为三。两端次数重复时，另用轴外零因子和最高齐次项。
+
+\medskip
+\noindent\textbf{不限制项数。}
+首尾次数各只出现一次时，令 $J=\sum_i k_i c_i P^{a_i}Q^{b_i}w^{k_i}$。若各项除以 $J$ 后全是多项式，且支撑满三维，其最大次数 $L$ 必须满足一个下界。光滑二重首项会给出相反的上界，
+\[
+                 p+q\ \le\ 2L\ \le\ p+q-2 ,
+       \qquad p=\deg P,\quad q=\deg Q .
+\]
+这个矛盾还覆盖某些内部项任意多的支撑。高重根和奇点需另外处理。
+
+\medskip
+\noindent\textbf{四点共面。}
+根次数互异且没有三点共线时，奇点处的梯度损失由二阶型控制。一个剩余排列把四个点投到抛物线上，最终归到前卷的两个正整数幂问题。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 29 日}\par
+\smallskip
+\noindent 整体结论为手写推导，仍待独立复核。三份 Lean 文件核查 35 条局部定理。尚缺从任意非平凡扩张到上述支撑的归约。二维雅可比猜想仍未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.91}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　三角形面和两轴的折点}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\JCvolumeSection{二　五项一般位置的临界曲线}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\JCvolumeSection{三　重复次数与复合映射}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\JCvolumeSection{四　端点二项式和总次数}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\JCvolumeSection{五　不限制项数的判据}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\JCvolumeSection{六　高重根与两列归一化}
+\input{part45}
+\input{part46}
+\input{part47}
+\input{part48}
+\input{part49}
+\input{part50}
+\JCvolumeSection{七　共面四点和奇异首项}
+\input{part51}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\input{part60}
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{先读主要结论}
+若关心五项，先看 G3366。五个次数互异时，G3373 另给一条不经临界曲线交数的证明。四点共面且无三点共线的进一步结论在 G3389，要求五个次数互异。两种假设不可相互替换。
+
+若关心一般关系，先看 G3353 和 G3354 的分量分配，再读 G3367 至 G3373 的端点估计与二重根障碍。G3376 的迭代估计允许光滑首项解在根方向有更高重数。G3382 至 G3385 专门处理一种四点面奇点，不能直接用于任意奇异初式。
+
+\section*{前卷与外部输入}
+G3173 至 G3178 的直线族、G3202 的幂根降域及 G3325 的四项结论在仓库前卷中。G3390 对最后一步的校正次数单独重算。非固有值集各分量的参数度数及首项使用
+\href{https://www.impan.pl/shop/en/publication/transaction/download/product/85283\#page=2}{Nguyen Van Chau，\emph{Note on the Jacobian condition and the non-proper value set}，Ann. Polon. Math. 84 (2004)，定理 1}。
+
+\section*{复算与形式化}
+\raggedright
+本卷位于 \texttt{research/five-terms-20261229/}。在仓库根用 \texttt{python -B} 运行本卷 \texttt{replay59.py}，按 \texttt{research/VERIFICATION.md} 核对环境和覆盖范围。文中 G3348、G3374、G3391 分别列出三份 Lean 证明的输入与边界。
+
+运行 \texttt{make\_chapters.py} 后，在本卷目录内以 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。分章源文、脚本、预期输出和本书均随卷保存。复算的通过只表示所列程序与记录一致。
+
+\section*{尚未覆盖}
+根次数重复且四点共面、三点共线、更多项的高重初式及高次伴随分量另须研究。通用证明和实际反例均未获得。
+\end{document}
