@@ -1,0 +1,4 @@
+'AxisMoments.moment_step' depends on axioms: [propext, Quot.sound]
+'AxisMoments.elimination' depends on axioms: [propext, Quot.sound]
+'AxisMoments.cubic_reduction' depends on axioms: [propext, Quot.sound]
+'AxisMoments.span_elimination' depends on axioms: [propext, Quot.sound]
