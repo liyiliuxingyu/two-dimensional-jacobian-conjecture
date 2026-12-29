@@ -1,0 +1,191 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 有理铅笔与共轭根交比},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}有理铅笔与共轭根交比}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第六十二卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}有理铅笔与共轭根交比\par}
+\vspace{4mm}
+{\Large 从无穷远的盘边到五行判据\hfill\small G3568--G3647\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 令 $F=\mathbb C(U,V)$ 为复平面 Keller 对生成的目标域，$L_0=\mathbb C(x,y)$ 为源函数域。本卷考察一个比求逆更窄的问题。对目标给定的一维函数域，代入 $U,V$ 后是否会出现新的代数元素。
+
+\medskip
+\noindent\textbf{一维子域。}
+G3631 的手写论证给出，对任意非常数 $T\in F$，
+\[
+        \overline{\mathbb C(T)}^{\,L_0,\mathrm{alg}}
+          =\overline{\mathbb C(T)}^{\,F,\mathrm{alg}} .
+\]
+先从实际逆支证明最高权比值为常数的情形，再用有序根组覆盖和仿射分歧曲线，分别检查其余可能的一元外层。四次中间域的复核在解消上使用消失定理。
+
+\medskip
+\noindent\textbf{两个独立参数。}
+据此，若 $w\in L_0\setminus F$，其共轭根的全部有序交比必须生成超越次数二的域。对任意非零目标导子，具有目标系数的 Riccati 方程在源域中的解都应在目标域。G3640 把这一条件写成可以不解根的五行秩检验。
+
+\medskip
+\noindent\textbf{审查重点。}
+G3647 列出三处需独立核查的接口。当前尚无从假想反例构造低秩元素的一般方法。全文保留不同分歧曲线、多个盘外轨道及任意高的原覆盖次数。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 29 日（UTC）}\par
+\smallskip
+\noindent 四份 Python 程序、八份 Lean 源码和 37 条局部定理已复算。整体仍为待独立复核的手证。没有一般逆映射或真实反例，二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　盘边的正规闭包}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\JCvolumeSection{二　最高权比值为常数}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\JCvolumeSection{三　三处分歧的方向换底}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{四　零亏量和球面作用}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\JCvolumeSection{五　正亏量与首式公因子}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\JCvolumeSection{六　局部提升与有序根组}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\input{part40}
+\input{part41}
+\input{part42}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{七　中间正规化的局部费用}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\JCvolumeSection{八　曲线端部与接点}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\JCvolumeSection{九　四次扩张的配对商}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十　一维子域的降域论证}
+\input{part59}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\input{part64}
+\JCvolumeSection{十一　共轭根集的交比域}
+\input{part65}
+\input{part66}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\JCvolumeSection{十二　导子方程与矩阵判据}
+\input{part71}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{从结论回读}
+G3631 只比较一维子域。回看 G3578 时注意其证明不经过四次中间域。G3619 用的正是这条较早的多项式结论。G3627 至 G3629 提供不用子群枚举的球面复核。G3638 至 G3645 把一维结论转成交比、微分和源坐标检验。
+
+\section*{关键外部输入}
+非固有值曲线的共同首值和参数次数见
+\href{https://www.impan.pl/shop/en/publication/transaction/download/product/85283\#page=2}{Nguyen Van Chau，定理 1}。
+本原作用中一个轮换给出的多重传递性见
+\href{https://arxiv.org/pdf/1209.5169\#page=3}{Jones 第 2 节所述的 Jordan 定理}。
+
+原边界的链和去轴局部基本群见
+\href{https://www.math.univ-toulouse.fr/~orevkov/jc86.pdf\#page=2}{Orevkov 引理 2.1 与第 5 节}。
+补回去心覆盖用
+\href{https://arxiv.org/pdf/1706.00817\#page=3}{Grauert--Remmert 延拓定理}
+与
+\href{https://numdam.org/item/10.1007/BF02698717.pdf\#page=2}{Mumford 光滑性判据}。
+G3624 在光滑射影解消上用
+\href{https://homepages.math.uic.edu/~ein/DFEM.pdf\#page=124}{Kawamata--Viehweg 消失定理 2.2.1}。
+
+\section*{独立复算}
+\raggedright
+本卷位于 \texttt{research/pencil-monodromy-20261229/}。从仓库根以 \texttt{python -B} 执行本卷 \texttt{replay62.py}，核对精确程序和 Lean 记录。\texttt{--previous} 将先重放第 10 至 61 卷默认验证链。分段实测和整链实测分别记在 \texttt{research/VERIFICATION.md}。
+
+运行本卷 \texttt{make\_chapters.py} 后在本卷目录以 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。章节编号和逐项引用见同目录的 Markdown 稿。
+\end{document}
