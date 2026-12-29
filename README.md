@@ -1,5 +1,17 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第六十卷 · 终式单值群与单棱支撑
+
+**二维雅可比猜想仍未解决。** 本卷研究两个问题。多张无穷远图之间怎样产生中间域？怎样的 Laurent 关系无法容纳源平面上的非零有理函数？
+
+[中文论文 · 86 页](research/axis-20261229/book.pdf) · [ctexbook 源码](research/axis-20261229/book.tex) · [研究状态](research/STATUS.md) · [验证范围](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+- **公共分母三。** [G3444](research/axis-20261229/largest60.md)–[G3449](research/axis-20261229/kernel60.md) 用环带覆盖和三个公共固定片构造唯一最粗的多块分划，证明本原商为交错群或对称群。[G3452](research/axis-20261229/deckmarks60.md) 另把函数域自同构群的阶限制在一或三。块内作用可以非交换，需要另行确定。
+- **单前缀、$W=3$。** [G3402](research/axis-20261229/twomarks60.md) 用五个矩和互补参数的积分比较排除两条未分歧标记。[G3435](research/axis-20261229/companion60.md) 在 $r>3$ 时给出每条普通伴随的次数下界，区别仅含远支或同时含近支的情况。
+- **任意 Keller 对，限定方程支撑。** [G3463](research/axis-20261229/lineconclusion60.md) 补上五项满三维、根次数互异时共线三点的分支。[G3464](research/axis-20261229/logarea60.md)–[G3467](research/axis-20261229/arbitraryedge60.md) 用对数微分外积处理四面体顶点外的所有附加项都在同一条棱上的情况，四个顶点的根次数须两两不同。没有一般的生成元归约。
+
+全卷 81 章，主体为手写推导。五份 Lean 源码通过 37 条局部定理，六份 Python 源码附精确输出。从仓库根运行 `python -B research/axis-20261229/replay60.py`。
+
 ## 第五十九卷 · 五项方程与无穷远初式
 
 **二维雅可比猜想仍未解决。** 本卷讨论一个较窄的问题。对复平面 Keller 对 $P,Q$，什么样的方程 $F(P,Q,w)=0$ 可以迫使源有理函数 $w$ 已属于目标函数域？

@@ -1,5 +1,16 @@
 # 命题依赖与证据边界
 
+## 第六十卷 · 手写命题依赖
+
+以下箭头只记录推导顺序。外部定理、前卷几何输入和有理级数推导尚未全部形式化。
+
+- G3069、G3111–3112、G3140、G3150–3154、G3272 → [G3392](./axis-20261229/remaining60.md)–[G3398](./axis-20261229/cubic60.md) 的第三阶反解、矩和必要三次式。[G3399](./axis-20261229/cuts60.md)–[G3401](./axis-20261229/ratio60.md) 直接比较割线相位，结合 [G3402](./axis-20261229/twomarks60.md)–[G3403](./axis-20261229/doublecheck60.md) 的符号证书排除两标记。秩零点数值筛选 G3281 未作为排除的前提。[G3404](./axis-20261229/many60.md)–[G3412](./axis-20261229/shortgap60.md) 对多标记保留条件。
+- [Chau 定理 1](https://www.impan.pl/shop/en/publication/transaction/download/product/85283#page=2) 与 G3050–3053、G3069 → [G3413](./axis-20261229/annulus60.md)–[G3420](./axis-20261229/sections60.md) 的固定参数环带、单图本原性及整盘固定片。结合 [G3421](./axis-20261229/blocks60.md) 与 G3283–3285 得 [G3422](./axis-20261229/crossing60.md) 的跨块余量。[G3423](./axis-20261229/equivalent60.md) 用等变覆盖的延拓比较首式。
+- [G3420](./axis-20261229/sections60.md) → [G3424](./axis-20261229/disk60.md)–[G3425](./axis-20261229/manysections60.md) 的盘内传递及普通远支。另加单前缀、$W=3$ 用 G3139–3143 推出 [G3426](./axis-20261229/axisroot60.md)–[G3427](./axis-20261229/allends60.md) 的支数。再加 $r>3$ 用 [G3428](./axis-20261229/thirdroot60.md)–[G3433](./axis-20261229/remote60.md) 的正规化正则性、首个非三倍数项和无恒等式证明，由 [G3434](./axis-20261229/tracemoment60.md) 的逐分量迹得到 [G3435](./axis-20261229/companion60.md)。
+- [G3420](./axis-20261229/sections60.md)、[Jones 推论 1.3](https://arxiv.org/pdf/1209.5169#page=2) → [G3438](./axis-20261229/exterior60.md)–[G3440](./axis-20261229/diagonal60.md) 的盘外对角交错群。[G3441](./axis-20261229/refine60.md)–[G3443](./axis-20261229/isolate60.md) 的极小子集、三次交换子和 [G3421](./axis-20261229/blocks60.md) → [G3444](./axis-20261229/largest60.md)–[G3445](./axis-20261229/primitivequotient60.md) 的唯一最粗多块分划与本原商。[G3447](./axis-20261229/transport60.md)–[G3449](./axis-20261229/kernel60.md) 通过树边的纯三轮换恢复内部作用。[G3450](./axis-20261229/innerfields60.md)–[G3453](./axis-20261229/deckface60.md) 另用 G346、G352、G3051–3052。仅 [G3454](./axis-20261229/smallkernel60.md) 后半增加 G345 的最小性。
+- 一般路线独立取任意 Keller 对。[G3456](./axis-20261229/collineartorus60.md) 的环面连通性与 [G3457](./axis-20261229/collinearcritical60.md) 的临界弧替代 G3331、G3334 的三角形初式。由 G3335、G3337–3338 的方向论证得 [G3458](./axis-20261229/collinearchains60.md)–[G3461](./axis-20261229/doublecost60.md) 的三因子与导数阶。[G3462](./axis-20261229/rationalbound60.md) 放宽 G3376 的正则性要求，导出 [G3463](./axis-20261229/lineconclusion60.md)。五项汇总另依赖 G3366、G3389。[G3464](./axis-20261229/logarea60.md)–[G3467](./axis-20261229/arbitraryedge60.md) 用外积单独处理任意单棱项数，不使用一般的五项汇总结论。
+- [G3469](./axis-20261229/axisreview60.md)–[G3472](./axis-20261229/phasereview60.md) 分别检查 G3368、G3379、G3384、G3390 和本卷的相位比较。退化模型只检验删除假设的后果。
+
 ## 第五十九卷 · 手写命题依赖
 
 - **共同输入**。[G3331](./five-terms-20261229/triangular59.md)–[G3333](./five-terms-20261229/affine59.md) 用面初式、奇点有限性和 Keller 对数导子。[G3334](./five-terms-20261229/facecritical59.md)–[G3335](./five-terms-20261229/radial59.md) 还用稠密像、隐函数定理、全部初值提升、整数格和 [Chau 定理 1](https://www.impan.pl/shop/en/publication/transaction/download/product/85283#page=2)。

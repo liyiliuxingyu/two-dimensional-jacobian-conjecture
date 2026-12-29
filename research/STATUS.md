@@ -1,5 +1,19 @@
 # 续研记录
 
+## 第六十卷之后 · 2026-12-29
+
+**未解决。** 在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 的 `research/20261229-contracted-lines` 接续 `508aed3` 至 G3472。[论文](./axis-20261229/book.pdf)和[验证记录](./axis-20261229/verify.log)已保存。下列为有适用条件的手写成果，需继续独立复核。
+
+| 范围 | 本轮得到 | 尚缺 |
+|---|---|---|
+| 单前缀且 $W=3$ | [G3402](./axis-20261229/twomarks60.md) 排除 $n=2$，包括 $r=2$ 的三组旧例外。[G3409](./axis-20261229/twoorbits60.md) 排除两个完整旋转轨道。 | 其余标记、非单前缀及小差值。 |
+| 公共分母三 | [G3421](./axis-20261229/blocks60.md) 给块大小整除终式图数，[G3422](./axis-20261229/crossing60.md) 在 $W=6$ 时迫使其他来源跨块。[G3444](./axis-20261229/largest60.md)–[G3454](./axis-20261229/smallkernel60.md) 给出最小非平凡中间域及内部群约束。 | 排除本原情形、非正规内部层及可能的三阶作用。 |
+| 普通伴随 | [G3425](./axis-20261229/manysections60.md) 对多像给出整盘远支。[G3435](./axis-20261229/companion60.md) 在单前缀、$W=3,r>3$ 下排除一次普通伴随。 | 更高次数、混合分量和未分类无穷支。 |
+| 一般路线 | [G3463](./axis-20261229/lineconclusion60.md)、[G3467](./axis-20261229/arbitraryedge60.md) 补上共线分支并处理四面体一条棱上的任意重根。 | 顶点根次数重复、更多支撑和从任意候选域到方程的归约。 |
+| 复核 | [G3469](./axis-20261229/axisreview60.md)–[G3472](./axis-20261229/phasereview60.md) 复查端点取值、Hessian、齐次校正和相位比较。 | 未将几何、赋值和积分论证全部形式化。 |
+
+所有图阶数、目标总次数和支撑指数均按各节原文的记号使用。本卷前后两部分 $p,q$ 的归一化不同。
+
 ## 第五十九卷之后 · 2026-12-29
 
 **未解决。** 第 59 卷从 `cc056e9` 推进到 G3391。[论文](./five-terms-20261229/book.pdf)与 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 已保留。以下结论都有手写推导，尚待从全部前提独立复核。

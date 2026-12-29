@@ -1,5 +1,27 @@
 # 研究进展
 
+## 第六十卷 · G3392–3472 · 2026-12-29
+
+从 `508aed3` 接续。全部提交在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 所在研究分支中，按用户要求保持未合并。
+
+| 提交 | 范围 | 结果及限制 |
+|---|---|---|
+| `aca7305` | [G3392](./axis-20261229/remaining60.md)–[G3402](./axis-20261229/twomarks60.md) | 反解中的第三个原函数给五矩关系。经割线与互补参数积分排除单前缀的 $W=3,n=2$。 |
+| `74b4c17` | [G3403](./axis-20261229/doublecheck60.md)–[G3407](./axis-20261229/span60.md) | 符号证书，推广到多标记的插值条件。 |
+| `be513c0` | [G3408](./axis-20261229/rotation60.md)–[G3416](./axis-20261229/genus60.md) | 旋转条件、多个非固有值分量的共同环带及两端轮换。 |
+| `c38b769` | [G3417](./axis-20261229/terminal60.md)–[G3423](./axis-20261229/equivalent60.md) | 三分歧值终式、整盘逆支、块大小与四次标记跨块限制。 |
+| `de54c6e` | [G3424](./axis-20261229/disk60.md)–[G3435](./axis-20261229/companion60.md) | 盘内亏格及普通伴随逐分量的近远支次数界。 |
+| `fd0f62c` | [G3436](./axis-20261229/blocktests60.md)–[G3437](./axis-20261229/smallterminal60.md) | 形式核算与八次有理函数。后者是终式层的例子。 |
+| `dc2e587` | [G3438](./axis-20261229/exterior60.md)–[G3446](./axis-20261229/tracecycles60.md) | 三个固定标号足以提取对角作用，得到唯一最粗的多块分划。 |
+| `5b9e5eb` | [G3447](./axis-20261229/transport60.md)–[G3455](./axis-20261229/groupchecks60.md) | 块内群不预设交换。自同构群非平凡时为三阶，另有首面同余限制。 |
+| `2445dc4` | [G3456](./axis-20261229/collineartorus60.md)–[G3463](./axis-20261229/lineconclusion60.md) | 五项共线支撑的重根阶与导数次数相冲突。 |
+| `756263d` | [G3464](./axis-20261229/logarea60.md)–[G3468](./axis-20261229/edgecheck60.md) | 对数外积处理一条棱上的任意多项。 |
+| `9412046` | [G3469](./axis-20261229/axisreview60.md)–[G3472](./axis-20261229/phasereview60.md) | 复查前卷指定环节与互补相位，保存退化模型。 |
+| `ad98acb` | [论文与验证入口](./axis-20261229/book.pdf) | 86 页、81 章，37 条局部定理及六份精确脚本。 |
+| `f8f7ed8` | [第 10–59 卷默认递归输出](./axis-20261229/previous.log) | 单次递归链与本卷核对分别通过。 |
+
+复算命令、摘要和实际运行范围见[验证记录](./VERIFICATION.md)。
+
 ## 第五十九卷 · G3331–3391 · 2026-12-29
 
 接续第 58 卷末 `cc056e9`。下列提交均在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 的指定分支，未合并。

@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 第六十卷之后 · 2026-12-29
+
+从 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 所在 `research/20261229-contracted-lines` 最新已核实提交继续，核对工作树与进程，保留未提交的暂停记录。先读 [STATUS](./STATUS.md)、[命题依赖](./PROOF_DEPENDENCIES.md)、[验证](./VERIFICATION.md) 及 [G3444](./axis-20261229/largest60.md)、[G3452](./axis-20261229/deckmarks60.md)、[G3464](./axis-20261229/logarea60.md)、[G3467](./axis-20261229/arbitraryedge60.md)。在仓库根执行 `python -B research/axis-20261229/replay60.py`。第 10–59 卷默认递归链已有一次独立的成功记录。
+
+1. 路线 A 重新核对 [G3419](./axis-20261229/implicit60.md) 的有限路径单值识别、[G3442](./axis-20261229/detect60.md) 的共轭支撑、[G3451](./axis-20261229/deckcenter60.md) 的中心稳定子和 [G3458](./axis-20261229/collinearchains60.md) 的轴极限。尝试在缺少单图本原性时构造反模型。在 [G3466](./axis-20261229/allorders60.md) 中检查三因子的重排不会误改原对数导数。
+2. 路线 B 从 G2873、G2875、G3004 的任意终式图重算首面 $H^q/K^p$ 的可分解性。先分析唯一长轮换跨块时的内部有理函数，再核对开根、基参数的非平凡置换和多张图的相关性。保留高次伴随、同像与较少固定片的例外。
+3. 路线 C 对 [G3464](./axis-20261229/logarea60.md) 的 $f(S)+X+Y$ 撤去顶点根次数互异。分别考察棱水平、两个棱外顶点同次、一个棱外顶点与端点同次。另试 $f(S)+Xg(S)+Yh(S)$，考虑对数外积中额外的一元 Wronskian 因子。检查这些方法是否能从任意中间域出发。
+4. 保存新推导、失败例、源码和真实验证记录。维护九份入口、中文 ctexbook 与 PDF，并按用户指定的分支和 PR 交付，不合并。猜想尚未解决。
+
 ## 第五十九卷之后 · 2026-12-29
 
 继续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 的 `research/20261229-contracted-lines` 最新可复核提交。本轮按用户的分支限定操作。核对工作区和已有进程，保留原有未提交内容。先读 [G3366](./five-terms-20261229/fiveindependent59.md)、[G3373](./five-terms-20261229/arbitrary59.md)、[G3389](./five-terms-20261229/cross59.md)、[G3391](./five-terms-20261229/pyramidcheck59.md) 和[状态](./STATUS.md)、[依赖](./PROOF_DEPENDENCIES.md)、[核验](./VERIFICATION.md)。在根目录运行 `python -B research/five-terms-20261229/replay59.py`。前卷完整默认递归链已有独立记录。

@@ -1,5 +1,37 @@
 # 验证记录 · 2026-12-14
 
+## 第六十卷的核验 · 2026-12-29
+
+以 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 和对应的 Mathlib，保持断言启用，在仓库根实际执行以下三个入口，均以零退出。
+
+```text
+python -B research/five-terms-20261229/replay59.py --previous
+python -B research/axis-20261229/verify.py
+python -B research/axis-20261229/replay60.py
+```
+
+第一条为第 10–59 卷完整默认递归重放，含第 58 卷的补充脚本。实际输出存于 [previous.log](./axis-20261229/previous.log)，按 UTF-8、LF 取 SHA-256 为 `506574ad1986533e4a1d8ec5c8a73a7a02bdcb139547126f8867ae156c88aa1d`。另逐个复核它引用的三份文本摘要。此前的分段重放另有记录。这里未运行前卷全部可选大型实验。
+
+后两条分别逐份验证本卷与通过入口再核对汇总输出。[verify.log](./axis-20261229/verify.log) 的 SHA-256 为 `e2eafae65b167c781c8d98e40a482ac456b64ae0dac128b4605a87e4dc219143`。若要一次串联，运行 [replay60.py](./axis-20261229/replay60.py) 并加 `--previous`。本次前卷递归和本卷分别执行。
+
+| 文件 | 输出 | 检查项目 |
+|---|---|---|
+| [moments60.py](./axis-20261229/moments60.py) | [moments.log](./axis-20261229/moments.log) | 反解、五矩以及 $3\le R\le16$ 的有理多项式复算 |
+| [AxisCubic.lean](./axis-20261229/AxisCubic.lean) | [axislean.log](./axis-20261229/axislean.log) | 9 条。严格区间、符号和排除末步 |
+| [AxisMoments.lean](./axis-20261229/AxisMoments.lean) | [mlean.log](./axis-20261229/mlean.log) | 4 条。矩递推、三次消元及多标记代数 |
+| [TerminalBlocks.lean](./axis-20261229/TerminalBlocks.lean) | [blockslean.log](./axis-20261229/blockslean.log) | 9 条。分块、旋转和伴随次数 |
+| [blocks60.py](./axis-20261229/blocks60.py) | [blocks.log](./axis-20261229/blocks.log) | 小置换输入及八次极限覆盖 |
+| [isolate60.py](./axis-20261229/isolate60.py) | [isolate.log](./axis-20261229/isolate.log) | 3810 个单射与三次交换子 |
+| [BlockTransport.lean](./axis-20261229/BlockTransport.lean) | [transportlean.log](./axis-20261229/transportlean.log) | 6 条。对应、等价类分离和自同构阶 |
+| [transport60.py](./axis-20261229/transport60.py) | [transport.log](./axis-20261229/transport.log) | 五个四十八片的抽象群阶 |
+| [EdgePowers.lean](./axis-20261229/EdgePowers.lean) | [edgelean.log](./axis-20261229/edgelean.log) | 9 条。行列式、临界方程及一般次数矛盾 |
+| [edge60.py](./axis-20261229/edge60.py) | [edge.log](./axis-20261229/edge.log) | 符号外积、重根和 475713 组整数核查 |
+| [review60.py](./axis-20261229/review60.py) | [review.log](./axis-20261229/review.log) | 两轴取值、Hessian、齐次次数与割线代换 |
+
+[verify.py](./axis-20261229/verify.py) 对 37 条定理逐条检查名称与 `#print axioms` 的实际输出。结果为不依赖公理或仅依赖标准 Lean 基础项。形式化未覆盖积分延拓、终式恢复、群作用全部构造或代数曲面几何。有限例的通过不能替代全称命题的证明。
+
+用 [make_chapters.py](./axis-20261229/make_chapters.py) 生成分章，在本卷目录以 XeLaTeX 编译 [book.tex](./axis-20261229/book.tex) 到目录稳定。[论文 PDF](./axis-20261229/book.pdf) 共 86 页。逐页检查 81 章和 162 个小节编号，抽看定稿的 8 页。未见缺字、越界、空白页或未定义命令。PDF 的 SHA-256 为 `880839c5904174676bc9e69612f6e34d734c08098cb97484ade1fc8ecd68b24a`。
+
 ## 第五十九卷的核验 · 2026-12-29
 
 环境沿用前卷。已使用 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及对应 Mathlib。保持断言启用。在仓库根分别运行过以下三个入口，均以退出码零结束。

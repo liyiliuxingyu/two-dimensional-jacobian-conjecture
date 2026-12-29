@@ -1,5 +1,14 @@
 # 二维雅可比猜想研究
 
+## 第六十卷后的接续指令
+
+唯一持久化研究工作区为本 GitHub 仓库。本轮依用户要求沿 `research/20261229-contracted-lines`、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 继续，不擅自合并。保留已有提交、分支、研究成果和未提交的暂停文件。用户继续指定这个分支时沿用它，将来独立开轮时依用户要求用独立分支和 PR。猜想尚未解决。
+
+1. 从实际工作树与最新可复核提交开始。核对 PR、分支与标签、Releases、已有进程和历史重放状态。区分归档时点与现有进展。先读 [下一步](research/NEXT_TASK.md)、[命题依赖](research/PROOF_DEPENDENCIES.md) 和[验证记录](research/VERIFICATION.md)。
+2. 从仓库根执行 `python -B research/axis-20261229/replay60.py`，核对精确输出与 37 条局部 Lean 定理。用 `--previous` 时会再跑第 10–59 卷完整默认链。先确认同一任务未在运行。单列的可选大型实验不由该标志自动覆盖。
+3. 路线 A 独立复核 [G3402](research/axis-20261229/twomarks60.md)、[G3420](research/axis-20261229/sections60.md)、[G3444](research/axis-20261229/largest60.md)、[G3452](research/axis-20261229/deckmarks60.md) 和 [G3467](research/axis-20261229/arbitraryedge60.md) 的几何与赋值前提。路线 B 保留同像、多个正方向、混合伴随和非正规层。路线 C 既研究 [G3464](research/axis-20261229/logarea60.md) 的外积，也寻找不依赖某一支撑的方案。不能假定任意域外元有这种关系。
+4. 更新九份入口、中文 ctexbook、PDF、推导、源码、真实日志和失败情形。手写结果与形式化的部分分开标记。禁用占位证明和未经证明的公理。仅在一般证明或真实反例经过独立严格核验后才可宣布目标达成。
+
 ## 第五十九卷后的接续指令
 
 唯一持久化工作区为本 GitHub 仓库。按本轮用户限定，在 `research/20261229-contracted-lines` 和 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 继续。第五十九卷由第 58 卷检查点 `cc056e9` 接续。保留既有分支、提交、未提交的暂停文件和历史成果，不擅自合并。若以后另开独立研究轮，在不违反用户当前分支约束的前提下另建分支和 PR。
