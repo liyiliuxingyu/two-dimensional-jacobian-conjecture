@@ -1,0 +1,4 @@
+'NormalReach.invariant' depends on axioms: [Quot.sound]
+'NormalReach.fixed_block' depends on axioms: [Quot.sound]
+'NormalReach.kernel' depends on axioms: [Quot.sound]
+'NormalReach.collapse' depends on axioms: [Quot.sound]
