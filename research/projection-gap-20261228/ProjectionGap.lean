@@ -495,6 +495,143 @@ theorem parity_loss (B m R p r : ℤ)
 theorem parity_conflict (p j : ℤ) (supported : 1-6*p=2*j) : False := by omega
 
 end TwoMarks
+section RationalEnvelope
+
+theorem dual_sign (a c B D : ℤ) (ha : 0 ≤ a) (hB : 0 < B)
+    (gap : B ≤ D) (det : a*D < B*c) : a < c := by
+  by_contra! h
+  nlinarith only [det, mul_le_mul_of_nonneg_left gap ha,
+    mul_le_mul_of_nonneg_left h hB.le]
+
+theorem unequal_empty (a c B D : ℤ) (ha : 0 ≤ a) (hc : 0 < c)
+    (hB : 0 < B) (gap : B < D) :
+    D+c+(B*c-a*D) ≤ 2*c*D := by
+  nlinarith only [mul_le_mul_of_nonneg_left (show B+1 ≤ D by omega) hc.le,
+    mul_le_mul_of_nonneg_right (show 1 ≤ c by omega) (show 0 ≤ D by omega),
+    mul_nonneg ha (show 0 ≤ D by omega)]
+
+theorem unequal_marked (a c B D e : ℤ) (ha : 0 ≤ a) (hB : 0 < B)
+    (gap : B < D) (bound : c-a ≤ e) (he : 1 ≤ e) :
+    D+c+(B*c-a*D) ≤ 2*e*D := by
+  have h : c+B*c-a*D ≤ (B+1)*(c-a) := by
+    nlinarith only [mul_le_mul_of_nonneg_left (show B+1 ≤ D by omega) ha]
+  nlinarith only [h,mul_le_mul_of_nonneg_left bound (show 0 ≤ B+1 by omega),
+    mul_le_mul_of_nonneg_right (show B+1 ≤ D by omega) (show 0 ≤ e by omega),
+    mul_le_mul_of_nonneg_left he (show 0 ≤ D by omega)]
+
+theorem multipole_endpoint (s D K e l : ℤ)
+    (hs : 2 ≤ s) (hD : 1 ≤ D) (he : 1 ≤ e) (hl : l ≤ e)
+    (hK : K ≤ s*D+1) (gap : 2*s*e*D < D+K*e+D*l) :
+    s=2 ∧ K=2*D+1 ∧ l=e ∧ (D=1 ∨ e=1) := by
+  have ep : 0 ≤ e := by omega
+  have dp : 0 ≤ D := by omega
+  have a := mul_le_mul_of_nonneg_right hK ep
+  have b := mul_le_mul_of_nonneg_left hl dp
+  have ed : 0 ≤ e*D := mul_nonneg ep dp
+  have red : ((s-1)*e-1)*D < e := by nlinarith only [a,b,gap]
+  have small : s=2 := by
+    by_contra h
+    have f := mul_le_mul_of_nonneg_right (show 3 ≤ s by omega) ed
+    nlinarith only [red,f,mul_le_mul_of_nonneg_right he dp,
+      mul_le_mul_of_nonneg_left hD ep]
+  subst s
+  have near : K=2*D+1 := by
+    by_contra h
+    nlinarith only [mul_le_mul_of_nonneg_right (show K ≤ 2*D by omega) ep,
+      gap,b,mul_le_mul_of_nonneg_right he dp]
+  have top : l=e := by
+    by_contra h
+    nlinarith only [a,gap,mul_le_mul_of_nonneg_left (show l ≤ e-1 by omega) dp,
+      mul_le_mul_of_nonneg_left hD ep]
+  refine ⟨rfl,near,top,?_⟩
+  by_cases h : D=1
+  · exact Or.inl h
+  · right
+    by_contra hh
+    nlinarith only [red, mul_le_mul_of_nonneg_left (show 2 ≤ D by omega)
+      (show 0 ≤ e-1 by omega),show 2 ≤ e by omega]
+
+theorem singlepole_endpoint (k K D l e b M : ℤ)
+    (hK : 2 ≤ K) (hk : K ≤ k) (hd : k ≤ D) (hl : l ≤ e)
+    (he : 1 ≤ e) (hb : 0 ≤ b) (hm : 0 < M)
+    (low : D*(k-K)*M ≤ k*b)
+    (up : 2*(K-1)*e*b < (D+K*e+D*l-2*e*D)*M) :
+    k=K ∧ l=e := by
+  have dp : 0 ≤ D := by omega
+  have ep : 0 ≤ e := by omega
+  have lhs : K ≤ 2*(K-1)*e := by
+    nlinarith only [hK,mul_le_mul_of_nonneg_left he (show 0 ≤ K-1 by omega)]
+  have rightpos : 0 < D+K*e+D*l-2*e*D := by
+    by_contra! zz
+    nlinarith only [up,mul_nonpos_of_nonpos_of_nonneg zz hm.le,
+      mul_nonneg (show 0 ≤ 2*(K-1)*e by omega) hb]
+  have eql : l=e := by
+    by_contra h
+    nlinarith only [rightpos,mul_le_mul_of_nonneg_left (show l ≤ e-1 by omega) dp,
+      mul_le_mul_of_nonneg_right (show K ≤ D by omega) ep]
+  have right : D+K*e+D*l-2*e*D ≤ K := by
+    nlinarith only [mul_le_mul_of_nonneg_left hl dp,
+      mul_le_mul_of_nonneg_right (show K ≤ D by omega) (show 0 ≤ e-1 by omega)]
+  have small : b < M := by
+    by_contra! h
+    nlinarith only [up,mul_le_mul_of_nonneg_right lhs hb,
+      mul_le_mul_of_nonneg_right right hm.le,
+      mul_le_mul_of_nonneg_left h (show 0 ≤ K by omega)]
+  refine ⟨?_,eql⟩
+  by_contra h
+  have larger : k ≤ D*(k-K) := by
+    nlinarith only [hd,mul_le_mul_of_nonneg_left (show 1 ≤ k-K by omega) dp]
+  nlinarith only [low,mul_le_mul_of_nonneg_right larger hm.le,
+    mul_lt_mul_of_pos_left small (show 0 < k by omega)]
+
+theorem two_bad_orders (k D : ℤ) (lo : 2 ≤ k) (div : k ∣ D) :
+    ¬ D ∣ k+1 ∧ ¬ D ∣ k-1 := by
+  have bad (h : k ∣ 1) : False := by
+    have e := Int.le_of_dvd (show (0:ℤ) < 1 by decide) h
+    omega
+  constructor
+  · intro h
+    have hh : k ∣ k+1 := dvd_trans div h
+    apply bad
+    simpa using (dvd_sub hh (dvd_refl k))
+  · intro h
+    have hh : k ∣ k-1 := dvd_trans div h
+    apply bad
+    simpa using (dvd_sub (dvd_refl k) hh)
+
+end RationalEnvelope
+section LineFamilies
+
+theorem homogeneous_wronskian {F : Type*} [CommRing F]
+    (B C Bu Bv Cu Cv U V n : F)
+    (hb : U*Bu+V*Bv=n*B) (hc : U*Cu+V*Cv=n*C) :
+    V*(Bu*Cv-Bv*Cu)=n*(Bu*C-B*Cu) := by
+  linear_combination Bu*hc-Cu*hb
+
+theorem linear_chart {F : Type*} [CommRing F] (A B C u v w X Y J : F)
+    (eq : A+B*X+C*Y=0) (tangent : u+v*X+w*Y=J) :
+    (v*C-B*w)*X=C*(J-u)+w*A ∧
+    (v*C-B*w)*Y= -B*(J-u)-v*A := by
+  constructor
+  · linear_combination C*tangent-w*eq
+  · linear_combination v*eq-B*tangent
+
+theorem local_derivative_power (a j m : ℤ)
+    (ord : m*j=a) (pos : 1 ≤ j) : (m-1)*j ≤ a-1 := by
+  nlinarith only [ord,pos]
+
+theorem degree_surplus (n r d t : ℤ)
+    (h : r ≤ n-2) (hn : r ≠ n-2) (hd : 0 < d)
+    (root : t ≤ n-1) :
+    2*d-2 < (2*n-2-r-t)*d := by
+  nlinarith only [mul_le_mul_of_nonneg_right
+    (show 2 ≤ 2*n-2-r-t by omega) hd.le,hd]
+
+theorem pencil_ramification (n k₁ k₂ : ℤ)
+    (h : 2*n-2=k₁+k₂) (h₁ : k₁ ≤ n-1) (h₂ : k₂ ≤ n-1) :
+    k₁=n-1 ∧ k₂=n-1 := by omega
+
+end LineFamilies
 #print axioms projection_comparison
 #print axioms weight_cost
 #print axioms weight_converse
@@ -553,5 +690,16 @@ end TwoMarks
 #print axioms two_ranges
 #print axioms parity_loss
 #print axioms parity_conflict
+#print axioms dual_sign
+#print axioms unequal_empty
+#print axioms unequal_marked
+#print axioms multipole_endpoint
+#print axioms singlepole_endpoint
+#print axioms two_bad_orders
+#print axioms homogeneous_wronskian
+#print axioms linear_chart
+#print axioms local_derivative_power
+#print axioms degree_surplus
+#print axioms pencil_ramification
 
 end ProjectionGap
