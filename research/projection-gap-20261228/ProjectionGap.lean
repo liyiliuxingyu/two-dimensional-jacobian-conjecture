@@ -397,6 +397,104 @@ theorem final_divisibility (n a D L : ℤ)
 
 end AllIndices
 
+section SinglePrefix
+
+theorem two_gradings (r n R p m h i j : ℤ)
+    (rm : r*m=3*p-1) (rh : 3*h=r*n-1)
+    (deg : 3*R=m+n) (one : r*i+h*j=0)
+    (two : i+R*j=0) : p*(3*i+n*j)=0 := by
+  have elim : (1+r*m)*i+(R+m*h)*j=0 := by linear_combination m*one+two
+  have rel : 3*(R+m*h)=3*p*n := by linear_combination deg+m*rh+n*rm
+  have e : 3*(p*(3*i+n*j))=0 := by linear_combination 3*elim-3*i*rm-j*rel
+  omega
+
+theorem model_weight (r n p m h i j k : ℤ)
+    (rm : r*m=3*p-1) (rh : 3*h=r*n-1)
+    (top : 3*i+n*j=m) (ord : 3*k=j+1) :
+    r*i+h*j+k=p := by
+  have e : 3*(r*i+h*j+k-p)=0 := by
+    linear_combination r*top+j*rh+ord+rm
+  omega
+
+theorem shift_congruence {F : Type*} [CommRing F] (A B C D E L M N R : F)
+    (one : N*A + C=0) (two : 2*N*B + M*A^2+2*E*A+2*D=0)
+    (jet : L*B=-(R-1)*A^2) :
+    L*M*C^2-2*L*E*C*N+2*L*D*N^2-2*(R-1)*C^2*N=0 := by
+  have cc : C=-(N*A) := by linear_combination one
+  rw [cc]
+  linear_combination L*N^2*two-2*N^3*jet
+
+theorem axial_inequality (m B W K R d e : ℤ)
+    (h : W*R=K*B) (hd : d=K*(B-m)) (he : e=2*R-K)
+    (hk : 0 < K) (hw : 0 < W) (hm : W < m) :
+    2*d < W*e := by
+  nlinarith only [h,hd,congrArg (fun z : ℤ => W*z) he,
+    mul_lt_mul_of_pos_left hm hk, mul_pos hw hk]
+
+theorem axial_next (p r m W B R : ℤ)
+    (eq : r*m=W*p-1) (cover : B=W*R)
+    (high : m+1 < B) (hr : 0 < r) (hw : 0 < W) :
+    p < r*R := by
+  by_contra! h
+  have gap : 2 ≤ r*(B-m) := by
+    nlinarith only [mul_le_mul_of_nonneg_left (show 2 ≤ B-m by omega) hr.le,hr]
+  nlinarith only [eq,gap,congrArg (fun t : ℤ => r*t) cover,
+    mul_le_mul_of_nonneg_left h hw.le]
+
+theorem four_cycle_budget (z e b a c : ℤ) (lo : z < e) (he : e ≤ b)
+    (sum : a+c ≤ z) (h₁ : 2*b ≤ 4*a) (h₂ : 2*b ≤ 4*c) : False := by omega
+
+theorem simple_pole_factor (p b₀ b₁ d j : ℤ)
+    (m : b₀*b₁=p*d+1) (lo : b₀=p*j+1) :
+    b₁=p*(d-j*b₁)+1 := by
+  linear_combination m-b₁*lo
+
+theorem transposition_contradiction (p q b k : ℤ)
+    (hq : 0 < q) (hp : q < p) (hb : 1 < b)
+    (res : b=p*k+1) (edges : b-1 ≤ q) : False := by
+  have pos : 1 ≤ k := by
+    by_contra! h
+    nlinarith only [mul_nonpos_of_nonneg_of_nonpos (show 0 ≤ p by omega)
+      (show k ≤ 0 by omega),res,hb]
+  nlinarith only [mul_le_mul_of_nonneg_left pos (show 0 ≤ p by omega),hp,res,edges]
+
+end SinglePrefix
+
+section TwoMarks
+
+theorem shift_moment {F : Type*} [CommRing F] (j R : F) :
+    -2*j*(R-1)+j*(j-1)=j*(j-(2*R-1)) := by ring
+
+theorem trace_pair {F : Type*} [CommRing F] (a b x y t : F)
+    (prod : x*y=1) (sum : x+y=2*t) :
+    y*(-a+b*x)^2+x*(-a+b*y)^2=2*t*(a^2+b^2)-4*a*b := by
+  linear_combination ((x+y)*b^2-4*a*b)*prod+(a^2+b^2)*sum
+
+theorem phase_quadratic {F : Type*} [CommRing F] (t c J : F)
+    (circle : c^2+t^2=1) :
+    t*(t*((t+c*J)^2+1)-2*(t+c*J)) =
+    c^2*(t*J-c+1)*(t*J-c-1) := by
+  linear_combination (t^2-c^2+2*c*t*J)*circle
+
+theorem two_ranges :
+    33/40 + (1+(99:ℚ)/70)*67/1000 < 1 ∧
+    (11:ℚ)/10*(67/100)+8/31 < 1 ∧
+    (619:ℚ)/1381 < (67/100)^2 ∧
+    ((99:ℚ)/70)^2 > 2 ∧
+    (2-(99:ℚ)/70)/4 > (381/1000)^2 ∧
+    (6:ℚ) > (24494/10000)^2 ∧
+    3*((24494:ℚ)/10000-99/70) > 31/10 := by norm_num
+
+theorem parity_loss (B m R p r : ℤ)
+    (rel : r*m=6*p-1) (cov : 3*R=B)
+    (marks : m+2 ≤ B) (hr : 0 < r) : 2*p < r*R := by
+  have h : 2 ≤ r*(B-m) := by
+    nlinarith only [mul_le_mul_of_nonneg_left (show 2 ≤ B-m by omega) hr.le, hr]
+  nlinarith only [h,rel,congrArg (fun z : ℤ => r*z) cov]
+
+theorem parity_conflict (p j : ℤ) (supported : 1-6*p=2*j) : False := by omega
+
+end TwoMarks
 #print axioms projection_comparison
 #print axioms weight_cost
 #print axioms weight_converse
@@ -441,5 +539,19 @@ end AllIndices
 #print axioms critical_fibres
 #print axioms final_endpoint
 #print axioms final_divisibility
+#print axioms two_gradings
+#print axioms model_weight
+#print axioms shift_congruence
+#print axioms axial_inequality
+#print axioms axial_next
+#print axioms four_cycle_budget
+#print axioms simple_pole_factor
+#print axioms transposition_contradiction
+#print axioms shift_moment
+#print axioms trace_pair
+#print axioms phase_quadratic
+#print axioms two_ranges
+#print axioms parity_loss
+#print axioms parity_conflict
 
 end ProjectionGap

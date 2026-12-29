@@ -1,0 +1,7 @@
+G3151, G3153, G3154: exact trace, substitution and generating PDE
+G3155, G3156: exact transformed ODE, angle and quadratic tests
+G3156: exact rational margins for both angle ranges
+G3153, G3156: QQ[t] l=2,4,...,20, all gcd 1, exact truncations
+G3156 finite: mod 1000003 l=2,4,..., 192 retained degrees, all gcd 1
+G3157 finite: W=6 K=2 necessary integer tests 15540
+No finite run replaces the phase or formal-series proofs.
