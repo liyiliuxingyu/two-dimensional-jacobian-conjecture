@@ -1,5 +1,20 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第五十八卷 · 单项式关系与临界曲线
+
+**二维雅可比猜想仍未解决。** 设复平面 Keller 对为 $P,Q$，源中的有理函数 $w$ 不属于 $\mathbb C(P,Q)$。本卷询问描述这样的 $w$ 至少需要怎样的方程。没有证明任意非平凡扩张都会产生可排除的稀疏方程。
+
+[中文论文 · 154 页](research/contracted-lines-20261229/book.pdf)　[ctexbook 源文件](research/contracted-lines-20261229/book.tex)　[章节生成器](research/contracted-lines-20261229/make_chapters.py)　[验证记录](research/VERIFICATION.md)　[下一轮](research/NEXT_TASK.md)　[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+|计数方式或问题|本卷的手写推导，尚待独立复核|
+|---|---|
+|只看 $P,Q$ 的指数，允许任意有理系数 $\mathbb C(w)$|[G3263](research/contracted-lines-20261229/signedtheorem58.md) 与 [G3265](research/contracted-lines-20261229/supportsize58.md) 处理三点及共线支撑。[G3308](research/contracted-lines-20261229/rectangles58.md) 处理任意轴平行整数矩形。一般四点仍未覆盖。|
+|同时看 $P,Q,w$ 的三个指数|[G3325](research/contracted-lines-20261229/fourresult58.md) 要求非零关系至少有五个不同单项式，且指数仿射张成三维。[G3326](research/contracted-lines-20261229/flatdirect58.md) 另证共面限制。|
+|不限制项数|[G3313](research/contracted-lines-20261229/tracedescent58.md) 说明每个非平凡中间覆盖的真实分歧都必须与一般环面切片相交。[G3316](research/contracted-lines-20261229/exactcongruence58.md) 给出最小方程的指数差格同余条件。|
+|无穷远标记和多分量|[G3274](research/contracted-lines-20261229/terminaljoin58.md) 保留非零二阶修正。[G3281](research/contracted-lines-20261229/rankdefect58.md) 给出光滑轴上秩零点的条件。[G3285](research/contracted-lines-20261229/blockdeficit58.md) 计入其他分歧对跨块移动的贡献。|
+
+第 58 卷含 G3184–3330 共 147 章。四份 Lean 文件共 132 条局部引理，12 组 Python 计算均可复算。详见[依赖表](research/PROOF_DEPENDENCIES.md)及[失败记录](research/FAILED_APPROACHES.md)。此前各卷与全部历史保留。
+
 ## 第五十七卷 · 开根纤维与切线方程
 
 **二维雅可比猜想仍未解决。** 本卷从 PR #55 的 07a48ac 接续。可直接阅读[121 页中文论文](research/projection-gap-20261228/book.pdf)、[ctexbook 源文件](research/projection-gap-20261228/book.tex)和[重放程序](research/projection-gap-20261228/replay57.py)。见 [PR #56](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/56)、[验证记录](research/VERIFICATION.md)及[下一轮](research/NEXT_TASK.md)。

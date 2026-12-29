@@ -1,5 +1,15 @@
 # 研究进展
 
+## 第五十八卷 · 2026-12-29
+
+沿 PR #56 的 `7161415` 新建 `research/20261229-contracted-lines` 与 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。恢复时核对 `d70ee356`、前 125 项归档摘要及第 43 卷的输出摘要。原有成果保持原样。到 [论文定稿 b38c89a](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/commit/b38c89a22d2483cb09ed2a28c153a636208ef678) 有 478 个可达提交、5263 个跟踪文件。复核时 58 个分支与本地逐一吻合，57 个 PR 均开放，另有 3 个标签、3 组发布。仓库内七个 ZIP 及四个嵌套 ZIP 共 222 个条目通过 CRC 检查。
+
+1. [G3184](./contracted-lines-20261229/contracted58.md) 至 [G3204](./contracted-lines-20261229/nonnegativetheorem58.md) 从一条压缩线开始，逐素因子计算齐次导数，处理非负指数及系数相关。G3205–3265 分开三权互异、最低两权相同及最高两权相同，合并得到[有符号指数三角形](./contracted-lines-20261229/signedtheorem58.md)及共线情形。
+2. G3266–3271 以两个临界根研究单位正方形。G3272–3279 回到两标记及商点。恢复后 [ba5c47d](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/commit/ba5c47d84ff02abeec13a6da14ceb3549a6477b0) 增补 G3280–3288 的 Euler 数、经线辫和移动块估计。
+3. G3289–3308 分清一般参数上的轴点与固定参数处整条轴，得到[轴平行矩形](./contracted-lines-20261229/rectangles58.md)的手写推导，另用 27 条 Lean 引理核对局部步骤。
+4. G3309–3317 从任意中间域取得[指数差格限制](./contracted-lines-20261229/exactcongruence58.md)。G3318–3327 通过临界直线及全部仿射素因子的取阶，排除[四个三维单项式](./contracted-lines-20261229/fourresult58.md)，并增加一次直接的共面证明。
+5. [G3328–3330](./contracted-lines-20261229/auditderivative58.md) 补入反算、适用范围和五项问题。更新[147 章中文 ctexbook](./contracted-lines-20261229/book.tex)及[154 页 PDF](./contracted-lines-20261229/book.pdf)。分段历史核验与本卷实际输出见[验证记录](./VERIFICATION.md)。
+
 ## 第五十七卷 · 2026-12-29
 
 从 research/20261227-local-fibres 的 07a48ac 接续，新增 [开根纤维与切线方程](./projection-gap-20261228/book.pdf)，[PR #56](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/56) 保持独立。核对时远端有 57 个分支、3 个标签、3 组发布。打开本卷 PR 前有 55 个已有 PR。至 d305157 可达 459 个提交，跟踪 5067 个文件。7 个历史 ZIP 及 4 个嵌套 ZIP 合计 222 个文件条目均通过 CRC 校验。

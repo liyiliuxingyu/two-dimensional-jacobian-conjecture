@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 第五十八卷之后 · 2026-12-29
+
+从 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 的 `research/20261229-contracted-lines` 最新可复核提交接续。按本轮的分支约定保留现有工作区和全部未提交内容。先核对 [G3330](./contracted-lines-20261229/boundaries58.md)、[状态](./STATUS.md)、[依赖](./PROOF_DEPENDENCIES.md)、[验证](./VERIFICATION.md)及[失败记录](./FAILED_APPROACHES.md)。在仓库根重放 `python -B research/contracted-lines-20261229/replay58.py` 和 `python -B research/contracted-lines-20261229/supplement58.py`。查看已有重放进程，避免重复启动。
+
+1. 路线 A 独立复核 [G3304](./contracted-lines-20261229/alllifts58.md) 的一般纤维不可约与所有提升，[G3312](./contracted-lines-20261229/twopunctures58.md) 的几何一般纤维、[G3313](./contracted-lines-20261229/tracedescent58.md) 的迹和 [G3321](./contracted-lines-20261229/logarithmicregularity58.md) 的全部仿射素因子。按 [G3326](./contracted-lines-20261229/flatdirect58.md) 的直接证明检验低维支撑是否确实不依赖 G3172。对 G3263 继续回查前卷多极点分类。
+2. 路线 B 保留 [G3285](./contracted-lines-20261229/blockdeficit58.md) 的 $S'$。按同一分歧像合并高次伴随分量，比较移动片数和每个分歧像在一般单项式纤维上的交数。对单前缀，先检验 [G3281](./contracted-lines-20261229/rankdefect58.md) 余下三组无秩零点的数值例外，再约束其他参数必有的光滑轴秩零点。
+3. 路线 C 从五个三维指数点开始，先假设每四点仿射无关，令 $m$ 为四行指数矩阵的本原核向量。检查 $J=\sum k_i Z_i$ 是否可能恒零，临界平面上 $\prod(z_i/c_i)^{m_i}=1$ 的奇点、坐标线交点与标记的极阶。检查能否找到第二个独立的乘积关系。另保留非一般位置和更多项，不能将此子问题认作一般归约。
+4. 更新九份入口、精确源码、实际输出和中文论文。手写结论须标明依赖和范围，独立分支及 PR 交付，未经授权不合并。一般证明或真实反例经严格复核前保持未解决。
+
 ## 第五十七卷之后的起点 · 2026-12-29
 
 从 [PR #56](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/56) 的最新可复核提交接续，先核对全部分支和历史，执行 `python -B research/projection-gap-20261228/replay57.py`。读 [适用范围](./projection-gap-20261228/finalaudit57.md)、[状态](./STATUS.md)、[命题依赖](./PROOF_DEPENDENCIES.md)和[失败路径](./FAILED_APPROACHES.md)。本卷不合并。

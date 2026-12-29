@@ -1,5 +1,23 @@
 # 命题依赖与证据边界
 
+## 第五十八卷的命题依赖 · 2026-12-29
+
+以下按手写论证的依赖列出。Lean 和数值精算另见[验证记录](./VERIFICATION.md)。符号 $E=\mathbb C(x,y),K=\mathbb C(P,Q)$。
+
+|命题|输入|必须保留的步骤|
+|---|---|---|
+|[G3192](./contracted-lines-20261229/contractiontheorem58.md)、[G3204](./contracted-lines-20261229/nonnegativetheorem58.md)|G3173–3180，G3184–3191，G3193–3203|压缩分量上的竞争首项，齐次导数修正，铅笔重根值和 G3202b 的幂根降域|
+|[G3263](./contracted-lines-20261229/signedtheorem58.md)、[G3265](./contracted-lines-20261229/supportsize58.md)|G3172，G3204，G3205–3228，G3229–3236，G3237–3262，G3264|包络只取一般点列。保留并列处的分母，分别检查三组最高权排列。共线部分另有直接证明。|
+|[G3271](./contracted-lines-20261229/rectangle58.md)|G3176，G3192，G3266–3270|两个消元方向、所有临界根、基点与两张参数图|
+|[G3274](./contracted-lines-20261229/terminaljoin58.md)、[G3281](./contracted-lines-20261229/rankdefect58.md)|G3053，G3089，G3138–3140，G3150–3156 中适用部分，G322，G358，G3272–3280|恢复一次修正，商点单独算局部次数。只在光滑轴上用梯度交长。|
+|[G3285](./contracted-lines-20261229/blockdeficit58.md)、[G3288](./contracted-lines-20261229/orbitstar58.md)|G3051–3053，G3182，G3282–3287|同像轮换按不同原像计。单分歧像的共轭关系依赖外圈基点截面和本原互素次数。|
+|[G3308](./contracted-lines-20261229/rectangles58.md)|G3180，G3202b，G3204b，G3267–3270 的局部消元，G3289–3307|固定参数整轴例外，两个临界分支，判别式恒零，取幂前关联曲面的不可约性。无需 G3263。|
+|[G3313](./contracted-lines-20261229/tracedescent58.md)|G3202b，G3264–3265a 的两项部分，G3309–3312|正规化实际分歧、一般切片几何连通、两端全分歧、常数扩张的迹降域|
+|[G3316](./contracted-lines-20261229/exactcongruence58.md)、[G3317](./contracted-lines-20261229/factororbit58.md)|G3310a，G3313–3315，整数矩阵 Smith 标准形|所有分量共享首项比。最小式稳定子与非最小式因子轨道不同。|
+|[G3325](./contracted-lines-20261229/fourresult58.md)|低维用 G3317 或 [G3326](./contracted-lines-20261229/flatdirect58.md)。满维用 G3318–3324。|临界直线对数微分，轴上两个导子，重复端部的额外极点，四条线的单位关系。另见 [G3327](./contracted-lines-20261229/mincheck58.md)。|
+
+[Chau 定理 1](https://www.impan.pl/shop/en/publication/transaction/download/product/85283#page=2) 给出非固有值分量的多项式参数。先取一般线性源坐标满足单变量次数条件。G3314 用到原定理给出的共同最高系数，单有次数比还不够。G3312 另用光滑射影曲线的分歧公式和亏格零时的黎曼罗赫。没有从上述任一命题推出所有 Keller 扩张都平凡。
+
 ## 第五十七卷命题依赖 · 2026-12-29
 
 下表的结论按手写证明列出，计算和 Lean 的范围另见[验证](./VERIFICATION.md)。

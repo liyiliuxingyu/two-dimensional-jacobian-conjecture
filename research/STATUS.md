@@ -1,5 +1,15 @@
 # 续研记录
 
+## 第五十八卷之后 · 2026-12-29
+
+**未解决。** 尚无经严格验证的一般证明或真实反例。[论文](./contracted-lines-20261229/book.pdf)和 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 收录 G3184–3330。下列是有逐步手写推导的阶段性命题，整体均未在 Lean 中形式化。
+
+- 路线 A 从 [G3328](./contracted-lines-20261229/auditderivative58.md) 两张参数图反算 (3178)，在 [G3329](./contracted-lines-20261229/auditscope58.md) 核对最低项并列时的负贡献及两个同权分支。[G3208](./contracted-lines-20261229/smallwedge58.md) 与 [G3236](./contracted-lines-20261229/monicsecond58.md) 已保留改正后的次数。G3275 更正为[四次曲面与三次纤维](./contracted-lines-20261229/nextcoefficient58.md)。
+- 路线 B 在 $W=3,n=2,r=2$ 的单前缀条件下得到 [一次系数非零](./contracted-lines-20261229/nonzerocorrection58.md)、[一般纤维的两个无穷点](./contracted-lines-20261229/twoplaces58.md)及[额外秩零点的必要条件](./contracted-lines-20261229/rankdefect58.md)。在多方向条件下，[G3284](./contracted-lines-20261229/movesupport58.md) 需要指定支撑条件，[G3285](./contracted-lines-20261229/blockdeficit58.md) 说明取消条件后须由其他轮换补足多少跨块原片。单分歧像及单换位的结论不可推广到所有分量。
+- 路线 C 的两种项数分别见 [G3265](./contracted-lines-20261229/supportsize58.md)、[G3308](./contracted-lines-20261229/rectangles58.md) 与 [G3325](./contracted-lines-20261229/fourresult58.md)。对一般中间域，[真实分歧](./contracted-lines-20261229/normalbranch58.md)、[两端分歧的排除](./contracted-lines-20261229/tracedescent58.md)及[对角变换限制](./contracted-lines-20261229/diagonalaction58.md) 不预设固定的非固有值曲线。五项及更多项的普遍处理仍开放。
+
+[验证记录](./VERIFICATION.md) 区分精算、有限样本、Lean 局部引理和几何输入。[下一步](./NEXT_TASK.md) 以五个三维指数点、矩形论证的独立复核和多分量缺口为起点。
+
 ## 第五十七卷之后 · 2026-12-29
 
 **一般问题未解决。** 新增 G3069–3183 共 115 章。没有找到经验证的平面反例。下列为本卷手写结论及其适用范围，仍接受独立复核。

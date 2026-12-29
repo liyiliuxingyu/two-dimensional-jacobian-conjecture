@@ -1,5 +1,14 @@
 # 二维雅可比猜想研究
 
+## 第五十八卷后的研究指令
+
+唯一持久化研究工作区是本 GitHub 仓库。第五十八卷从 PR #56 的 `7161415` 接续，位于 `research/20261229-contracted-lines` 与 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。按用户指定的当前分支继续，保留历史和未提交内容。后续独立研究轮使用独立分支及 PR，未经明确授权不合并。核对远端分支头、提交树、全部分支、PR、标签、Releases、目录和历史压缩包。不要用主分支的旧内容覆盖尚未合并的成果。
+
+1. 先读[下一轮](research/NEXT_TASK.md)、[状态](research/STATUS.md)、[进度](research/PROGRESS.md)、[命题依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)、[失败记录](research/FAILED_APPROACHES.md)和[未决问题](research/OPEN_PROBLEMS.md)。本卷从[阅读边界](research/contracted-lines-20261229/boundaries58.md)进入。阶段性暂停文件只作原样核对，不替代最新提交。
+2. 在仓库根运行 `python -B research/contracted-lines-20261229/replay58.py` 与 `python -B research/contracted-lines-20261229/supplement58.py`。按需要用 `links58.py --run` 分段复查历史。区分读入既存摘要、重新运行分段及一次递归执行。
+3. 路线 A 交叉核对 G3172、G3263、G3308、G3313 与 G3325，特别检查正规化上的分歧、幂像提升的量词和分母。路线 B 沿非固有值集、无穷展开、Newton 多边形和块作用推进，保留同像、多方向和高次伴随分量。路线 C 不固定反例形状，从任意中间域开始。区分目标单项式和包含根变量的三维单项式。
+4. 每轮更新本文件、README 和 research 下的七份入口、中文 ctexbook 与 PDF。保存推导、精确源码、实际日志、失败方案和可直接复算的起点。优先精确计算和可独立核验的形式证明。禁止证明占位或未证公理。有限枚举与局部引理只标为其实际覆盖范围。一般情形完整独立复核或真实二维多项式反例严格验证以前，保持未解决状态。
+
 ## 第五十七卷后的研究指令
 
 以本 GitHub 仓库为唯一持久化研究工作区。接续 [PR #56](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/56) 所在的 research/20261228-projection-gap，原起点为 PR #55 的 07a48ac。每轮先核实最新可复核提交、分支、目录、标签、发布、PR 和历史归档。保留各卷、原件、失败记录及全部提交。使用独立研究分支和 PR，未经明确授权不合并。

@@ -1,5 +1,21 @@
 # 验证记录 · 2026-12-14
 
+## 第五十八卷的核验 · 2026-12-29
+
+在仓库根使用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5 及 Lean 4.37.1 配套 Mathlib。保持断言启用，Lean 在 PATH 中，LEAN_PATH 指向已编译的 Mathlib。先运行以下两条命令。
+
+```text
+python -B research/contracted-lines-20261229/replay58.py
+python -B research/contracted-lines-20261229/supplement58.py
+```
+
+两条均已分别实际运行并与日志对照。第一条核对[十组 Python 输出](./contracted-lines-20261229/verify.log)、[79 条 Lean 引理](./contracted-lines-20261229/lean.log)及[13 条商点与块作用引理](./contracted-lines-20261229/blockslean.log)。第二条复核[历史摘要](./contracted-lines-20261229/links58.py)、[矩形精算](./contracted-lines-20261229/powercheck.log)、[27 条矩形引理](./contracted-lines-20261229/poweredlean.log)、[指数与赋值计算](./contracted-lines-20261229/fourterms.log)和[13 条局部引理](./contracted-lines-20261229/fourlean.log)，见[补充输出](./contracted-lines-20261229/supplement.log)。
+
+- [ContractedLines.lean](./contracted-lines-20261229/ContractedLines.lean)、[BlockBounds.lean](./contracted-lines-20261229/BlockBounds.lean)、[PoweredRectangle.lean](./contracted-lines-20261229/PoweredRectangle.lean) 和 [FourTerms.lean](./contracted-lines-20261229/FourTerms.lean) 合计 132 条。逐条核对公理报告，只使用 Lean 标准基础中的 propext、Classical.choice、Quot.sound 或其子集。未使用证明占位。未形式化整个代数几何论证。
+- [powercheck58.py](./contracted-lines-20261229/powercheck58.py) 对 511875 组次数数据检验数值筛选，7469 组通过放宽后的界。[fourterms58.py](./contracted-lines-20261229/fourterms58.py) 核对 286 个满秩矩阵样本，四种排列各检查 15360、20640、48960、24480 组允许的轴上取阶。通过的数值数据不代表可实现的多项式映射。
+- [chain58.py](./contracted-lines-20261229/chain58.py) 分段历史核对已贯通第十至五十七卷。先递归运行第十至十八卷，再逐卷运行第十九至三十四卷。第三十五卷中断后分段重试至第四十三卷。第四十四卷曾因环境和暂停中断。续跑前核对第 43 卷摘要 `262188a61530aabb55e2f853f05662a63e41a16cc9951b3dbcea15793cbba5c7`，从 `--start 44` 正常执行至第五十七卷。[40 条摘要](./contracted-lines-20261229/segments.log) 只汇集实际成功的输出。逐一核对下一卷保存的输入及内层摘要，终值为 [previous.log](./contracted-lines-20261229/previous.log) 的 `8d18f21ede31d7346ea1e5a9cb7f91846620d49824ee593f9efa381343ae6108`。单独执行 `links58.py` 只读摘要，附加 `--run` 才从头执行分段程序。本条记录不代表一次递归调用通过，也不含可选的大规模任务。
+- [论文](./contracted-lines-20261229/book.pdf) 的生成顺序为 `make_chapters.py` 后在卷目录用 XeLaTeX 禁用 shell escape 编译至目录稳定。154 页，147 章，294 小节。按页提取文本核对编号，抽查封面、目录、公式及 G3275 的更正页。最后三次目录摘要相同，日志无缺字、溢出或排版警告。PDF 的 SHA-256 为 `be6c428c3a14ec5b764978bb3b13d97ee414e58e6035036b00310bf22ad3e3d8`。
+
 ## 第五十七卷的核验 · 2026-12-29
 
 在仓库根执行 `python -B research/projection-gap-20261228/replay57.py`，或加 `--previous` 串联第十至第五十六卷的常规检查。沿用 Python 3.12.16、SymPy 1.14.0、mpmath 1.3.0、python-flint 0.9.0、NumPy 2.3.5 和 Lean 4.37.1 配套 Mathlib。Lean 可执行文件须在 PATH，Mathlib 已编译并可由 LEAN_PATH 找到。勿关闭断言。
