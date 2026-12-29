@@ -1,0 +1,3 @@
+G3315, G3319: full-rank samples by distinct root exponents (3,4) 109 177
+G3322--3324: tested axial profiles (two end cases, internal, distinct) 15360 20640 48960 24480
+G3327: uncorrected combined-marker rule fails as expected
