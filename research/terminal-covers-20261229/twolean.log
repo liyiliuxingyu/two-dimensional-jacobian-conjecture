@@ -1,0 +1,7 @@
+'TwoAnchors.matched' depends on axioms: [propext]
+'TwoAnchors.missing_in' depends on axioms: [propext]
+'TwoAnchors.missing_out' depends on axioms: [propext]
+'TwoAnchors.paired' depends on axioms: [propext]
+'TwoAnchors.singleton' depends on axioms: [propext]
+'TwoAnchors.original_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoAnchors.final_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
