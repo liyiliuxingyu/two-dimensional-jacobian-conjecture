@@ -1,0 +1,9 @@
+'TerminalBlocks.primitive_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalBlocks.no_collapse' does not depend on any axioms
+'TerminalBlocks.intersection_unique' does not depend on any axioms
+'TerminalBlocks.same_images' depends on axioms: [propext, Quot.sound]
+'TerminalBlocks.block_divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalBlocks.crossing_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalBlocks.rotation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalBlocks.companion_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalBlocks.small_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
