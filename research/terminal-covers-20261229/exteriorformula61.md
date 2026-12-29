@@ -14,7 +14,12 @@ $$
 
 ## G3500b　用两条经线生成
 
-用 $c_{0j},c_{\infty j}$ 记标号上零值、极值经线的轮换数，包含长度一的轮换。分别是 $\lceil pm_j/h_j\rceil,\lceil qm_j/h_j\rceil$，由 G3475 的缩短规则即得。G3482 与 G3497 因而给出精确的投影
+标号上零值、极值经线的轮换数分别记为 $c_{0j},c_{\infty j}$，长度一也计入。按 G3475 的缩短规则，
+$$
+            c_{0j}=\lceil pm_j/h_j\rceil,\qquad
+               c_{\infty j}=\lceil qm_j/h_j\rceil .
+$$
+结合 G3482 与 G3497 得到精确的投影
 $$
  \begin{aligned}
  \operatorname{pr}(H_{\rm out})
