@@ -1,0 +1,3 @@
+'RegularKernel.at_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularKernel.squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularKernel.transitive_kernel' depends on axioms: [propext]
