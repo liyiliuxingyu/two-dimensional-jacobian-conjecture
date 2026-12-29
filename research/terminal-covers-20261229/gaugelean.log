@@ -1,0 +1,7 @@
+'ShiftGauge.cancel' depends on axioms: [propext]
+'ShiftGauge.cancel_shift' depends on axioms: [propext]
+'ShiftGauge.compare_lifts' depends on axioms: [propext]
+'ShiftGauge.relative_square' depends on axioms: [propext]
+'ShiftGauge.translation_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftGauge.constant_after_change' depends on axioms: [propext]
+'ShiftGauge.same_in_quotient' depends on axioms: [propext]
