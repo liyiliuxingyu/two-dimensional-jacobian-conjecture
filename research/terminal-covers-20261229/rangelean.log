@@ -1,0 +1,5 @@
+'TerminalRange.two_defects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalRange.single_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalRange.long_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalRange.low_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalRange.few_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
