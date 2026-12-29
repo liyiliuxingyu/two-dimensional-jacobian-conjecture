@@ -13,7 +13,7 @@ $$
         (d-1)(\mathbf u+\mathbf v),\quad
         -d\mathbf u+(b-d)\mathbf v .
 $$
-$\rho\ne0$ 迫使 $-\mathbf v$ 非负。若 $\mathbf u$ 有负坐标，它就严格负，而 $\mathbf u+\mathbf v$ 也严格负。这两方向不共线，矛盾。因此 $\mathbf u$ 非负。交换 $P,Q$ 使行列式正，就有
+$\rho\ne0$ 迫使 $-\mathbf v$ 非负。若 $\mathbf u$ 有负坐标，它就严格负，而 $\mathbf u+\mathbf v$ 也严格负。这两方向不共线，矛盾。因此 $\mathbf u$ 非负。必要时交换 $P,Q$ 使行列式为负，即 $BC-AD<0$，就有
 $$
    X=cP^A Q^{-B},\quad Z=c'P^C Q^{-D},\qquad
    A,D>0,\quad B,C\ge0,\quad AD>BC .
