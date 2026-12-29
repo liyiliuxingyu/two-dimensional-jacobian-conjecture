@@ -1,0 +1,247 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 单项式关系与临界曲线},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}单项式关系与临界曲线}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第五十八卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}单项式关系与临界曲线\par}
+\vspace{4mm}
+{\Large 从压缩直线到四项方程\hfill\small G3184--G3330\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+设复平面多项式对 $(P,Q)$ 的雅可比行列式为非零常数。若有理函数 $w\in\mathbb C(x,y)$ 不属于 $\mathbb C(P,Q)$，则它与目标坐标至少要用多少项才能写出一个方程？本卷从两个角度计数，同时核查无穷远标记对中间覆盖的限制。
+
+\medskip
+\noindent\textbf{只计算目标单项式。}
+允许每项的系数是 $w$ 的任意有理函数。先研究 $P,P^uQ$ 对坐标线的压缩，再分类处理整数指数三角形。对矩形 $1,P^u,Q^v,P^uQ^v$，消元后须同时控制两个临界根，并核对取幂之前每种根号选择的来源。
+
+\medskip
+\noindent\textbf{同时计算根变量的指数。}
+对任意非平凡中间覆盖，沿一般环面纤维计算分歧。用可提升的对角变换限制三维指数差。四个指数点张成三维时，参数临界条件在射影平面上给出一条直线。其无穷极点和仿射取阶会给出互相冲突的单项式关系。
+
+\medskip
+\noindent\textbf{核查几何条件。}
+对两条标记保留第二位移的一次系数。对多个匹配分量分别计算分歧指数、经线移动的片数及其他来源的贡献。单个分歧像的旋转论证另有前提。
+
+\vspace{5mm}
+\noindent{\color{pine}\bfseries 两种计数的例子}
+\[
+  1+s^2W+z^3 W^2+s^2z^3(W^3+W^4)
+\]
+按 $s,z$ 的指数计有四个顶点。把 $W$ 的指数也计入后有五项。前一种计数适用 G3308，后一种已超出 G3325 的四项范围。这里仅展示支撑的区别。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 29 日}\par
+\smallskip
+\noindent 手写论证仍需独立复核。对局部代数、取阶和次数不等式的精确验算及形式化未覆盖所有几何步骤。目前未得到从一般反例到上述稀疏方程的归约。二维雅可比猜想仍未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.855}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　压缩直线与非负指数}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\JCvolumeSection{二　有符号三角形和两两不同的权}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\JCvolumeSection{三　两项同权与三项关系的合并}
+\input{part45}
+\input{part46}
+\input{part47}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+\input{part80}
+\input{part81}
+\JCvolumeSection{四　双一次方程的两个临界根}
+\input{part82}
+\input{part83}
+\input{part84}
+\input{part85}
+\input{part86}
+\input{part87}
+\JCvolumeSection{五　无穷远标记与块置换}
+\input{part88}
+\input{part89}
+\input{part90}
+\input{part91}
+\input{part92}
+\input{part93}
+\input{part94}
+\input{part95}
+\input{part96}
+\input{part97}
+\input{part98}
+\input{part99}
+\input{part100}
+\input{part101}
+\input{part102}
+\input{part103}
+\input{part104}
+\JCvolumeSection{六　轴平行整数矩形}
+\input{part105}
+\input{part106}
+\input{part107}
+\input{part108}
+\input{part109}
+\input{part110}
+\input{part111}
+\input{part112}
+\input{part113}
+\input{part114}
+\input{part115}
+\input{part116}
+\input{part117}
+\input{part118}
+\input{part119}
+\input{part120}
+\input{part121}
+\input{part122}
+\input{part123}
+\input{part124}
+\JCvolumeSection{七　任意中间域与四项方程}
+\input{part125}
+\input{part126}
+\input{part127}
+\input{part128}
+\input{part129}
+\input{part130}
+\input{part131}
+\input{part132}
+\input{part133}
+\input{part134}
+\input{part135}
+\input{part136}
+\input{part137}
+\input{part138}
+\input{part139}
+\input{part140}
+\input{part141}
+\input{part142}
+\input{part143}
+\JCvolumeSection{八　独立复算和后续问题}
+\input{part144}
+\input{part145}
+\input{part146}
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{两种计数}
+只数目标支撑时，可先阅读 G3192、G3204、G3263 和 G3265，再分别看 G3271 的单位正方形与 G3308 的一般矩形。式 (3308) 的手写论证不需要有符号三角形的全部分类。
+
+计入根变量时，先读 G3311 的一元子域和 G3326 的共面情形，再看 G3318 至 G3325 的满维四项推导。G3313 和 G3316 适用于项数不限的方程，前者约束分歧，后者约束整数格。G3327 另核重复端点的两个排列。
+
+\section*{多个匹配分量}
+G3272 至 G3281 研究单前缀的例外情形。G3282 至 G3285 不要求只有一个方向，特别注意式 (3285) 中其他来源的贡献。G3286 至 G3288 须核对另一组分歧像和参数次数的条件。
+
+\section*{文献和前卷}
+非固有值分量的多项式参数、次数及首项条件取自
+\href{https://www.impan.pl/shop/en/publication/transaction/download/product/85283\#page=2}{Nguyen Van Chau，\emph{Note on the Jacobian condition and the non-proper value set}，Ann. Polon. Math. 84 (2004)，定理 1}。前卷的 G3172 和 G3178 涉及不同类型的直线族。需要核查的条件另见仓库的命题依赖表。
+
+\section*{复算与边界}
+\raggedright
+本卷位于 \texttt{research/contracted-lines-20261229/}。在仓库根用 \texttt{python -B} 分别运行该目录下的 \texttt{replay58.py} 和 \texttt{supplement58.py}。历史分段检查见 \texttt{chain58.py} 和 \texttt{links58.py}。运行 \texttt{make\_chapters.py} 后，在本卷目录用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+
+本卷四份 Lean 源文件核对部分命题，精确计算及有限枚举各有适用范围。复现实验和所有未覆盖环节详见 \texttt{research/VERIFICATION.md}。
+\end{document}
