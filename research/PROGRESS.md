@@ -1,5 +1,17 @@
 # 研究进展
 
+## 第六十二卷 · G3568–3647
+
+从 `1a46a87` 继续在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 保存。[中文论文](./pencil-monodromy-20261229/book.pdf)和[排版源码](./pencil-monodromy-20261229/book.tex)提交于 `10d3129`。以下为本轮手写推导，均保留待独立核查标识。
+
+1. `688a558` 至 `34f45df`。直接在每条实际逆支上开根，用 Jacobian 求第一次随方向变化的 Laurent 系数。盘边在盘外群中的每个正规闭包轨道都遇到一个盘内固定片。由此对所有非平凡中间域排除盘外交换像。先得[G3578](./pencil-monodromy-20261229/polyclosed62.md)，再取完整一元单值群。
+2. `6821f05` 至 `25e06fd`。用三值的正规覆盖区分三个亏量区间。盘边不动标号数严格超过每一侧短轮换总占点数，正亏量下方向换底只能一次。铅笔首式的公共零点和局部提升强迫根组覆盖亏格为零，与 Riemann–Hurwitz 冲突。
+3. `6b85abc`、`82d15af`、`ad822f9`。复核原边界到中间层的去轴局部补群及接点计数，以消失定理复核四次排除，用不依赖程序的球面群手算合并到[G3631](./pencil-monodromy-20261229/rationaldescent62.md)。
+4. `e22ed88` 至 `c247ae5`。任意中间域存在移动至多一半标号的经线，不能出现传递的根集射影对称群。由此把一维子域结论化为两个独立交比、[G3639](./pencil-monodromy-20261229/riccati62.md)的五向量独立性和[G3643](./pencil-monodromy-20261229/rankidentity62.md)的秩恒等式。给出三项和一般源坐标推论。
+5. `4416fd5` 保存第 60 卷 `--previous` 的[实际输出](./terminal-covers-20261229/previous.log)，与前存的预期逐字相合。第 62 卷两次独立入口均重新执行[verify.py](./pencil-monodromy-20261229/verify.py)中的各程序和 Lean 声明。
+
+仍未找到真正反例或覆盖一般扩张的可逆性证明。
+
 ## 第六十一卷 · G3473–3567
 
 从 `4f486ab` 沿 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 连续保存。已编订 [101 页中文论文](./terminal-covers-20261229/book.pdf)，含 95 章。下列编号为本卷正文的查找入口。

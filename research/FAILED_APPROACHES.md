@@ -1,5 +1,15 @@
 # 失败方案与限制
 
+## 第六十二卷 · 不可直接使用的步骤
+
+- [G3577](./pencil-monodromy-20261229/pencilrestriction62.md)一般只读到一元方程逆根的子集。若未按[G3584](./pencil-monodromy-20261229/primitivepencil62.md)补入目标上的代数常数，不能直接取整个分裂域群，也不能对每个分歧值强制保留全部单原像。
+- 仅知道盘边阶为六，不能断言出现六轮换。二轮换和三轮换可以共同给出此阶。[G3594](./pencil-monodromy-20261229/euclidean62.md)先用本原性及交换正规子群分析点稳定子。
+- 有公共首因子时，仅在盘边看极限比值不能控制盘内。[G3604](./pencil-monodromy-20261229/diskgenus62.md)–[G3606](./pencil-monodromy-20261229/pointstabilizer62.md)先保证一般纤维在盘内有正次数，再对商曲线的带边界部分作亏格比较。
+- 四次的配对商是辅助正规覆盖。不能把它当作源域内的三次扩张。[G3623](./pencil-monodromy-20261229/squareone62.md)的数值等价也不能直接当作线性等价。[G3624](./pencil-monodromy-20261229/vanishing62.md)限制到整个有效总变换，用消失定理提升截面。
+- [G3620](./pencil-monodromy-20261229/threerows62.md)第五行不能只看经线至少有一个不动点，五标号上的双换位也有一个。必须用盘内群同时逐点固定两个标号。
+- [G3640](./pencil-monodromy-20261229/tangent62.md)–[G3641](./pencil-monodromy-20261229/ranktest62.md)中的秩五不证明存在域外根，特殊直线的秩降也不证明函数域上的秩降。对重根必须先取无平方因子部分。七次混合样例说明整式的秩与真因子的秩可能不同。
+- [G3631](./pencil-monodromy-20261229/rationaldescent62.md)仍允许每个域外元素的系数域都为二维。一维相对代数闭包相等本身不能当作已证 $F=L_0$。
+
 ## 第六十一卷 · 易错步骤、纠正及方法边界
 
 - [G3542](./terminal-covers-20261229/threerays61.md) 初稿将选向写成正行列式，但两行 $(A,-B),(C,-D)$ 给 $BC-AD$，须选负。已在 `ce29d1b` 更正，并在 [G3559](./terminal-covers-20261229/edgecombined61.md) 说明。后续使用的 $AD>BC$ 本身正确。

@@ -1,5 +1,24 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第六十二卷 · 有理铅笔与共轭根交比
+
+**二维雅可比猜想仍未解决。** 本卷研究代入 Keller 对后，一维子域和代数方程的根会怎样变化。主结论为待独立复核的手写论证。
+
+[中文论文 · 86 页](research/pencil-monodromy-20261229/book.pdf) · [ctexbook 源码](research/pencil-monodromy-20261229/book.tex) · [研究状态](research/STATUS.md) · [证明依赖](research/PROOF_DEPENDENCIES.md) · [验证记录](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+设 $F=\mathbb C(U,V)\subseteq L_0=\mathbb C(x,y)$。[G3631](research/pencil-monodromy-20261229/rationaldescent62.md)主张对每个非常数 $T\in F$ 有
+
+$$
+\overline{\mathbb C(T)}^{\,L_0,\mathrm{alg}}
+=\overline{\mathbb C(T)}^{\,F,\mathrm{alg}}.
+$$
+
+- [G3574](research/pencil-monodromy-20261229/normalreach62.md)、[G3578](research/pencil-monodromy-20261229/polyclosed62.md)先处理最高权比值为常数的情形，适用于所有目标多项式。其余情形用[G3600](research/pencil-monodromy-20261229/threeimages62.md)、[G3606](research/pencil-monodromy-20261229/pointstabilizer62.md)、[G3608](research/pencil-monodromy-20261229/tworemaining62.md)处理正亏量，以[G3624](research/pencil-monodromy-20261229/vanishing62.md)和[G3629](research/pencil-monodromy-20261229/sixchart62.md)等处理低次球面作用。
+- [G3638](research/pencil-monodromy-20261229/tworatios62.md)推出每个域外元素的全部共轭根的有序交比必须有两个代数独立参数。[G3639](research/pencil-monodromy-20261229/riccati62.md)给出 Riccati 方程的降域结论。[G3640](research/pencil-monodromy-20261229/tangent62.md)和[G3643](research/pencil-monodromy-20261229/rankidentity62.md)给出不必求根的五行矩阵检验。
+- [G3644](research/pencil-monodromy-20261229/movingsupport62.md)覆盖任意三个根次数及任意目标有理系数。[G3645](research/pencil-monodromy-20261229/coordinate62.md)把检验写到每个源多项式坐标上。
+
+从仓库根用 `python -B research/pencil-monodromy-20261229/replay62.py` 重算四份 Python 程序及八份 Lean 文件的 37 条局部定理。它们没有形式化整条几何证明。尚未从任意假想反例推出一个秩小于五的坐标。
+
 ## 第六十一卷 · 终式覆盖与四面体支撑
 
 **二维雅可比猜想仍未解决。** 本卷的两条主要结论分别限制无穷远单值作用和源函数域中可能出现的代数关系。整体论证为待独立复核的手写推导。

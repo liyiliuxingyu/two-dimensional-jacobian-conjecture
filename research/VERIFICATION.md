@@ -1,5 +1,35 @@
 # 验证记录 · 2026-12-14
 
+## 第六十二卷 · 本卷实测和上卷递归分开记录
+
+在仓库根、Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 和对应 Mathlib 环境下，保持 Python 断言启用，先后独立执行以下入口，均以零退出。第二条再次执行各项，并逐字比较第一条的汇总记录。
+
+```text
+python -B research/pencil-monodromy-20261229/verify.py
+python -B research/pencil-monodromy-20261229/replay62.py
+```
+
+[首次输出](./pencil-monodromy-20261229/verify.log)的 UTF-8、LF 摘要为 `d3044f93579a1dfb7b67a11c729b80435c715cb6176e88f050fa8e7ac26b4547`，[本卷重放输出](./pencil-monodromy-20261229/replay.log)为 `7b71291bb331efd2f264b67913aa815c7e7e5a8a33b83be4ae7ffb388df015a0`。另按记录中列出的文件逐一重新计算 SHA-256。[verify.py](./pencil-monodromy-20261229/verify.py)检查 37 个局部声明与对应的公理依赖输出，允许标准 Lean 基础依赖，拒绝证明占位与自行引入的公理。未形式化整体几何。四个 Python 文件仅检验所列条件。
+
+| 源码 | 实际输出 | 作用 |
+|---|---|---|
+| [NormalReach.lean](./pencil-monodromy-20261229/NormalReach.lean) | [normallean.log](./pencil-monodromy-20261229/normallean.log) | 4 条。共轭路径和块像 |
+| [CyclicRoots.lean](./pencil-monodromy-20261229/CyclicRoots.lean) | [cycliclean.log](./pencil-monodromy-20261229/cycliclean.log) | 5 条。局部循环作用限制 |
+| [radial62.py](./pencil-monodromy-20261229/radial62.py) | [radial.log](./pencil-monodromy-20261229/radial.log) | 自由坐标中的方向与根 |
+| [TriangleBound.lean](./pencil-monodromy-20261229/TriangleBound.lean) | [trianglelean.log](./pencil-monodromy-20261229/trianglelean.log) | 5 条。三值与正亏量次数界 |
+| [sphere62.py](./pencil-monodromy-20261229/sphere62.py) | [sphere.log](./pencil-monodromy-20261229/sphere.log) | 球面群本原作用，参照 G3627–3629 |
+| [DirectionOne.lean](./pencil-monodromy-20261229/DirectionOne.lean) | [directionlean.log](./pencil-monodromy-20261229/directionlean.log) | 4 条。特殊方向重合的整数排除 |
+| [twofixed62.py](./pencil-monodromy-20261229/twofixed62.py) | [twofixed.log](./pencil-monodromy-20261229/twofixed.log) | 只固定两根时的次数与亏格 |
+| [DiskGenus.lean](./pencil-monodromy-20261229/DiskGenus.lean) | [disklean.log](./pencil-monodromy-20261229/disklean.log) | 5 条。平面分量、遗忘映射及轴界 |
+| [AffineBudget.lean](./pencil-monodromy-20261229/AffineBudget.lean) | [affinelean.log](./pencil-monodromy-20261229/affinelean.log) | 7 条。费用下降、接点及交数 |
+| [RiccatiCross.lean](./pencil-monodromy-20261229/RiccatiCross.lean) | [riccatilean.log](./pencil-monodromy-20261229/riccatilean.log) | 4 条。Riccati 交比微分 |
+| [projective62.py](./pencil-monodromy-20261229/projective62.py) | [projective.log](./pencil-monodromy-20261229/projective.log) | 五行矩阵、换元和特化反例 |
+| [RegularKernel.lean](./pencil-monodromy-20261229/RegularKernel.lean) | [regularlean.log](./pencil-monodromy-20261229/regularlean.log) | 3 条。固定子群和核的传递性 |
+
+第 10–60 卷实际递归重放的结论见下方补记。[replay62.py](./pencil-monodromy-20261229/replay62.py)的 `--previous` 会调用上卷的 `replay61.py --previous`。[previous.expected](./pencil-monodromy-20261229/previous.expected)是按已验证的上卷历史预期及本卷之前第 61 卷 `verify.log` 计算的预期摘要。此次从第 61 卷启动的原生递归在本段写入时仍在运行，不将其提前列为通过。默认递归入口不等于所有可选大型实验。
+
+[make_chapters.py](./pencil-monodromy-20261229/make_chapters.py)从 80 篇 Markdown 生成正文。以 XeLaTeX 编译[book.tex](./pencil-monodromy-20261229/book.tex)至目录稳定，[86 页论文](./pencil-monodromy-20261229/book.pdf)的 SHA-256 为 `f0ea8437918adc55afbe7b851b83791990a7c45c532b12b793449e32a760cdb3`。共 80 个正文章、160 个小节，已逐项核对对应页。定稿另抽看第 1、5、35、62、69、79、86 页，末三次编译无缺字、溢出、未定义命令或排版警告。
+
 ## 第六十一卷补记 · 第 10–60 卷实际递归重放完成
 
 在分支 `research/20261229-contracted-lines` 完成 `python -B research/axis-20261229/replay60.py --previous`。2026 年 12 月 29 日（UTC）确认退出码零。[真实输出](./terminal-covers-20261229/previous.log) 与[事先写入的预期输出](./terminal-covers-20261229/previous.expected) 逐字相同，按 UTF-8、LF 取 SHA-256 为 `040986b3b99ca52c61c42cb0d318931e78dbafd2d233ffd77c30b4c2a43420d4`。另读取实际输出中的各目标路径，分别计算日志摘要匹配。此前标注的未完成状态保留作历史断点。这里只确认默认验证链，未将所有可选计算纳入。第 61 卷本身的 `verify.py` 和默认 `replay61.py` 已分别运行，不能把分段执行描述成当时已执行了第 61 卷 `--previous` 整条命令。

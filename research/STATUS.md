@@ -1,5 +1,19 @@
 # 续研记录
 
+## 第六十二卷 · G3647 · 2026-12-29 UTC
+
+**未解决。** 在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 接续 `1a46a87`。[第 62 卷论文](./pencil-monodromy-20261229/book.pdf)共 80 章，两个主结论分别为[G3631](./pencil-monodromy-20261229/rationaldescent62.md)与[G3638](./pencil-monodromy-20261229/tworatios62.md)。完整手写论证已入库，尚待独立全文审查。
+
+| 项目 | 已取得的结果和限制 |
+|---|---|
+| 逆支与盘边 | [G3574](./pencil-monodromy-20261229/normalreach62.md)对每个中间域看盘边在盘外群中的正规闭包。[G3578](./pencil-monodromy-20261229/polyclosed62.md)处理所有目标多项式，有[G3580](./pencil-monodromy-20261229/secondroute62.md)–[G3582](./pencil-monodromy-20261229/matchgerm62.md)的首项复核。 |
+| 有理铅笔 | [G3584](./pencil-monodromy-20261229/primitivepencil62.md)先取相对代数闭的底参数。[G3594](./pencil-monodromy-20261229/euclidean62.md)、[G3608](./pencil-monodromy-20261229/tworemaining62.md)排除零、正亏量，[G3597](./pencil-monodromy-20261229/smallprofiles62.md)的五行由[G3620](./pencil-monodromy-20261229/threerows62.md)和[G3626](./pencil-monodromy-20261229/sphericalend62.md)排除。[G3627](./pencil-monodromy-20261229/noenumeration62.md)–[G3629](./pencil-monodromy-20261229/sixchart62.md)另走手算路径。 |
+| 中间边界 | [G3611](./pencil-monodromy-20261229/affinenormal62.md)–[G3615](./pencil-monodromy-20261229/simpleaxis62.md)从原边界链复核局部费用。[G3619](./pencil-monodromy-20261229/contactagain62.md)只用先前的多项式降域。[G3624](./pencil-monodromy-20261229/vanishing62.md)用消失定理复核旧卷的线性等价。 |
+| 一般代数根 | [G3633](./pencil-monodromy-20261229/smallmeridian62.md)–[G3638](./pencil-monodromy-20261229/tworatios62.md)由小支撑经线得到交比域必须二维。[G3639](./pencil-monodromy-20261229/riccati62.md)–[G3645](./pencil-monodromy-20261229/coordinate62.md)给 Riccati、矩阵、三项及源坐标推论。没有从这些条件推到一般可逆性。 |
+| 实测 | [本卷验证](./pencil-monodromy-20261229/verify.log)与[默认重放](./pencil-monodromy-20261229/replay.log)通过。第 10–60 卷默认递归链也已实际跑通，见[实际输出](./terminal-covers-20261229/previous.log)。 |
+
+下一轮保留任意中间域的底圈作用，按[G3647](./pencil-monodromy-20261229/limitations62.md)及[下一步](./NEXT_TASK.md) 接续。不得把有理铅笔的一元外层当作一般扩张必有的表示。
+
 ## 第六十一卷 · 2026-12-29 UTC
 
 **未解决。** 在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 接续 `4f486ab` 至 G3567。[中文论文](./terminal-covers-20261229/book.pdf)、[本卷核验](./terminal-covers-20261229/verify.log) 和 [重放](./terminal-covers-20261229/replay.log) 已保存。下表列出手写结论的适用范围。

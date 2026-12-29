@@ -1,5 +1,16 @@
 # 二维雅可比猜想研究
 
+## 第六十二卷后的接续指令
+
+只在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支和 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 继续，未经指令不合并。唯一持久化研究记录在本 GitHub 仓库。保留原有成果、全部历史和未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，不改动归档及其他项目。恢复只依赖仓库中的可核验断点。
+
+1. 先核实工作树、分支、最近可复核提交、PR 头、远端分支、标签、Releases 和同项目在途进程。读[状态](research/STATUS.md)、[命题依赖](research/PROOF_DEPENDENCIES.md)、[验证范围](research/VERIFICATION.md)、[下一步](research/NEXT_TASK.md)。区分早期未完成的历史记录与最新实际输出。
+2. 第 62 卷主文见[中文论文](research/pencil-monodromy-20261229/book.pdf)。从仓库根执行 `python -B research/pencil-monodromy-20261229/replay62.py`。`--previous` 先调用第 61 卷递归链，确认未在执行同一任务后再用。
+3. 路线 A 依[G3647](research/pencil-monodromy-20261229/limitations62.md)检查有限路径、底圈、局部补群、端图及有序根覆盖。[G3631](research/pencil-monodromy-20261229/rationaldescent62.md)尚待独立全文复核，引用它时标明依赖。
+4. 路线 B 先把[G3588](research/pencil-monodromy-20261229/orbitshape62.md)改写到任意中间域的底圈轨道上，保留多分量、同像、不同开根和高次伴随。不得假定盘内经线保持该分组。
+5. 路线 C 从[G3638](research/pencil-monodromy-20261229/tworatios62.md)至[G3646](research/pencil-monodromy-20261229/conjugatepairs62.md)研究交比域、任意目标导子与低秩坐标。没有证明非平凡扩张必会给低秩元素。
+6. 保存每轮的新推导、失败方案、源码和实际输出。维护九份入口和中文 ctexbook。精确计算、局部形式验证、依赖外部定理的手证和完整证明必须分开。禁止证明占位或引入未证公理。二维雅可比猜想仍未解决。
+
 ## 第六十一卷后的接续指令
 
 唯一持久化研究工作区为本 GitHub 仓库。依用户恢复口令只在 `work/checkout` 的 `research/20261229-contracted-lines` 分支及 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 接续，未经指令不合并。保留全部已有成果、提交与未跟踪的暂停记录，不重置、不清理、不覆盖用户改动。猜想未解决。

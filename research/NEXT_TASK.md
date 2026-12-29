@@ -1,5 +1,15 @@
 # 下一轮起点
 
+## G3647 后的起点 · 2026-12-29 UTC
+
+仅在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 当前分支接续，保留旧卷、暂停文件和未提交成果。先读[状态](./STATUS.md)、[依赖](./PROOF_DEPENDENCIES.md)、[验证](./VERIFICATION.md)，核对 `10d3129` 的[第 62 卷论文](./pencil-monodromy-20261229/book.pdf)及其后提交。从仓库根执行 `python -B research/pencil-monodromy-20261229/replay62.py` 可重放本卷。先核实上卷递归是否结束及有无更新，勿重复启动。
+
+1. **路线 A。** 对[G3647](./pencil-monodromy-20261229/limitations62.md)三个接口逐一独立检查。特别把[G3573](./pencil-monodromy-20261229/livetransport62.md)从盘边移动到有限单根的共轭路径与[G3588](./pencil-monodromy-20261229/orbitshape62.md)中每个不动标号的实际代表区分开。核实[G3613](./pencil-monodromy-20261229/virtualcircle62.md)–[G3614](./pencil-monodromy-20261229/smoothcover62.md)的有限局部覆盖和[G3624](./pencil-monodromy-20261229/vanishing62.md)的非约化限制。
+2. **路线 B。** 以[G3585](./pencil-monodromy-20261229/basecircle62.md)的 $H,K,B_0$ 为起点，取任意中间域。检验 $B_0$ 是否正规化 $K$ 并与 $H$ 交换。对每个 $\langle H,B_0\rangle$ 轨道先除底圈，再从[G3571](./pencil-monodromy-20261229/firstvariable62.md)的 $R(w)$ 构造商覆盖，保留基点和路径的选择。尝试令 G3588 的次数乘上该轨道的底圈长度，核对全部片数和 $K$ 的真实不动点数。绝不能先设 $K$ 保持底圈轨道。
+3. **路线 C。** 由[G3643](./pencil-monodromy-20261229/rankidentity62.md)的交比维数恒等式及[G3645](./pencil-monodromy-20261229/coordinate62.md)的全源坐标检验，研究是否存在强迫降秩的目标导子或源坐标。并在一般域扩张上寻找反例来界定所需的 Keller 条件。若仅在有限次数或特定支撑下有效，单独记录限制。
+
+第 63 卷可从 G3648 开始。结论须区分手证、明确外部输入、机器复算及仍未解决的问题。
+
 ## G3567 后的起点 · 2026-12-29 UTC
 
 在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 的 `research/20261229-contracted-lines` 上从最新已核实提交继续。保留暂停记录，先核对现有进程、[研究状态](./STATUS.md)、[依赖](./PROOF_DEPENDENCIES.md) 和[验证范围](./VERIFICATION.md)。从仓库根执行 `python -B research/terminal-covers-20261229/replay61.py`。检查历史链是否仍在运行，勿重复启动。
