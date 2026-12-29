@@ -1,0 +1,5 @@
+G3174, G3178: exact wedge sign, two linear equations and direct rational determinant
+G3174 homogeneous pairs n=2..12; G3177 finite orders 23417
+G3178: finite degree comparisons 66402
+G3179, G3180: finite power exceptions 3788 including P^2-(P/Q)^2 Q^2
+No claim that the degree computations decide arbitrary algebraic extensions.

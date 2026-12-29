@@ -1,0 +1,5 @@
+word 3 gghggh (2*D - w, D + w, D + w, 2*D - w)
+word 4 gghghgghgh (2*D - w, D + 2*w, D + 2*w, 2*D - w, 2*D - w, 2*D - w)
+word 4 gghgghhghh (2*D, 2*D, D + w, 2*D - w, 2*D - w, D + w)
+kernel projections 4 cases 347 extra parity cases 68
+kernel projections 6 cases 347 extra parity cases 0

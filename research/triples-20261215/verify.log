@@ -1,0 +1,538 @@
+Python 3.12.16 SymPy 1.14.0 mpmath 1.3.0 python-flint 0.9.0
+Running decic14.py
+boundary determinant, projection, ranks -13 28/13 [2, 3]
+b, labeled center histories, multiplicities 2 80 [2, 3, 3, 4, 4]
+delta, odd threshold, residual weight 17 25 30
+b, labeled center histories, multiplicities 3 1965 [1, 1, 2, 2, 3, 6]
+delta, odd threshold, residual weight 16 23 34
+G189c norm inequalities passed
+Running cert14.py
+G186 lattice profiles 4
+G187/188 shared-center identities passed
+G187/188 rational ranks at T^3 54 54
+G187 rational rank at T^2 84
+Running pencil14.py
+G195a: boundary graph, pencil and single axis verified
+G195c,e: Jacobian identities verified for arbitrary functions
+G195c-e: top coefficients, degree bounds and parity verified
+Running centers14.py
+G195f rank 3 before triples 3 after 2
+(((1, 1, 0, 0), (4, 1, 9, 21)), 6, ((2, 1, 1, 0, 0), (5, 4, 4, 3, 3), (0, 0, 0, 0, 0)))
+(((5, 1, 14, 33),), None, ((7, 5, 5, 3, 3), (0, 0, 0, 0, 0)))
+G195f rank 4 before triples 66 after 30
+(((1, 1, 0, 0), (4, 1, 8, 20)), 6, ((2, 1, 1, 0, 0, 0), (7, 2, 2, 3, 3, 1), (0, 0, 0, 0, 0, 0)))
+(((1, 2, 0, 0), (3, 1, 4, 10)), 5, ((2, 1, 1, 0, 0, 0), (5, 2, 1, 3, 2, 1), (0, -1, 0, 0, 1, 0)))
+Running graded14.py
+G196 pivots, eta quadratic and linear resultant checked
+G196 binomial exclusion: high recurrence and both tail bounds checked
+n 11 lambda 43 p 67 support (9, 8, 7, 6, 5, 1)
+weights (11, 9, 8, 7, 6, 5, 1) degree 57 matrix 2309 2110 rank 2110
+n 11 first 4 need 2 degree 57 sets 1
+n 11 lambda 43 p 67 support (9, 8, 7, 2, 1)
+weights (11, 9, 8, 7, 2, 1) degree 52 matrix 1490 1285 rank 1285
+n 11 lambda 43 p 67 support (9, 8, 7, 3, 1)
+weights (11, 9, 8, 7, 3, 1) degree 52 matrix 1054 887 rank 887
+n 11 lambda 43 p 67 support (9, 8, 7, 4, 1)
+weights (11, 9, 8, 7, 4, 1) degree 52 matrix 837 690 rank 690
+n 11 first 6 need 3 degree 52 sets 3
+n 11 lambda 43 p 67 support (9, 8, 3, 2, 1)
+weights (11, 9, 8, 3, 2, 1) degree 53 matrix 3133 2808 rank 2808
+n 11 lambda 43 p 67 support (9, 8, 4, 2, 1)
+weights (11, 9, 8, 4, 2, 1) degree 53 matrix 2491 2177 rank 2177
+n 11 lambda 43 p 67 support (9, 8, 5, 2, 1)
+weights (11, 9, 8, 5, 2, 1) degree 53 matrix 2112 1806 rank 1806
+n 11 lambda 43 p 67 support (9, 8, 6, 2, 1)
+weights (11, 9, 8, 6, 2, 1) degree 53 matrix 1860 1554 rank 1554
+n 11 lambda 43 p 67 support (9, 8, 4, 3, 1)
+weights (11, 9, 8, 4, 3, 1) degree 53 matrix 1763 1506 rank 1506
+n 11 lambda 43 p 67 support (9, 8, 5, 3, 1)
+weights (11, 9, 8, 5, 3, 1) degree 53 matrix 1493 1247 rank 1247
+n 11 lambda 43 p 67 support (9, 8, 6, 3, 1)
+weights (11, 9, 8, 6, 3, 1) degree 53 matrix 1314 1074 rank 1074
+n 11 lambda 43 p 67 support (9, 8, 5, 4, 1)
+weights (11, 9, 8, 5, 4, 1) degree 53 matrix 1186 969 rank 969
+n 11 lambda 43 p 67 support (9, 8, 6, 4, 1)
+weights (11, 9, 8, 6, 4, 1) degree 53 matrix 1043 833 rank 833
+n 11 first 7 need 4 degree 53 sets 9
+n 11 lambda 43 p 67 support (4, 3, 2, 1)
+weights (11, 4, 3, 2, 1) degree 48 matrix 1952 1809 rank 1809
+n 11 lambda 43 p 67 support (5, 3, 2, 1)
+weights (11, 5, 3, 2, 1) degree 48 matrix 1662 1495 rank 1495
+n 11 lambda 43 p 67 support (6, 3, 2, 1)
+weights (11, 6, 3, 2, 1) degree 48 matrix 1472 1289 rank 1289
+n 11 lambda 43 p 67 support (7, 3, 2, 1)
+weights (11, 7, 3, 2, 1) degree 48 matrix 1338 1139 rank 1139
+n 11 lambda 43 p 67 support (5, 4, 2, 1)
+weights (11, 5, 4, 2, 1) degree 48 matrix 1328 1160 rank 1160
+n 11 lambda 43 p 67 support (6, 4, 2, 1)
+weights (11, 6, 4, 2, 1) degree 48 matrix 1177 1007 rank 1007
+n 11 lambda 43 p 67 support (7, 4, 2, 1)
+weights (11, 7, 4, 2, 1) degree 48 matrix 1068 884 rank 884
+n 11 lambda 43 p 67 support (6, 5, 2, 1)
+weights (11, 6, 5, 2, 1) degree 48 matrix 998 825 rank 825
+n 11 lambda 43 p 67 support (7, 5, 2, 1)
+weights (11, 7, 5, 2, 1) degree 48 matrix 906 729 rank 729
+n 11 lambda 43 p 67 support (7, 6, 2, 1)
+weights (11, 7, 6, 2, 1) degree 48 matrix 801 628 rank 628
+n 11 lambda 43 p 67 support (5, 4, 3, 1)
+weights (11, 5, 4, 3, 1) degree 48 matrix 943 799 rank 799
+n 11 lambda 43 p 67 support (6, 4, 3, 1)
+weights (11, 6, 4, 3, 1) degree 48 matrix 833 689 rank 689
+n 11 lambda 43 p 67 support (7, 4, 3, 1)
+weights (11, 7, 4, 3, 1) degree 48 matrix 757 608 rank 608
+n 11 lambda 43 p 67 support (6, 5, 3, 1)
+weights (11, 6, 5, 3, 1) degree 48 matrix 707 569 rank 569
+n 11 lambda 43 p 67 support (7, 5, 3, 1)
+weights (11, 7, 5, 3, 1) degree 48 matrix 642 502 rank 502
+n 11 lambda 43 p 67 support (7, 6, 3, 1)
+weights (11, 7, 6, 3, 1) degree 48 matrix 566 433 rank 433
+n 11 lambda 43 p 67 support (6, 5, 4, 1)
+weights (11, 6, 5, 4, 1) degree 48 matrix 563 440 rank 440
+n 11 lambda 43 p 67 support (7, 5, 4, 1)
+weights (11, 7, 5, 4, 1) degree 48 matrix 511 389 rank 389
+n 11 lambda 43 p 67 support (7, 6, 4, 1)
+weights (11, 7, 6, 4, 1) degree 48 matrix 451 335 rank 335
+n 11 first 9 need 5 degree 48 sets 19
+n 27 lambda 19 p 127 support (12, 11, 10, 9, 8, 3, 2, 1)
+weights (12, 11, 10, 9, 8, 3, 2, 1) degree 40 matrix 2277 1899 rank 1899
+n 27 lambda 59 p 127 support (12, 11, 10, 9, 8, 3, 2, 1)
+weights (12, 11, 10, 9, 8, 3, 2, 1) degree 40 matrix 2277 1899 rank 1899
+n 27 lambda 19 p 127 support (12, 11, 10, 9, 8, 4, 2, 1)
+weights (12, 11, 10, 9, 8, 4, 2, 1) degree 40 matrix 1848 1513 rank 1513
+n 27 lambda 59 p 127 support (12, 11, 10, 9, 8, 4, 2, 1)
+weights (12, 11, 10, 9, 8, 4, 2, 1) degree 40 matrix 1848 1513 rank 1513
+n 27 lambda 19 p 127 support (12, 11, 10, 9, 8, 5, 2, 1)
+weights (12, 11, 10, 9, 8, 5, 2, 1) degree 40 matrix 1591 1263 rank 1263
+n 27 lambda 59 p 127 support (12, 11, 10, 9, 8, 5, 2, 1)
+weights (12, 11, 10, 9, 8, 5, 2, 1) degree 40 matrix 1591 1263 rank 1263
+n 27 lambda 19 p 127 support (12, 11, 10, 9, 8, 4, 3, 1)
+weights (12, 11, 10, 9, 8, 4, 3, 1) degree 40 matrix 1330 1055 rank 1055
+n 27 lambda 59 p 127 support (12, 11, 10, 9, 8, 4, 3, 1)
+weights (12, 11, 10, 9, 8, 4, 3, 1) degree 40 matrix 1330 1055 rank 1055
+n 27 lambda 19 p 127 support (12, 11, 10, 9, 8, 5, 3, 1)
+weights (12, 11, 10, 9, 8, 5, 3, 1) degree 40 matrix 1146 885 rank 885
+n 27 lambda 59 p 127 support (12, 11, 10, 9, 8, 5, 3, 1)
+weights (12, 11, 10, 9, 8, 5, 3, 1) degree 40 matrix 1146 885 rank 885
+n 27 lambda 19 p 127 support (12, 11, 10, 9, 8, 5, 4, 1)
+weights (12, 11, 10, 9, 8, 5, 4, 1) degree 40 matrix 927 700 rank 700
+n 27 lambda 59 p 127 support (12, 11, 10, 9, 8, 5, 4, 1)
+weights (12, 11, 10, 9, 8, 5, 4, 1) degree 40 matrix 927 700 rank 700
+n 27 lambda 19 p 127 support (12, 11, 10, 9, 8, 4, 3, 2)
+weights (12, 11, 10, 9, 8, 4, 3, 2) degree 40 matrix 724 569 rank 569
+n 27 lambda 59 p 127 support (12, 11, 10, 9, 8, 4, 3, 2)
+weights (12, 11, 10, 9, 8, 4, 3, 2) degree 40 matrix 724 569 rank 569
+n 27 lambda 19 p 127 support (12, 11, 10, 9, 8, 5, 3, 2)
+weights (12, 11, 10, 9, 8, 5, 3, 2) degree 40 matrix 621 468 rank 468
+n 27 lambda 59 p 127 support (12, 11, 10, 9, 8, 5, 3, 2)
+weights (12, 11, 10, 9, 8, 5, 3, 2) degree 40 matrix 621 468 rank 468
+n 27 lambda 19 p 127 support (12, 11, 10, 9, 8, 5, 4, 2)
+weights (12, 11, 10, 9, 8, 5, 4, 2) degree 40 matrix 505 384 rank 384
+n 27 lambda 59 p 127 support (12, 11, 10, 9, 8, 5, 4, 2)
+weights (12, 11, 10, 9, 8, 5, 4, 2) degree 40 matrix 505 384 rank 384
+n 27 first 7 need 4 degree 40 sets 9
+n 27 lambda 19 p 127 support (12, 11, 10, 4, 3, 2, 1)
+weights (12, 11, 10, 4, 3, 2, 1) degree 40 matrix 2818 2077 rank 2077
+n 27 lambda 59 p 127 support (12, 11, 10, 4, 3, 2, 1)
+weights (12, 11, 10, 4, 3, 2, 1) degree 40 matrix 2818 2077 rank 2077
+n 27 lambda 19 p 127 support (12, 11, 10, 5, 3, 2, 1)
+weights (12, 11, 10, 5, 3, 2, 1) degree 40 matrix 2426 1739 rank 1739
+n 27 lambda 59 p 127 support (12, 11, 10, 5, 3, 2, 1)
+weights (12, 11, 10, 5, 3, 2, 1) degree 40 matrix 2426 1739 rank 1739
+n 27 lambda 19 p 127 support (12, 11, 10, 6, 3, 2, 1)
+weights (12, 11, 10, 6, 3, 2, 1) degree 40 matrix 2172 1520 rank 1520
+n 27 lambda 59 p 127 support (12, 11, 10, 6, 3, 2, 1)
+weights (12, 11, 10, 6, 3, 2, 1) degree 40 matrix 2172 1520 rank 1520
+n 27 lambda 19 p 127 support (12, 11, 10, 7, 3, 2, 1)
+weights (12, 11, 10, 7, 3, 2, 1) degree 40 matrix 1994 1362 rank 1362
+n 27 lambda 59 p 127 support (12, 11, 10, 7, 3, 2, 1)
+weights (12, 11, 10, 7, 3, 2, 1) degree 40 matrix 1994 1362 rank 1362
+n 27 lambda 19 p 127 support (12, 11, 10, 5, 4, 2, 1)
+weights (12, 11, 10, 5, 4, 2, 1) degree 40 matrix 1963 1373 rank 1373
+n 27 lambda 59 p 127 support (12, 11, 10, 5, 4, 2, 1)
+weights (12, 11, 10, 5, 4, 2, 1) degree 40 matrix 1963 1373 rank 1373
+n 27 lambda 19 p 127 support (12, 11, 10, 6, 4, 2, 1)
+weights (12, 11, 10, 6, 4, 2, 1) degree 40 matrix 1760 1220 rank 1220
+n 27 lambda 59 p 127 support (12, 11, 10, 6, 4, 2, 1)
+weights (12, 11, 10, 6, 4, 2, 1) degree 40 matrix 1760 1220 rank 1220
+n 27 lambda 19 p 127 support (12, 11, 10, 7, 4, 2, 1)
+weights (12, 11, 10, 7, 4, 2, 1) degree 40 matrix 1612 1076 rank 1076
+n 27 lambda 59 p 127 support (12, 11, 10, 7, 4, 2, 1)
+weights (12, 11, 10, 7, 4, 2, 1) degree 40 matrix 1612 1076 rank 1076
+n 27 lambda 19 p 127 support (12, 11, 10, 6, 5, 2, 1)
+weights (12, 11, 10, 6, 5, 2, 1) degree 40 matrix 1509 1004 rank 1004
+n 27 lambda 59 p 127 support (12, 11, 10, 6, 5, 2, 1)
+weights (12, 11, 10, 6, 5, 2, 1) degree 40 matrix 1509 1004 rank 1004
+n 27 lambda 19 p 127 support (12, 11, 10, 7, 5, 2, 1)
+weights (12, 11, 10, 7, 5, 2, 1) degree 40 matrix 1384 897 rank 897
+n 27 lambda 59 p 127 support (12, 11, 10, 7, 5, 2, 1)
+weights (12, 11, 10, 7, 5, 2, 1) degree 40 matrix 1384 897 rank 897
+n 27 lambda 19 p 127 support (12, 11, 10, 5, 4, 3, 1)
+weights (12, 11, 10, 5, 4, 3, 1) degree 40 matrix 1411 958 rank 958
+n 27 lambda 59 p 127 support (12, 11, 10, 5, 4, 3, 1)
+weights (12, 11, 10, 5, 4, 3, 1) degree 40 matrix 1411 958 rank 958
+n 27 lambda 19 p 127 support (12, 11, 10, 6, 4, 3, 1)
+weights (12, 11, 10, 6, 4, 3, 1) degree 40 matrix 1261 838 rank 838
+n 27 lambda 59 p 127 support (12, 11, 10, 6, 4, 3, 1)
+weights (12, 11, 10, 6, 4, 3, 1) degree 40 matrix 1261 838 rank 838
+n 27 lambda 19 p 127 support (12, 11, 10, 7, 4, 3, 1)
+weights (12, 11, 10, 7, 4, 3, 1) degree 40 matrix 1157 749 rank 749
+n 27 lambda 59 p 127 support (12, 11, 10, 7, 4, 3, 1)
+weights (12, 11, 10, 7, 4, 3, 1) degree 40 matrix 1157 749 rank 749
+n 27 lambda 19 p 127 support (12, 11, 10, 6, 5, 3, 1)
+weights (12, 11, 10, 6, 5, 3, 1) degree 40 matrix 1083 699 rank 699
+n 27 lambda 59 p 127 support (12, 11, 10, 6, 5, 3, 1)
+weights (12, 11, 10, 6, 5, 3, 1) degree 40 matrix 1083 699 rank 699
+n 27 lambda 19 p 127 support (12, 11, 10, 7, 5, 3, 1)
+weights (12, 11, 10, 7, 5, 3, 1) degree 40 matrix 993 627 rank 627
+n 27 lambda 59 p 127 support (12, 11, 10, 7, 5, 3, 1)
+weights (12, 11, 10, 7, 5, 3, 1) degree 40 matrix 993 627 rank 627
+n 27 lambda 19 p 127 support (12, 11, 10, 6, 5, 4, 1)
+weights (12, 11, 10, 6, 5, 4, 1) degree 40 matrix 874 552 rank 552
+n 27 lambda 59 p 127 support (12, 11, 10, 6, 5, 4, 1)
+weights (12, 11, 10, 6, 5, 4, 1) degree 40 matrix 874 552 rank 552
+n 27 lambda 19 p 127 support (12, 11, 10, 7, 5, 4, 1)
+weights (12, 11, 10, 7, 5, 4, 1) degree 40 matrix 801 493 rank 493
+n 27 lambda 59 p 127 support (12, 11, 10, 7, 5, 4, 1)
+weights (12, 11, 10, 7, 5, 4, 1) degree 40 matrix 801 493 rank 493
+n 27 lambda 19 p 127 support (12, 11, 10, 5, 4, 3, 2)
+weights (12, 11, 10, 5, 4, 3, 2) degree 40 matrix 764 508 rank 508
+n 27 lambda 59 p 127 support (12, 11, 10, 5, 4, 3, 2)
+weights (12, 11, 10, 5, 4, 3, 2) degree 40 matrix 764 508 rank 508
+n 27 lambda 19 p 127 support (12, 11, 10, 6, 4, 3, 2)
+weights (12, 11, 10, 6, 4, 3, 2) degree 40 matrix 687 465 rank 465
+n 27 lambda 59 p 127 support (12, 11, 10, 6, 4, 3, 2)
+weights (12, 11, 10, 6, 4, 3, 2) degree 40 matrix 687 465 rank 465
+n 27 lambda 19 p 127 support (12, 11, 10, 7, 4, 3, 2)
+weights (12, 11, 10, 7, 4, 3, 2) degree 40 matrix 626 398 rank 398
+n 27 lambda 59 p 127 support (12, 11, 10, 7, 4, 3, 2)
+weights (12, 11, 10, 7, 4, 3, 2) degree 40 matrix 626 398 rank 398
+n 27 lambda 19 p 127 support (12, 11, 10, 6, 5, 3, 2)
+weights (12, 11, 10, 6, 5, 3, 2) degree 40 matrix 586 369 rank 369
+n 27 lambda 59 p 127 support (12, 11, 10, 6, 5, 3, 2)
+weights (12, 11, 10, 6, 5, 3, 2) degree 40 matrix 586 369 rank 369
+n 27 lambda 19 p 127 support (12, 11, 10, 7, 5, 3, 2)
+weights (12, 11, 10, 7, 5, 3, 2) degree 40 matrix 536 329 rank 329
+n 27 lambda 59 p 127 support (12, 11, 10, 7, 5, 3, 2)
+weights (12, 11, 10, 7, 5, 3, 2) degree 40 matrix 536 329 rank 329
+n 27 lambda 19 p 127 support (12, 11, 10, 6, 5, 4, 2)
+weights (12, 11, 10, 6, 5, 4, 2) degree 40 matrix 478 318 rank 318
+n 27 lambda 59 p 127 support (12, 11, 10, 6, 5, 4, 2)
+weights (12, 11, 10, 6, 5, 4, 2) degree 40 matrix 478 318 rank 318
+n 27 lambda 19 p 127 support (12, 11, 10, 7, 5, 4, 2)
+weights (12, 11, 10, 7, 5, 4, 2) degree 40 matrix 434 264 rank 264
+n 27 lambda 59 p 127 support (12, 11, 10, 7, 5, 4, 2)
+weights (12, 11, 10, 7, 5, 4, 2) degree 40 matrix 434 264 rank 264
+n 27 first 9 need 5 degree 40 sets 23
+n 27 lambda 19 p 127 support (12, 5, 4, 3, 2, 1)
+weights (12, 5, 4, 3, 2, 1) degree 38 matrix 2536 1968 rank 1968
+n 27 lambda 59 p 127 support (12, 5, 4, 3, 2, 1)
+weights (12, 5, 4, 3, 2, 1) degree 38 matrix 2536 1968 rank 1968
+n 27 lambda 19 p 127 support (12, 6, 4, 3, 2, 1)
+weights (12, 6, 4, 3, 2, 1) degree 38 matrix 2280 1724 rank 1724
+n 27 lambda 59 p 127 support (12, 6, 4, 3, 2, 1)
+weights (12, 6, 4, 3, 2, 1) degree 38 matrix 2280 1724 rank 1724
+n 27 lambda 19 p 127 support (12, 7, 4, 3, 2, 1)
+weights (12, 7, 4, 3, 2, 1) degree 38 matrix 2099 1540 rank 1540
+n 27 lambda 59 p 127 support (12, 7, 4, 3, 2, 1)
+weights (12, 7, 4, 3, 2, 1) degree 38 matrix 2099 1540 rank 1540
+n 27 lambda 19 p 127 support (12, 8, 4, 3, 2, 1)
+weights (12, 8, 4, 3, 2, 1) degree 38 matrix 1971 1413 rank 1413
+n 27 lambda 59 p 127 support (12, 8, 4, 3, 2, 1)
+weights (12, 8, 4, 3, 2, 1) degree 38 matrix 1971 1413 rank 1413
+n 27 lambda 19 p 127 support (12, 9, 4, 3, 2, 1)
+weights (12, 9, 4, 3, 2, 1) degree 38 matrix 1873 1306 rank 1306
+n 27 lambda 59 p 127 support (12, 9, 4, 3, 2, 1)
+weights (12, 9, 4, 3, 2, 1) degree 38 matrix 1873 1306 rank 1306
+n 27 lambda 19 p 127 support (12, 6, 5, 3, 2, 1)
+weights (12, 6, 5, 3, 2, 1) degree 38 matrix 1967 1439 rank 1439
+n 27 lambda 59 p 127 support (12, 6, 5, 3, 2, 1)
+weights (12, 6, 5, 3, 2, 1) degree 38 matrix 1967 1439 rank 1439
+n 27 lambda 19 p 127 support (12, 7, 5, 3, 2, 1)
+weights (12, 7, 5, 3, 2, 1) degree 38 matrix 1811 1289 rank 1289
+n 27 lambda 59 p 127 support (12, 7, 5, 3, 2, 1)
+weights (12, 7, 5, 3, 2, 1) degree 38 matrix 1811 1289 rank 1289
+n 27 lambda 19 p 127 support (12, 8, 5, 3, 2, 1)
+weights (12, 8, 5, 3, 2, 1) degree 38 matrix 1698 1179 rank 1179
+n 27 lambda 59 p 127 support (12, 8, 5, 3, 2, 1)
+weights (12, 8, 5, 3, 2, 1) degree 38 matrix 1698 1179 rank 1179
+n 27 lambda 19 p 127 support (12, 9, 5, 3, 2, 1)
+weights (12, 9, 5, 3, 2, 1) degree 38 matrix 1614 1093 rank 1093
+n 27 lambda 59 p 127 support (12, 9, 5, 3, 2, 1)
+weights (12, 9, 5, 3, 2, 1) degree 38 matrix 1614 1093 rank 1093
+n 27 lambda 19 p 127 support (12, 7, 6, 3, 2, 1)
+weights (12, 7, 6, 3, 2, 1) degree 38 matrix 1624 1123 rank 1123
+n 27 lambda 59 p 127 support (12, 7, 6, 3, 2, 1)
+weights (12, 7, 6, 3, 2, 1) degree 38 matrix 1624 1123 rank 1123
+n 27 lambda 19 p 127 support (12, 8, 6, 3, 2, 1)
+weights (12, 8, 6, 3, 2, 1) degree 38 matrix 1523 1032 rank 1032
+n 27 lambda 59 p 127 support (12, 8, 6, 3, 2, 1)
+weights (12, 8, 6, 3, 2, 1) degree 38 matrix 1523 1032 rank 1032
+n 27 lambda 19 p 127 support (12, 9, 6, 3, 2, 1)
+weights (12, 9, 6, 3, 2, 1) degree 38 matrix 1447 949 rank 949
+n 27 lambda 59 p 127 support (12, 9, 6, 3, 2, 1)
+weights (12, 9, 6, 3, 2, 1) degree 38 matrix 1447 949 rank 949
+n 27 lambda 19 p 127 support (12, 8, 7, 3, 2, 1)
+weights (12, 8, 7, 3, 2, 1) degree 38 matrix 1399 920 rank 920
+n 27 lambda 59 p 127 support (12, 8, 7, 3, 2, 1)
+weights (12, 8, 7, 3, 2, 1) degree 38 matrix 1399 920 rank 920
+n 27 lambda 19 p 127 support (12, 9, 7, 3, 2, 1)
+weights (12, 9, 7, 3, 2, 1) degree 38 matrix 1328 851 rank 851
+n 27 lambda 59 p 127 support (12, 9, 7, 3, 2, 1)
+weights (12, 9, 7, 3, 2, 1) degree 38 matrix 1328 851 rank 851
+n 27 lambda 19 p 127 support (12, 6, 5, 4, 2, 1)
+weights (12, 6, 5, 4, 2, 1) degree 38 matrix 1596 1140 rank 1140
+n 27 lambda 59 p 127 support (12, 6, 5, 4, 2, 1)
+weights (12, 6, 5, 4, 2, 1) degree 38 matrix 1596 1140 rank 1140
+n 27 lambda 19 p 127 support (12, 7, 5, 4, 2, 1)
+weights (12, 7, 5, 4, 2, 1) degree 38 matrix 1467 1014 rank 1014
+n 27 lambda 59 p 127 support (12, 7, 5, 4, 2, 1)
+weights (12, 7, 5, 4, 2, 1) degree 38 matrix 1467 1014 rank 1014
+n 27 lambda 19 p 127 support (12, 8, 5, 4, 2, 1)
+weights (12, 8, 5, 4, 2, 1) degree 38 matrix 1376 933 rank 933
+n 27 lambda 59 p 127 support (12, 8, 5, 4, 2, 1)
+weights (12, 8, 5, 4, 2, 1) degree 38 matrix 1376 933 rank 933
+n 27 lambda 19 p 127 support (12, 9, 5, 4, 2, 1)
+weights (12, 9, 5, 4, 2, 1) degree 38 matrix 1306 860 rank 860
+n 27 lambda 59 p 127 support (12, 9, 5, 4, 2, 1)
+weights (12, 9, 5, 4, 2, 1) degree 38 matrix 1306 860 rank 860
+n 27 lambda 19 p 127 support (12, 7, 6, 4, 2, 1)
+weights (12, 7, 6, 4, 2, 1) degree 38 matrix 1316 893 rank 893
+n 27 lambda 59 p 127 support (12, 7, 6, 4, 2, 1)
+weights (12, 7, 6, 4, 2, 1) degree 38 matrix 1316 893 rank 893
+n 27 lambda 19 p 127 support (12, 8, 6, 4, 2, 1)
+weights (12, 8, 6, 4, 2, 1) degree 38 matrix 1237 843 rank 843
+n 27 lambda 59 p 127 support (12, 8, 6, 4, 2, 1)
+weights (12, 8, 6, 4, 2, 1) degree 38 matrix 1237 843 rank 843
+n 27 lambda 19 p 127 support (12, 9, 6, 4, 2, 1)
+weights (12, 9, 6, 4, 2, 1) degree 38 matrix 1171 758 rank 758
+n 27 lambda 59 p 127 support (12, 9, 6, 4, 2, 1)
+weights (12, 9, 6, 4, 2, 1) degree 38 matrix 1171 758 rank 758
+n 27 lambda 19 p 127 support (12, 8, 7, 4, 2, 1)
+weights (12, 8, 7, 4, 2, 1) degree 38 matrix 1133 728 rank 728
+n 27 lambda 59 p 127 support (12, 8, 7, 4, 2, 1)
+weights (12, 8, 7, 4, 2, 1) degree 38 matrix 1133 728 rank 728
+n 27 lambda 19 p 127 support (12, 9, 7, 4, 2, 1)
+weights (12, 9, 7, 4, 2, 1) degree 38 matrix 1073 670 rank 670
+n 27 lambda 59 p 127 support (12, 9, 7, 4, 2, 1)
+weights (12, 9, 7, 4, 2, 1) degree 38 matrix 1073 670 rank 670
+n 27 lambda 19 p 127 support (12, 7, 6, 5, 2, 1)
+weights (12, 7, 6, 5, 2, 1) degree 38 matrix 1131 740 rank 740
+n 27 lambda 59 p 127 support (12, 7, 6, 5, 2, 1)
+weights (12, 7, 6, 5, 2, 1) degree 38 matrix 1131 740 rank 740
+n 27 lambda 19 p 127 support (12, 8, 6, 5, 2, 1)
+weights (12, 8, 6, 5, 2, 1) degree 38 matrix 1060 680 rank 680
+n 27 lambda 59 p 127 support (12, 8, 6, 5, 2, 1)
+weights (12, 8, 6, 5, 2, 1) degree 38 matrix 1060 680 rank 680
+n 27 lambda 19 p 127 support (12, 9, 6, 5, 2, 1)
+weights (12, 9, 6, 5, 2, 1) degree 38 matrix 1005 626 rank 626
+n 27 lambda 59 p 127 support (12, 9, 6, 5, 2, 1)
+weights (12, 9, 6, 5, 2, 1) degree 38 matrix 1005 626 rank 626
+n 27 lambda 19 p 127 support (12, 8, 7, 5, 2, 1)
+weights (12, 8, 7, 5, 2, 1) degree 38 matrix 973 604 rank 604
+n 27 lambda 59 p 127 support (12, 8, 7, 5, 2, 1)
+weights (12, 8, 7, 5, 2, 1) degree 38 matrix 973 604 rank 604
+n 27 lambda 19 p 127 support (12, 9, 7, 5, 2, 1)
+weights (12, 9, 7, 5, 2, 1) degree 38 matrix 922 559 rank 559
+n 27 lambda 59 p 127 support (12, 9, 7, 5, 2, 1)
+weights (12, 9, 7, 5, 2, 1) degree 38 matrix 922 559 rank 559
+n 27 lambda 19 p 127 support (12, 6, 5, 4, 3, 1)
+weights (12, 6, 5, 4, 3, 1) degree 38 matrix 1150 787 rank 787
+n 27 lambda 59 p 127 support (12, 6, 5, 4, 3, 1)
+weights (12, 6, 5, 4, 3, 1) degree 38 matrix 1150 787 rank 787
+n 27 lambda 19 p 127 support (12, 7, 5, 4, 3, 1)
+weights (12, 7, 5, 4, 3, 1) degree 38 matrix 1057 706 rank 706
+n 27 lambda 59 p 127 support (12, 7, 5, 4, 3, 1)
+weights (12, 7, 5, 4, 3, 1) degree 38 matrix 1057 706 rank 706
+n 27 lambda 19 p 127 support (12, 8, 5, 4, 3, 1)
+weights (12, 8, 5, 4, 3, 1) degree 38 matrix 990 644 rank 644
+n 27 lambda 59 p 127 support (12, 8, 5, 4, 3, 1)
+weights (12, 8, 5, 4, 3, 1) degree 38 matrix 990 644 rank 644
+n 27 lambda 19 p 127 support (12, 9, 5, 4, 3, 1)
+weights (12, 9, 5, 4, 3, 1) degree 38 matrix 940 597 rank 597
+n 27 lambda 59 p 127 support (12, 9, 5, 4, 3, 1)
+weights (12, 9, 5, 4, 3, 1) degree 38 matrix 940 597 rank 597
+n 27 lambda 19 p 127 support (12, 7, 6, 4, 3, 1)
+weights (12, 7, 6, 4, 3, 1) degree 38 matrix 946 614 rank 614
+n 27 lambda 59 p 127 support (12, 7, 6, 4, 3, 1)
+weights (12, 7, 6, 4, 3, 1) degree 38 matrix 946 614 rank 614
+n 27 lambda 19 p 127 support (12, 8, 6, 4, 3, 1)
+weights (12, 8, 6, 4, 3, 1) degree 38 matrix 887 561 rank 561
+n 27 lambda 59 p 127 support (12, 8, 6, 4, 3, 1)
+weights (12, 8, 6, 4, 3, 1) degree 38 matrix 887 561 rank 561
+n 27 lambda 19 p 127 support (12, 9, 6, 4, 3, 1)
+weights (12, 9, 6, 4, 3, 1) degree 38 matrix 841 512 rank 512
+n 27 lambda 59 p 127 support (12, 9, 6, 4, 3, 1)
+weights (12, 9, 6, 4, 3, 1) degree 38 matrix 841 512 rank 512
+n 27 lambda 19 p 127 support (12, 8, 7, 4, 3, 1)
+weights (12, 8, 7, 4, 3, 1) degree 38 matrix 814 501 rank 501
+n 27 lambda 59 p 127 support (12, 8, 7, 4, 3, 1)
+weights (12, 8, 7, 4, 3, 1) degree 38 matrix 814 501 rank 501
+n 27 lambda 19 p 127 support (12, 9, 7, 4, 3, 1)
+weights (12, 9, 7, 4, 3, 1) degree 38 matrix 771 464 rank 464
+n 27 lambda 59 p 127 support (12, 9, 7, 4, 3, 1)
+weights (12, 9, 7, 4, 3, 1) degree 38 matrix 771 464 rank 464
+n 27 lambda 19 p 127 support (12, 7, 6, 5, 3, 1)
+weights (12, 7, 6, 5, 3, 1) degree 38 matrix 814 513 rank 513
+n 27 lambda 59 p 127 support (12, 7, 6, 5, 3, 1)
+weights (12, 7, 6, 5, 3, 1) degree 38 matrix 814 513 rank 513
+n 27 lambda 19 p 127 support (12, 8, 6, 5, 3, 1)
+weights (12, 8, 6, 5, 3, 1) degree 38 matrix 762 470 rank 470
+n 27 lambda 59 p 127 support (12, 8, 6, 5, 3, 1)
+weights (12, 8, 6, 5, 3, 1) degree 38 matrix 762 470 rank 470
+n 27 lambda 19 p 127 support (12, 9, 6, 5, 3, 1)
+weights (12, 9, 6, 5, 3, 1) degree 38 matrix 724 430 rank 430
+n 27 lambda 59 p 127 support (12, 9, 6, 5, 3, 1)
+weights (12, 9, 6, 5, 3, 1) degree 38 matrix 724 430 rank 430
+n 27 lambda 19 p 127 support (12, 8, 7, 5, 3, 1)
+weights (12, 8, 7, 5, 3, 1) degree 38 matrix 699 420 rank 420
+n 27 lambda 59 p 127 support (12, 8, 7, 5, 3, 1)
+weights (12, 8, 7, 5, 3, 1) degree 38 matrix 699 420 rank 420
+n 27 lambda 19 p 127 support (12, 9, 7, 5, 3, 1)
+weights (12, 9, 7, 5, 3, 1) degree 38 matrix 663 388 rank 388
+n 27 lambda 59 p 127 support (12, 9, 7, 5, 3, 1)
+weights (12, 9, 7, 5, 3, 1) degree 38 matrix 663 388 rank 388
+n 27 lambda 19 p 127 support (12, 7, 6, 5, 4, 1)
+weights (12, 7, 6, 5, 4, 1) degree 38 matrix 657 404 rank 404
+n 27 lambda 59 p 127 support (12, 7, 6, 5, 4, 1)
+weights (12, 7, 6, 5, 4, 1) degree 38 matrix 657 404 rank 404
+n 27 lambda 19 p 127 support (12, 8, 6, 5, 4, 1)
+weights (12, 8, 6, 5, 4, 1) degree 38 matrix 615 371 rank 371
+n 27 lambda 59 p 127 support (12, 8, 6, 5, 4, 1)
+weights (12, 8, 6, 5, 4, 1) degree 38 matrix 615 371 rank 371
+n 27 lambda 19 p 127 support (12, 9, 6, 5, 4, 1)
+weights (12, 9, 6, 5, 4, 1) degree 38 matrix 583 341 rank 341
+n 27 lambda 59 p 127 support (12, 9, 6, 5, 4, 1)
+weights (12, 9, 6, 5, 4, 1) degree 38 matrix 583 341 rank 341
+n 27 lambda 19 p 127 support (12, 8, 7, 5, 4, 1)
+weights (12, 8, 7, 5, 4, 1) degree 38 matrix 564 328 rank 328
+n 27 lambda 59 p 127 support (12, 8, 7, 5, 4, 1)
+weights (12, 8, 7, 5, 4, 1) degree 38 matrix 564 328 rank 328
+n 27 lambda 19 p 127 support (12, 9, 7, 5, 4, 1)
+weights (12, 9, 7, 5, 4, 1) degree 38 matrix 534 305 rank 305
+n 27 lambda 59 p 127 support (12, 9, 7, 5, 4, 1)
+weights (12, 9, 7, 5, 4, 1) degree 38 matrix 534 305 rank 305
+n 27 lambda 19 p 127 support (12, 6, 5, 4, 3, 2)
+weights (12, 6, 5, 4, 3, 2) degree 38 matrix 626 424 rank 424
+n 27 lambda 59 p 127 support (12, 6, 5, 4, 3, 2)
+weights (12, 6, 5, 4, 3, 2) degree 38 matrix 626 424 rank 424
+n 27 lambda 19 p 127 support (12, 7, 5, 4, 3, 2)
+weights (12, 7, 5, 4, 3, 2) degree 38 matrix 573 372 rank 372
+n 27 lambda 59 p 127 support (12, 7, 5, 4, 3, 2)
+weights (12, 7, 5, 4, 3, 2) degree 38 matrix 573 372 rank 372
+n 27 lambda 19 p 127 support (12, 8, 5, 4, 3, 2)
+weights (12, 8, 5, 4, 3, 2) degree 38 matrix 538 345 rank 345
+n 27 lambda 59 p 127 support (12, 8, 5, 4, 3, 2)
+weights (12, 8, 5, 4, 3, 2) degree 38 matrix 538 345 rank 345
+n 27 lambda 19 p 127 support (12, 9, 5, 4, 3, 2)
+weights (12, 9, 5, 4, 3, 2) degree 38 matrix 509 315 rank 315
+n 27 lambda 59 p 127 support (12, 9, 5, 4, 3, 2)
+weights (12, 9, 5, 4, 3, 2) degree 38 matrix 509 315 rank 315
+n 27 lambda 19 p 127 support (12, 7, 6, 4, 3, 2)
+weights (12, 7, 6, 4, 3, 2) degree 38 matrix 515 332 rank 332
+n 27 lambda 59 p 127 support (12, 7, 6, 4, 3, 2)
+weights (12, 7, 6, 4, 3, 2) degree 38 matrix 515 332 rank 332
+n 27 lambda 19 p 127 support (12, 8, 6, 4, 3, 2)
+weights (12, 8, 6, 4, 3, 2) degree 38 matrix 487 334 rank 334
+n 27 lambda 59 p 127 support (12, 8, 6, 4, 3, 2)
+weights (12, 8, 6, 4, 3, 2) degree 38 matrix 487 334 rank 334
+n 27 lambda 19 p 127 support (12, 9, 6, 4, 3, 2)
+weights (12, 9, 6, 4, 3, 2) degree 38 matrix 459 280 rank 280
+n 27 lambda 59 p 127 support (12, 9, 6, 4, 3, 2)
+weights (12, 9, 6, 4, 3, 2) degree 38 matrix 459 280 rank 280
+n 27 lambda 19 p 127 support (12, 8, 7, 4, 3, 2)
+weights (12, 8, 7, 4, 3, 2) degree 38 matrix 442 272 rank 272
+n 27 lambda 59 p 127 support (12, 8, 7, 4, 3, 2)
+weights (12, 8, 7, 4, 3, 2) degree 38 matrix 442 272 rank 272
+n 27 lambda 19 p 127 support (12, 9, 7, 4, 3, 2)
+weights (12, 9, 7, 4, 3, 2) degree 38 matrix 417 244 rank 244
+n 27 lambda 59 p 127 support (12, 9, 7, 4, 3, 2)
+weights (12, 9, 7, 4, 3, 2) degree 38 matrix 417 244 rank 244
+n 27 lambda 19 p 127 support (12, 7, 6, 5, 3, 2)
+weights (12, 7, 6, 5, 3, 2) degree 38 matrix 441 271 rank 271
+n 27 lambda 59 p 127 support (12, 7, 6, 5, 3, 2)
+weights (12, 7, 6, 5, 3, 2) degree 38 matrix 441 271 rank 271
+n 27 lambda 19 p 127 support (12, 8, 6, 5, 3, 2)
+weights (12, 8, 6, 5, 3, 2) degree 38 matrix 413 254 rank 254
+n 27 lambda 59 p 127 support (12, 8, 6, 5, 3, 2)
+weights (12, 8, 6, 5, 3, 2) degree 38 matrix 413 254 rank 254
+n 27 lambda 19 p 127 support (12, 9, 6, 5, 3, 2)
+weights (12, 9, 6, 5, 3, 2) degree 38 matrix 392 233 rank 233
+n 27 lambda 59 p 127 support (12, 9, 6, 5, 3, 2)
+weights (12, 9, 6, 5, 3, 2) degree 38 matrix 392 233 rank 233
+n 27 lambda 19 p 127 support (12, 8, 7, 5, 3, 2)
+weights (12, 8, 7, 5, 3, 2) degree 38 matrix 378 221 rank 221
+n 27 lambda 59 p 127 support (12, 8, 7, 5, 3, 2)
+weights (12, 8, 7, 5, 3, 2) degree 38 matrix 378 221 rank 221
+n 27 lambda 19 p 127 support (12, 9, 7, 5, 3, 2)
+weights (12, 9, 7, 5, 3, 2) degree 38 matrix 358 204 rank 204
+n 27 lambda 59 p 127 support (12, 9, 7, 5, 3, 2)
+weights (12, 9, 7, 5, 3, 2) degree 38 matrix 358 204 rank 204
+n 27 lambda 19 p 127 support (12, 7, 6, 5, 4, 2)
+weights (12, 7, 6, 5, 4, 2) degree 38 matrix 358 223 rank 223
+n 27 lambda 59 p 127 support (12, 7, 6, 5, 4, 2)
+weights (12, 7, 6, 5, 4, 2) degree 38 matrix 358 223 rank 223
+n 27 lambda 19 p 127 support (12, 8, 6, 5, 4, 2)
+weights (12, 8, 6, 5, 4, 2) degree 38 matrix 340 235 rank 235
+n 27 lambda 59 p 127 support (12, 8, 6, 5, 4, 2)
+weights (12, 8, 6, 5, 4, 2) degree 38 matrix 340 235 rank 235
+n 27 lambda 19 p 127 support (12, 9, 6, 5, 4, 2)
+weights (12, 9, 6, 5, 4, 2) degree 38 matrix 318 191 rank 191
+n 27 lambda 59 p 127 support (12, 9, 6, 5, 4, 2)
+weights (12, 9, 6, 5, 4, 2) degree 38 matrix 318 191 rank 191
+n 27 lambda 19 p 127 support (12, 8, 7, 5, 4, 2)
+weights (12, 8, 7, 5, 4, 2) degree 38 matrix 307 180 rank 180
+n 27 lambda 59 p 127 support (12, 8, 7, 5, 4, 2)
+weights (12, 8, 7, 5, 4, 2) degree 38 matrix 307 180 rank 180
+n 27 lambda 19 p 127 support (12, 9, 7, 5, 4, 2)
+weights (12, 9, 7, 5, 4, 2) degree 38 matrix 288 161 rank 161
+n 27 lambda 59 p 127 support (12, 9, 7, 5, 4, 2)
+weights (12, 9, 7, 5, 4, 2) degree 38 matrix 288 161 rank 161
+n 27 first 11 need 6 degree 38 sets 66
+Running contact14c.py
+G196e and G196g principal parts checked over F_2
+degree 2 g 1 q 1 tested 4 binomial 2
+degree 2 g 3 q 3 tested 16 binomial 2
+degree 4 g 5 q 5 tested 64 binomial 2
+degree 6 g 7 q 7 tested 256 binomial 2
+degree 6 g 9 q 9 tested 1024 binomial 2
+degree 4 g 15 q 1 tested 4 binomial 0
+degree 4 g 15 q 3 tested 16 binomial 0
+degree 4 g 15 q 5 tested 64 binomial 0
+degree 6 g 21 q 7 tested 256 binomial 0
+degree 6 g 63 q 9 tested 1024 binomial 0
+Running gap14c.py
+G196h critical expansions checked, classified terms 35
+weights (6, 4, 3, 2, 1) degree 37 matrix 1228 1162 rank 1162
+Running first14.py
+a, n, b, profiles 1 2 3 1
+a, n, b, profiles 1 2 4 1
+a, n, b, profiles 4 1 2 3
+a, n, b, profiles 4 1 3 6
+a, n, b, profiles 4 1 4 2
+a, n, b, profiles 4 2 3 2
+Q201 arithmetic checks passed
+Running count14.py
+G197/G198 1 (1, 1, 3) beta 6 N 3 max 2
+G197/G198 1 (1, 2, 2) beta 6 N 3 max 2
+G197/G198 7 (1, 3, 2) beta 6 N 3 max 2
+G197/G198 9 (1, 1, 4) beta 6 N 3 max 2
+G197/G198 9 (1, 2, 3) beta 6 N 3 max 2
+G197/G198 9 (2, 2, 2) beta 6 N 3 max 2
+G197/G198 13 (3, 2, 2) beta 6 N 3 max 2
+G197/G198 16 (1, 2, 4) beta 6 N 3 max 2
+G197/G198 16 (2, 2, 3) beta 9/2 N 3 max 2
+G197/G198 23 (2, 2, 4) beta 4 N 3 max 2
+retained 1 (3, 2, 6, 6, 2) (1, 5) [((1,), (1,)), ((1, 2, 2), (1, 1, 3))]
+G199 1 5 1 5 [(1, 6), (2, 3), (3, 2), (4, 3), (5, 6)]
+retained 1 (3, 2, 6, 6, 2) (4, 2) [((1, 1, 2), (1, 3)), ((2,), (1, 1))]
+G199 4 2 4 2 [(1, 3), (2, 3)]
+retained 9 (3, 2, 7, 8, 2) (8,) [((1, 1, 2, 2, 2), (1, 1, 3, 3))]
+retained 13 (3, 2, 8, 9, 3) (9,) [((1, 1, 1, 1, 1, 2, 2), (3, 3, 3))]
+retained 13 (3, 2, 8, 9, 3) (6, 2) [((1, 1, 1, 1, 2), (3, 3)), ((1, 2), (3,))]
+G199 6 2 6 3 [(1, 4)]
+retained 16 (3, 2, 8, 10, 2) (9,) [((1, 1, 2, 2, 2, 2), (1, 3, 3, 3))]
+retained 29 (4, 3, 4, 6, 2) (5,) [((3, 3), (1, 1, 2, 2))]
+retained 34 (4, 3, 5, 8, 3) (6,) [((1, 1, 3, 3), (2, 2, 4))]
+Q200 rank and center counts [(4, 3, 3, 1), (5, 6, 0, 2)] quartic identity checked
+G202 conditional exclusions {'G198': 10, 'G194': 1, 'G195': 1} retained 8 rows [1, 9, 13, 16, 29, 34]
+Passed 9 programs.

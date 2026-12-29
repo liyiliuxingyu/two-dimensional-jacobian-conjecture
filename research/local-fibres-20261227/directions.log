@@ -1,0 +1,3 @@
+incidence graphs (forest / positive Betti): 235 2880
+prefix match (all equal / strict loss): 6797 4904
+signed slots (two sorted orbits): [((False, False, False), 32857), ((False, False, True), 2065), ((False, True, True), 1400), ((True, False, False), 14735), ((True, False, True), 8002), ((True, True, True), 15060)]

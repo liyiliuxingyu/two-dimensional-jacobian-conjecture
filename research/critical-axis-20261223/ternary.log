@@ -1,0 +1,18 @@
+r a min max terms 1 2 -3 3 6
+r a min max terms 1 4 -12 4 15
+r a min max terms 1 6 -18 7 25
+r a min max terms 1 8 -27 11 36
+r a min max terms 1 10 -39 13 45
+r m e u n valuation low 1 1 7 5 4132 2 [(1, 487, 1)]
+r m e u n valuation low 1 2 7 5 8506 2 [(1, 487, 1)]
+r m e u n valuation low 1 4 8 6 51760 4 [(1, 1459, 1)]
+r m e u n valuation low 1 5 7 5 21628 2 [(1, 487, 1)]
+r a min max terms 2 2 -3 3 6
+r a min max terms 2 4 -12 4 14
+r a min max terms 2 6 -15 7 21
+r a min max terms 2 8 -27 12 36
+r a min max terms 2 10 -39 12 47
+r m e u n valuation low 2 1 7 5 1945 2 [(1, 487, 2), (1, 1216, 2)]
+r m e u n valuation low 2 2 7 5 4132 2 [(1, 487, 1), (1, 1216, 1)]
+r m e u n valuation low 2 4 8 6 25516 4 [(1, 1459, 1), (1, 3646, 1)]
+r m e u n valuation low 2 5 7 5 10693 2 [(1, 487, 2), (1, 1216, 2)]

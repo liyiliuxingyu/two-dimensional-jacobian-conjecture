@@ -1,0 +1,18 @@
+index, terms, numerator degree in m, denominator degree, integer roots
+0 3 0 0 []
+1 46 9 8 [(0, 1)]
+2 353 18 16 [(0, 2)]
+3 435 22 21 [(0, 1)]
+4 561 21 21 [(0, 1)]
+5 1502 31 28 [(0, 3)]
+6 1696 35 33 [(0, 2)]
+7 2116 34 33 [(0, 2)]
+two specializations for equal initial coefficients verified
+0 degree 2 monomials 3
+1 degree 2 monomials 5
+2 degree 3 monomials 20
+3 degree 3 monomials 20
+4 degree 3 monomials 26
+5 degree 4 monomials 50
+6 degree 4 monomials 50
+7 degree 4 monomials 63

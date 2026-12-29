@@ -1,0 +1,22 @@
+0 3 0 0 []
+1 46 9 8 [(0, 1)]
+2 353 18 16 [(0, 2)]
+3 435 22 21 [(0, 1)]
+4 561 21 21 [(0, 1)]
+5 1502 31 28 [(0, 3)]
+6 1696 35 33 [(0, 2)]
+7 2116 34 33 [(0, 2)]
+rows,columns 248 216
+pivot 20 228 3 0 cost 120 max degree 35 divisors 1
+pivot 40 208 3 0 cost 170 max degree 35 divisors 1
+pivot 60 188 5 7 cost 945 max degree 43 divisors 1
+pivot 80 167 6 8 cost 1600 max degree 67 divisors 1
+pivot 100 143 6 7 cost 2304 max degree 80 divisors 2
+pivot 120 116 14 20 cost 10912 max degree 134 divisors 24
+pivot 140 93 18 45 cost 22560 max degree 217 divisors 55
+pivot 160 67 31 166 cost 144144 max degree 410 divisors 114
+pivot 180 41 18 308 cost 279000 max degree 663 divisors 205
+isolated (0, 5, 0, 1, 0, 0) after 193 pivots
+nonconstant divisors 289 sum of degrees 63169
+largest upper bound 1024
+exceptional integers []

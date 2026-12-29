@@ -1,0 +1,6 @@
+remaining coefficient 2 2 -7*a/6
+remaining coefficient 1 2 -3*b/4
+remaining coefficient 0 2 -5*c/14
+remaining coefficient 2 1 -6*e/5
+remaining coefficient 0 0 k
+Necessarily k=0. All exact checks passed.

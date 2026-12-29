@@ -1,0 +1,19 @@
+order 3 pivots 46 free 15 total degree 91 z degree 75
+exact grid 92 x 76 two extra rows and two full determinants
+content 6 primitive total degree 85
+primitive array sha256 2e47f7e62ae9d33be0604be5326f900b23bd42e52b2aa849019e25878fa8626f
+G265 degrees (v,t,z,w) (15, 18, 0, 0) (19, 21, 5, 0)
+G265 exact resultant: 658 x 76 grid, 2 additional rows
+content degree 287
+irreducible (degree, exponent) [(13, 4)] linear factors [(-86, 29), (-17, 6), (-8, 3), (-7, 2), (-7, 3), (-6, 1), (-5, 1), (-5, 2), (-5, 3), (-4, 1), (-4, 3), (-3, 2)]
+primitive 85 86
+G265 primitive array sha256 2e47f7e62ae9d33be0604be5326f900b23bd42e52b2aa849019e25878fa8626f
+G265 cross-check of all primitive coefficients passed
+order 4 pivots 219 free 30 total degree 256 z degree 180
+exact grid 257 x 181 two extra rows and two full determinants
+content 56 primitive total degree 200
+primitive array sha256 f53c91fb26a2414637cb38eb919f71406bd679561013b93b9172867bbe740219
+x>=3, q>=5 positive coefficients 19626
+x=-1, q>=5 positive coefficients 171
+1-2q<=x<=-5, q>=505 positive coefficients 35916
+r<126 remaining exact integer checks 15750

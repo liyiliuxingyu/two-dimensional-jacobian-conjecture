@@ -1,0 +1,8 @@
+u,p,q 6 34 23 points 23 jets 92 nonzero witnesses 40 ends (1, 1, 2, 887) (40, 1, 2, 425)
+u,p,q -6 34 23 points 23 jets 92 nonzero witnesses 40 ends (1, 1, 2, 183) (40, 1, 2, 366)
+u,p,q 9 79 53 points 23 jets 92 nonzero witnesses 40 ends (1, 1, 2, 984) (40, 1, 2, 372)
+u,p,q -9 79 53 points 23 jets 92 nonzero witnesses 40 ends (1, 1, 2, 715) (40, 1, 2, 714)
+u,p,q 12 142 95 points 23 jets 92 nonzero witnesses 40 ends (1, 1, 2, 155) (40, 1, 2, 321)
+u,p,q -12 142 95 points 23 jets 92 nonzero witnesses 40 ends (1, 1, 2, 752) (40, 1, 2, 307)
+G2389-G2392: exact truncated substitutions and coefficient tests passed
+Finite modular checks on the auxiliary curve, not a realization of a Keller map.

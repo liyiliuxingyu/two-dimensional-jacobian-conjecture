@@ -1,0 +1,4 @@
+n 2 potential a0**3/8 - 3*a0/8
+n 3 potential 2*a0**2*a1/9 - 4*a0/9 - a1**4/81
+critical x=1/t, y=t, 2*t^5=9, Hessian remainder -120
+six U=w^6+t*w^2, t^3=-6, potential -9*t/32 Hessian -2187*t/131072

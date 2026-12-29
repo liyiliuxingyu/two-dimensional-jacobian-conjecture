@@ -1,0 +1,4 @@
+Invariant odd-case polynomial primitives: 64
+Endpoint gap for n=3 modulo r^2-r+1: 12 - 24*r
+Half-order endpoint cases n=1,3,5,7,9,11,13: gcd=r+1.
+Split leading quadratics tested for h=2,4,6,8.

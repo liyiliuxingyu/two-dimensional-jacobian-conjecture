@@ -1,0 +1,5 @@
+both inversion formulas pass
+monic elimination and constant derivative case pass
+nonzero offset case: last expression (-48*a - 48)*(a + 2)*(2*a**2 + 4*a + 3)*(a**3 - 2*a**2 - 5*a - 6)*(3*a**3 + 4*a**2 + 3*a - 1)/((a - 1)**4*(2*a**2 + 3*a + 3))
+zero offset case: normalized cubic verified
+All polynomial checks passed.

@@ -1,0 +1,7 @@
+N 2 Q degree 5 nullity 1
+N 3 Q degree 4 nullity 2
+  M = a0*(a1 + 3)/3 (9*a0**2 - 2*a1**3 - 9*a1**2 + 27)/54
+  det = -(3*a0**2 + a1**3 + 6*a1**2 + 9*a1)/27
+N 4 Q degree 7 nullity 3
+N 5 Q degree 6 nullity 0
+N 6 Q degree 7 nullity 5

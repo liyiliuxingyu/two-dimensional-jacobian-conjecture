@@ -1,0 +1,5 @@
+exponents [2, 3] first zero 3 one two length 0 3 3
+exponents [2, 5] first zero 4 one two length 0 4 4
+exponents [6, 7] first zero 9 one two length 3 20 23
+exponents [6, 9] first zero 10 one two length 3 24 27
+exponents [6, 11] first zero 11 one two length 3 28 31

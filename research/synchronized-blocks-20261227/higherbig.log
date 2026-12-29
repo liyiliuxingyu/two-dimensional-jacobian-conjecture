@@ -1,0 +1,4 @@
+odd K with two distinct primes and a repeated factor, K <= 10000000
+indices 242670 profiles 350596 maximum L 531441
+method, rounds, count [(('lcm', 1), 341588), (('prime', 1), 9008)]
+All profiles excluded by the coordinate test.

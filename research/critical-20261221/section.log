@@ -1,0 +1,6 @@
+u 2 c 3 nu*R 112/81
+u 3 c 3 nu*R 375/322
+u 4 c 3 nu*R 26624/25327
+u 5 c 3 nu*R 1925000/1961739
+884 exact checks of two coefficient formulas and the product
+u=2 includes both extra terms; no unrestricted conclusion from the grid.

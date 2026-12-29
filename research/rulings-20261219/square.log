@@ -1,0 +1,5 @@
+G261 inverse pole order one, coefficient -(a**2*e + 2*a*b*d + a*c**2 + b**2*c)/a**3
+G261 w restriction slope -1/a**3
+G261 7 4 coefficient identities 11, negative-power tests 56
+G261 8 3 coefficient identities 11, negative-power tests 63
+G261 all upper support corners, 1<=r<=80 120

@@ -1,0 +1,4 @@
+terms in degrees 2 through 7 [5, 20, 50, 109, 207, 366]
+equal first coefficients checked
+nontrivial root False degrees (first, norm) [(6, 6), (8, 8)] Bezout degrees 6 4 verified
+nontrivial root True degrees (first, norm) [(14, 56), (19, 76)] Bezout degrees 74 54 verified
