@@ -1,5 +1,18 @@
 # 续研记录
 
+## 第六十一卷 · 2026-12-29 UTC
+
+**未解决。** 在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 接续 `4f486ab` 至 G3567。[中文论文](./terminal-covers-20261229/book.pdf)、[本卷核验](./terminal-covers-20261229/verify.log) 和 [重放](./terminal-covers-20261229/replay.log) 已保存。下表列出手写结论的适用范围。
+
+| 课题 | 进展 | 尚缺 |
+|---|---|---|
+| 多张终式图 | [G3475](./terminal-covers-20261229/primitive61.md) 得去旋转后的本原覆盖，[G3482](./terminal-covers-20261229/shiftorders61.md)、[G3497](./terminal-covers-20261229/redundant61.md) 计及底圈与相位。[G3495](./terminal-covers-20261229/singlechart61.md)、[G3566](./terminal-covers-20261229/fivechart61.md) 给出产生唯一最小非平凡中间域的充分条件，允许其等于源域。 | 当所有图均未达条件时，仍余 $(3,2),(4,3),(5,2)$ 中 [G3495](./terminal-covers-20261229/singlechart61.md)、[G3566](./terminal-covers-20261229/fivechart61.md) 列出的组合。其余情况下也未排除交错商。 |
+| 内部作用 | [G3501](./terminal-covers-20261229/columncycles61.md)–[G3506](./terminal-covers-20261229/stabilizer61.md) 给行相位、平移、块内群和自同构约束。[G3567](./terminal-covers-20261229/twoverify61.md) 允许额外五标号图混用。 | 不能据同步平移判定整个内部作用交换，未排除同像和高次伴随。 |
+| 任意 Keller 对 | [G3511](./terminal-covers-20261229/closure61.md) 给部分目标有理函数在源域内的相对代数闭包。[G3559](./terminal-covers-20261229/edgecombined61.md) 合并一条棱上任意附加项的四面体，允许重根与顶点次数重复。 | 多棱、面内、体内的一般支撑与一般有理铅笔。 |
+| 复核 | [G3560](./terminal-covers-20261229/axisaudit61.md)–[G3562](./terminal-covers-20261229/supportaudit61.md) 回查前卷五个输入。[G3559](./terminal-covers-20261229/edgecombined61.md) 标明选向勘误。 | 形式验证只覆盖局部公式、有限集合与算术，几何前提仍需复核。 |
+
+复算命令与范围见 [VERIFICATION](./VERIFICATION.md)。恢复先读 [NEXT_TASK](./NEXT_TASK.md)。
+
 ## 第六十卷之后 · 2026-12-29
 
 **未解决。** 在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 的 `research/20261229-contracted-lines` 接续 `508aed3` 至 G3472。[论文](./axis-20261229/book.pdf)和[验证记录](./axis-20261229/verify.log)已保存。下列为有适用条件的手写成果，需继续独立复核。

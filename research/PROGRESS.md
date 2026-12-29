@@ -1,5 +1,16 @@
 # 研究进展
 
+## 第六十一卷 · G3473–3567
+
+从 `4f486ab` 沿 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 连续保存。已编订 [101 页中文论文](./terminal-covers-20261229/book.pdf)，含 95 章。下列编号为本卷正文的查找入口。
+
+1. `952facd` 至 `871744c` 保存 [G3473](./terminal-covers-20261229/allterminal61.md)–[G3490](./terminal-covers-20261229/smallshifts61.md)。分类内层旋转，用两种有限枚举复核十五行小参数。保留开根及底圈，分离同时出现的简单因子。
+2. `c1b78a3`、`2463caf` 保存 [G3491](./terminal-covers-20261229/array61.md)–[G3507](./terminal-covers-20261229/commoncheck61.md)。通过极小行与最大列确定最粗分划，计算同步平移与内部作用。
+3. `c1f4594` 至 `fc52fc4` 保存 [G3508](./terminal-covers-20261229/pencil61.md)–[G3539](./terminal-covers-20261229/samecheck61.md)。复合判据、三条平行支撑的特例，以及交叉等次的非整比推导。
+4. `c13f811`、`bfc46fc`、`c3186f3` 保存 [G3540](./terminal-covers-20261229/integercase61.md)–[G3558](./terminal-covers-20261229/contactformal61.md)。在相等根次数处重算轴外因子，射影导数与平移根的接触阶分别补足两个边界。
+5. `ce29d1b` 保存 [G3559](./terminal-covers-20261229/edgecombined61.md)–[G3562](./terminal-covers-20261229/supportaudit61.md)，合并定理并改正 [G3542](./terminal-covers-20261229/threerays61.md) 的文字符号。`f7164df` 保存 [G3563](./terminal-covers-20261229/twocolumns61.md)–[G3567](./terminal-covers-20261229/twoverify61.md)，由两个固定列提取原行的三轮换。
+6. `19006ef` 保存 [book.tex](./terminal-covers-20261229/book.tex) 与 PDF，`506c1a1` 保存 [replay61.py](./terminal-covers-20261229/replay61.py)、实际的本卷重放和另列的上卷预期摘要。详见 [验证记录](./VERIFICATION.md)。
+
 ## 第六十卷 · G3392–3472 · 2026-12-29
 
 从 `508aed3` 接续。全部提交在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 所在研究分支中，按用户要求保持未合并。

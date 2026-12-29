@@ -1,5 +1,14 @@
 # 二维雅可比猜想研究
 
+## 第六十一卷后的接续指令
+
+唯一持久化研究工作区为本 GitHub 仓库。依用户恢复口令只在 `work/checkout` 的 `research/20261229-contracted-lines` 分支及 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 接续，未经指令不合并。保留全部已有成果、提交与未跟踪的暂停记录，不重置、不清理、不覆盖用户改动。猜想未解决。
+
+1. 先核对当前目录、工作树、最新可复核提交、PR 头、远端分支、标签、Releases 及同项目的现有进程。读 [研究状态](research/STATUS.md)、[命题依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md) 与[下一步](research/NEXT_TASK.md)。归档是只读断点，不能覆盖之后的新工作。
+2. 在仓库根用 `python -B research/terminal-covers-20261229/replay61.py` 复算第 61 卷，另加 `--previous` 才从第 10 卷开始。确认同一历史任务没有运行后再发起，区分预期摘要、实际日志和中断记录。
+3. 路线 A 复核 [G3480](research/terminal-covers-20261229/liftpaths61.md)、[G3481](research/terminal-covers-20261229/diskaction61.md)、[G3546](research/terminal-covers-20261229/integerzero61.md)、[G3559](research/terminal-covers-20261229/edgecombined61.md) 和 [G3564](research/terminal-covers-20261229/twospare61.md)。路线 B 从 [G3475](research/terminal-covers-20261229/primitive61.md)、[G3483](research/terminal-covers-20261229/packets61.md)、[G3497](research/terminal-covers-20261229/redundant61.md) 的全部终式图接续，保留少固定片、同像、非正规层和高次伴随。路线 C 研究一般中间域和有理铅笔，不能预设域外生成元服从特殊支撑。
+4. 逐轮维护九份入口、中文 ctexbook、PDF、数学推导、源码、真实输出和失败记录。区分手写、已形式核对的局部命题、待复核与错误。禁用证明占位符和未证公理。仅在一般证明或实际反例经过严格独立复核后，才能宣布解决。
+
 ## 第六十卷后的接续指令
 
 唯一持久化研究工作区为本 GitHub 仓库。本轮依用户要求沿 `research/20261229-contracted-lines`、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 继续，不擅自合并。保留已有提交、分支、研究成果和未提交的暂停文件。用户继续指定这个分支时沿用它，将来独立开轮时依用户要求用独立分支和 PR。猜想尚未解决。

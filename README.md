@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第六十一卷 · 终式覆盖与四面体支撑
+
+**二维雅可比猜想仍未解决。** 本卷的两条主要结论分别限制无穷远单值作用和源函数域中可能出现的代数关系。整体论证为待独立复核的手写推导。
+
+[中文论文 · 101 页](research/terminal-covers-20261229/book.pdf) · [ctexbook 源码](research/terminal-covers-20261229/book.tex) · [研究状态](research/STATUS.md) · [验证记录](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+- **从一张终式图到全局分块。** [G3495](research/terminal-covers-20261229/singlechart61.md) 撤去首边分母三的限制。若有一张图的本原覆盖在第三个分歧值上有至少三个不动标号，则有唯一最粗多块分划，商含交错群。[G3565](research/terminal-covers-20261229/twoclose61.md) 把群论部分的固定列条件降为二，[G3566](research/terminal-covers-20261229/fivechart61.md) 补入次数比 $(5,2)$ 的五标号图。不能仅由此排除本原商。
+- **从候选关系到域内根。** [G3559](research/terminal-covers-20261229/edgecombined61.md) 允许四面体四个顶点的根次数重复。除顶点外所有项都在一条棱上时，代入 Keller 对后的非零有理根只能在目标域，根次数宽度只能为一。尚无一般扩张到这类方程的归约。
+- **验证。** [逐份验证](research/terminal-covers-20261229/verify.log) 与 [本卷重放](research/terminal-covers-20261229/replay.log) 涵盖九个精确脚本和 58 条 Lean 局部定理。[G3559](research/terminal-covers-20261229/edgecombined61.md) 记录了 [G3542](research/terminal-covers-20261229/threerays61.md) 选向符号的更正。前卷、计算材料及失败结果均保留。
+
 ## 第六十卷 · 终式单值群与单棱支撑
 
 **二维雅可比猜想仍未解决。** 本卷研究两个问题。多张无穷远图之间怎样产生中间域？怎样的 Laurent 关系无法容纳源平面上的非零有理函数？

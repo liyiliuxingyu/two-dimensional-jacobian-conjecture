@@ -1,5 +1,41 @@
 # 验证记录 · 2026-12-14
 
+## 第六十一卷 · 复算范围与核验断点
+
+在仓库根以 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 与对应 Mathlib，保持断言启用，依次执行以下两个入口，均以零退出。第二次重新运行各文件并比较汇总输出。
+
+```text
+python -B research/terminal-covers-20261229/verify.py
+python -B research/terminal-covers-20261229/replay61.py
+```
+
+[逐份验证记录](./terminal-covers-20261229/verify.log) 按 UTF-8、LF 取 SHA-256 为 `7562536cfaeff57dbd64c9927dd71839efc1345a4b6a2de033dc93c018eb9779`。[本卷重放记录](./terminal-covers-20261229/replay.log) 的摘要为 `f5086cba73944860209cdb690238e1109e72635a423effadd345dd5a05e4422b`。[verify.py](./terminal-covers-20261229/verify.py) 核对每条定理与 `#print axioms` 的名字、数量及输出，只接受无公理或标准 Lean 基础项 `propext`、`Classical.choice`、`Quot.sound`。未覆盖全部解析延拓、几何归约和中间域推导。
+
+| 源码 | 实际输出 | 覆盖范围 |
+|---|---|---|
+| [small61.py](./terminal-covers-20261229/small61.py) | [small.log](./terminal-covers-20261229/small.log) | 小参数表、轮换型和本原性 |
+| [TerminalRange.lean](./terminal-covers-20261229/TerminalRange.lean) | [rangelean.log](./terminal-covers-20261229/rangelean.log) | 5 条。内层次数与小表界 |
+| [lifts61.py](./terminal-covers-20261229/lifts61.py) | [lifts.log](./terminal-covers-20261229/lifts.log) | 首式和回程平移 |
+| [independent61.py](./terminal-covers-20261229/independent61.py) | [independent.log](./terminal-covers-20261229/independent.log) | 独立枚举有标号三元组 |
+| [ShiftGauge.lean](./terminal-covers-20261229/ShiftGauge.lean) | [gaugelean.log](./terminal-covers-20261229/gaugelean.log) | 7 条。相对平移与原点变换 |
+| [columns61.py](./terminal-covers-20261229/columns61.py) | [columns.log](./terminal-covers-20261229/columns.log) | 三固定列的全部小单射 |
+| [FiveColumns.lean](./terminal-covers-20261229/FiveColumns.lean) | [columnslean.log](./terminal-covers-20261229/columnslean.log) | 7 条。五列检测、分划与传递性 |
+| [simultaneous61.py](./terminal-covers-20261229/simultaneous61.py) | [simultaneous.log](./terminal-covers-20261229/simultaneous.log) | 同步平移的群阶 |
+| [TerminalShifts.lean](./terminal-covers-20261229/TerminalShifts.lean) | [terminallean.log](./terminal-covers-20261229/terminallean.log) | 4 条。底圈和差向量 |
+| [CrossBounds.lean](./terminal-covers-20261229/CrossBounds.lean) | [crosslean.log](./terminal-covers-20261229/crosslean.log) | 9 条。四个整数与最大重数下界 |
+| [cross61.py](./terminal-covers-20261229/cross61.py) | [cross.log](./terminal-covers-20261229/cross.log) | 临界参数与各轴整数核算 |
+| [SameWeight.lean](./terminal-covers-20261229/SameWeight.lean) | [samelean.log](./terminal-covers-20261229/samelean.log) | 7 条。零权、极点和轴外次数 |
+| [ProjectiveEnd.lean](./terminal-covers-20261229/ProjectiveEnd.lean) | [projlean.log](./terminal-covers-20261229/projlean.log) | 5 条。射影分母及外积下界 |
+| [projective61.py](./terminal-covers-20261229/projective61.py) | [projective.log](./terminal-covers-20261229/projective.log) | 两个外积及倒序导数 |
+| [ContactBudget.lean](./terminal-covers-20261229/ContactBudget.lean) | [contactlean.log](./terminal-covers-20261229/contactlean.log) | 7 条。接触阶下的整数组合 |
+| [contact61.py](./terminal-covers-20261229/contact61.py) | [contact.log](./terminal-covers-20261229/contact.log) | 400817 组参数和接触项的必要性 |
+| [twocol61.py](./terminal-covers-20261229/twocol61.py) | [twocol.log](./terminal-covers-20261229/twocol.log) | 两固定列的 45060 个单射 |
+| [TwoAnchors.lean](./terminal-covers-20261229/TwoAnchors.lean) | [twolean.log](./terminal-covers-20261229/twolean.log) | 7 条。立方、成对命中和五点乘积 |
+
+[replay61.py](./terminal-covers-20261229/replay61.py) 的 `--previous` 分支调用第 60 卷的 `replay60.py --previous`，覆盖第 10–60 卷默认链。[上卷预期输出](./terminal-covers-20261229/previous.expected) 由第 60 卷已存的 [previous.log](./axis-20261229/previous.log) 和 [verify.log](./axis-20261229/verify.log) 分别取摘要得到，单独标为预期值。此前一次递归未加载所需的 python-flint，补入包路径后另一次在第 19 卷 `quintic19.py` 进程异常退出，另有会话中断。该程序单独重算的两个 $15355\times13681$ 矩阵均列满秩，69 行输出摘要为 `3fe2c4583efb3e953ae9b993b05bec4a4074269c0e675435622d0fc599e8afe9`，与原件一致。本次第 60 卷的递归重放已越过该项并进入第 24 卷。截至本段提交，尚未把此次递归列为完成。历史验证未覆盖所有可选的大型实验。
+
+[make_chapters.py](./terminal-covers-20261229/make_chapters.py) 生成分章，在本卷目录用 XeLaTeX 编译 [book.tex](./terminal-covers-20261229/book.tex) 至目录稳定。[论文 PDF](./terminal-covers-20261229/book.pdf) 共 101 页，SHA-256 为 `1b813354b68ffde0384a4455ec488f022d88ece8e1b36d0aafa167b5cd6c6a0f`。检查了 95 个目录章和 190 个小节对应页面，抽看第 1、2、33、92、97、101 页。定稿未见空白页、缺字、溢出或未定义命令。
+
 ## 第六十卷的核验 · 2026-12-29
 
 以 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 和对应的 Mathlib，保持断言启用，在仓库根实际执行以下三个入口，均以零退出。

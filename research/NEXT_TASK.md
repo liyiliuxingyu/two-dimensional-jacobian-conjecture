@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## G3567 后的起点 · 2026-12-29 UTC
+
+在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 的 `research/20261229-contracted-lines` 上从最新已核实提交继续。保留暂停记录，先核对现有进程、[研究状态](./STATUS.md)、[依赖](./PROOF_DEPENDENCIES.md) 和[验证范围](./VERIFICATION.md)。从仓库根执行 `python -B research/terminal-covers-20261229/replay61.py`。检查历史链是否仍在运行，勿重复启动。
+
+1. **优先做不依赖大交错投影的证明。** 对 [G3475](./terminal-covers-20261229/primitive61.md)、[G3478](./terminal-covers-20261229/movingbase61.md)、[G3481](./terminal-covers-20261229/diskaction61.md)、[G3483](./terminal-covers-20261229/packets61.md) 和 [G3497](./terminal-covers-20261229/redundant61.md) 的盘外群，取任一不止一块的全单值不变分划。若盘边在商上平凡，考察它在盘外群中的正规闭包。利用标号本原性和盘内的逐片不动列，判断是否迫使整个盘内作用平凡。再检验盘外像能否交换。
+2. **用同一商检验一般有理铅笔。** 设 $R(v)=T(U,V)$，其中 $T$ 为目标有理函数。若 $T$ 沿固定有限组盘外路径趋向同一常数，证明诱导的置换是否必为循环。别预设复合方程不可约。尝试对所有目标多项式证明源域的相对代数闭包不增加。非常数首值、方向存在基点时另作处理。
+3. **独立审查。** 检查 [G3480](./terminal-covers-20261229/liftpaths61.md) 的多张图计满片数、[G3517](./terminal-covers-20261229/graph61.md) 的不定点、[G3537](./terminal-covers-20261229/lowpoles61.md) 的两种阶、[G3551](./terminal-covers-20261229/endwedge61.md) 的第二外积、[G3564](./terminal-covers-20261229/twospare61.md) 的跨行共轭。继续追查 [G3501](./terminal-covers-20261229/columncycles61.md) 的块相位、同像与高次伴随。
+4. **保持一般目标。** 另推 $f(S)+Xg(S)+Yb(S)$ 的外积，寻找能覆盖一般中间域的必要条件。保存真实计算、反例模型、形式化边界、九份入口和中文论文，不合并。猜想仍未解决。
+
 ## 第六十卷之后 · 2026-12-29
 
 从 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 所在 `research/20261229-contracted-lines` 最新已核实提交继续，核对工作树与进程，保留未提交的暂停记录。先读 [STATUS](./STATUS.md)、[命题依赖](./PROOF_DEPENDENCIES.md)、[验证](./VERIFICATION.md) 及 [G3444](./axis-20261229/largest60.md)、[G3452](./axis-20261229/deckmarks60.md)、[G3464](./axis-20261229/logarea60.md)、[G3467](./axis-20261229/arbitraryedge60.md)。在仓库根执行 `python -B research/axis-20261229/replay60.py`。第 10–59 卷默认递归链已有一次独立的成功记录。

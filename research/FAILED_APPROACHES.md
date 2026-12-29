@@ -1,5 +1,15 @@
 # 失败方案与限制
 
+## 第六十一卷 · 易错步骤、纠正及方法边界
+
+- [G3542](./terminal-covers-20261229/threerays61.md) 初稿将选向写成正行列式，但两行 $(A,-B),(C,-D)$ 给 $BC-AD$，须选负。已在 `ce29d1b` 更正，并在 [G3559](./terminal-covers-20261229/edgecombined61.md) 说明。后续使用的 $AD>BC$ 本身正确。
+- 不可由标号数至少七直接断言有交错群。[G3477](./terminal-covers-20261229/exceptions61.md) 的九、十标号例分别只有阶 504、720。[G3562](./terminal-covers-20261229/supportaudit61.md) 给出只有长轮换和固定片数时的非本原群反模型。
+- 不可把所有底圈都置为恒等。[G3484](./terminal-covers-20261229/model61.md) 中底圈可有阶三。[G3497](./terminal-covers-20261229/redundant61.md) 证明的是可由两端轮换生成。也不能在同组图里任意独立平移。
+- [G3563](./terminal-covers-20261229/twocolumns61.md) 的两个未命中行集可以不同。直接分别取两个换位乘积会暗中增加群元。需先在群内同时共轭，取平方消去成对命中，再用 [G3564](./terminal-covers-20261229/twospare61.md) 的五点乘积取回原行。
+- [G3515](./terminal-covers-20261229/integerlift61.md) 中不能无条件提出分数幂。[G3546](./terminal-covers-20261229/integerzero61.md) 的根在轴外可能为零，[G3550](./terminal-covers-20261229/homderivative61.md) 的根还可能有极点。分别保留 $J/S$ 与 $V^{d-2}F'$。[G3553](./terminal-covers-20261229/linearprofile61.md) 在 $D=B$ 时不可假设 $u\ne0$。
+- [G3558](./terminal-covers-20261229/contactformal61.md) 给出若删去接触阶便不足以矛盾的一组整数。单次计算不是几何实现。[G3559](./terminal-covers-20261229/edgecombined61.md) 也未将一般的最小多项式化为四面体一棱关系。
+- 历史递归曾因缺少指定 Python 包路径、进程非零退出和会话中断而未能完成。已补齐运行路径，单独重算第 19 卷大矩阵并核对摘要。新一轮递归的状态以 [验证记录](./VERIFICATION.md) 和实际退出码为准。
+
 ## 第六十卷的纠错与未奏效方案
 
 1. **在 $r=2$ 时照搬二阶位移。** 一次修正会改变后续系数，不能丢掉 [G3397](./axis-20261229/displacement60.md) 的线性项。[G3395](./axis-20261229/operator60.md)–[G3402](./axis-20261229/twomarks60.md) 另用第三个原函数。六阶时组内两次偏移相乘还可能留下分母。

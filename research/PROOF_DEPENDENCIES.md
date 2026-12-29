@@ -1,5 +1,17 @@
 # 命题依赖与证据边界
 
+## 第六十一卷 · 命题依赖
+
+下列箭头表示手写推导的依赖，并非所有节点都已形式化。正文按 G3473–3567 顺序编入 [本卷论文](./terminal-covers-20261229/book.pdf)。
+
+- G247、G3002–3004 → [G3473](./terminal-covers-20261229/allterminal61.md)–[G3475](./terminal-covers-20261229/primitive61.md) 的首面、旋转群与本原覆盖。结合 [Jones 推论 1.3](https://arxiv.org/pdf/1209.5169#page=2) 及 [G3476](./terminal-covers-20261229/exceptionrange61.md)–[G3477](./terminal-covers-20261229/exceptions61.md) 的完整小表读取标号上的交错群。该推论只用于单个轮换。
+- [Chau 定理 1](https://www.impan.pl/shop/en/publication/transaction/download/product/85283#page=2)、G3413–3415 和首系统 → [G3478](./terminal-covers-20261229/movingbase61.md)–[G3483](./terminal-covers-20261229/packets61.md) 的生成、底圈、标号内平移、图的分离和整盘不动片。[G3484](./terminal-covers-20261229/model61.md) 为局部模型。
+- G3438–3440 的对角论证及小表 → [G3485](./terminal-covers-20261229/largesimple61.md)–[G3490](./terminal-covers-20261229/smallshifts61.md) 的纯交错提升。[G3491](./terminal-covers-20261229/array61.md)–[G3494](./terminal-covers-20261229/coarsest61.md) 的有限置换引理与 [G3481](./terminal-covers-20261229/diskaction61.md) → [G3495](./terminal-covers-20261229/singlechart61.md)。[G3563](./terminal-covers-20261229/twocolumns61.md)–[G3565](./terminal-covers-20261229/twoclose61.md) 代替三个固定列的检测，结合 [G3477](./terminal-covers-20261229/exceptions61.md)、[G3490](./terminal-covers-20261229/smallshifts61.md) 的两点稳定子论证得到 [G3566](./terminal-covers-20261229/fivechart61.md)–[G3567](./terminal-covers-20261229/twoverify61.md)。
+- [G3482](./terminal-covers-20261229/shiftorders61.md)、[G3483](./terminal-covers-20261229/packets61.md) 及纯提升 → [G3497](./terminal-covers-20261229/redundant61.md)–[G3500](./terminal-covers-20261229/exteriorformula61.md) 的底圈关系和同步平移。结合最粗分块、G3448–3450 → [G3501](./terminal-covers-20261229/columncycles61.md)–[G3504](./terminal-covers-20261229/allfields61.md)。G346 与盘外轨道另给 [G3505](./terminal-covers-20261229/chartaction61.md)–[G3506](./terminal-covers-20261229/stabilizer61.md) 的稳定子约束。
+- Keller 局部可逆、唯一分解和 Riemann–Hurwitz → [G3508](./terminal-covers-20261229/pencil61.md)–[G3511](./terminal-covers-20261229/closure61.md) → [G3512](./terminal-covers-20261229/horizontal61.md)–[G3514](./terminal-covers-20261229/pairpencils61.md)。[G3515](./terminal-covers-20261229/integerlift61.md) 依赖 G3263 的旧分类，只是旁路，未用它推出 [G3559](./terminal-covers-20261229/edgecombined61.md)。
+- G3333、G3335、G3456、G3464 和 [G3516](./terminal-covers-20261229/crossdegree61.md)–[G3520](./terminal-covers-20261229/chartvaluation61.md) → [G3521](./terminal-covers-20261229/growaxis61.md)–[G3531](./terminal-covers-20261229/weightscheck61.md) 的非零权分支与 [G3532](./terminal-covers-20261229/zeroweight61.md)–[G3539](./terminal-covers-20261229/samecheck61.md) 的零权分支。[G3540](./terminal-covers-20261229/integercase61.md) 降低整比根次数，[G3541](./terminal-covers-20261229/oneroot61.md)–[G3547](./terminal-covers-20261229/integermid61.md) 处理单根集与零权，[G3548](./terminal-covers-20261229/equalend61.md)–[G3551](./terminal-covers-20261229/endwedge61.md) 处理射影极点，[G3552](./terminal-covers-20261229/linearend61.md)–[G3558](./terminal-covers-20261229/contactformal61.md) 处理一次项。合用 G3467 与 [G3512](./terminal-covers-20261229/horizontal61.md)–[G3514](./terminal-covers-20261229/pairpencils61.md) → [G3559](./terminal-covers-20261229/edgecombined61.md)。
+- [G3560](./terminal-covers-20261229/axisaudit61.md)–[G3562](./terminal-covers-20261229/supportaudit61.md) 各自回查 G3458、G3466、G3419、G3451、G3442。复核的范围不包含此前所有几何引理。
+
 ## 第六十卷 · 手写命题依赖
 
 以下箭头只记录推导顺序。外部定理、前卷几何输入和有理级数推导尚未全部形式化。
