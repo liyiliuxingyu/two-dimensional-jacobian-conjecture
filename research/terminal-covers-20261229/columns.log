@@ -1,0 +1,4 @@
+rows 1 injections 3 hit frequencies [(0, 2), (1, 1)]
+rows 2 injections 30 hit frequencies [(0, 12), (1, 16), (2, 2)]
+rows 3 injections 504 hit frequencies [(0, 120), (1, 270), (2, 108), (3, 6)]
+rows 4 injections 11880 hit frequencies [(0, 1680), (1, 5376), (2, 4032), (3, 768), (4, 24)]

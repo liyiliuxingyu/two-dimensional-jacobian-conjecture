@@ -1,0 +1,7 @@
+'FiveColumns.hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveColumns.miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveColumns.fixed_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveColumns.detected' depends on axioms: [propext, Quot.sound]
+'FiveColumns.all_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveColumns.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveColumns.collapse' does not depend on any axioms
