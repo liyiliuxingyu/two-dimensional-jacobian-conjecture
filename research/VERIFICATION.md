@@ -1,5 +1,9 @@
 # 验证记录 · 2026-12-14
 
+## 第六十一卷补记 · 第 10–60 卷实际递归重放完成
+
+在分支 `research/20261229-contracted-lines` 完成 `python -B research/axis-20261229/replay60.py --previous`。2026 年 12 月 29 日（UTC）确认退出码零。[真实输出](./terminal-covers-20261229/previous.log) 与[事先写入的预期输出](./terminal-covers-20261229/previous.expected) 逐字相同，按 UTF-8、LF 取 SHA-256 为 `040986b3b99ca52c61c42cb0d318931e78dbafd2d233ffd77c30b4c2a43420d4`。另读取实际输出中的各目标路径，分别计算日志摘要匹配。此前标注的未完成状态保留作历史断点。这里只确认默认验证链，未将所有可选计算纳入。第 61 卷本身的 `verify.py` 和默认 `replay61.py` 已分别运行，不能把分段执行描述成当时已执行了第 61 卷 `--previous` 整条命令。
+
 ## 第六十一卷 · 复算范围与核验断点
 
 在仓库根以 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 与对应 Mathlib，保持断言启用，依次执行以下两个入口，均以零退出。第二次重新运行各文件并比较汇总输出。
