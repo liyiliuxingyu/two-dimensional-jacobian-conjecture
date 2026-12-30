@@ -1,5 +1,9 @@
 # 验证记录 · 2026-12-14
 
+## 第 10–70 卷默认历史链 · 实测完成
+
+在仓库根执行 `python -B research/axis-contact-20261230/replay70.py --previous`，进程以零退出。[实际输出](./quartic-support-20261230/previous.log)与[下一卷所需的预期文本](./quartic-support-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `1968df51e9bf0895e53d467aeeb5284686ef1123e4af1b84adaec1025113cd8e`。另核对输出中各文件的摘要。只含默认链，未另行运行可选扩展穷举。
+
 ## 第七十四卷 · 验证与单卷重放
 
 使用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 及配套 Mathlib。从仓库根启用断言，运行 `python -B research/punctured-graphs-20261230/verify.py` 与 `python -B research/punctured-graphs-20261230/replay74.py`，两次均以零退出。四个程序及四份 Lean 源文件的输出均逐字匹配，含 52 条局部命题的公理报告。以 UTF-8、LF 取 SHA-256，[首轮实测](./punctured-graphs-20261230/verify.log)为 `89eb2ebf3c73352de07b016f9dff55c1a04c6962a8f6fe15f444613fbba1e731`，[单卷重放](./punctured-graphs-20261230/replay.log)为 `c6944d5f4fb2931ed528d36dcc69a7cccb4202e428ff15abf12bd65ac0339c23`。
