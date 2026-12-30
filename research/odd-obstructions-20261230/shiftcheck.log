@@ -1,0 +1,7 @@
+T -7 D [7, 15, 143] mixed steps 81
+T -6 D [7, 15, 103] mixed steps 61
+T -4 D [7, 15, 43] mixed steps 31
+T 4 D [7, 15, 43] mixed steps 31
+T 6 D [7, 15, 103] mixed steps 61
+T 7 D [7, 15, 143] mixed steps 81
+total 346 exact steps and 6 terminal pure ratios
