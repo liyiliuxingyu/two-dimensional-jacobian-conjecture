@@ -1,5 +1,19 @@
 # 续研记录
 
+## 第七十四卷 · G4607
+
+**一般证明和反例均未得到。** [本卷论文](./punctured-graphs-20261230/book.pdf)分别处理一类曲线与一类系数方程。两个结论的假设相互独立。
+
+| 问题 | 当前手写推导 | 限制 |
+|---|---|---|
+| [G4528](./punctured-graphs-20261230/startgraph74.md)至[G4541](./punctured-graphs-20261230/twosigns74.md) | 在两条支撑间用真实外积的范数及特殊值的交数排除严格正行 | 投影图线系数只有一个不同零点，保留 [G4373](./coordinate-support-20261230/open72.md) 的几何前提 |
+| [G4544](./punctured-graphs-20261230/negativez74.md)至[G4565](./punctured-graphs-20261230/swapcontradiction74.md) | 共同旋转、两张图的延拓与交换平面补点排除负的非对角项 | 交换图判据仍依赖 [G4036](./conjugate-axis-20261230/quotient67.md)、[G4384](./coordinate-support-20261230/twoends72.md) 至 [G4388](./coordinate-support-20261230/derivative72.md) |
+| [G4568](./punctured-graphs-20261230/preserved74.md)至[G4582](./punctured-graphs-20261230/graphcomplete74.md) | 保持投影函数域时先强制固定轴，再用真实补点及反号奇偶给出次数矛盾 | 尚未排除系数有多个不同零点的一般图线 |
+| [G4584](./punctured-graphs-20261230/deepedge74.md)至[G4601](./punctured-graphs-20261230/depthdegree74.md) | 在 [G4479](./digit-edges-20261230/smallbound73.md) 的同时例外内给出高位深度、符号和次数限制 | 必要条件，未排尽允许等号的下边 |
+| [G4602](./punctured-graphs-20261230/halfdigit74.md)至[G4605](./punctured-graphs-20261230/excess74.md) | 半数数码的第一族分离和一族任意大下标的应用 | [G4270](./axis-contact-20261230/latesystem70.md) 的整数层、最后一层及一般情形尚待处理 |
+
+本卷的[实测](VERIFICATION.md)覆盖四个 Python 程序及四份 Lean 文件中的 52 条局部命题。全部几何输入及所有数位上的递推未完整形式化。
+
 ## 第七十三卷 · G4527
 
 **没有一般证明，也没有真实反例。** [论文](./digit-edges-20261230/book.pdf)中的几何结果沿用 [G4373](./coordinate-support-20261230/open72.md) 与 [G4288](./quartic-support-20261230/scope71.md) 的假设。

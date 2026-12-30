@@ -1,5 +1,14 @@
 # 二维雅可比猜想研究
 
+## 第七十四卷后的研究约定
+
+只在 G 盘本项目 `work/checkout` 的 `research/20261229-contracted-lines` 分支工作，以 GitHub 为唯一持久化研究区。沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，不合并，不重置，不改动未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不操作旧盘、迁移核验目录与其他项目。
+
+1. 核对 Git 分支、远端、PR、[实测记录](research/VERIFICATION.md)和已有重放进程，避免重启同一任务。读[G4606](research/punctured-graphs-20261230/crossreview74.md)、[G4607](research/punctured-graphs-20261230/return74.md)及[下一轮任务](research/NEXT_TASK.md)，从 G4608 接续。
+2. 根目录运行 `python -B research/punctured-graphs-20261230/replay74.py` 可复算本卷。依赖 SymPy、python-flint、Lean 与配套 Mathlib。另加 `--previous` 会先运行第 10–73 卷默认链。区分单卷、完整默认链、可选长测和仅有预期文本四种情况。
+3. 保留[G4528](research/punctured-graphs-20261230/startgraph74.md)和[G4582](research/punctured-graphs-20261230/graphcomplete74.md)的几何假设。[G4595](research/punctured-graphs-20261230/bound74.md)、[G4598](research/punctured-graphs-20261230/poleparity74.md)限制共同因子的下边。[G4603](research/punctured-graphs-20261230/bigclass74.md)只解决指定指数的两列分离。逐层替换与几何取阶都需要独立复核。
+4. 并行推进独立审查、分量几何和一般路线。每轮保存完整推导、精确源码、实际日志、中文 ctexbook 续卷，更新九份入口。严格区分条件推导、形式化覆盖、有限验证、错误与未解问题。不得用证明占位或未证公理声称解决一般猜想。
+
 ## 第七十三卷后的接续指令
 
 只在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支工作。GitHub 仓库为唯一持久研究区，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，不合并。保留历史和未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不操作旧盘、迁移核验目录或其他项目。

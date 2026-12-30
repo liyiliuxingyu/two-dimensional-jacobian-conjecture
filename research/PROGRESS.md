@@ -1,5 +1,13 @@
 # 研究进展
 
+## 第七十四卷 · 由单个有限极端到逐位截断
+
+1. [G4529](./punctured-graphs-20261230/graphorders74.md)至[G4536](./punctured-graphs-20261230/normtransform74.md)先区分一般映射的度数与零水平投影次数，用 $A^{r-1}$ 将对数导数范数改成真实外积。[G4538](./punctured-graphs-20261230/orientation74.md)至[G4541](./punctured-graphs-20261230/twosigns74.md)比较同名、异名缺点及临界值首式，分别处理 $k$ 的正负号。
+2. [G4547](./punctured-graphs-20261230/oneorbit74.md)至[G4552](./punctured-graphs-20261230/remainingexchange74.md)在固定原来的一般参数后旋转分支。[G4553](./punctured-graphs-20261230/constantterm74.md)至[G4559](./punctured-graphs-20261230/degreecollapse74.md)在倒数交换中以两次复合与隐式整除固定纵次数。[G4560](./punctured-graphs-20261230/wopens74.md)至[G4565](./punctured-graphs-20261230/swapcontradiction74.md)延拓出开平面，排查共同补线后使用交换图判据。
+3. [G4568](./punctured-graphs-20261230/preserved74.md)至[G4572](./punctured-graphs-20261230/fiberswitch74.md)在保投影时仅余三组指数。[G4573](./punctured-graphs-20261230/centercheck74.md)至[G4579](./punctured-graphs-20261230/countaxis74.md)重算固定轴的有限点和补点，[G4580](./punctured-graphs-20261230/oddness74.md)、[G4581](./punctured-graphs-20261230/sumzeros74.md)利用反号消去抵消的可能。[G4582](./punctured-graphs-20261230/graphcomplete74.md)汇总。[G4606](./punctured-graphs-20261230/crossreview74.md)回查有界性与中心问题。
+4. [G4585](./punctured-graphs-20261230/source74.md)、[G4586](./punctured-graphs-20261230/criterion74.md)以任意 Laurent 减项调整四重整除。[G4588](./punctured-graphs-20261230/family74.md)至[G4595](./punctured-graphs-20261230/bound74.md)对两列同步逐位截断，控制所有低权单项式的指数。[G4596](./punctured-graphs-20261230/firstpole74.md)至[G4598](./punctured-graphs-20261230/poleparity74.md)跟踪精度边界的唯一极部。
+5. [G4599](./punctured-graphs-20261230/onemodfour74.md)至[G4601](./punctured-graphs-20261230/depthdegree74.md)把整除阶转成数码深度与次数界。[G4602](./punctured-graphs-20261230/halfdigit74.md)在有限域再算一次交叉式，得到[G4603](./punctured-graphs-20261230/bigclass74.md)的无界分离。[G4604](./punctured-graphs-20261230/divisiontest74.md)直接除法，[G4605](./punctured-graphs-20261230/excess74.md)记录三重整除不够的实例。
+
 ## 第七十三卷 · 从参数平移到临界值范数
 
 1. [G4450](./digit-edges-20261230/scale73.md)至[G4453](./digit-edges-20261230/closeunits73.md)在同余单位的根代数里先除去一阶差，避免升幂系数首项同消。[G4455](./digit-edges-20261230/obstruction73.md)给出素数二的有理反例，针对的是参数分离命题。

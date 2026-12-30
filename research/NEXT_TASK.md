@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 第七十四卷后的起点 · G4608
+
+在 G 盘本项目 `work/checkout` 继续使用 `research/20261229-contracted-lines`。保留未跟踪的 `PAUSE.md` 和全部历史。核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、[验证记录](VERIFICATION.md)、[G4606](./punctured-graphs-20261230/crossreview74.md)、[G4607](./punctured-graphs-20261230/return74.md)与实际进程。一般问题尚未解决。
+
+1. **独立审查**。对照[G4533](./punctured-graphs-20261230/specialorder74.md)与[G4542](./punctured-graphs-20261230/edgereview74.md)检查交数的前提，复核[G4561](./punctured-graphs-20261230/affineexchange74.md)的互逆延拓、[G4573](./punctured-graphs-20261230/centercheck74.md)的中心及[G4577](./punctured-graphs-20261230/endsign74.md)至[G4579](./punctured-graphs-20261230/countaxis74.md)的补点计数。对数导数一侧从[G4589](./punctured-graphs-20261230/block74.md)的三个残块、[G4591](./punctured-graphs-20261230/cost74.md)费用和[G4597](./punctured-graphs-20261230/terminal74.md)末层求导复查。
+2. **一般路线**。先在[G4605](./punctured-graphs-20261230/excess74.md)的样本上直接检验[G4585](./punctured-graphs-20261230/source74.md)四重整除所需的初式。保留权恰为 $a$ 的全部项，结合末层微分方程区分 $2a<\lambda$ 与 $2a=\lambda$。分开检查第一族和第二族。仍须处理 [G4270](./axis-contact-20261230/latesystem70.md) 的零列和最后一层，继续探索不依赖固定曲线的归约。
+3. **分量路线**。取 $g=D(A)B+P(A)$，$D$ 有至少两个不同零点，$\gcd(D,P)=1$。先处理保投影时一般 $A$ 直线上 $f$ 的零极点与固定因子，检查 $g$ 在另一条曲线上恒定的例外。继续查七次分拆和高次伴随曲线。
+4. **持久化**。默认历史链已有第 10–69 卷实测。逐项核验第 10–70 卷实际输出后再递进。区分实测、预期摘要、可选长测。更新九份入口、复算源码及中文 ctexbook 论文，以现有分支和 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 交付，不合并。
+
 ## 第七十三卷后的起点 · G4528
 
 沿用 G 盘本项目 `work/checkout` 和 `research/20261229-contracted-lines`，保留未跟踪的 `PAUSE.md`。核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、[验证记录](VERIFICATION.md)、[G4527](./digit-edges-20261230/hyperbolareview73.md)和已有重放进程。维护本仓库并保留历史。当前未解决一般猜想。

@@ -1,5 +1,14 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第七十四卷 · 穿孔图线与高位截断
+
+**二维雅可比猜想仍未解决。** [中文论文](research/punctured-graphs-20261230/book.pdf)及[ctexbook 源码](research/punctured-graphs-20261230/book.tex)收录 G4528–4607。以下结论为本轮手写证明候选，均需独立核实。
+
+- 在[G4528](research/punctured-graphs-20261230/startgraph74.md)的一根、非一次、单分歧短截面等中间层条件下，[G4582](research/punctured-graphs-20261230/graphcomplete74.md)对恰有两条支撑时给出新的排除。任一条若能写为 $A^r B+P(A)=0$，$r\ge1,\ P(0)\ne0$，则另一条即使次数任意也推得矛盾。[G4583](research/punctured-graphs-20261230/axistest74.md)展示固定线有限点可能与真正补点有相同的投影极限。
+- 在两列有限和的分母素数 $\pi\ge5$ 处，[G4595](research/punctured-graphs-20261230/bound74.md)、[G4598](research/punctured-graphs-20261230/poleparity74.md)进一步限制双重同余例外中的下边，[G4601](research/punctured-graphs-20261230/depthdegree74.md)据此给出共同因子的次数上界。[G4603](research/punctured-graphs-20261230/bigclass74.md)得到一族下标无上界的互素条件。代回一次判别式模型，这覆盖 $q=5,\ a=5,\ h=391+450j$ 的第四层，仍缺第五层相容性。
+
+本卷四个精确计算程序及 52 条 Lean 局部命题的两轮实测均匹配。见[实测](research/VERIFICATION.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[不适用的推法](research/FAILED_APPROACHES.md)、[下一轮](research/NEXT_TASK.md)及 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。
+
 ## 第七十三卷 · 数位下边与双曲线投影
 
 **二维雅可比猜想仍未解决。** [中文论文](research/digit-edges-20261230/book.pdf)及[ctexbook 源码](research/digit-edges-20261230/book.tex)收录 G4448–4527。以下为限定条件下的手写推导，尚须独立复核。

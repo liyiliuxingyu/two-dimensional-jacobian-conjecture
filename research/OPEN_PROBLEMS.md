@@ -1,5 +1,12 @@
 # 未决问题
 
+## 第七十四卷 · 待复核与未解
+
+- **独立审查**。按[G4606](./punctured-graphs-20261230/crossreview74.md)反查特殊值交数、异名交点与两张图。重点核对[G4563](./punctured-graphs-20261230/missingaxes74.md)共同线的外积阶、[G4573](./punctured-graphs-20261230/centercheck74.md)在坐标无穷处的中心、[G4577](./punctured-graphs-20261230/endsign74.md)轮廓分类及[G4579](./punctured-graphs-20261230/countaxis74.md)多条有限分支的交数。逐层验证[G4589](./punctured-graphs-20261230/block74.md)至[G4596](./punctured-graphs-20261230/firstpole74.md)的最后一块、微分精度和恰在边界的项。
+- **分量几何**。[G4582](./punctured-graphs-20261230/graphcomplete74.md)只排除两条支撑中一条为 $A^rB+P(A)$ 的情形。研究 $D(A)B+P(A)$ 且 $D$ 有至少两个不同零点的情形，先分保持投影和不保持投影。另查七次分拆的单支撑、$1+3+3$、$2+2+3$。
+- **一般路线**。[G4605](./punctured-graphs-20261230/excess74.md)的 $\pi=11,\ n=71$ 说明约化交叉式含三次幂仍可能没有共同根。需要分析四重整除在精度边界的系数。[G4603](./punctured-graphs-20261230/bigclass74.md)仅解决特殊指数的同层可逆性。整数指数、最后一层非齐次相容性和其他判别式次数仍然开放。
+- **总问题**。尚无从全部 Keller 映射到这些分支的完备归约，也无经验证的多项式反例。
+
 ## 第七十三卷 · 待核实与未解
 
 - **独立核查。** [G4465](./digit-edges-20261230/angular73.md)中两族残余式的公因子，[G4474](./digit-edges-20261230/five73.md)五进最低权的右端修正，[G4478](./digit-edges-20261230/twocorrection73.md)取二次项后的误差界，均需独立推导。在几何一侧，另证[G4491](./digit-edges-20261230/mixed73.md)的分母修正与[G4500](./digit-edges-20261230/normal73.md)的双向延拓。直接从赋值和局部环复查[G4519](./digit-edges-20261230/localdegree73.md)至[G4522](./digit-edges-20261230/samehole73.md)的交换取阶，另算[G4523](./digit-edges-20261230/lognorm73.md)的范数符号和[G4525](./digit-edges-20261230/limitingnorm73.md)的轨道重数。

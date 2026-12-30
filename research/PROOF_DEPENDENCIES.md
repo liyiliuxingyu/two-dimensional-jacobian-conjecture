@@ -1,5 +1,17 @@
 # 命题依赖与证据边界
 
+## 第七十四卷 · 条件依赖
+
+| 输入 | 关键步骤 | 输出 |
+|---|---|---|
+| [G4528](./punctured-graphs-20261230/startgraph74.md)，[G4375](./coordinate-support-20261230/order72.md) 的缺点取阶和 [G4380](./coordinate-support-20261230/row72.md) 矩阵分类，另一条非坐标 | [G4529](./punctured-graphs-20261230/graphorders74.md)、[G4530](./punctured-graphs-20261230/constantlevel74.md)排常值 → [G4532](./punctured-graphs-20261230/allfinite74.md)、[G4533](./punctured-graphs-20261230/specialorder74.md)特殊值交数 → [G4534](./punctured-graphs-20261230/lognormgraph74.md)至[G4536](./punctured-graphs-20261230/normtransform74.md)范数 → [G4538](./punctured-graphs-20261230/orientation74.md)异名交点与[G4540](./punctured-graphs-20261230/edgeposition74.md)临界首式 | [G4541](./punctured-graphs-20261230/twosigns74.md)排严格正行 |
+| [G4544](./punctured-graphs-20261230/negativez74.md)非正行且非对角项负 | [G4545](./punctured-graphs-20261230/negativeboth74.md)至[G4549](./punctured-graphs-20261230/normleading74.md)根轨道及临界范数 → [G4551](./punctured-graphs-20261230/linearreflection74.md)约化固定式 → [G4555](./punctured-graphs-20261230/symmetricchart74.md)另一投影 → [G4558](./punctured-graphs-20261230/implicitcongruence74.md)隐式整除 → [G4561](./punctured-graphs-20261230/affineexchange74.md)开平面 → [G4563](./punctured-graphs-20261230/missingaxes74.md)至[G4565](./punctured-graphs-20261230/swapcontradiction74.md)与 [G4384](./coordinate-support-20261230/twoends72.md) 的交换图判据 | [G4565](./punctured-graphs-20261230/swapcontradiction74.md)排负的非对角项，包含倒数交换 |
+| [G4568](./punctured-graphs-20261230/preserved74.md)保投影，[G4012](./conjugate-axis-20261230/fixedfactor67.md) 约化固定式 | [G4570](./punctured-graphs-20261230/axisfactor74.md)固定轴 → [G4571](./punctured-graphs-20261230/threepairs74.md)三组 → [G4573](./punctured-graphs-20261230/centercheck74.md)至[G4577](./punctured-graphs-20261230/endsign74.md)补点和体积比 → [G4579](./punctured-graphs-20261230/countaxis74.md)有限重数 → [G4580](./punctured-graphs-20261230/oddness74.md)、[G4581](./punctured-graphs-20261230/sumzeros74.md)奇偶与根数 | 与 [G4406](./coordinate-support-20261230/twosupport72.md)、[G4526](./digit-edges-20261230/hyperbolabound73.md) 合并得[G4582](./punctured-graphs-20261230/graphcomplete74.md)。限两条支撑与单零点系数 |
+| [G4584](./punctured-graphs-20261230/deepedge74.md)有理参数、[G4465](./digit-edges-20261230/angular73.md) 步长约化、[G4468](./digit-edges-20261230/cube73.md)、[G4480](./digit-edges-20261230/identity73.md) 交叉式 | [G4585](./punctured-graphs-20261230/source74.md)、[G4586](./punctured-graphs-20261230/criterion74.md)任意减项 → [G4588](./punctured-graphs-20261230/family74.md)、[G4589](./punctured-graphs-20261230/block74.md)去一位 → [G4590](./punctured-graphs-20261230/substitution74.md)至[G4594](./punctured-graphs-20261230/upper74.md)截断与宽度 | [G4595](./punctured-graphs-20261230/bound74.md)对每条共同下边的必要条件 |
+| [G4596](./punctured-graphs-20261230/firstpole74.md)边界项 | [G4597](./punctured-graphs-20261230/terminal74.md)末层极点 → [G4598](./punctured-graphs-20261230/poleparity74.md)符号 → [G4599](./punctured-graphs-20261230/onemodfour74.md)、[G4600](./punctured-graphs-20261230/threemodfour74.md)数码 → [G4601](./punctured-graphs-20261230/depthdegree74.md)次数 | 加[G4602](./punctured-graphs-20261230/halfdigit74.md)的半数数码分离，得[G4603](./punctured-graphs-20261230/bigclass74.md)的无界族。几何应用另依赖 [G4351](./quartic-support-20261230/shiftsetup71.md) 和 [G4270](./axis-contact-20261230/latesystem70.md) |
+
+最后两行的算术推导不使用前三行的曲面假设。完整形式化仍待完成。
+
 ## 第七十三卷 · 命题依赖与范围
 
 | 起点 | 关键环节 | 结论与边界 |

@@ -1,5 +1,24 @@
 # 验证记录 · 2026-12-14
 
+## 第七十四卷 · 验证与单卷重放
+
+使用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 及配套 Mathlib。从仓库根启用断言，运行 `python -B research/punctured-graphs-20261230/verify.py` 与 `python -B research/punctured-graphs-20261230/replay74.py`，两次均以零退出。四个程序及四份 Lean 源文件的输出均逐字匹配，含 52 条局部命题的公理报告。以 UTF-8、LF 取 SHA-256，[首轮实测](./punctured-graphs-20261230/verify.log)为 `89eb2ebf3c73352de07b016f9dff55c1a04c6962a8f6fe15f444613fbba1e731`，[单卷重放](./punctured-graphs-20261230/replay.log)为 `c6944d5f4fb2931ed528d36dcc69a7cccb4202e428ff15abf12bd65ac0339c23`。
+
+| 源码 | 实测 | 范围 |
+|---|---|---|
+| [graphwidth74.py](./punctured-graphs-20261230/graphwidth74.py) | [graphwidth.log](./punctured-graphs-20261230/graphwidth.log) | 特殊值、两种投影次数、126 组次数比较及范数宽度 |
+| [GraphWidth.lean](./punctured-graphs-20261230/GraphWidth.lean) | [graphwidthlean.log](./punctured-graphs-20261230/graphwidthlean.log) | 宽度、临界值及整除，12 条 |
+| [swapped74.py](./punctured-graphs-20261230/swapped74.py) | [swapped.log](./punctured-graphs-20261230/swapped.log) | 37125 组旋转、255 组复合限制、交换平面的双向代入 |
+| [SwappedChart.lean](./punctured-graphs-20261230/SwappedChart.lean) | [swappedlean.log](./punctured-graphs-20261230/swappedlean.log) | 支撑指数、纵次数与形式取阶，13 条 |
+| [fixedaxis74.py](./punctured-graphs-20261230/fixedaxis74.py) | [fixedaxis.log](./punctured-graphs-20261230/fixedaxis.log) | 三组指数、45 个最高系数、58 个有限点与逃逸样本 |
+| [FixedAxis.lean](./punctured-graphs-20261230/FixedAxis.lean) | [fixedaxislean.log](./punctured-graphs-20261230/fixedaxislean.log) | 三组无界分类、反号与根数矛盾，12 条 |
+| [logdepth74.py](./punctured-graphs-20261230/logdepth74.py) | [logdepth.log](./punctured-graphs-20261230/logdepth.log) | 直接带权除法 847 次，另验十一进三重整除不足 |
+| [LogDepth.lean](./punctured-graphs-20261230/LogDepth.lean) | [logdepthlean.log](./punctured-graphs-20261230/logdepthlean.log) | 多项式环的四重整除、有限和、深度与数码比较，15 条 |
+
+[论文](./punctured-graphs-20261230/book.pdf)末两次 XeLaTeX 编译均为 86 页。核对 80 章、160 个小节及页序，抽看十页，无缺字、空白页或排版警告。PDF 的 SHA-256 为 `897cf1e55aa6b2cdc09dcc5fa107790940c73fcb0c63b5ccb316f281e4a96655`。
+
+[previous.expected](./punctured-graphs-20261230/previous.expected)是第 10–73 卷默认链应产生的文本。本卷两次单卷复算均未加 `--previous`。已实测历史默认链到第 69 卷，第 10–70 卷另行重放，按退出码和实测摘要单列。实际日志不包含可选长测。
+
 ## 第 10–69 卷默认历史链 · 实测完成
 
 在仓库根执行 `python -B research/mixed-cubic-20261230/replay69.py --previous`，进程以零退出。[实际输出](./axis-contact-20261230/previous.log)与[下一卷所需的预期文本](./axis-contact-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `6b11d1edf2c410bb2f8de8e51e0891967c16b6e425247b063b67f5b27ba1c20d`。另核对输出中各文件的摘要。本次核验默认链，未另行运行可选扩展穷举。

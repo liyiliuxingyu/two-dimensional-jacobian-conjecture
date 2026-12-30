@@ -1,5 +1,13 @@
 # 失败方案与限制
 
+## 第七十四卷 · 不足以推出结论的步骤
+
+- [G4531](./punctured-graphs-20261230/projections74.md)、[G4542](./punctured-graphs-20261230/edgereview74.md)中 $p$ 可以为负，投影到 $z$ 的次数 $Q+p$ 此时小于一般度数 $Q$。[G4533](./punctured-graphs-20261230/specialorder74.md)的 $Q=rj$ 要用全部非零有限值都在平面中取到且不漏外部原像。若有额外有限缺点，例子给 $Q=2,\ r=4$。
+- [G4549](./punctured-graphs-20261230/normleading74.md)中 $d-r+1$ 可为负。把真实外积范数当作关于 $v$ 的多项式会错误排掉材料所需的 Laurent 项。[G4558](./punctured-graphs-20261230/implicitcongruence74.md)也只能断言 $H^r$ 整除，因 $Y=0$ 已是逃逸方向。
+- [G4578](./punctured-graphs-20261230/axislimit74.md)至[G4583](./punctured-graphs-20261230/axistest74.md)说明 $S\to\infty,\ z\to1$ 未必给出真正补点。$B^k$ 与 $B^k+AB^{k+1}$ 的固定轴限制相同，后者多出一个逃逸分支。须用体积比核对。
+- [G4596](./punctured-graphs-20261230/firstpole74.md)刚到权 $a$ 时不能沿用开区间的严格不等式。[G4597](./punctured-graphs-20261230/terminal74.md)需要先对末层变量求导再代入 $T^{\pi^i}$，反过来会使导数消失。
+- [G4605](./punctured-graphs-20261230/excess74.md)中 $\pi=11,\ n=71$ 的约化交叉式被 $(y^2+3)^3$ 整除，但两原多项式互素。初式的整除只给必要条件。
+
 ## 第七十三卷 · 误算与不适用的简化
 
 - [G4455](./digit-edges-20261230/obstruction73.md)给出 $\pi=2,\ M=2,\ C=3,\ A=-3/8,\ A'=-25/8$ 时 $X=16/5$ 的共同根。同余单位论证中的严格赋值不等式不能原样用于二。
