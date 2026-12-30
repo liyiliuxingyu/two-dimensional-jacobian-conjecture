@@ -1,0 +1,6 @@
+'CriticalDegree.degreeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDegree.quartic' depends on axioms: [propext, Quot.sound]
+'CriticalDegree.quarticDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalDegree.criticalUnit' depends on axioms: [propext, Quot.sound]
+'CriticalDegree.movingCenter' depends on axioms: [propext, Quot.sound]
+'CriticalDegree.criticalBound' depends on axioms: [propext, Classical.choice, Quot.sound]
