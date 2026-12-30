@@ -1,5 +1,12 @@
 # 未决问题
 
+## 第六十四卷 · 已处理的局部问题和仍需证明的部分
+
+* **手证候选。** [G3737](./split-scales-20261230/active64.md)比较分裂点与终式的不同实际逆解。[G3766](./split-scales-20261230/levelcurve64.md)给出普通等模线的统一界。[G3789](./split-scales-20261230/canonical64.md)排除 $n\le2p$，并由上卷三片分类排除三片。[G3804](./split-scales-20261230/degreeexact64.md)构造 $2p<n<3p$ 区间的二次函数。
+* **首要问题。** 在[G3807](./split-scales-20261230/oneend64.md)设 $d_*=\deg_{(q,1)}D$。比较 $D_*(H_2,L)$ 与 $(qH_2 L'-H_2'L)^2$。在长端检验最高权是否等于 $h$ 次数，在短端保留每条收缩曲线的系数。用[G3806](./split-scales-20261230/quadratic64.md)的平方特化检查每一种配置。
+* **未限制的次数。** 对三张以上终式图或任意底圈长，检查[G3797](./split-scales-20261230/finitearc64.md)的下界与按轨道计入的斜率能否控制全部跨组误差。即使能构造低极阶函数，仍需处理高次扩张的典范类。不得预设全部真像相同、单次参数或只有一条伴随分量。
+* **全局目标。** 需要独立复核一般证明或严格验证真实反例。本轮没有给出其中任何一项。
+
 ## 第六十三卷 · 剩余的量词和局部问题
 
 1. **根差和接点。** 独立重建[G3660](./intermediate-orbits-20261229/localroots63.md)至[G3663](./intermediate-orbits-20261229/fourweights63.md)与[G3693](./intermediate-orbits-20261229/rankzeromap63.md)至[G3701](./intermediate-orbits-20261229/triplebound63.md)的局部交数。尤其在秩零时验证额外支的消失阶及数值拉回在限制到真轴上的次数。

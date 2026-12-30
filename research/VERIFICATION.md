@@ -1,5 +1,33 @@
 # 验证记录 · 2026-12-14
 
+## 第六十四卷 · 两轮本卷实测
+
+仓库根，启用断言，Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 和对应 Mathlib。下列两次调用均以零退出，第二次重新计算完整本卷并核对第一次汇总。
+
+```text
+python -B research/split-scales-20261230/verify.py
+python -B research/split-scales-20261230/replay64.py
+```
+
+[首次汇总](./split-scales-20261230/verify.log)的 SHA-256 为 `4d1b322875cf71f1613e19fe2c4492a173e393fda5d708b4723677ce18cb3d28`，[第二次输出](./split-scales-20261230/replay.log)为 `ef384889d68dfb914f20d3e4bee9f1b69859b1c24e5d74650bd4aaef9374e5c9`，均按 UTF-8 和 LF 计算。另行核算各自所列文件的摘要。[verify.py](./split-scales-20261230/verify.py)检查 4 份程序和 6 份 Lean 源码的实际输出，33 条局部定理逐名核对基础依赖，拒绝占位和新公理。未形式化一般几何推导。
+
+| 源码 | 实际记录 | 范围 |
+|---|---|---|
+| [SupportStep.lean](./split-scales-20261230/SupportStep.lean) | [supportlean.log](./split-scales-20261230/supportlean.log) | 6 条，活动片预算与后继 |
+| [LastMixed.lean](./split-scales-20261230/LastMixed.lean) | [lastmixedlean.log](./split-scales-20261230/lastmixedlean.log) | 5 条，混合节点整数分配 |
+| [families64.py](./split-scales-20261230/families64.py) | [families.log](./split-scales-20261230/families.log) | 末次分裂的算术条件 |
+| [cost64.py](./split-scales-20261230/cost64.py) | [cost.log](./split-scales-20261230/cost.log) | 负后继分组与费用 |
+| [NegativeBound.lean](./split-scales-20261230/NegativeBound.lean) | [negativelean.log](./split-scales-20261230/negativelean.log) | 6 条，横截指数和极点预算 |
+| [weights64.py](./split-scales-20261230/weights64.py) | [weights.log](./split-scales-20261230/weights.log) | 两色交数筛 |
+| [BothWeights.lean](./split-scales-20261230/BothWeights.lean) | [bothlean.log](./split-scales-20261230/bothlean.log) | 3 条，等权及实权行列式 |
+| [TerminalWindow.lean](./split-scales-20261230/TerminalWindow.lean) | [windowlean.log](./split-scales-20261230/windowlean.log) | 6 条，终式间隔、极阶和等号 |
+| [rootpart64.py](./split-scales-20261230/rootpart64.py) | [rootpart.log](./split-scales-20261230/rootpart.log) | 根组反例与仿射换元 |
+| [TwoCharts.lean](./split-scales-20261230/TwoCharts.lean) | [twochartslean.log](./split-scales-20261230/twochartslean.log) | 7 条，两图宽度与端点不等式 |
+
+[replay64.py](./split-scales-20261230/replay64.py)追加 `--previous` 会调用第 63 卷的原生递归。[previous.expected](./split-scales-20261230/previous.expected)由上卷记录推得。写入本段时，第 10–61 卷默认整链已通过，至第 62 卷的递归仍在运行，后续各卷已各自单独实测。默认链不包含历史可选的大型计算。
+
+[make_chapters.py](./split-scales-20261230/make_chapters.py)和[book.tex](./split-scales-20261230/book.tex)生成[86 页中文论文](./split-scales-20261230/book.pdf)，SHA-256 为 `581b7f3914366c708a1c20beb44d115d2c1f736028a547b20f7ce6d48a9096df`。80 章 160 个小节按页匹配，抽查第 1、2、39、80、85、86 页，末两次 XeLaTeX 编译无缺字、溢出、未定义命令或排版警告。
+
 ## 第 10–61 卷原生递归重放补记 · 2026 年 12 月 30 日 UTC
 
 本次在仓库根实际执行 `python -B research/terminal-covers-20261229/replay61.py --previous`，保留原生子进程链，退出码为零。[实际输出](./pencil-monodromy-20261229/previous.log)与此前保留的[预期值](./pencil-monodromy-20261229/previous.expected)按 UTF-8、LF 逐字一致。实测 SHA-256 为 `a81235f37defe8845e73527e5f13876ebdd16211091d52776ba516a6251f3245`。再次读取实际输出中引用的各个文件并核对各行摘要。该记录只覆盖默认历史链，不包含全部可选大型实验，也不验证几何推理。下方各卷原有的进行中状态按写入时间保留。

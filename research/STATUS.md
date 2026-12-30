@@ -1,5 +1,19 @@
 # 续研记录
 
+## 第六十四卷 · G3728–G3807
+
+**一般问题未决。** 本卷[中文论文](./split-scales-20261230/book.pdf)仍为研究稿。主结论均按手证候选登记。
+
+| 命题 | 范围和状态 |
+|---|---|
+| [G3737](./split-scales-20261230/active64.md)、[G3752](./split-scales-20261230/lower64.md)、[G3760](./split-scales-20261230/matrixcheck64.md) | 三片假设下，一张分裂首面的活动片界及两轮次数筛。先得到至少 32，再得到至少 38 |
+| [G3770](./split-scales-20261230/contradiction64.md)、[G3779](./split-scales-20261230/twop64.md)、[G3789](./split-scales-20261230/canonical64.md) | 积分法排除三片。对任意非平凡中间层尝试证明 $n>2p$，不需要前两轮次数筛 |
+| [G3793](./split-scales-20261230/badexample64.md) | 反驳仅据两组盘不相交即断言根式截断有界。该多项式族未满足 Keller 假设 |
+| [G3797](./split-scales-20261230/finitearc64.md)、[G3801](./split-scales-20261230/allwidths64.md)、[G3804](./split-scales-20261230/degreeexact64.md) | $2p<n<3p$ 时从有界弧和双图相位得到一般纤维二次函数 |
+| [G3805](./split-scales-20261230/vertical64.md)至[G3807](./split-scales-20261230/oneend64.md) | 若区间内存在扩张，必有非零的竖直典范系数，且每个短截面给二次方程的一个平方特化。排除工作未完 |
+
+本轮数学稿最后提交 `60002b0a`，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。复算范围见[验证记录](VERIFICATION.md)。下一项独立复核从长端与短端上同一有理二形式的阶开始。
+
 ## 第六十三卷 · 截至 G3727
 
 **状态为未解决。** [论文](./intermediate-orbits-20261229/book.pdf)记录 G3648–3727。复平面 Keller 扩张的一般逆映射、真实反例及对全部情形的独立复核均缺失。

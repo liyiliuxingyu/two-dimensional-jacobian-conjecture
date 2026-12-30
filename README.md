@@ -1,5 +1,19 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第六十四卷 · 终式圆盘与低极阶函数
+
+[中文论文](research/split-scales-20261230/book.pdf) · [研究状态](research/STATUS.md) · [验证记录](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+**二维雅可比猜想仍未解决。** 设约化目标的非固有值参数次数成互素比 $p:q$，$p>q>1$。$n$ 是任一非平凡中间层相对目标的次数，允许取原扩张。本卷得到待全文独立复核的手证候选
+
+$$
+                         n>2p .
+$$
+
+关键对象是在稠密圆柱的一般直线上取 $U^{1/p}$ 的多项式部分。[G3766](research/split-scales-20261230/levelcurve64.md)至[G3769](research/split-scales-20261230/polecurve64.md)给积分估计，[G3779](research/split-scales-20261230/twop64.md)和[G3789](research/split-scales-20261230/canonical64.md)分别处理小于和等于两倍的情形。结合上卷，盘内群的总支撑也不能为三。前面的分裂和交数论证可单独审查。
+
+在 $2p<n<3p$ 下，[G3804](research/split-scales-20261230/degreeexact64.md)得到一般 $V$ 曲线上次数恰为二的函数。[G3805](research/split-scales-20261230/vertical64.md)说明特殊纤维必须有只接触短截面的收缩分量。[G3807](research/split-scales-20261230/oneend64.md)给出下一步的二次方程约束。四份精确程序和六份 Lean 源码只核对各自声明的局部部分。
+
 ## 第六十三卷 · 盘外轨道和小支撑分歧
 
 **二维雅可比猜想未解决。** 本卷的几何推导是待独立复核的手写证明候选。[中文论文，86 页](research/intermediate-orbits-20261229/book.pdf) · [ctexbook 源码](research/intermediate-orbits-20261229/book.tex) · [验证记录](research/VERIFICATION.md) · [未解问题](research/OPEN_PROBLEMS.md) · [下一轮](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)

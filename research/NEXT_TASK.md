@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 从 G3808 开始 · 二次模型与竖直阶
+
+先核对分支头、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、未跟踪的暂停文件和[验证记录](VERIFICATION.md)中的整链状态。读[G3794](./split-scales-20261230/interval64.md)、[G3802](./split-scales-20261230/inside64.md)至[G3807](./split-scales-20261230/oneend64.md)。避免与进行中的工作重复。
+
+1. **路线 A**　在 $s^{-1}=0$ 与 $H_2=0$ 的交点改用 $y=s^{-ql}V$。独立证明 $\tau$ 局部只由 $s^{-1}$ 和 $y-a s^{-ql}$ 的幂乘单位给出。核对长截面是否迫使 $d_*=\deg_h D$，按 $l=1,2$ 区分无穷分歧。
+2. **路线 B**　对 $qM=2g+1$，把 $H_2/L^q$ 写成 $Z_0^{-g}$ 的二次式。分开线性项非零和消失两种情形。对 $qM=g+1$ 和双图，保留两张图的不同短端常值，用[G3806](./split-scales-20261230/quadratic64.md)的平方特化核对最高权。
+3. **路线 C**　从[G3796](./split-scales-20261230/puiseux64.md)至[G3799](./split-scales-20261230/phasejoin64.md)反向检查增长折线及更多轨道的相位计数。检查是否可由多项式部分产生独立于圆柱选择的正则函数，或用更一般的典范形式比较。
+4. 结论必须按适用范围标记。保留全部历史、计算、失败例、中文论文、入口和 PR。一般猜想没有解决。
+
 ## 从 G3728 开始 · 分裂尺度与活动片
 
 先核对分支、最新提交、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、未跟踪的暂停说明和现有重放进程。读[G3727](./intermediate-orbits-20261229/continued63.md)与[G3715](./intermediate-orbits-20261229/rationaltree63.md)至[G3721](./intermediate-orbits-20261229/missingfinite63.md)。先看[验证范围](VERIFICATION.md)，避免重复启动长链。

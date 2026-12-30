@@ -1,5 +1,15 @@
 # 二维雅可比猜想研究
 
+## 第六十四卷后的接续指令
+
+只在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支继续，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，不合并。只用本仓库持久化。保留现有历史、全部改动和未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，不访问旧盘、归档或其他项目。
+
+1. 先核对本地与远端分支头、历史和在途任务。读[状态](research/STATUS.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)和[下一步](research/NEXT_TASK.md)。从[G3807](research/split-scales-20261230/oneend64.md)后接续。
+2. 第 64 卷的[中文论文](research/split-scales-20261230/book.pdf)与逐章稿同目录。仓库根运行 `python -B research/split-scales-20261230/replay64.py` 复算。本卷可选 `--previous` 会启动第 10–63 卷递归链，先排除重复运行。把预期摘要和实际运行记录分开。
+3. 独立复核[G3790](research/split-scales-20261230/review64.md)列出的盘外轨道、稠密圆柱、首图计数、全方向覆盖、环带和 Cauchy 估计。检查[G3797](research/split-scales-20261230/finitearc64.md)对有界弧的要求，复算[G3799](research/split-scales-20261230/phasejoin64.md)的所有相位、[G3803](research/split-scales-20261230/monomial64.md)的短端参数。
+4. 多分量路线保留任意底圈、横截指数和伴随次数。一般路线续查[G3806](research/split-scales-20261230/quadratic64.md)的二次正规化、竖直收缩和最高权。不要把有理函数域的次数二直接当成仿射有限二重映射。
+5. 每轮保留失败路径，更新计算、记录、中文 ctexbook 和九份入口，分批追加到本分支。手证候选、外部定理、有限计算和局部形式验证分列。禁止使用占位证明或未证公理。二维雅可比猜想仍未解决。
+
 ## 第六十三卷后的接续指令
 
 只在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支继续，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，未经明确指令不合并。本仓库是唯一持久化研究工作区。保留所有历史和未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，不要改动归档、旧盘和其他项目。续研以可核实提交为准。

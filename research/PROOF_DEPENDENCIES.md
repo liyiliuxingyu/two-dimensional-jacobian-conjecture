@@ -1,5 +1,19 @@
 # 命题依赖与证据边界
 
+## 第六十四卷 · 依赖关系
+
+| 结论 | 所用前提 | 复核要点 |
+|---|---|---|
+| [G3737](./split-scales-20261230/active64.md) 单个分裂首面 | 上卷 G3713–G3720，[G3730](./split-scales-20261230/coordinates64.md)至[G3736](./split-scales-20261230/reserve64.md) | 取一个连通部分，保留实际点与参数的区别 |
+| [G3752](./split-scales-20261230/lower64.md)、[G3760](./split-scales-20261230/matrixcheck64.md) 条件次数筛 | [G3737](./split-scales-20261230/active64.md)，负后继共同留数，横截指数，真实临界值分离，两色交数 | 仅限三片，独立于后面的积分法 |
+| [G3779](./split-scales-20261230/twop64.md) 排除 $n<2p$ | [G3790](./split-scales-20261230/review64.md)的前卷输入，[G3772](./split-scales-20261230/cylinder64.md)至[G3778](./split-scales-20261230/oneonly64.md)，[G3766](./split-scales-20261230/levelcurve64.md)至[G3769](./split-scales-20261230/polecurve64.md) | 仿射性和圆柱、首图单值性、靠近边界的统一估计 |
+| [G3789](./split-scales-20261230/canonical64.md) 排除 $n=2p$ | [G3781](./split-scales-20261230/label64.md)至[G3788](./split-scales-20261230/finite64.md)，G3669 的非挠性 | 从普通极点次数和等号推回特殊 $V$，再用二次正规化 |
+| [G3801](./split-scales-20261230/allwidths64.md) 正则性 | [G3794](./split-scales-20261230/interval64.md)至[G3800](./split-scales-20261230/density64.md)，[G3792](./split-scales-20261230/principals64.md)的盘周余项 | $2p<n<3p$，有界弧的折线、所有截断相位 |
+| [G3804](./split-scales-20261230/degreeexact64.md) 一般纤维次数 | [G3802](./split-scales-20261230/inside64.md)、[G3803](./split-scales-20261230/monomial64.md)的首多项式及本原参数 | 有界目标在短端有常值，长端极点精确 |
+| [G3807](./split-scales-20261230/oneend64.md) 最高权恒等式 | [G3804](./split-scales-20261230/degreeexact64.md)，[G3805](./split-scales-20261230/vertical64.md)的分量分类，[G3806](./split-scales-20261230/quadratic64.md)的竖直除子 | 未取得短端全部阶，不能沿用等号处的有限性 |
+
+第十八卷的仿射底强化用于本卷早期路线。[G3779](./split-scales-20261230/twop64.md)、[G3789](./split-scales-20261230/canonical64.md)仅使用稠密圆柱，详见[G3790](./split-scales-20261230/review64.md)。手证尚非全篇形式化。
+
 ## 第六十三卷 · 可分开审查的依赖
 
 下列箭头表示手写推导所需输入。个别整数步骤已在 Lean 验证，未将整张图形式化。
