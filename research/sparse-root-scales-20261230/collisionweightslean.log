@@ -1,0 +1,4 @@
+'CollisionWeights.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionWeights.scaleValid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionWeights.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionWeights.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
