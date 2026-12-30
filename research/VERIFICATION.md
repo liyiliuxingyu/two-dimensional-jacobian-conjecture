@@ -1,5 +1,31 @@
 # 验证记录 · 2026-12-14
 
+## 第六十五卷 · 本卷两轮复算
+
+从仓库根在启用断言的 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 和对应 Mathlib 下执行。两轮均零退出，第二轮重新运行第一轮的各项检查。
+
+```text
+python -B research/double-model-20261230/verify.py
+python -B research/double-model-20261230/replay65.py
+```
+
+按 UTF-8 和 LF，[首次汇总](./double-model-20261230/verify.log)的 SHA-256 为 `f839a144db48c1acbe4c8222b4432d4a74f05c6733af1065af510eca2d2d118a`，[第二轮输出](./double-model-20261230/replay.log)为 `441fa3aa1b06755399003eaef84c58192d1735bb28ab8be88440e33589618981`。[verify.py](./double-model-20261230/verify.py)逐项比较实测输出与日志，检查定理名和基础公理依赖。5 份 Lean 源码共 39 条局部定理，另有 3 份精确程序。
+
+| 源码 | 实际记录 | 范围 |
+|---|---|---|
+| [ModelWeight.lean](./double-model-20261230/ModelWeight.lean) | [modelweightlean.log](./double-model-20261230/modelweightlean.log) | 最高权和整除，7 条 |
+| [swap65.py](./double-model-20261230/swap65.py) | [swap.log](./double-model-20261230/swap.log) | 末端交换 |
+| [EvenFace.lean](./double-model-20261230/EvenFace.lean) | [evenfacelean.log](./double-model-20261230/evenfacelean.log) | 奇偶与端点，8 条 |
+| [leading65.py](./double-model-20261230/leading65.py) | [leading.log](./double-model-20261230/leading.log) | 首项递推 |
+| [AxisChain.lean](./double-model-20261230/AxisChain.lean) | [axischainlean.log](./double-model-20261230/axischainlean.log) | 轴次数链，8 条 |
+| [axischain65.py](./double-model-20261230/axischain65.py) | [axischain.log](./double-model-20261230/axischain.log) | 有限链和小块枚举 |
+| [BlockBudget.lean](./double-model-20261230/BlockBudget.lean) | [blockbudgetlean.log](./double-model-20261230/blockbudgetlean.log) | 分歧预算，9 条 |
+| [EndWeight.lean](./double-model-20261230/EndWeight.lean) | [endweightlean.log](./double-model-20261230/endweightlean.log) | 等模线端点和次数，7 条 |
+
+[论文](./double-model-20261230/book.pdf)经三次 XeLaTeX 编译，共 86 页。核对 G3808a 至 G3887b 共 160 个小节的位置，另抽查 7 页排版。PDF 的 SHA-256 为 `20c6cafb8672e6555ada88acc832389036d5b9ff8668a96c77aeae88ed9fea6b`。
+
+[previous.expected](./double-model-20261230/previous.expected)是 `replay65.py --previous` 要求的第 10–64 卷递归链**预期**输出。本节记录的两轮仅为第 65 卷。历史默认链已经实测至第 61 卷，第 62 卷重放在途。计算和局部定理均未验证整套几何推导。
+
 ## 第六十四卷 · 两轮本卷实测
 
 仓库根，启用断言，Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 和对应 Mathlib。下列两次调用均以零退出，第二次重新计算完整本卷并核对第一次汇总。

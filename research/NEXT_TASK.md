@@ -1,5 +1,15 @@
 # 下一轮起点
 
+## 从 G3888 开始 · 四生成元环的额外结构
+
+先核对分支头、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、未跟踪暂停文件和[重放进度](VERIFICATION.md)。读[G3887](./double-model-20261230/breakpoint65.md)、[G3877](./double-model-20261230/uniformaxes65.md)和[G3882](./double-model-20261230/sproper65.md)。沿用当前进程，避免重复启动。
+
+1. **路线 A**　逐项核对等模线极限的次序和收缩中心上有限性的证明。对照第 29–30 卷 G593–647，列明哪些步骤假设了原始全域、特殊参数次数或存在平面图。
+2. **路线 B**　从[G3885](./double-model-20261230/sdegree65.md)的 $\sum\lambda_i K_i=Me+1$ 出发，在 $W=0$ 的平面图、乘积图和循环商点分别算典范形式的阶。分开 $\beta=0,D(0)=0$ 与其余情况。仅在初始条件得到证明后才引用反向方程。
+3. **路线 C**　突破 $b=1$。对短截面上的平方特化及更高权的开根多项式部分作局部比较，记录是否仍要求 $n<3p$。独立检查 $n\ge3p$ 的适用范围。
+
+保留推导、反例、源码、实际日志和中文论文。每轮核实未提交改动、分支和 PR，不合并。
+
 ## 从 G3808 开始 · 二次模型与竖直阶
 
 先核对分支头、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、未跟踪的暂停文件和[验证记录](VERIFICATION.md)中的整链状态。读[G3794](./split-scales-20261230/interval64.md)、[G3802](./split-scales-20261230/inside64.md)至[G3807](./split-scales-20261230/oneend64.md)。避免与进行中的工作重复。

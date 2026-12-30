@@ -1,5 +1,16 @@
 # 命题依赖与证据边界
 
+## 第六十五卷 · 两个方向的依赖
+
+以下箭头表示手写推导使用的输入。外部输入和未核对处须随之保留。
+
+1. 第 64 卷 G3794、G3802–3806 → [G3809](./double-model-20261230/model65.md)–[G3813](./double-model-20261230/top65.md)的局部阶 → [G3814](./double-model-20261230/constant65.md)–[G3817](./double-model-20261230/cases65.md)的最高权。短截面最初非零项及中心交数 → [G3823](./double-model-20261230/criticaltype65.md)–[G3825](./double-model-20261230/diskcount65.md)。
+2. 第 30 卷 G630 的有限变换串和**完整**反向恒等式 → [G3828](./double-model-20261230/last65.md)–[G3837](./double-model-20261230/necessary65.md)末端化简 → [G3839](./double-model-20261230/lowgrowth65.md)–[G3845](./double-model-20261230/truncated65.md)增长与首项。由两端特别纤维及有限性 → [G3849](./double-model-20261230/finiteword65.md)–[G3853](./double-model-20261230/imagelimits65.md)真轴次数 → [G3854](./double-model-20261230/rising65.md)–[G3860](./double-model-20261230/oddlength65.md)分离整除。
+3. 单轴偶步再用[G3861](./double-model-20261230/pairing65.md)–[G3865](./double-model-20261230/nocollision65.md)及其中引用的多项式分解定理 → [G3867](./double-model-20261230/diagonalaxis65.md)–[G3869](./double-model-20261230/undopairs65.md)仿射逆推 → [G3870](./double-model-20261230/lineaction65.md)–[G3872](./double-model-20261230/fullgroup65.md)块计数。本原性之后才用 Jones 的群分类。
+4. 第 64 卷的各图估计及第 63 卷的亏格界 → [G3875](./double-model-20261230/vanish65.md)–[G3878](./double-model-20261230/intrinsic65.md)等模线和极因子 → [G3879](./double-model-20261230/germweight65.md)–[G3880](./double-model-20261230/firstjet65.md)一阶系数。叠加第 1 项的 $b=1$ 结论 → [G3881](./double-model-20261230/sreg65.md)–[G3885](./double-model-20261230/sdegree65.md)环、权和体积。
+
+第 4 项到第 2 项的逆向连接仍空缺。[G3886](./double-model-20261230/sprofile65.md)在特定最高权下直接比较首项，没有使用真轴双有理性。
+
 ## 第六十四卷 · 依赖关系
 
 | 结论 | 所用前提 | 复核要点 |

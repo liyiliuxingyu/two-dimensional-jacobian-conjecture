@@ -1,5 +1,14 @@
 # 二维雅可比猜想研究
 
+## 第六十五卷后的接续指令
+
+只在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支接续，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，不合并。保留历史、全部现有改动和未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不使用旧盘、迁移目录或其他项目。研究成果只在本仓库持久化。
+
+1. 先核对本地与远端分支头、在途进程、[验证记录](research/VERIFICATION.md)及[下一步](research/NEXT_TASK.md)。读[G3887](research/double-model-20261230/breakpoint65.md)，从 G3888 接续。不要重复启动递归重放。
+2. 第 65 卷[论文](research/double-model-20261230/book.pdf)、[排版源](research/double-model-20261230/book.tex)、笔记和脚本同目录。仓库根运行 `python -B research/double-model-20261230/replay65.py`。`--previous` 还会先复算第 10–64 卷默认历史链。按 UTF-8 及 LF 核对实际输出，预期摘要另列。
+3. 区分一般中间层、判别式关于 $V$ 一次和反向行列式解三个层次。旧反向方程记低次目标为 $U$，一般路线记作 $V$。引用时先转换记号，尤其不可从[G3883](research/double-model-20261230/snormal65.md)直接调用[G3872](research/double-model-20261230/fullgroup65.md)。
+4. 检查每次推广的几何输入与独立复核状态，保留反例和失败记录。Lean 只报逐条检查的命题，禁用证明占位或未证公理。每轮更新中文 ctexbook、可复算代码、九份接续记录和 PR。未经完整独立验证，不得宣称解决猜想。
+
 ## 第六十四卷后的接续指令
 
 只在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支继续，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，不合并。只用本仓库持久化。保留现有历史、全部改动和未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，不访问旧盘、归档或其他项目。

@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第六十五卷 · 二次模型与反向行列式
+
+**二维雅可比猜想仍未解决。** [中文论文 · 86 页](research/double-model-20261230/book.pdf) · [排版源](research/double-model-20261230/book.tex) · [验证](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+本卷的 G3808–3887 从两个方向研究同一种仿射曲面。以下几何论证均为待独立复核的手写证明候选。
+
+- 在 $2p<n<3p$ 的中间层上，[G3817](research/double-model-20261230/cases65.md)限制判别式的最高权。[G3878](research/double-model-20261230/intrinsic65.md)比较不同稠密圆柱的开根多项式部分。若判别式关于低次目标一次，[G3883](research/double-model-20261230/snormal65.md)给出正规化的四个生成元。
+- 从有限变换串和完整反向行列式恒等式出发，[G3845](research/double-model-20261230/truncated65.md)给出一个必要首项方程。[G3869](research/double-model-20261230/undopairs65.md)和[G3872](research/double-model-20261230/fullgroup65.md)分别研究真轴参数的映射次数和几何单值群。[G3887](research/double-model-20261230/breakpoint65.md)列出两条路线之间尚未证明的连接条件。
+- 完成 3 份精确计算、5 份 Lean 文件共 39 条局部定理的两轮复算。[第二轮日志](research/double-model-20261230/replay.log)只覆盖本卷列出的检查。
+
 ## 第六十四卷 · 终式圆盘与低极阶函数
 
 [中文论文](research/split-scales-20261230/book.pdf) · [研究状态](research/STATUS.md) · [验证记录](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
