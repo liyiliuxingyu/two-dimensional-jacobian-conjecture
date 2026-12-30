@@ -1,0 +1,11 @@
+p 5 cases 1209 first 2860 second 2362 minimal indices with repeats 11358
+p 7 cases 1209 first 3050 second 1712 minimal indices with repeats 11486
+p 11 cases 1209 first 2939 second 1202 minimal indices with repeats 13213
+p 13 cases 1209 first 2897 second 1133 minimal indices with repeats 13396
+p 17 cases 1209 first 2731 second 1183 minimal indices with repeats 14719
+p 19 cases 1209 first 2619 second 1082 minimal indices with repeats 15206
+p 5 n 26 3/10:10 1/3:3
+p 5 n 30 4/15:15
+p 5 n 130 13/50:50 4/15:15
+p 5 n 190 1/5:5 6/25:25 13/50:50 4/15:15
+p 5 n 930 6/25:25 31/125:125 63/250:250 13/50:50 4/15:15
