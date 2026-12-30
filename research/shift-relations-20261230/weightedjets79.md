@@ -11,7 +11,7 @@ $$
 在 $w^{r-iq}$ 处只有最高项 $A_r T^r$ 可以贡献。置
 $$
        u=-2\beta/a,\quad v=1/a,\qquad
-       C_i(\chi)=[s^i](1+us+vs^2)^\chi .
+       C_i(\chi)=[s^i] (1+us+vs^2)^\chi .
 $$
 则该系数为 $A_r C_i(\chi)$。这里 $u,v$ 是固定非零常数，与 G4990 的变量无关。
 
