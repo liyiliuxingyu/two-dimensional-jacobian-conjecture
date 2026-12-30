@@ -1,0 +1,10 @@
+p 2 residual monic a + 3
+p 3 residual monic a**2 + 4*a + 5
+p 4 residual monic a**3 + 5*a**2 + 47*a/5 + 7
+Jacobians 27, residual polynomials 9, filtered rank profiles 54
+(3, 2, 3) weight 1 lambda [10, 9, 9] tau [14, 14, 12] ram/individual/glue/D (2, 2, 2, 10)
+(5, 4, 5) weight 3 lambda [53, 54, 53, 52, 52] tau [86, 88, 88, 86, 84] ram/individual/glue/D (12, 12, 22, 80)
+(6, 5, 3) weight 1 lambda [190, 190, 190] tau [322, 322, 321] ram/individual/glue/D (45, 35, 93, 301)
+(8, 7, 4) weight 2 lambda [469, 469, 469, 469] tau [828, 828, 828, 827] ram/individual/glue/D (91, 77, 277, 799)
+independent negative-power reductions 51
+exact arithmetic comparisons 2709 wrong with invariant length 441
