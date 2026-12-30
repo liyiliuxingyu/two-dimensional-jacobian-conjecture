@@ -1,5 +1,9 @@
 # 验证记录 · 2026-12-14
 
+## 第 10–71 卷默认历史链 · 实测完成
+
+在仓库根执行 `python -B research/quartic-support-20261230/replay71.py --previous`，进程以零退出。[实际输出](./coordinate-support-20261230/previous.log)与[下一卷所需的预期文本](./coordinate-support-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `cb7bf096d28452e49419dffee678476bc40d5f77509421524bad7ae166a24460`。另核对输出中各文件的摘要。只含默认链，未另行运行可选扩展穷举。
+
 ## 第七十五卷 · 单卷实测与复核
 
 使用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 及配套 Mathlib。仓库根启用断言运行 `python -B research/residual-poles-20261230/verify.py` 与 `python -B research/residual-poles-20261230/replay75.py`。两次退出码均为零，五个程序及七份 Lean 源码的所有记录逐字匹配，共 77 条局部命题。UTF-8、LF 的 SHA-256 分别为[首次实测](./residual-poles-20261230/verify.log) `187dc743a088a7159d4a21699572b9659a2b2bc34c2ed541750f0a64ab8fb1f6` 和[单卷重放](./residual-poles-20261230/replay.log) `1ef62fbdf2c05310f4738c1d5bfdaed567008d2784ee3c56319a092302459ddf`。
