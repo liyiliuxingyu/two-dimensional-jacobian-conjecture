@@ -8,7 +8,7 @@
 2. 独立复核[G4813](./adjacent-coefficients-20261230/multiplication77.md)乘法估计、[G4822](./adjacent-coefficients-20261230/inversecoeff77.md)两侧求和、[G4834](./adjacent-coefficients-20261230/shortnorm77.md)短段差分及[G4841](./adjacent-coefficients-20261230/smoothweights77.md)变动测试函数。尝试得到有效的次数限制。继续处理[G4799](./adjacent-coefficients-20261230/quadraticbound77.md)的四次和一般偶次首系数。
 3. 审查多条匹配分量的临界值范数、有限缺点和补点。一般路线回查前卷 G4621 的两族共同边，避免用一元方程替代所有潜在反例。
 
-保存实际证明、失败记录、程序、日志和中文 ctexbook，维护九份入口，沿用 [PR #57]([PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57))。
+保存实际证明、失败记录、程序、日志和中文 ctexbook，维护九份入口，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。
 
 ## 从 G4768 继续
 

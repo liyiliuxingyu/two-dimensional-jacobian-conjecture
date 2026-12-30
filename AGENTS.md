@@ -2,7 +2,7 @@
 
 ## 第七十七卷后的研究约定
 
-只在 G 盘本项目 `work/checkout` 的 `research/20261229-contracted-lines` 上工作。以 GitHub 为唯一持久化研究区，沿用 [PR #57]([PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57))。不合并，不重置，不清理，不改动其他项目、旧盘及迁移核验目录，保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。
+只在 G 盘本项目 `work/checkout` 的 `research/20261229-contracted-lines` 上工作。以 GitHub 为唯一持久化研究区，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。不合并，不重置，不清理，不改动其他项目、旧盘及迁移核验目录，保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。
 
 1. 开始前检查本地与远端、PR 状态、已启动的重放进程，读[G4846](research/adjacent-coefficients-20261230/jointstatement77.md)、[G4847](research/adjacent-coefficients-20261230/nextdouble77.md)和[下一轮任务](research/NEXT_TASK.md)。从 G4848 或更新的已核实记录接续。
 2. 在仓库根用 `python -B research/adjacent-coefficients-20261230/replay77.py` 复算本卷。配备 SymPy、python-flint、Lean 及配套 Mathlib。加 `--previous` 才重放前面第 10–76 卷默认链。区分预期、单卷实测、历史链实测和可选测试，逐条检查定理名与公理输出。
