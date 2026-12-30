@@ -1,5 +1,14 @@
 # 二维雅可比猜想研究
 
+## 第七十五卷后的研究约定
+
+只在 G 盘本项目 `work/checkout` 的 `research/20261229-contracted-lines` 分支工作。GitHub 为唯一持久化研究区。沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，不合并，不重置，保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不操作旧盘、迁移核验目录与其他项目。
+
+1. 先核对本地提交、远端、PR、已有重放进程和[验证记录](research/VERIFICATION.md)。读[G4685](research/residual-poles-20261230/oddpart75.md)至[G4687](research/residual-poles-20261230/nextproblem75.md)及[下一轮任务](research/NEXT_TASK.md)，从 G4688 继续。保存历史检查点和未提交改动。
+2. 根目录运行 `python -B research/residual-poles-20261230/replay75.py` 复算单卷，环境需 SymPy、python-flint、Lean 和配套 Mathlib。另加 `--previous` 会先重放第 10–74 卷默认链。区分可选长测、预期输出、单卷实测、历史实测。
+3. [G4621](research/residual-poles-20261230/firstresult75.md)只处理同时例外中的第一族。[G4638](research/residual-poles-20261230/graphresult75.md)、[G4651](research/residual-poles-20261230/seventhbound75.md)、[G4687](research/residual-poles-20261230/nextproblem75.md)分别关乎两条支撑、单支撑次数和一个匹配根的必要方程，须保留[G4624](research/residual-poles-20261230/several75.md)和[G4641](research/residual-poles-20261230/onlystar75.md)的几何前提。[G4686](research/residual-poles-20261230/oddcheck75.md)的 Gröbner 基只覆盖所列次数。
+4. 并行推进独立审查、分量几何与一般路线。保留推导、精确源码、实测日志、失败与更正、中文 ctexbook 论文并更新九份入口。禁止以证明占位、未证公理、有限检验或未经独立复核的推导宣布解决猜想。
+
 ## 第七十四卷后的研究约定
 
 只在 G 盘本项目 `work/checkout` 的 `research/20261229-contracted-lines` 分支工作，以 GitHub 为唯一持久化研究区。沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，不合并，不重置，不改动未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不操作旧盘、迁移核验目录与其他项目。

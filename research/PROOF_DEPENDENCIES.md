@@ -1,5 +1,18 @@
 # 命题依赖与证据边界
 
+## 第七十五卷 · 条件依赖
+
+| 前提 | 关键推导 | 输出 |
+|---|---|---|
+| [G4610](./residual-poles-20261230/edgeinput75.md)的同时例外，[G4585](./punctured-graphs-20261230/source74.md) 的四重整除及 [G4595](./punctured-graphs-20261230/bound74.md) 的截断界 | [G4611](./residual-poles-20261230/closed75.md)至[G4616](./residual-poles-20261230/forcedtie75.md)边界和根处系数，[G4617](./residual-poles-20261230/congruence75.md)至[G4620](./residual-poles-20261230/paritysum75.md)位置与有限域求和 | [G4621](./residual-poles-20261230/firstresult75.md)第一族必要条件。[G4623](./residual-poles-20261230/unbounded75.md)只形式化中心二项式结论 |
+| [G4624](./residual-poles-20261230/several75.md)的两条支撑，[G4375](./coordinate-support-20261230/order72.md)、[G4380](./coordinate-support-20261230/row72.md) | [G4625](./residual-poles-20261230/negform75.md)至[G4630](./residual-poles-20261230/crosslength75.md)符号、方向与交数，[G4631](./residual-poles-20261230/twoevaluate75.md)至[G4636](./residual-poles-20261230/onecritical75.md)特殊值、结式、临界根，[G4536](./punctured-graphs-20261230/normtransform74.md) 的置换 | [G4637](./residual-poles-20261230/twowidth75.md)排除多个不同零点。与 [G4406](./coordinate-support-20261230/twosupport72.md) 和 [G4582](./punctured-graphs-20261230/graphcomplete74.md) 合并为[G4638](./residual-poles-20261230/graphresult75.md) |
+| [G4299](./quartic-support-20261230/normalcontact71.md)、[G4307](./quartic-support-20261230/polebudget71.md)、[G4308](./quartic-support-20261230/nearest71.md) 的单支撑输入 | [G4640](./residual-poles-20261230/samebase75.md)同列，[G4642](./residual-poles-20261230/primecase75.md)至[G4645](./residual-poles-20261230/negativeseven75.md)七次分拆，[G4646](./residual-poles-20261230/unitparameter75.md)至[G4650](./residual-poles-20261230/logcount75.md)曲线参数与一般投影 | 加 [G4430](./coordinate-support-20261230/seven72.md) 得[G4651](./residual-poles-20261230/seventhbound75.md)。差商代数段另见[G4653](./residual-poles-20261230/logpoly75.md) |
+| [G4656](./residual-poles-20261230/negativeunit75.md)有 $J=q$ | [G4657](./residual-poles-20261230/weightedlimit75.md)首项，[G4658](./residual-poles-20261230/stableline75.md)稳定线，[G4659](./residual-poles-20261230/criticalpoly75.md)、[G4660](./residual-poles-20261230/integerbalance75.md)临界值反演，[G4661](./residual-poles-20261230/criticalgrowth75.md)、[G4662](./residual-poles-20261230/centerestimate75.md)增长 | [G4663](./residual-poles-20261230/baseinteger75.md)的整除包括多个匹配根 |
+| 另取 $t=1,\ q\ge2$，[G4012](./conjugate-axis-20261230/fixedfactor67.md) 的约化固定式 | [G4664](./residual-poles-20261230/integerline75.md)整数直线，[G4665](./residual-poles-20261230/twounits75.md)单位变换，[G4667](./residual-poles-20261230/fixedK75.md)固定贡献，[G4668](./residual-poles-20261230/coverplane75.md)延拓和原点 | [G4669](./residual-poles-20261230/twolinear75.md)排除 $K>1$ |
+| [G4672](./residual-poles-20261230/lastK75.md)的 $K=1$，[G3929](./volume-form-20261230/ramified66.md) 与 [G4017](./conjugate-axis-20261230/euler67.md) 的商面，[G3970](./conjugate-axis-20261230/ends67.md) 的体积比 | [G4673](./residual-poles-20261230/allflags75.md)至[G4676](./residual-poles-20261230/firstsign75.md)三组及商根，[G4677](./residual-poles-20261230/otherfixed75.md)至[G4680](./residual-poles-20261230/reverseweight75.md)反号，[G4681](./residual-poles-20261230/positiveplane75.md)至[G4683](./residual-poles-20261230/directionbound75.md)正号和最高权 | [G4684](./residual-poles-20261230/smallweight75.md)至[G4687](./residual-poles-20261230/nextproblem75.md)的方程与必要次数。未完成高次排除 |
+
+算术与几何两路没有互相充当输入。曲面假设、赋值及完备化的论证仍需独立复核。
+
 ## 第七十四卷 · 条件依赖
 
 | 输入 | 关键步骤 | 输出 |

@@ -1,5 +1,19 @@
 # 续研记录
 
+## 第七十五卷 · G4687
+
+**一般性证明及反例均未得到。** [论文](./residual-poles-20261230/book.pdf)的算术部分与几何部分使用不同输入。下表的全局推导尚待独立审查。
+
+| 问题 | 本轮得到的结论 | 边界 |
+|---|---|---|
+| [G4610](./residual-poles-20261230/edgeinput75.md)至[G4623](./residual-poles-20261230/unbounded75.md) | 第一族的共同边需要 $\pi\equiv1\bmod4,\ i=l\le t,\ l\ge2$ 及中心二项式的幂条件 | 只在同时例外内。第二族需另作计算 |
+| [G4624](./residual-poles-20261230/several75.md)至[G4638](./residual-poles-20261230/graphresult75.md) | 两条支撑中不允许任意平面坐标下一次于一个变量的图线 | 依赖 [G4373](./coordinate-support-20261230/open72.md) 等几何前提。未分类所有有理嵌入 |
+| [G4640](./residual-poles-20261230/samebase75.md)至[G4655](./residual-poles-20261230/seventests75.md) | 同一补线上坐标阶成比例。单支撑时次数至少八 | 合并 [G4513](./digit-edges-20261230/sevenpair73.md) 后覆盖一条与两条。三个以上分量仍可能总次数七 |
+| [G4656](./residual-poles-20261230/negativeunit75.md)至[G4663](./residual-poles-20261230/baseinteger75.md) | 负方向且 $J=q$ 时有 $Kd=q(K+e)+a+1,\ t\mid a+1,\ K\mid R$ | 包括多个匹配根。$J>q$ 不在此列 |
+| [G4664](./residual-poles-20261230/integerline75.md)至[G4687](./residual-poles-20261230/nextproblem75.md) | 一个匹配根时 $K=R=e=m=1$，只余[G4685](./residual-poles-20261230/oddpart75.md)的方程和 $q\ge3$ | $q=2$ 只由计算机辅助的精确消元排除。高次数论证待完成 |
+
+见[实测](VERIFICATION.md)。形式化覆盖局部算术、整除与外积恒等式。完备化、取阶、商面模型和全链推导没有完整形式化。
+
 ## 第七十四卷 · G4607
 
 **一般证明和反例均未得到。** [本卷论文](./punctured-graphs-20261230/book.pdf)分别处理一类曲线与一类系数方程。两个结论的假设相互独立。

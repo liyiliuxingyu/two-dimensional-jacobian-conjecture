@@ -1,5 +1,13 @@
 # 研究进展
 
+## 第七十五卷 · 两种临界值范数
+
+1. [G4608](./residual-poles-20261230/sample75.md)先从十一进样本重新构造四重整除的减项。[G4614](./residual-poles-20261230/regularvalue75.md)至[G4618](./residual-poles-20261230/tievalue75.md)检验共同根处的低阶项，[G4619](./residual-poles-20261230/factorial75.md)、[G4620](./residual-poles-20261230/paritysum75.md)用中心二项式和有限域幂和限制传递系数。[G4621](./residual-poles-20261230/firstresult75.md)将允许的第一族位置压至至多一个。
+2. [G4625](./residual-poles-20261230/negform75.md)从微分的极点确定矩阵行，[G4626](./residual-poles-20261230/onetarget75.md)至[G4630](./residual-poles-20261230/crosslength75.md)以两个补线、缺点和局部长度固定分母次数。[G4634](./residual-poles-20261230/twonorm75.md)求出真实外积范数，[G4636](./residual-poles-20261230/onecritical75.md)只用一个有界临界根确定相邻系数。[G4637](./residual-poles-20261230/twowidth75.md)得到宽度至多 $Q+1$ 而两项相距至少 $Q+2$ 的矛盾。
+3. [G4640](./residual-poles-20261230/samebase75.md)将坐标线闭性用于同列首指数。[G4644](./residual-poles-20261230/smallterm75.md)用二次平移处理正方向。[G4645](./residual-poles-20261230/negativeseven75.md)至[G4650](./residual-poles-20261230/logcount75.md)依次用单项式、分歧值和差商对数导数排除七次的六种负方向。[G4653](./residual-poles-20261230/logpoly75.md)给出整除版形式证明。
+4. [G4658](./residual-poles-20261230/stableline75.md)以特殊水平的分量重数固定坐标线。[G4659](./residual-poles-20261230/criticalpoly75.md)、[G4660](./residual-poles-20261230/integerbalance75.md)求临界值多项式及反演。[G4662](./residual-poles-20261230/centerestimate75.md)以中心平移从临界值增长估计系数。[G4664](./residual-poles-20261230/integerline75.md)在一个匹配根时得到整数直线，[G4667](./residual-poles-20261230/fixedK75.md)至[G4669](./residual-poles-20261230/twolinear75.md)用固定曲线和覆盖原点的外积阶排除 $K>1$。
+5. [G4673](./residual-poles-20261230/allflags75.md)分三种固定集。[G4674](./residual-poles-20261230/newplane75.md)、[G4675](./residual-poles-20261230/noshared75.md)延拓第三张平面，[G4676](./residual-poles-20261230/firstsign75.md)排除两条固定线。[G4678](./residual-poles-20261230/tworoots75.md)、[G4679](./residual-poles-20261230/twobases75.md)先有双有理逆再恢复多项式坐标，[G4680](./residual-poles-20261230/reverseweight75.md)排除变号。[G4683](./residual-poles-20261230/directionbound75.md)得权次数上界，[G4685](./residual-poles-20261230/oddpart75.md)分解奇偶部，[G4686](./residual-poles-20261230/oddcheck75.md)在低次逐系数消元。
+
 ## 第七十四卷 · 由单个有限极端到逐位截断
 
 1. [G4529](./punctured-graphs-20261230/graphorders74.md)至[G4536](./punctured-graphs-20261230/normtransform74.md)先区分一般映射的度数与零水平投影次数，用 $A^{r-1}$ 将对数导数范数改成真实外积。[G4538](./punctured-graphs-20261230/orientation74.md)至[G4541](./punctured-graphs-20261230/twosigns74.md)比较同名、异名缺点及临界值首式，分别处理 $k$ 的正负号。

@@ -1,5 +1,13 @@
 # 失败方案与限制
 
+## 第七十五卷 · 更正与不充分的推法
+
+- [G4622](./residual-poles-20261230/firstverify75.md)在十一进样本中可忽略的常数在二十九进并不为零。提取 $Z^{M-c_0}$ 后，Euler 对数导数必须加回 $M-c_0$。保留相对系数后四组重算通过。
+- [G4630](./residual-poles-20261230/crosslength75.md)不能把曲线与补线当作横截。[G4631](./residual-poles-20261230/twoevaluate75.md)即使两个特殊水平相同，仍需用 $A$、$A-1$ 分别计算。[G4634](./residual-poles-20261230/twonorm75.md)的范数可能带负幂，不能补零根后再按普通多项式的端点推断。
+- [G4654](./residual-poles-20261230/sevenrecheck75.md)记录一次实际失败。旧数据中同一首指数可以含不匹配的首系数。重数等式是[G4640](./residual-poles-20261230/samebase75.md)与七次条件推出的新筛选，已改正原断言并重算。[G4650](./residual-poles-20261230/logcount75.md)只对完整乘法群的光滑嵌入成立。
+- [G4670](./residual-poles-20261230/centercheck75.md)首轮给 $K=1$ 的平移坐标固定正号，奇 $M$ 时会错误改变 $w$。已修正模型。[G4673](./residual-poles-20261230/allflags75.md)中的两种 $\chi$ 都需检查，[G4679](./residual-poles-20261230/twobases75.md)使用常行列式前须已有双有理逆。
+- [G4682](./residual-poles-20261230/highweight75.md)的最高项成幂要求权次数严格大于 $2q+1$，不能用于等号。[G4686](./residual-poles-20261230/oddcheck75.md)的两组 Gröbner 基不推出任意 $q$ 时的结论。
+
 ## 第七十四卷 · 不足以推出结论的步骤
 
 - [G4531](./punctured-graphs-20261230/projections74.md)、[G4542](./punctured-graphs-20261230/edgereview74.md)中 $p$ 可以为负，投影到 $z$ 的次数 $Q+p$ 此时小于一般度数 $Q$。[G4533](./punctured-graphs-20261230/specialorder74.md)的 $Q=rj$ 要用全部非零有限值都在平面中取到且不漏外部原像。若有额外有限缺点，例子给 $Q=2,\ r=4$。

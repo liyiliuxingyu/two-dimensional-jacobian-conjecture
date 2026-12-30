@@ -1,5 +1,13 @@
 # 未决问题
 
+## 第七十五卷 · 待复核与未决问题
+
+1. **独立审查。** 复核[G4615](./residual-poles-20261230/simplezero75.md)的三次项和[G4618](./residual-poles-20261230/tievalue75.md)的相对单位。检查[G4630](./residual-poles-20261230/crosslength75.md)的两次取阶、[G4631](./residual-poles-20261230/twoevaluate75.md)在相同特殊值下的两组交数、[G4634](./residual-poles-20261230/twonorm75.md)的幂次和[G4640](./residual-poles-20261230/samebase75.md)的闭线假设。再查[G4662](./residual-poles-20261230/centerestimate75.md)中心多项式的次数极限、[G4674](./residual-poles-20261230/newplane75.md)的逆向延拓、[G4678](./residual-poles-20261230/tworoots75.md)两个水平的赋值与[G4682](./residual-poles-20261230/highweight75.md)的权赋值。
+2. **单位曲线。** [G4685](./residual-poles-20261230/oddpart75.md)、[G4687](./residual-poles-20261230/nextproblem75.md)的一元多项式方程仅排到 $q=2$。可把 $wB^2$ 视为未知量，比较导数方程、因子重数和首系数。[G4663](./residual-poles-20261230/baseinteger75.md)对多个匹配根也有约束，须保留 $J=q$，并另查 $J>q$ 的额外零点。
+3. **更多支撑。** [G4651](./residual-poles-20261230/seventhbound75.md)仅覆盖单支撑。三条支撑时继续查 $1+3+3,\ 2+2+3$，多条一次因子另用 [G4273](./axis-contact-20261230/partitions70.md)。[G4638](./residual-poles-20261230/graphresult75.md)不能直接用于三条以上支撑。两条支撑均对坐标至少二次时仍需统一方法。
+4. **一般路线。** [G4621](./residual-poles-20261230/firstresult75.md)留下的第一族余数多项式及第二族共同边尚未排尽。第二族的两个初式成比例，须寻找下一阶失配。继续检查 [G4270](./axis-contact-20261230/latesystem70.md) 的整数指数与最后一层、不同判别式次数和不依赖指定曲线的归约。
+5. **总问题。** 仍缺覆盖所有 Keller 映射的归约和一般证明，也未发现经核实的真实反例。
+
 ## 第七十四卷 · 待复核与未解
 
 - **独立审查**。按[G4606](./punctured-graphs-20261230/crossreview74.md)反查特殊值交数、异名交点与两张图。重点核对[G4563](./punctured-graphs-20261230/missingaxes74.md)共同线的外积阶、[G4573](./punctured-graphs-20261230/centercheck74.md)在坐标无穷处的中心、[G4577](./punctured-graphs-20261230/endsign74.md)轮廓分类及[G4579](./punctured-graphs-20261230/countaxis74.md)多条有限分支的交数。逐层验证[G4589](./punctured-graphs-20261230/block74.md)至[G4596](./punctured-graphs-20261230/firstpole74.md)的最后一块、微分精度和恰在边界的项。

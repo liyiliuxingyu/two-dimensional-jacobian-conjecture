@@ -1,5 +1,28 @@
 # 验证记录 · 2026-12-14
 
+## 第七十五卷 · 单卷实测与复核
+
+使用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 及配套 Mathlib。仓库根启用断言运行 `python -B research/residual-poles-20261230/verify.py` 与 `python -B research/residual-poles-20261230/replay75.py`。两次退出码均为零，五个程序及七份 Lean 源码的所有记录逐字匹配，共 77 条局部命题。UTF-8、LF 的 SHA-256 分别为[首次实测](./residual-poles-20261230/verify.log) `187dc743a088a7159d4a21699572b9659a2b2bc34c2ed541750f0a64ab8fb1f6` 和[单卷重放](./residual-poles-20261230/replay.log) `1ef62fbdf2c05310f4738c1d5bfdaed567008d2784ee3c56319a092302459ddf`。
+
+| 源文件 | 实测 | 范围 |
+|---|---|---|
+| [firsttop75.py](./residual-poles-20261230/firsttop75.py) | [firsttop.log](./residual-poles-20261230/firsttop.log) | 四组四重整除、1314 组剩余式、147 个素数的幂和 |
+| [FirstEdge.lean](./residual-poles-20261230/FirstEdge.lean) | [firstedgelean.log](./residual-poles-20261230/firstedgelean.log) | 交叉式、根处系数及传递，12 条 |
+| [CentralSum.lean](./residual-poles-20261230/CentralSum.lean) | [centralsumlean.log](./residual-poles-20261230/centralsumlean.log) | 全部模四余一素数的二项式平方，10 条 |
+| [TwoPoles.lean](./residual-poles-20261230/TwoPoles.lean) | [twopoleslean.log](./residual-poles-20261230/twopoleslean.log) | 九组导数结式与临界值范数，含五组特殊值重合，13 条 |
+| [dualnorm75.py](./residual-poles-20261230/dualnorm75.py) | [dualnorm.log](./residual-poles-20261230/dualnorm.log) | 两端次数、相邻系数与宽度 |
+| [LogCount.lean](./residual-poles-20261230/LogCount.lean) | [logcountlean.log](./residual-poles-20261230/logcountlean.log) | 对数导数的多项式整除版，8 条 |
+| [seventh75.py](./residual-poles-20261230/seventh75.py) | [seventh.log](./residual-poles-20261230/seventh.log) | 七十五组至七组、三种幂次代入及八十一种差商 |
+| [SevenCases.lean](./residual-poles-20261230/SevenCases.lean) | [sevencaseslean.log](./residual-poles-20261230/sevencaseslean.log) | 七次整数分拆与一般投影的极阶，10 条 |
+| [criticalunit75.py](./residual-poles-20261230/criticalunit75.py) | [criticalunit.log](./residual-poles-20261230/criticalunit.log) | 八组中心平移及六组重根特化 |
+| [CriticalUnit.lean](./residual-poles-20261230/CriticalUnit.lean) | [criticalunitlean.log](./residual-poles-20261230/criticalunitlean.log) | 临界值判据、整数直线和覆盖阶，13 条 |
+| [oddequations75.py](./residual-poles-20261230/oddequations75.py) | [oddequations.log](./residual-poles-20261230/oddequations.log) | 固定符号、奇偶部恒等式及一次二次 Gröbner 基 |
+| [LastSign.lean](./residual-poles-20261230/LastSign.lean) | [lastsignlean.log](./residual-poles-20261230/lastsignlean.log) | 反号单项式、次数和行列式，11 条 |
+
+[论文](./residual-poles-20261230/book.pdf)后两轮 XeLaTeX 编译均为 86 页，逐页核对 80 章及 160 个小节的编号位置，另抽看八页。无缺字、空白页或排版警告。PDF 的 SHA-256 为 `4f1bd85acd8d9f84c78aa9a4448555c1362c964ef88672a369cf9eae8de62d1c`。
+
+[previous.expected](./residual-poles-20261230/previous.expected)记录第 10–74 卷默认链的预期文本。本卷单卷复算未加 `--previous`。已实测历史默认链到第 70 卷，第 10–71 卷另行运行，依退出码与实际日志单列。可选长测的范围仍按各次记录。
+
 ## 第 10–70 卷默认历史链 · 实测完成
 
 在仓库根执行 `python -B research/axis-contact-20261230/replay70.py --previous`，进程以零退出。[实际输出](./quartic-support-20261230/previous.log)与[下一卷所需的预期文本](./quartic-support-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `1968df51e9bf0895e53d467aeeb5284686ef1123e4af1b84adaec1025113cd8e`。另核对输出中各文件的摘要。只含默认链，未另行运行可选扩展穷举。

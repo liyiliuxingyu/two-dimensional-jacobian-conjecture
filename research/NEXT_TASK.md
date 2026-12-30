@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 第七十五卷后的起点 · G4688
+
+在 G 盘本项目 `work/checkout`、`research/20261229-contracted-lines` 继续，核对本地与远端、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、[实测](VERIFICATION.md)、[G4685](./residual-poles-20261230/oddpart75.md)至[G4687](./residual-poles-20261230/nextproblem75.md)和现有进程。保留全部历史、未跟踪的 `PAUSE.md` 及已有改动。仍未解决一般猜想。
+
+1. **独立审查。** 从[G4631](./residual-poles-20261230/twoevaluate75.md)、[G4636](./residual-poles-20261230/onecritical75.md)、[G4640](./residual-poles-20261230/samebase75.md)回查特殊值、临界值和坐标阶。从[G4658](./residual-poles-20261230/stableline75.md)、[G4662](./residual-poles-20261230/centerestimate75.md)、[G4678](./residual-poles-20261230/tworoots75.md)、[G4682](./residual-poles-20261230/highweight75.md)复核稳定线、系数增长、商根的两个重数和最高权比例。对系数路线复查[G4615](./residual-poles-20261230/simplezero75.md)的三次项和[G4619](./residual-poles-20261230/factorial75.md)的符号。
+2. **几何路线。** 对[G4687](./residual-poles-20261230/nextproblem75.md)中的 $p(p-2wp')=(6X-4)p-3X^2+12X-48cw$ 保留 $X=wB^2$、$B(0)=0$、$p(0)=-4$、$c\ne0$ 和[G4685](./residual-poles-20261230/oddpart75.md)未消元的第二式。先查最高项与重数，再找对任意 $q\ge3$ 的矛盾。继续多匹配、总次数七的多分量及高次伴随曲线。
+3. **一般路线。** [G4621](./residual-poles-20261230/firstresult75.md)已将第一族限制为至多一个数位。在第二族上对两个成比例的初式独立提升，检查比第一族多出的消去。继续处理 [G4270](./axis-contact-20261230/latesystem70.md) 的零列及末层相容性，并探索不依赖固定曲线的方法。
+4. **实测与入库。** 默认历史已有第 10–70 卷实测。先查第 10–71 卷的运行状态并逐项核验。单卷用 `python -B research/residual-poles-20261230/replay75.py`。维护中文论文、源码、实际日志和九份入口，沿用现有分支及 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，不合并。
+
 ## 第七十四卷后的起点 · G4608
 
 在 G 盘本项目 `work/checkout` 继续使用 `research/20261229-contracted-lines`。保留未跟踪的 `PAUSE.md` 和全部历史。核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、[验证记录](VERIFICATION.md)、[G4606](./punctured-graphs-20261230/crossreview74.md)、[G4607](./punctured-graphs-20261230/return74.md)与实际进程。一般问题尚未解决。

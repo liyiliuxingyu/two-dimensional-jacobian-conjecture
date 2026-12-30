@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第七十五卷 · 临界值范数与匹配根
+
+**二维雅可比猜想仍未解决。** [中文论文](research/residual-poles-20261230/book.pdf)与[ctexbook 源码](research/residual-poles-20261230/book.tex)收录 G4608–4687。几何推导均依赖特定中间层、分歧短截面、一根及非一次解等条件，仍须独立复核。
+
+- **两条支撑。** [G4638](research/residual-poles-20261230/graphresult75.md)将图线排除扩展到任意 $D(A)B+P(A)$，包括 $D$ 有多个不同零点的情形，不限制另一条支撑的次数。关键是[G4637](research/residual-poles-20261230/twowidth75.md)的指数宽度矛盾。
+- **单条支撑。** [G4651](research/residual-poles-20261230/seventhbound75.md)将关于原纤维坐标的次数下界提高到八。[G4663](research/residual-poles-20261230/baseinteger75.md)给出负方向且平面上没有额外零点时的整除。若只有一个匹配根，[G4687](research/residual-poles-20261230/nextproblem75.md)只余次数 $4q+1,\ q\ge3$ 及两条一元多项式方程，这里的 $q$ 是星点的零阶。
+- **独立的系数问题。** 在[G4610](research/residual-poles-20261230/edgeinput75.md)的同时例外下，[G4621](research/residual-poles-20261230/firstresult75.md)将第一族的共同边限制在至多一个数位。[G4623](research/residual-poles-20261230/unbounded75.md)给出对全部模四余一素数的一条 Lean 形式证明。第二族及一般的最后一层仍未解决。
+
+本卷五个 Python 程序与 77 条 Lean 局部命题两轮实测通过。见[验证](research/VERIFICATION.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[失败记录](research/FAILED_APPROACHES.md)、[下一轮](research/NEXT_TASK.md)及 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。
+
 ## 第七十四卷 · 穿孔图线与高位截断
 
 **二维雅可比猜想仍未解决。** [中文论文](research/punctured-graphs-20261230/book.pdf)及[ctexbook 源码](research/punctured-graphs-20261230/book.tex)收录 G4528–4607。以下结论为本轮手写证明候选，均需独立核实。
