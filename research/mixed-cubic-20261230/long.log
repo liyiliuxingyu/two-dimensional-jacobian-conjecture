@@ -1,0 +1,9 @@
+22 35 1 8 645700815 (35, 61) 2198
+26 40 1 8 19131876 (35, 61) 2198
+33 41 2 10 -7531454306160 (49, 86) 4291
+31 46 2 10 -223154201664 (49, 86) 4291
+Both leading coefficients positive on h >= 2
+All evaluations nonzero. Last negative input 93
+Base 128 positive differences 5829
+Last nonzero index 5828
+Value at base modulo 1000000007 758198019

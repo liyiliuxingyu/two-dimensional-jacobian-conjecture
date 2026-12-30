@@ -1,0 +1,8 @@
+Degrees in u, b, h of the five normalized minors
+(6, 8, 5) 244
+(7, 9, 8) 481
+(8, 10, 10) 742
+(9, 12, 11) 1044
+(10, 12, 13) 1424
+Exceptional factors (6, 6) (11, 23)
+Every coefficient of Res_b(E0,E3) at h=2+i is negative, degrees 0..198
