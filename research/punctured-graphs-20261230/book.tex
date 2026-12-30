@@ -1,0 +1,178 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 穿孔图线与高位截断},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}穿孔图线与高位截断}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第七十四卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}穿孔图线与高位截断\par}
+\vspace{4mm}
+{\Large 从两条支撑的对合到共同因子的数码限制\hfill\small G4528--G4607\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 本卷先沿中间层的几何条件研究两条分母支撑，后在一次判别式的系数方程中研究两个有限和。两个问题所用的假设和结论各自独立。
+\medskip
+
+\noindent\textbf{几何部分。}
+若有一条支撑在平面坐标 $A,B$ 中为
+\[
+                     A^r B+P(A)=0,\qquad P(0)\ne0 ,
+\]
+沿一般水平的对数导数与真实外积相差根乘积的幂。根据对合在单位群上的作用，分别计算范数的次数、交换图的补点和固定线的有限分支，给出不限制另一条次数的条件排除。
+
+\medskip
+\noindent\textbf{系数部分。}
+对两个有理参数的有限和，若素数 $\pi\ge5$ 同时整除 $2n+1$ 和缩放参数之和，前卷的低阶交叉式可能失去首项。本卷逐位估计对数导数，以指数宽度控制共同因子的边，得到含任意大下标的一组互素结论。
+
+\medskip
+\noindent\textbf{核验问题。}
+固定轴上的有限点能否被误计为无穷远分支，交叉式的三重整除是否足够，可分别从 G4583、G4605 的反检样本读起。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 30 日（UTC）}\par
+\smallskip
+\noindent 本卷含四份精确计算程序、四份 Lean 文件和 52 条局部命题。手写证明及所引几何输入仍待独立复核。二维雅可比猜想尚未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　图线的两端和范数}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\JCvolumeSection{二　严格正行的宽度限制}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\JCvolumeSection{三　同轨的根与特殊系数}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\JCvolumeSection{四　倒数交换和两张平面}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{五　保持投影函数域的情形}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\JCvolumeSection{六　固定线上的次数与真正补点}
+\input{part47}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\JCvolumeSection{七　交叉式与对数导数}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{八　逐位截断和指数区间}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\JCvolumeSection{九　极点系数和深度界}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\input{part72}
+\input{part73}
+\JCvolumeSection{十　无界分离与独立核验}
+\input{part74}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{按结论回读}
+G4528 给出几何假设。G4533 的特殊值交数和 G4536 的范数置换分别用于严格正行和非正行。G4541、G4565、G4581 为三个分支的终点。G4582 合并条件结论，G4606 复查有界性、异名交点和两张图的使用范围。
+
+G4584 重述两列分离的问题。G4586 将四重整除化到低权近似。逐位替换见 G4588 至 G4592，区间的两个端点分别在 G4593 和 G4594。G4595 为必要不等式，G4598 给出极部相消的符号条件。
+
+G4601 恢复共同因子的次数上界。G4602 与 G4603 给出一族无上界下标的分离。G4604 和 G4605 分别说明直接带权除法及局部形式验证，G4607 保留两个续研入口。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行本目录的 \texttt{replay74.py}。加 \texttt{--previous} 会先重放第 10 至 73 卷的默认链。各项的实际运行范围见 \texttt{research/VERIFICATION.md}。
+
+本卷目录为 \texttt{research/punctured-graphs-20261230/}。先运行 \texttt{make\_chapters.py} 生成各章文件，再以 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}
