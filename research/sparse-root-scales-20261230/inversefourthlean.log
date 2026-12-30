@@ -1,0 +1,7 @@
+'InverseFourth.inverse_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseFourth.inverse_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseFourth.orderPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseFourth.orderFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseFourth.orderL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseFourth.orderFourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseFourth.inverseFourth' depends on axioms: [propext, Classical.choice, Quot.sound]

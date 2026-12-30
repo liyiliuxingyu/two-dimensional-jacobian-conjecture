@@ -1,0 +1,8 @@
+monomial 1 first negative power 1 coefficient -1/16
+monomial 2 first negative power 1 coefficient -7/16
+monomial 3 first negative power 1 coefficient -891/512
+monomial 4 first negative power 1 coefficient 60565/128
+polynomials 52 inverse comparisons 156
+a equation x^4 + (-5)*x^3 + 45/4*x^2 + (-105/8)*x + 105/16
+a!=0; exact multiplicity at 0 is five
+linear input inverse x^4 + (-1)*x^3 + 3/4*x^2 + (-3/8)*x + 3/32
