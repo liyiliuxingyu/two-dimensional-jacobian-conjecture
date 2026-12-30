@@ -1,5 +1,21 @@
 # 命题依赖与证据边界
 
+## 第六十三卷 · 可分开审查的依赖
+
+下列箭头表示手写推导所需输入。个别整数步骤已在 Lean 验证，未将整张图形式化。
+
+| 目标 | 输入和中间步骤 |
+|---|---|
+| [G3656](./intermediate-orbits-20261229/summation63.md)轨道求和 | 第 62 卷实际逆支与三值方向方法，[G3648](./intermediate-orbits-20261229/outside63.md)–[G3655](./intermediate-orbits-20261229/boundaryshift63.md)的两个外圈、开根与底圈平移 |
+| [G3664](./intermediate-orbits-20261229/notwonow63.md)双片矛盾 | 支撑式、前卷中间域局部模型、单真像限制、[G3658](./intermediate-orbits-20261229/toricend63.md)–[G3662](./intermediate-orbits-20261229/adjacentweights63.md)的加权端和有序根差、[G3663](./intermediate-orbits-20261229/fourweights63.md)的 Hodge 权 |
+| [G3672](./intermediate-orbits-20261229/slicebudget63.md)两坐标亏格 | [G3666](./intermediate-orbits-20261229/smallthree63.md)–[G3667](./intermediate-orbits-20261229/threeinside63.md)的盘外分类、[G3668](./intermediate-orbits-20261229/coordinatefamily63.md)只在一端补点、[G3669](./intermediate-orbits-20261229/volumeunit63.md)–[G3671](./intermediate-orbits-20261229/twopunctures63.md)典范非挠及纤维微分 |
+| [G3689](./intermediate-orbits-20261229/fiveexcluded63.md)任意非平凡层次数至少六 | 前卷小次数排除、[G3673](./intermediate-orbits-20261229/fiveratio63.md)–[G3674](./intermediate-orbits-20261229/singlefive63.md)五次参数、[G3675](./intermediate-orbits-20261229/lastgroup63.md)–[G3680](./intermediate-orbits-20261229/ramself63.md)末组和自交、[G3681](./intermediate-orbits-20261229/opensurface63.md)的外部曲面定理与[G3682](./intermediate-orbits-20261229/laterbranches63.md)–[G3688](./intermediate-orbits-20261229/centerindex63.md)的补树和端部单值 |
+| [G3702](./intermediate-orbits-20261229/notriples63.md)三片内无三轮换经线 | 三片分类及五次下界、[G3691](./intermediate-orbits-20261229/singletriple63.md)–[G3697](./intermediate-orbits-20261229/tripleaverage63.md)两个交数矩、[G3698](./intermediate-orbits-20261229/rankoneoverlap63.md)–[G3701](./intermediate-orbits-20261229/triplebound63.md)三类局部限制 |
+| [G3711](./intermediate-orbits-20261229/ninegone63.md)三片时次数至少十 | 换位结论、[G3703](./intermediate-orbits-20261229/allcolors63.md)–[G3707](./intermediate-orbits-20261229/singlemax63.md)共同高度及混色项、[G3708](./intermediate-orbits-20261229/smallsum63.md)–[G3710](./intermediate-orbits-20261229/fourtwist63.md)的整数筛和辫作用 |
+| [G3725](./intermediate-orbits-20261229/seventeencut63.md)三片时次数至少十八 | 上行和[G3713](./intermediate-orbits-20261229/affineruling63.md)列出的旧卷 G239–247、[G3714](./intermediate-orbits-20261229/sumdelta63.md)极轴和、[G3715](./intermediate-orbits-20261229/rationaltree63.md)–[G3721](./intermediate-orbits-20261229/missingfinite63.md)分裂与终式、[G3722](./intermediate-orbits-20261229/backmixed63.md)–[G3724](./intermediate-orbits-20261229/sixsum63.md)倒推和不等式 |
+
+[G3713](./intermediate-orbits-20261229/affineruling63.md)–[G3723](./intermediate-orbits-20261229/backpure63.md)关于参数倍数的新限制独立于九片辫步骤。最后给出次数下界时另合并九次以下的排除。凡引用本卷，应带上所需中间域、支撑条件和旧卷输入。
+
 ## 第六十二卷 · 依赖与防止循环
 
 [本卷论文](./pencil-monodromy-20261229/book.pdf)中箭头依赖是手写证明结构。局部形式化的精确范围见[验证](./VERIFICATION.md)。

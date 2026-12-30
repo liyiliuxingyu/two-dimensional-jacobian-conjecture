@@ -1,5 +1,35 @@
 # 验证记录 · 2026-12-14
 
+## 第六十三卷 · 本卷两次实测
+
+仓库根，Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 和对应 Mathlib，启用断言，以下两次均以零退出。第二条实际重跑全部本卷程序。
+
+```text
+python -B research/intermediate-orbits-20261229/verify.py
+python -B research/intermediate-orbits-20261229/replay63.py
+```
+
+[首次汇总](./intermediate-orbits-20261229/verify.log)的 UTF-8、LF 摘要为 `7f8cde6000ebcb4454501a70bd3b50a24b548126d6de4f824fd7167bfb1d5628`。[第二次输出](./intermediate-orbits-20261229/replay.log)为 `1252d2b2de7a8ff7721b1fac6f3e5f8936dd6f22707f5cb13226d0fa6251730b`。已独立重算所引文件的 SHA-256。[verify.py](./intermediate-orbits-20261229/verify.py)检查 35 条局部定理的名字、依赖和输出，限定为标准基础依赖，拒绝占位或新增公理。以下程序均不验证整体几何。
+
+| 源码 | 实际输出 | 核对范围 |
+|---|---|---|
+| [double63.py](./intermediate-orbits-20261229/double63.py) | [double.log](./intermediate-orbits-20261229/double.log) | 两片支撑的交数恒等式和权 |
+| [PairIndex.lean](./intermediate-orbits-20261229/PairIndex.lean) | [pairlean.log](./intermediate-orbits-20261229/pairlean.log) | 5 条。邻接和与不等式差额 |
+| [OrbitOrders.lean](./intermediate-orbits-20261229/OrbitOrders.lean) | [orderslean.log](./intermediate-orbits-20261229/orderslean.log) | 3 条。两片及三片的次数限制 |
+| [FiveEnds.lean](./intermediate-orbits-20261229/FiveEnds.lean) | [fivelean.log](./intermediate-orbits-20261229/fivelean.log) | 6 条。五片与端点算术 |
+| [orders63.py](./intermediate-orbits-20261229/orders63.py) | [orders.log](./intermediate-orbits-20261229/orders.log) | 低次数置换和整数核对 |
+| [TripleCounts.lean](./intermediate-orbits-20261229/TripleCounts.lean) | [triplelean.log](./intermediate-orbits-20261229/triplelean.log) | 5 条。三元组 Hodge 系数与费用 |
+| [GroupedEnds.lean](./intermediate-orbits-20261229/GroupedEnds.lean) | [grouplean.log](./intermediate-orbits-20261229/grouplean.log) | 6 条。公共高度和多色算术 |
+| [triple63.py](./intermediate-orbits-20261229/triple63.py) | [triple.log](./intermediate-orbits-20261229/triple.log) | 秩零局部计数与二元权平均 |
+| [braid63.py](./intermediate-orbits-20261229/braid63.py) | [braid.log](./intermediate-orbits-20261229/braid.log) | 九片与四点 Hurwitz 作用 |
+| [TwistAction.lean](./intermediate-orbits-20261229/TwistAction.lean) | [twistlean.log](./intermediate-orbits-20261229/twistlean.log) | 5 条。换位与整圈转动 |
+| [LastSplit.lean](./intermediate-orbits-20261229/LastSplit.lean) | [lastlean.log](./intermediate-orbits-20261229/lastlean.log) | 5 条。末次带负后继的分裂 |
+| [parents63.py](./intermediate-orbits-20261229/parents63.py) | [parents.log](./intermediate-orbits-20261229/parents.log) | 倒推树与十八次剩余项 |
+
+[replay63.py](./intermediate-orbits-20261229/replay63.py)加 `--previous` 会先调用第 62 卷的递归模式。[previous.expected](./intermediate-orbits-20261229/previous.expected)只按上卷的预期记录和上卷实测汇总计算。写入本段时已经实测到第 60 卷的原生递归，第 61 卷启动的递归仍在执行。第 62、63 卷单独实测。各卷另设的可选大型实验不在该默认链内。
+
+[make_chapters.py](./intermediate-orbits-20261229/make_chapters.py)从 Markdown 生成 80 章，[book.tex](./intermediate-orbits-20261229/book.tex)以 XeLaTeX 编译。[86 页中文论文](./intermediate-orbits-20261229/book.pdf)的 SHA-256 为 `d775ad764fc6804dab844e8540648266fac04503392d75e6edf34fb6ebdeca06`。80 章、160 个小节已逐页匹配，抽看第 1、2、39、83、86 页，末两次编译无缺字、未定义命令、溢出或排版警告。
+
 ## 第六十二卷 · 本卷实测和上卷递归分开记录
 
 在仓库根、Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 和对应 Mathlib 环境下，保持 Python 断言启用，先后独立执行以下入口，均以零退出。第二条再次执行各项，并逐字比较第一条的汇总记录。

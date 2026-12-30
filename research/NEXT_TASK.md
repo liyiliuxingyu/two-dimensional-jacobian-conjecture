@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 从 G3728 开始 · 分裂尺度与活动片
+
+先核对分支、最新提交、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、未跟踪的暂停说明和现有重放进程。读[G3727](./intermediate-orbits-20261229/continued63.md)与[G3715](./intermediate-orbits-20261229/rationaltree63.md)至[G3721](./intermediate-orbits-20261229/missingfinite63.md)。先看[验证范围](VERIFICATION.md)，避免重复启动长链。
+
+1. **路线 A。** 从 $U=Y^{pW}$ 固定大参数，在每个首面 $z^W H(Z)=c$ 的正规化上计算 $V$ 的第一个非常数系数。核实它的极点、不可约分量、开根旋转和实际点的对应数。用比较极限直接检查[G3720](./intermediate-orbits-20261229/justoneterminal63.md)的唯一性。
+2. **路线 B。** 在方向盘内延拓终式全部有限单根，逐步比较 $t-c_0$ 的阶，判定早期分裂有几张可用片。若能限制在三片，再从 $(1,3),(2,3)$ 倒推[G3723](./intermediate-orbits-20261229/backpure63.md)，不得先设父重数上限。另查[G3688](./intermediate-orbits-20261229/centerindex63.md)中心的多枝情形。
+3. **路线 C。** 确认哪些步骤适用于任意盘外轨道，哪些需要盘外传递。保留多真像、同像分量和高次数。检查能否将不同尺度所得不等式相加，继续寻找一般交比或微分阻碍。
+4. 本项目唯一持久化记录在 GitHub。按[接续指令](../AGENTS.md)保留全部历史，更新推导、错误路径、论文、验证和九份入口。不得擅自合并或宣布解决。
+
 ## G3647 后的起点 · 2026-12-29 UTC
 
 仅在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 当前分支接续，保留旧卷、暂停文件和未提交成果。先读[状态](./STATUS.md)、[依赖](./PROOF_DEPENDENCIES.md)、[验证](./VERIFICATION.md)，核对 `10d3129` 的[第 62 卷论文](./pencil-monodromy-20261229/book.pdf)及其后提交。从仓库根执行 `python -B research/pencil-monodromy-20261229/replay62.py` 可重放本卷。先核实上卷递归是否结束及有无更新，勿重复启动。

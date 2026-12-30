@@ -1,5 +1,16 @@
 # 二维雅可比猜想研究
 
+## 第六十三卷后的接续指令
+
+只在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支继续，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，未经明确指令不合并。本仓库是唯一持久化研究工作区。保留所有历史和未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，不要改动归档、旧盘和其他项目。续研以可核实提交为准。
+
+1. 核对本地改动、最近提交、PR 头、各分支、标签、Releases 和同项目在途进程。先读[状态](research/STATUS.md)、[命题依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)及[下一步](research/NEXT_TASK.md)。
+2. 第 63 卷的[中文论文](research/intermediate-orbits-20261229/book.pdf)与逐章稿并存。仓库根执行 `python -B research/intermediate-orbits-20261229/replay63.py`。追加 `--previous` 会重跑第 10–62 卷默认链，启动前排除重复。已测记录与预期值分列。
+3. 路线 A 独立检查[G3656](research/intermediate-orbits-20261229/summation63.md)、[G3664](research/intermediate-orbits-20261229/notwonow63.md)、[G3689](research/intermediate-orbits-20261229/fiveexcluded63.md)、[G3702](research/intermediate-orbits-20261229/notriples63.md)和[G3720](research/intermediate-orbits-20261229/justoneterminal63.md)，重点找出逆支标号的重复计数、非 Cartier 除子和二阶商点的错误。依赖旧卷的地方见[G3713](research/intermediate-orbits-20261229/affineruling63.md)。
+4. 路线 B 从[G3727](research/intermediate-orbits-20261229/continued63.md)的分裂首面入手，保留不同真像、同像分量、不同底圈和任意高度。不得把三片总支撑等同于单条三轮换。不要把中间域次数同原次数的整数因子混淆。
+5. 路线 C 继续一般中间域的次数、微分导子和交比域审查。设法去掉盘内支撑限制，检验是否真有强制低秩的来源。
+6. 维护九份入口、中文 ctexbook、计算程序、实际记录和未解处。几何手证、局部形式验证、有限实验须分别标明范围。禁止占位证明和未证公理。二维雅可比猜想仍未解决。
+
 ## 第六十二卷后的接续指令
 
 只在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支和 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 继续，未经指令不合并。唯一持久化研究记录在本 GitHub 仓库。保留原有成果、全部历史和未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，不改动归档及其他项目。恢复只依赖仓库中的可核验断点。

@@ -1,5 +1,13 @@
 # 未决问题
 
+## 第六十三卷 · 剩余的量词和局部问题
+
+1. **根差和接点。** 独立重建[G3660](./intermediate-orbits-20261229/localroots63.md)至[G3663](./intermediate-orbits-20261229/fourweights63.md)与[G3693](./intermediate-orbits-20261229/rankzeromap63.md)至[G3701](./intermediate-orbits-20261229/triplebound63.md)的局部交数。尤其在秩零时验证额外支的消失阶及数值拉回在限制到真轴上的次数。
+2. **边界树。** [G3682](./intermediate-orbits-20261229/laterbranches63.md)的极点方向、[G3684](./intermediate-orbits-20261229/actualtree63.md)的旧枝和[G3688](./intermediate-orbits-20261229/centerindex63.md)的商中心必须在同一张解消上同时成立。能否在支撑更大时仍给出至少两个非幺模分枝。
+3. **分裂首面。** 从[G3717](./intermediate-orbits-20261229/splitode63.md)的有理函数得到首面纤维上第一个变系数的次数。比较[G3719](./intermediate-orbits-20261229/terminaldirect63.md)中的终式固定片和较早分裂的尺度。精确除掉开根的重数，研究能否在每步限制到三片。
+4. **十八次只是算术剩余。** 在[G3725](./intermediate-orbits-20261229/seventeencut63.md)所用的界中，十八次只留下 $(p,q)=(16,9)$ 的部分必要条件。尚无对应的几何对象。
+5. **一般性。** 多个外轨道、更大的盘内作用、高次伴随像以及本原大次数仍未排除。前卷交比域方法缺少强制低秩的步骤。
+
 ## 第六十二卷后的开放问题
 
 **尚无完整证明或真实反例。** 本卷的[G3631](./pencil-monodromy-20261229/rationaldescent62.md)与[G3638](./pencil-monodromy-20261229/tworatios62.md)暂按已给手写论证、待独立复核管理。

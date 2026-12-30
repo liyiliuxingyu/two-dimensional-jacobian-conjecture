@@ -1,5 +1,19 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第六十三卷 · 盘外轨道和小支撑分歧
+
+**二维雅可比猜想未解决。** 本卷的几何推导是待独立复核的手写证明候选。[中文论文，86 页](research/intermediate-orbits-20261229/book.pdf) · [ctexbook 源码](research/intermediate-orbits-20261229/book.tex) · [验证记录](research/VERIFICATION.md) · [未解问题](research/OPEN_PROBLEMS.md) · [下一轮](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+设复平面 Keller 对的目标函数域为 $F$，中间域为 $F\subsetneq M\subseteq\mathbb C(x,y)$。令 $n=[M:F]$，$s$ 是无穷方向横盘内全部经线一共能移动的标号数。[G3656](research/intermediate-orbits-20261229/summation63.md)按盘外轨道计算 $s$。新推导分别给出下列必要条件。
+
+| 假设 | 手证所得限制 | 关键步骤 |
+|---|---|---|
+| 任意这样的 $M$ | $n\ge6$ | [G3664](research/intermediate-orbits-20261229/notwonow63.md)排除两片总支撑，[G3689](research/intermediate-orbits-20261229/fiveexcluded63.md)用边界树处理五次商 |
+| $s=3$ | 各真像的一般经线均为单换位 | [G3702](research/intermediate-orbits-20261229/notriples63.md)计入秩零点，允许不同真像 |
+| $s=3$ 且接受第十八卷纤维化输入 | $n\ge18$ | [G3713](research/intermediate-orbits-20261229/affineruling63.md)至[G3725](research/intermediate-orbits-20261229/seventeencut63.md)倒推分裂节点 |
+
+这没有排除任意大次数或更多活动片。五份 Python 与七份 Lean 中的 35 条局部定理均已复算。[本卷验证入口](research/intermediate-orbits-20261229/replay63.py)另有递归选项，实际进度见验证记录。
+
 ## 第六十二卷 · 有理铅笔与共轭根交比
 
 **二维雅可比猜想仍未解决。** 本卷研究代入 Keller 对后，一维子域和代数方程的根会怎样变化。主结论为待独立复核的手写论证。

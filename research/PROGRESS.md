@@ -1,5 +1,17 @@
 # 研究进展
 
+## 第六十三卷 · G3648–3727
+
+1. `4c8c735` 保留中间域底圈，逐轨道取一个实际逆支，得到[G3656](./intermediate-orbits-20261229/summation63.md)的次数和。没有事先把全体形式终式当作标号分割。
+2. `3356948` 以根差函数精确计算两片支撑的三类交数，在[G3664](./intermediate-orbits-20261229/notwonow63.md)合入 Hodge 指标。
+3. `7b82bfd` 列出三片总支撑的三行盘外数据，比较两种坐标纤维的亏格与体积形式[G3672](./intermediate-orbits-20261229/slicebudget63.md)。
+4. `7037d50` 检查多条末端像、循环商中心和圆柱的补树，给出五次中间域排除候选[G3689](./intermediate-orbits-20261229/fiveexcluded63.md)。
+5. `3bf34ff` 把有序根差改到三元组上。在光滑秩零点增加额外除子费用，二阶商另算，合入[G3702](./intermediate-orbits-20261229/notriples63.md)。
+6. `1dad608` 换位像共用末组并计不同像的交数，九次余案以四点辫处理[G3711](./intermediate-orbits-20261229/ninegone63.md)。
+7. `64fe7ea` 在仿射直线纤维化中区别真正分裂和终式，证明至少一次有负后继的必要性[G3721](./intermediate-orbits-20261229/missingfinite63.md)。倒推表导出[G3725](./intermediate-orbits-20261229/seventeencut63.md)，再留下[G3727](./intermediate-orbits-20261229/continued63.md)的首面问题。
+
+对应的[中文论文](./intermediate-orbits-20261229/book.pdf)和[本卷汇总](./intermediate-orbits-20261229/verify.log)供复核。上述步骤仍未产生一般证明。
+
 ## 第六十二卷 · G3568–3647
 
 从 `1a46a87` 继续在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 保存。[中文论文](./pencil-monodromy-20261229/book.pdf)和[排版源码](./pencil-monodromy-20261229/book.tex)提交于 `10d3129`。以下为本轮手写推导，均保留待独立核查标识。

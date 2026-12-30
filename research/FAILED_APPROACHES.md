@@ -1,5 +1,13 @@
 # 失败方案与限制
 
+## 第六十三卷 · 不应沿用的推断
+
+- 底圈轨道只在盘外群下保持。未经检验直接在商集上加入盘内经线，可能把不同轨道的片误并。[G3650](./intermediate-orbits-20261229/orbits63.md)至[G3656](./intermediate-orbits-20261229/summation63.md)只对盘外作商。
+- 不能把局部高斯图上的三元组支撑除子全当作 Cartier。[G3695](./intermediate-orbits-20261229/weilpair63.md)用解消的数值拉回。光滑秩零时沿坐标轴另有贡献，删去这一项会低估费用，见[G3700](./intermediate-orbits-20261229/extrapair63.md)。
+- 圆柱开集本身不能指定仿射底。[G3713](./intermediate-orbits-20261229/affineruling63.md)另列旧卷正合性与退化纤维的前置条件。
+- 单纯倒推正后继的次数允许永远看不到负后继。[G3721](./intermediate-orbits-20261229/missingfinite63.md)另用两种一般纤维的次数和非空特殊纤维。倒推时也不可把零方向的空缺当成实际负后继。
+- [G3725](./intermediate-orbits-20261229/seventeencut63.md)中的负差不能作为可实现的例子。十八次也没有被该步排除。尚无由高次首面计数直接推出全部猜想的依据。
+
 ## 第六十二卷 · 不可直接使用的步骤
 
 - [G3577](./pencil-monodromy-20261229/pencilrestriction62.md)一般只读到一元方程逆根的子集。若未按[G3584](./pencil-monodromy-20261229/primitivepencil62.md)补入目标上的代数常数，不能直接取整个分裂域群，也不能对每个分歧值强制保留全部单原像。

@@ -1,5 +1,14 @@
 # 续研记录
 
+## 第六十三卷 · 截至 G3727
+
+**状态为未解决。** [论文](./intermediate-orbits-20261229/book.pdf)记录 G3648–3727。复平面 Keller 扩张的一般逆映射、真实反例及对全部情形的独立复核均缺失。
+
+- **待复核手证。** 对每一非平凡中间域，外圈轨道给出总支撑式[G3656](./intermediate-orbits-20261229/summation63.md)。两片情形的有序根差和五片情形的末端树分别见[G3664](./intermediate-orbits-20261229/notwonow63.md)、[G3689](./intermediate-orbits-20261229/fiveexcluded63.md)。配合第 62 卷小次数结果，所得下界为 $[M:F]\ge6$。
+- **带条件的手证。** 若盘内群共动三片，则一般真经线全为换位[G3702](./intermediate-orbits-20261229/notriples63.md)。多颜色交数与四点辫[G3711](./intermediate-orbits-20261229/ninegone63.md)排除九次及以下。再用旧卷仿射底结果和唯一终式倒推，[G3725](./intermediate-orbits-20261229/seventeencut63.md)将这一条件下的下界推至十八。
+- **已执行。** 五份 Python 和七份 Lean 的输出在两次本卷验证中逐字相符。Lean 核对 35 条局部命题。整条几何论证未机械验证。
+- **待推进。** [G3727](./intermediate-orbits-20261229/continued63.md)提出在每次分裂的首面分离盘内三片和其余固定片。盘外有多轨道时仍需另行计数。
+
 ## 第六十二卷 · G3647 · 2026-12-29 UTC
 
 **未解决。** 在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 接续 `1a46a87`。[第 62 卷论文](./pencil-monodromy-20261229/book.pdf)共 80 章，两个主结论分别为[G3631](./pencil-monodromy-20261229/rationaldescent62.md)与[G3638](./pencil-monodromy-20261229/tworatios62.md)。完整手写论证已入库，尚待独立全文审查。
