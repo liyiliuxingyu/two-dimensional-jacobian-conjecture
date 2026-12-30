@@ -1,0 +1,9 @@
+'DiagonalSigns.start' depends on axioms: [propext]
+'DiagonalSigns.step' depends on axioms: [propext, Quot.sound]
+'DiagonalSigns.reverseCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalSigns.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalSigns.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalSigns.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalSigns.allIntegers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiagonalSigns.diagonalDegrees' does not depend on any axioms
+'DiagonalSigns.matrixSign' does not depend on any axioms
