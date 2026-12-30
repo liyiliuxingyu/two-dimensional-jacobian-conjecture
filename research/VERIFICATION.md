@@ -1,5 +1,9 @@
 # 验证记录 · 2026-12-14
 
+## 第 10–67 卷默认历史链 · 实测完成
+
+在仓库根执行 `python -B research/conjugate-axis-20261230/replay67.py --previous`，进程以零退出。[实际输出](./punctured-chart-20261230/previous.log)与[下一卷所需的预期文本](./punctured-chart-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `094db0ec93e9bdce56660d0261a50a98f0d8a55512001fd43419febe328e84b2`。另核对输出中各文件的摘要。本轮只运行默认链，不含可选扩展穷举。
+
 ## 第七十卷 · 单卷实测
 
 使用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 和配套 Mathlib。保持 Python 断言开启。在仓库根依次运行 `python -B research/axis-contact-20261230/verify.py` 和 `python -B research/axis-contact-20261230/replay70.py`，分别以零退出。[核验程序](./axis-contact-20261230/verify.py)比较 11 份精确脚本、4 份 Lean 源码及 45 条局部定理的公理报告。按 UTF-8 和 LF 计算，[首轮输出](./axis-contact-20261230/verify.log)的 SHA-256 为 `6730d076b75377c7cfddabf70a6c7104e69ae2e4ac856b16c1e5a7f6e676ffa3`，[第二轮输出](./axis-contact-20261230/replay.log)为 `838fa802e9ce405c10f1b8e52798caaed0723d592964208686aa1bd9d98af4a6`。
