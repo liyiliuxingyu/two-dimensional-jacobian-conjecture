@@ -1,5 +1,9 @@
 # 验证记录 · 2026-12-14
 
+## 第 10–65 卷默认历史链 · 实测完成
+
+在仓库根执行 `python -B research/double-model-20261230/replay65.py --previous`，进程以零退出。[实际输出](./volume-form-20261230/previous.log)与[下一卷所需的预期文本](./volume-form-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `59420206ac00dd238afdd157a47e41d166b475de93a2a3ed26c1a2af2a3342fe`。另核对输出中各文件的摘要。本轮只运行默认链，不含可选扩展穷举。
+
 ## 第六十八卷 · 单卷实测与递归链
 
 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 和对应 Mathlib。开启断言，从仓库根运行 `python -B research/punctured-chart-20261230/verify.py` 和 `python -B research/punctured-chart-20261230/replay68.py`，两轮均以零退出。
