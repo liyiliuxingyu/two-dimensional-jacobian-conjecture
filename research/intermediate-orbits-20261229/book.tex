@@ -1,0 +1,187 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 盘外轨道和小支撑分歧},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}盘外轨道和小支撑分歧}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第六十三卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}盘外轨道和小支撑分歧\par}
+\vspace{4mm}
+{\Large 从双根交数到唯一终式\hfill\small G3648--G3727\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 设 $F=\mathbb C(U,V)\subsetneq M\subseteq\mathbb C(x,y)$ 是复平面 Keller 对的一层有限扩张，$n=[M:F]$。沿约化目标的无穷方向取一张横盘，包住全部仿射分歧值。记盘内单值群共移动 $s$ 个标号。单条经线的支撑可以远小于 $s$。
+
+\medskip
+\noindent\textbf{盘外轨道。}
+对每个轨道保留底圈，分别从实际逆支构造球面外层。回到原来的 $n$ 片时，盘边和盘内群恰好移动相同的标号。G3656 把 $s$ 写成一组有限整数的和。
+
+\medskip
+\noindent\textbf{手证所得的两个界。}
+本卷尝试证明
+\[
+           n\ge6,\qquad s=3\quad\Longrightarrow\quad n\ge18 .
+\]
+左式不要求 $s=3$。先用有序根差与 Hodge 指标排除 $s=2$，再用末组的边界树审查五片扩张。三片总支撑时，三轮换像的计算要补上秩零点的贡献。剩余换位像经由两条途径检验，一条看末端转动和辫，另一条从中间曲面的仿射直线纤维化倒推终式。
+
+\medskip
+\noindent\textbf{复核范围。}
+G3713 明列后一路径新增的旧卷输入。G3725 在十八次留下必要数值，并未构造出相应的曲面。G3727 提出如何把三片限制传回分裂之前。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 30 日（UTC）}\par
+\smallskip
+\noindent 五份精确程序与七份 Lean 源码中的 35 条局部定理供独立复算。几何论证仍待复核。没有一般逆映射或真实反例，二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　盘外轨道和实际逆支}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\JCvolumeSection{二　两片支撑的交数}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{三　三片总支撑的几何}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\JCvolumeSection{四　无穷端的集中与分离}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{五　边界树和五次商}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\input{part40}
+\input{part41}
+\input{part42}
+\JCvolumeSection{六　三轮换像的交数矩}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\input{part48}
+\input{part49}
+\JCvolumeSection{七　秩零点的额外费用}
+\input{part50}
+\input{part51}
+\input{part52}
+\input{part53}
+\input{part54}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{八　多条换位像与九片辫}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\input{part64}
+\JCvolumeSection{九　中间曲面的分裂}
+\input{part65}
+\input{part66}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\JCvolumeSection{十　唯一终式与倒推上界}
+\input{part71}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{按结论回读}
+G3656 的支撑公式先对每一组底圈轨道计数，再取和。G3664 在整个仿射部分计算交数，G3689 对准五片商。G3702 需要三轮换像的两类秩零模型。G3711 检查辫的作用。G3725 的倒推法再用 G3713 至 G3724，尤其是唯一终式和至少一次带负后继的分裂。
+
+\section*{关键外部输入}
+非固有值曲线的共同首值和参数次数见
+\href{https://www.impan.pl/shop/en/publication/transaction/download/product/85283\#page=2}{Nguyen Van Chau，定理 1}。
+原边界的链和去轴局部基本群见
+\href{https://www.math.univ-toulouse.fr/~orevkov/jc86.pdf\#page=2}{Orevkov 引理 2.1 与第 5 节}。
+相对代数闭包和局部费用的前置推导见第六十二卷 G3578、G3611 至 G3619。
+
+圆柱开集的使用范围参看
+\href{https://www.numdam.org/item/10.24033/bsmf.2692.pdf\#page=3}{Dubouloz 与 Kishimoto 对仿射直线支配的讨论}。
+边界树所用曲面有理映射解消和纤维连通性参看
+\href{https://stacks.math.columbia.edu/tag/0C5H}{Stacks 0C5H}
+和 \href{https://stacks.math.columbia.edu/tag/03H0}{Stacks 03H0}。
+仿射底的旧证明位于第十八卷 G239 至 G247。
+
+\section*{独立复算}
+\raggedright
+本卷位于 \texttt{research/intermediate-orbits-20261229/}。从仓库根以 \texttt{python -B} 执行本卷 \texttt{replay63.py}，核对精确程序和 Lean 记录。\texttt{--previous} 将先重放第 10 至 62 卷默认验证链。分段实测和整链实测分别记在 \texttt{research/VERIFICATION.md}。
+
+运行本卷 \texttt{make\_chapters.py} 后在本卷目录以 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。章节编号和逐项引用见同目录的 Markdown 稿。
+\end{document}
