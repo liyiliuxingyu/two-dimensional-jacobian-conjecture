@@ -4,7 +4,7 @@
 
 现在独立于前面的对合分支，回到 [G4235](../axis-contact-20261230/positive70.md)。取 $A,B$ 为实数，$C=A+B>0$，记
 $$
-  F_j(z)=[T^j](1-zT)^{-A}(1-T)^{-B}
+  F_j(z)=[T^j] (1-zT)^{-A}(1-T)^{-B}
          =\frac{(C)_j}{j!}H_j(A,C;z-1).
 $$
 设 $F_n(z)=0,\ z\notin\mathbb R_{\ge0}$，取 $\lambda^2=z$。令 $u_j=F_j(z)/(\lambda^j\sqrt{(C)_j/j!})$，则
