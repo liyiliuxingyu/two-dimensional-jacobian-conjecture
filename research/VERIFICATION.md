@@ -1,5 +1,9 @@
 # 验证记录 · 2026-12-14
 
+## 第 10–69 卷默认历史链 · 实测完成
+
+在仓库根执行 `python -B research/mixed-cubic-20261230/replay69.py --previous`，进程以零退出。[实际输出](./axis-contact-20261230/previous.log)与[下一卷所需的预期文本](./axis-contact-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `6b11d1edf2c410bb2f8de8e51e0891967c16b6e425247b063b67f5b27ba1c20d`。另核对输出中各文件的摘要。本次核验默认链，未另行运行可选扩展穷举。
+
 ## 第七十三卷 · 单卷两次实测
 
 使用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 及配套 Mathlib。根目录启用断言，执行 `python -B research/digit-edges-20261230/verify.py` 和 `python -B research/digit-edges-20261230/replay73.py`。两次均以零退出，六个程序、六份 Lean 源码的输出逐字匹配，核对 73 条局部定理的公理报告。以 UTF-8、LF 取 SHA-256，[首轮](./digit-edges-20261230/verify.log)为 `c77ecc21fcd80f025e378fd4fab3caaafa8495c18376371935db054aa05c18a3`，[第二轮](./digit-edges-20261230/replay.log)为 `f741d2b6eec0b7ed0d537b2ebf7e621bcc92166ed248f4710cc695d4bab1d5c7`。
