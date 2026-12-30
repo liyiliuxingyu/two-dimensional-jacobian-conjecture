@@ -1,0 +1,181 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 二次模型与反向行列式},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}二次模型与反向行列式}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第六十五卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}二次模型与反向行列式\par}
+\vspace{4mm}
+{\Large 短截面、真轴与单值群\hfill\small G3808--G3887\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 在复平面 Keller 对的非平凡中间层上，若扩张次数 $n$ 严格介于 $2p$ 和 $3p$ 之间，上一卷给出一个二次函数域模型。本卷研究这个模型在有限点会收缩哪些曲线，以及何时能从行列式反向重建平面映射。
+
+\medskip
+\noindent\textbf{从一般中间层出发。}
+以 $U$ 为高次坐标，$V$ 为低次坐标。短截面与长截面的外积阶给出判别式最高权的两个可能余数。固定目标根以后，沿真轴的等模线估计给出一个与圆柱无关的函数
+\[
+                    h=[U^{1/p}]_{\ge0,v}.
+\]
+当二次方程右侧关于 $V$ 一次时，可从短截面的首系数恢复仿射正规化的四个生成元。
+
+\medskip
+\noindent\textbf{从有限变换出发。}
+G3826 至 G3874 临时换用第三十卷的记号。若有限变换的反向方程有解，则其增长次数必为至少三的奇数。通过计算相邻图的分离指数，结合多项式分解，逐一检查真轴到像的次数。单轮换的分歧计数给出本原性。此处没有先验假定一切二次模型都来自这些变换。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 30 日（UTC）}\par
+\smallskip
+\noindent 三份精确程序与五份 Lean 源码中的 39 条局部定理供复算。几何部分为待独立复核的手证。未找到反向方程的完整解，也未排除全部潜在反例。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　二次正规化与竖直阶}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\JCvolumeSection{二　短截面的第一项}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\JCvolumeSection{三　有限变换与行列式}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\JCvolumeSection{四　增长次数与首项方程}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\JCvolumeSection{五　反向构造的正规面}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\JCvolumeSection{六　参数的分离指数}
+\input{part46}
+\input{part47}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\JCvolumeSection{七　复合多项式与真轴}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\input{part60}
+\input{part61}
+\JCvolumeSection{八　单值群与中间域}
+\input{part62}
+\input{part63}
+\input{part64}
+\input{part65}
+\input{part66}
+\JCvolumeSection{九　与圆柱无关的函数}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\input{part72}
+\JCvolumeSection{十　从短截面恢复仿射环}
+\input{part73}
+\input{part74}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{按结论回读}
+G3811 至 G3817 比较极阶和判别式。G3875 至 G3880 用衰减的等模线积分比较圆柱选择。G3883 的整闭性和 G3885 的首系数只在关于 $V$ 一次的情形使用。G3887 记录与第三十卷之间尚需证明的连接。
+
+独立的反向方程从 G3826 开始。G3845 只解首项，G3849 说明假设有完整解时为何正规面已经有限。G3858、G3860、G3865 和 G3869 共同排除多重参数。G3872 给出单值群的结论。
+
+\section*{外部输入与复核边界}
+参数曲线的共同方向参看
+\href{https://www.impan.pl/shop/en/publication/transaction/download/product/85283\#page=2}{Nguyen Van Chau 定理 1}。
+复合次数互素的分解采用
+\href{https://websites.umich.edu/zieve/papers/peter.pdf\#page=11}{Zieve 与 Müller 定理 2.17}。
+本原群的分类采用
+\href{https://arxiv.org/pdf/1209.5169\#page=2}{Jones 推论 1.3}。
+G3872 的块计数本身不用此分类。Lean 只检查各章列明的局部命题，未覆盖这些外部输入、解析延拓、正规化或全部几何推理。
+
+\section*{独立复算}
+\raggedright
+本卷位于 \texttt{research/double-model-20261230/}。在仓库根以 \texttt{python -B} 运行本卷 \texttt{replay65.py}。可选的 \texttt{--previous} 先调用第 10 至 64 卷默认验证链。预期摘要、单卷实测和历史重放分别登记在 \texttt{research/VERIFICATION.md}。
+
+逐章稿保留原始引用和程序链接。先运行本卷 \texttt{make\_chapters.py}，再于本卷目录用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}
