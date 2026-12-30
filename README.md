@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第七十七卷 · 平面搭档判据与三项式极限
+
+**二维雅可比猜想尚未解决，未获得真实反例。** [研究分支 PR #57]([PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)) 保持开放。[中文论文](research/adjacent-coefficients-20261230/book.pdf) · [论文源文件](research/adjacent-coefficients-20261230/book.tex) · [验证](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md)
+
+- **已形式化的充分条件**　若特征零域上存在 $c\ne0,\ B,p\in K[w]$ 满足[G4768](research/adjacent-coefficients-20261230/criterion77.md)的一元关系和常数项限制，就能写出行列式为 32 的平面多项式对，并证明无法用输出多项式恢复第一个输入。见[G4775](research/adjacent-coefficients-20261230/leancriterion77.md)及[PlaneCriterion.lean](research/adjacent-coefficients-20261230/PlaneCriterion.lean)。能否满足输入条件仍未知。
+- **二次坐标**　[G4780](research/adjacent-coefficients-20261230/classification77.md)给出固定族的双向判据。[G4799](research/adjacent-coefficients-20261230/quadraticbound77.md)将更一般情形的二次首系数限制到一次或若干偶数次。六次排除有两份有理矩阵证书。
+- **三项输入**　设 $B=B_q w^q(1-X/w-Y/w^D)$。[G4846](research/adjacent-coefficients-20261230/jointstatement77.md)的解析论证给出，若 $q$ 无界，则除去有限多个次数后，只有 $D=2,3$ 两种可能，分别要求 $Y/X^D$ 趋向 $-1/4,-4/27$。没有给出有效上界。接入前卷的计算机辅助支撑排除后，还须 $q\ge107$。
+
+本卷含 6 份精确程序、6 份 Lean 源文件和 84 条形式命题。上游几何、解析证明和更广支撑仍有复核与研究任务。
+
 ## 第七十六卷 · 一元必要方程的系数限制
 
 **二维雅可比猜想仍未解决。** [中文论文](research/odd-obstructions-20261230/book.pdf)与[ctexbook 源码](research/odd-obstructions-20261230/book.tex)收录 G4688–4767。[G4763](research/odd-obstructions-20261230/supportresult76.md)给出一条可独立核查的计算机辅助结论。若复多项式满足[G4688](research/odd-obstructions-20261230/odelift76.md)的全部条件，则 $q=\deg B\ge8$，且 $B$ 至少有三个非零项。恰有三项时，最高两项必须相邻。

@@ -1,5 +1,20 @@
 # 续研记录
 
+## G4847 后的状态
+
+**总目标未解决。** 在[G4768](./adjacent-coefficients-20261230/criterion77.md)、[G4775](./adjacent-coefficients-20261230/leancriterion77.md)中，构造平面反例的条件蕴含已经 Lean 核验。没有找到满足条件的 $B,p,c$。即使一元方程被完全排除，也仅排除相应族。
+
+| 范围 | 状态 |
+|---|---|
+| 固定第一坐标 | [G4780](./adjacent-coefficients-20261230/classification77.md)给出搭档存在的充要条件，必要性由正文证明 |
+| 交环与二次坐标 | [G4782](./adjacent-coefficients-20261230/generator77.md)、[G4783](./adjacent-coefficients-20261230/weights77.md)、[G4799](./adjacent-coefficients-20261230/quadraticbound77.md)给出权限制和部分次数排除，六次用两份消去证书 |
+| 低次序列 | [G4803](./adjacent-coefficients-20261230/positive77.md)、[G4804](./adjacent-coefficients-20261230/norecur77.md)的任意平移严格正定性与短递推障碍已形式核验，[G4805](./adjacent-coefficients-20261230/allminors77.md)推广到所有子式 |
+| 三项有限范围 | [G4807](./adjacent-coefficients-20261230/adjcertificate77.md)排除 $8\le q\le106$ 的相邻情形，[G4829](./adjacent-coefficients-20261230/testcolumns77.md)另排除 15 个高次支撑 |
+| 相邻三项无界次数 | [G4827](./adjacent-coefficients-20261230/gapproof77.md)、[G4842](./adjacent-coefficients-20261230/exponentiallim77.md)、[G4843](./adjacent-coefficients-20261230/fixedgap77.md)按相对间距、短段长段和固定间距分类。[G4846](./adjacent-coefficients-20261230/jointstatement77.md)为待独立复核的非有效有限性和聚点结论 |
+| 其他分支 | 四项以上、一般交环映射、多匹配根和一般潜在反例均未排除 |
+
+第七十七卷[中文论文](./adjacent-coefficients-20261230/book.pdf)及[验证](VERIFICATION.md)，下一步见[续研入口](NEXT_TASK.md)。
+
 ## 第七十六卷 · G4767
 
 **一般情形未决，未找到反例。** 本卷在[G4688](./odd-obstructions-20261230/odelift76.md)的次数、常数项和 $c\ne0$ 下研究一元方程，见[论文](./odd-obstructions-20261230/book.pdf)。

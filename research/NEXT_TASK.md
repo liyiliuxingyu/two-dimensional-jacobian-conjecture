@@ -1,5 +1,15 @@
 # 下一轮起点
 
+## 从 G4848 继续
+
+先核对独立分支、PR、正在运行的历史链和[验证](VERIFICATION.md)，保留全部改动与原始暂停记录。读[G4846](./adjacent-coefficients-20261230/jointstatement77.md)、[G4847](./adjacent-coefficients-20261230/nextdouble77.md)。**二维雅可比猜想尚未解决。**
+
+1. 相邻三项取 $m=Y/X^D$。当 $D=3,\ m\to-4/27$，延长[G4837](./adjacent-coefficients-20261230/thirdorder77.md)到五阶。用实际参数下靠近二重根的因子消去其极点，比较剩余单根的对数曲率。须从[G4832](./adjacent-coefficients-20261230/differences77.md)的差分估计证明复系数组合保持所需主阶。$D=2$ 时另按 $1+4m$ 相对 $L^{-2}$ 的尺度分类，不能用三阶尾段除法。
+2. 独立复核[G4813](./adjacent-coefficients-20261230/multiplication77.md)乘法估计、[G4822](./adjacent-coefficients-20261230/inversecoeff77.md)两侧求和、[G4834](./adjacent-coefficients-20261230/shortnorm77.md)短段差分及[G4841](./adjacent-coefficients-20261230/smoothweights77.md)变动测试函数。尝试得到有效的次数限制。继续处理[G4799](./adjacent-coefficients-20261230/quadraticbound77.md)的四次和一般偶次首系数。
+3. 审查多条匹配分量的临界值范数、有限缺点和补点。一般路线回查前卷 G4621 的两族共同边，避免用一元方程替代所有潜在反例。
+
+保存实际证明、失败记录、程序、日志和中文 ctexbook，维护九份入口，沿用 [PR #57]([PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57))。
+
 ## 从 G4768 继续
 
 先核对分支、PR、历史重放进程及[验证](VERIFICATION.md)，保留既有检查点。读[G4763](./odd-obstructions-20261230/supportresult76.md)至[G4767](./odd-obstructions-20261230/nextadjacent76.md)。**一般二维雅可比猜想仍未解决。**

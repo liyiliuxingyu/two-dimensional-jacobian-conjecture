@@ -1,5 +1,15 @@
 # 失败方案与限制
 
+## 第七十七卷 · 必须避免的推论
+
+- 一元关系给平面反例的充分条件，不自动满足其存在性。只从条件构造出显式公式，不能宣称反例存在。
+- 在 $r=0$ 曲线上目标直线少一个参数值，不能因此判定全平面遗漏该值。[G4772](./adjacent-coefficients-20261230/missed77.md)只用多项式恢复第一个输入的矛盾。
+- 把高次齐次递推一直当成真实系数会遗漏[G4809](./adjacent-coefficients-20261230/chartdrop77.md)的常数修正。[G4811](./adjacent-coefficients-20261230/columncondition77.md)保留 $2N-L=1$ 项。[G4819](./adjacent-coefficients-20261230/finitedifference77.md)先将差分移给测试函数，再丢弃小项。
+- 近似平方根的误差界不能在乘 $q^2$ 后直接使用。单个短段系数需另设[G4834](./adjacent-coefficients-20261230/shortnorm77.md)的二阶差分界，跳跃之和 $D+1,2D$ 不可忽略。
+- 原始复系数不享有正序列的不等式。[G4841](./adjacent-coefficients-20261230/smoothweights77.md)、[G4842](./adjacent-coefficients-20261230/exponentiallim77.md)用变动测试函数和移一格的恒等式处理复等比因子。
+- 固定间距出现二重根时，[G4843](./adjacent-coefficients-20261230/fixedgap77.md)的极点数会减少。$D=2$ 的三阶非多项式部分甚至可全部消失，不能无条件约去。
+- [G4846](./adjacent-coefficients-20261230/jointstatement77.md)的有限性未提供可用的截止次数。有限域样本不能补足这一缺口。
+
 ## 第七十六卷 · 失效的判据和工具更正
 
 - [G4694](./odd-obstructions-20261230/twoshapes76.md)的两类约化都满足剩余域关系。最高次数为奇数指约化后，原次数可能更高。

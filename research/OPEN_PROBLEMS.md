@@ -1,5 +1,13 @@
 # 未决问题
 
+## G4847 后的未解问题
+
+1. [G4768](./adjacent-coefficients-20261230/criterion77.md)的标量方程是否在复数域存在任何输入？[G4775](./adjacent-coefficients-20261230/leancriterion77.md)给出了找到输入之后的严格反例构造，尚无实例。
+2. 对相邻三项，[G4846](./adjacent-coefficients-20261230/jointstatement77.md)的两个重根极限能否发生？当 $D=2$ 要控制 $1+4m$ 的退化速率。当 $D=3$ 可尝试把单根和二重根的极点贡献分离。$D\ge4$ 的有限性还没有次数上界。
+3. 将[G4811](./adjacent-coefficients-20261230/columncondition77.md)的核条件推广到多条下降量时，不同项的极限平移可重合。如何控制同一极阶的相消，以及下降量同时趋于零的多个尺度？
+4. [G4799](./adjacent-coefficients-20261230/quadraticbound77.md)的四次和更高偶次首系数能否排尽？[G4782](./adjacent-coefficients-20261230/generator77.md)的交环中有无任意次数、行列式为 $dL$ 的配对？
+5. 多匹配根的临界值范数、多个支撑、有限缺点及两族共同边仍需独立研究。能否找到不依赖固定参数曲线的普遍障碍？
+
 ## 第七十六卷 · 仍须区分的四个问题
 
 1. [G4766](./odd-obstructions-20261230/adjacentmatrix76.md)的齐次线性系统何时列满秩？即使不满秩，可否利用幂次向量条件和 $T_{N-1}^2$ 的等式排除所有复系数相邻三项？实参数时另有[G4765](./odd-obstructions-20261230/lastadjacent76.md)的严格反号。

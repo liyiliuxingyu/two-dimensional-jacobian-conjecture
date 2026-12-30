@@ -1,5 +1,20 @@
 # 命题依赖与证据边界
 
+## 第七十七卷 · 命题依赖与独立性
+
+| 结论 | 前提与依赖 |
+|---|---|
+| [G4775](./adjacent-coefficients-20261230/leancriterion77.md) 条件反例构造 | 只用[G4768](./adjacent-coefficients-20261230/criterion77.md)输入，[G4769](./adjacent-coefficients-20261230/primitives77.md)积分，[G4770](./adjacent-coefficients-20261230/rational77.md)至[G4774](./adjacent-coefficients-20261230/algebraicjac77.md)分母消去、行列式和参数曲线。Lean 不需要上游几何模型 |
+| [G4780](./adjacent-coefficients-20261230/classification77.md) 双向判据 | 充分性接前项，必要性用[G4776](./adjacent-coefficients-20261230/openisom77.md)至[G4779](./adjacent-coefficients-20261230/converse77.md)。[G4782](./adjacent-coefficients-20261230/generator77.md)、[G4783](./adjacent-coefficients-20261230/weights77.md)在交环上另作权比较 |
+| [G4799](./adjacent-coefficients-20261230/quadraticbound77.md) 二次次数 | [G4784](./adjacent-coefficients-20261230/otherview77.md)至[G4791](./adjacent-coefficients-20261230/evenrow77.md)的降次和有理次数比较，[G4792](./adjacent-coefficients-20261230/shortrem77.md)至[G4798](./adjacent-coefficients-20261230/dualrows77.md)排除六次，含有理行空间计算 |
+| [G4804](./adjacent-coefficients-20261230/norecur77.md) 任意平移 | [G4801](./adjacent-coefficients-20261230/kernel77.md)卷积、[G4802](./adjacent-coefficients-20261230/triangular77.md)三角分解、[G4803](./adjacent-coefficients-20261230/positive77.md)线性权，接前卷 G4714 才用于 $P$ |
+| [G4807](./adjacent-coefficients-20261230/adjcertificate77.md) 有限域 | 前卷 G4729 至 G4733，[G4806](./adjacent-coefficients-20261230/adjreduction77.md)的整性和两张图，模素数检验 |
+| [G4827](./adjacent-coefficients-20261230/gapproof77.md) 相对间距 | [G4808](./adjacent-coefficients-20261230/relativedrop77.md)至[G4811](./adjacent-coefficients-20261230/columncondition77.md)截断，[G4812](./adjacent-coefficients-20261230/variation77.md)至[G4819](./adjacent-coefficients-20261230/finitedifference77.md)算子与误差，[G4820](./adjacent-coefficients-20261230/explicitseries77.md)至[G4826](./adjacent-coefficients-20261230/oddorder77.md)连续极限和单根。独立于有限域及低次正定性 |
+| [G4842](./adjacent-coefficients-20261230/exponentiallim77.md) 间距有界 | [G4827](./adjacent-coefficients-20261230/gapproof77.md)，[G4803](./adjacent-coefficients-20261230/positive77.md)及[G4830](./adjacent-coefficients-20261230/radius77.md)至[G4832](./adjacent-coefficients-20261230/differences77.md)的正序列，[G4833](./adjacent-coefficients-20261230/smalldrop77.md)至[G4838](./adjacent-coefficients-20261230/polynomialdrop77.md)的短段，[G4839](./adjacent-coefficients-20261230/movezero77.md)至[G4842](./adjacent-coefficients-20261230/exponentiallim77.md)的长段 |
+| [G4846](./adjacent-coefficients-20261230/jointstatement77.md) 两个聚点 | [G4842](./adjacent-coefficients-20261230/exponentiallim77.md)及[G4843](./adjacent-coefficients-20261230/fixedgap77.md)。推广到不预设相邻的三项另用前卷 G4763，$q\ge107$ 另用[G4807](./adjacent-coefficients-20261230/adjcertificate77.md) |
+
+最后三行是正文解析论证，经局部形式和代数检查，需独立复核。没有从这些行到一般猜想的充分性箭头。
+
 ## 第七十六卷 · G4688–4767 的依赖
 
 - [G4685](./residual-poles-20261230/oddpart75.md) 至 [G4687](./residual-poles-20261230/nextproblem75.md) → [G4688](./odd-obstructions-20261230/odelift76.md)。以下的系数问题可单独以[G4763](./odd-obstructions-20261230/supportresult76.md)的输入为假设。几何解释还须检查 [G4641](./residual-poles-20261230/onlystar75.md) 的单支撑、负方向及匹配根归约。

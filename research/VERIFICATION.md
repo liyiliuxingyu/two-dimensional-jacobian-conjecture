@@ -1,5 +1,30 @@
 # 验证记录 · 2026-12-14
 
+## 第七十七卷 · 整卷实测与单卷重放
+
+使用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 与配套 Mathlib。仓库根启用断言，运行 `python -B research/adjacent-coefficients-20261230/verify.py` 和 `python -B research/adjacent-coefficients-20261230/replay77.py`，均以零退出。六份精确计算、六份 Lean 文件合计 84 条形式命题输出逐字一致。逐条核对定理名及公理清单，识别含撇号的定理名。
+
+按 UTF-8、LF 计算，[整卷核验](./adjacent-coefficients-20261230/verify.log)的 SHA-256 为 `fd7f1c3543898ffca1c3951933bc72171fbbd260efc5ce3b741403d33e212097`，[单卷重放](./adjacent-coefficients-20261230/replay.log)的 SHA-256 为 `8f496cc8d8718fc28a56e43ded76d565bbc7b28208b1459bc853043b90d3735d`。
+
+| 源文件 | 输出 | 复核范围 |
+|---|---|---|
+| [neighbor77.py](./adjacent-coefficients-20261230/neighbor77.py) | [neighbor.log](./adjacent-coefficients-20261230/neighbor.log) | 相邻三项有限域两张图 |
+| [PlaneCriterion.lean](./adjacent-coefficients-20261230/PlaneCriterion.lean) | [planecriterionlean.log](./adjacent-coefficients-20261230/planecriterionlean.log) | 整平面条件反例定理及其引理，23 条 |
+| [reciprocal77.py](./adjacent-coefficients-20261230/reciprocal77.py) | [reciprocal.log](./adjacent-coefficients-20261230/reciprocal.log) | 有理换元与参数曲线 |
+| [QuadraticChart.lean](./adjacent-coefficients-20261230/QuadraticChart.lean) | [quadraticchartlean.log](./adjacent-coefficients-20261230/quadraticchartlean.log) | 二次坐标和有理次数，13 条 |
+| [sixth77.py](./adjacent-coefficients-20261230/sixth77.py) | [sixth.log](./adjacent-coefficients-20261230/sixth.log) | 六次首系数的有理矩阵 |
+| [sixthdual77.py](./adjacent-coefficients-20261230/sixthdual77.py) | [sixthdual.log](./adjacent-coefficients-20261230/sixthdual.log) | 余式矩阵与二次域回代 |
+| [SixthCase.lean](./adjacent-coefficients-20261230/SixthCase.lean) | [sixthcaselean.log](./adjacent-coefficients-20261230/sixthcaselean.log) | 六次情形的局部恒等式，8 条 |
+| [PositiveMoments.lean](./adjacent-coefficients-20261230/PositiveMoments.lean) | [positivemomentslean.log](./adjacent-coefficients-20261230/positivemomentslean.log) | 任意平移正定性及短递推，22 条 |
+| [CutoffLimit.lean](./adjacent-coefficients-20261230/CutoffLimit.lean) | [cutofflimitlean.log](./adjacent-coefficients-20261230/cutofflimitlean.log) | 截断代数、四次式和奇偶性，8 条 |
+| [cutoff77.py](./adjacent-coefficients-20261230/cutoff77.py) | [cutoff.log](./adjacent-coefficients-20261230/cutoff.log) | 两套行方程与有限秩 |
+| [ShortDrop.lean](./adjacent-coefficients-20261230/ShortDrop.lean) | [shortdroplean.log](./adjacent-coefficients-20261230/shortdroplean.log) | 短段展开、碰撞和曲率，10 条 |
+| [shortdrop77.py](./adjacent-coefficients-20261230/shortdrop77.py) | [shortdrop.log](./adjacent-coefficients-20261230/shortdrop.log) | 形式三阶项和 7626 个列恒等式 |
+
+[论文](./adjacent-coefficients-20261230/book.pdf)用 XeLaTeX 编译三遍，共 86 页。80 章、160 小节逐页核对位置并抽看七页。末遍无排版警告、缺字或空白页。PDF SHA-256 为 `a63d8a63e246dd6c9f5cd1f1b842813b973d81948a2c609f3087ba364fbb9207`。
+
+[previous.expected](./adjacent-coefficients-20261230/previous.expected)为第 10–76 卷默认历史链的预期文本，单卷重放未用 `--previous`。已保存的实测历史链到第 73 卷，第 10–74 卷另行运行。默认链不包含另列的可选长测。
+
 ## 第 10–73 卷默认历史链 · 实测完成
 
 在仓库根执行 `python -B research/digit-edges-20261230/replay73.py --previous`，进程以零退出。[实际输出](./punctured-graphs-20261230/previous.log)与[下一卷所需的预期文本](./punctured-graphs-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `6db1af073ae0b13b9c47a3bb5a659878ad091391fdfb4626f275e7adbb9c57fa`。另核对输出中各文件的摘要。仅默认历史链，未另行运行可选穷举。

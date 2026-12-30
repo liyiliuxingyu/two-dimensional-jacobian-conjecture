@@ -1,5 +1,15 @@
 # 研究进展
 
+## 第七十七卷 · G4768–G4847
+
+- G4768–G4783　从一元关系直接造出两个整平面多项式，用参数曲线排除多项式逆。另从开集同构和无极点条件得到[G4780](./adjacent-coefficients-20261230/classification77.md)及[G4782](./adjacent-coefficients-20261230/generator77.md)。
+- G4784–G4799　对一般二次坐标降次，转到中心变量比较有理函数在无穷处的次数。由两套矩阵及二次域回代排除六次首系数。
+- G4800–G4807　用卷积三角分解证明两列的 Hankel 正定性。有限域核验相邻三项共 10890 组，保留坐标消失和 $D=2$ 同权相加的情形。
+- G4808–G4829　对一段截断尾系数放宽为线性系统，证明 $D/q$ 有正极限时系统最终列满秩。关键为[G4818](./adjacent-coefficients-20261230/forcedtail77.md)的消失估计和[G4826](./adjacent-coefficients-20261230/oddorder77.md)的奇数阶矛盾。
+- G4830–G4847　从正序列求差分界。在长度 $D$ 的区间作统一展开，再在长度 $q$ 的区间移走复等比因子。[G4842](./adjacent-coefficients-20261230/exponentiallim77.md)的对数凹凸冲突排除无界间距。固定间距按[G4843](./adjacent-coefficients-20261230/fixedgap77.md)数单根。[G4845](./adjacent-coefficients-20261230/auditprevious77.md)回查上卷区间与轴上检验。
+
+独立分支的全部检查点及原有研究保留。第 10–73 卷默认递归重放已按实测保存，后续范围另列[验证](VERIFICATION.md)。
+
 ## 第七十六卷 · 从两端比较一元方程
 
 1. [G4688](./odd-obstructions-20261230/odelift76.md)从 [G4687](./residual-poles-20261230/nextproblem75.md) 的标量方程恢复整除与坐标图内的多项式关系。[G4694](./odd-obstructions-20261230/twoshapes76.md)找到两类初始二进约化，它们本身都有解。

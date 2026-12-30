@@ -1,5 +1,14 @@
 # 二维雅可比猜想研究
 
+## 第七十七卷后的研究约定
+
+只在 G 盘本项目 `work/checkout` 的 `research/20261229-contracted-lines` 上工作。以 GitHub 为唯一持久化研究区，沿用 [PR #57]([PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57))。不合并，不重置，不清理，不改动其他项目、旧盘及迁移核验目录，保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。
+
+1. 开始前检查本地与远端、PR 状态、已启动的重放进程，读[G4846](research/adjacent-coefficients-20261230/jointstatement77.md)、[G4847](research/adjacent-coefficients-20261230/nextdouble77.md)和[下一轮任务](research/NEXT_TASK.md)。从 G4848 或更新的已核实记录接续。
+2. 在仓库根用 `python -B research/adjacent-coefficients-20261230/replay77.py` 复算本卷。配备 SymPy、python-flint、Lean 及配套 Mathlib。加 `--previous` 才重放前面第 10–76 卷默认链。区分预期、单卷实测、历史链实测和可选测试，逐条检查定理名与公理输出。
+3. [G4768](research/adjacent-coefficients-20261230/criterion77.md)的条件蕴含已由[PlaneCriterion.lean](research/adjacent-coefficients-20261230/PlaneCriterion.lean)核验。未找到输入。一元关系的无解不能直接推出一般猜想。[G4846](research/adjacent-coefficients-20261230/jointstatement77.md)对相邻三项的论证仍须独立复核，优先检查两次极限与复系数对数凸性。不得把非有效有限性写成全部排除。
+4. 独立审查、多匹配分量和一般路线同时保留。每轮提交推导、精确程序、实测、失败记录及中文 ctexbook，维护九个研究入口。禁止用未证公理、证明占位或有限计算冒充一般证明。
+
 ## 第七十六卷后的研究约定
 
 固定在 G 盘本项目 `work/checkout` 的 `research/20261229-contracted-lines` 继续。GitHub 是唯一持久化研究区。沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，保持开放，保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 及已有历史。不重置、不清理、不操作旧盘、其他项目与迁移核验目录。
