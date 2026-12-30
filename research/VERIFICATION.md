@@ -1,5 +1,9 @@
 # 验证记录 · 2026-12-14
 
+## 第 10–66 卷默认历史链 · 实测完成
+
+在仓库根执行 `python -B research/volume-form-20261230/replay66.py --previous`，进程以零退出。[实际输出](./conjugate-axis-20261230/previous.log)与[下一卷所需的预期文本](./conjugate-axis-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `f7183875e2fd08d73e0ba9632d4fba31338d8af6a6be246e3fb4ea243b160742`。另核对输出中各文件的摘要。本轮只运行默认链，不含可选扩展穷举。
+
 ## 第六十九卷 · 单卷实测与新依赖
 
 使用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 与对应的 Mathlib。部分新脚本从 `flint` 导入整数多项式运算。本地通过项目内临时依赖目录提供，重新配置时将 `python-flint==0.9.0` 安装到当前 Python 环境即可。保持断言开启。
