@@ -1,0 +1,8 @@
+'LayerWeights.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerWeights.oneIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerWeights.smallLayer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerWeights.shiftCases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerWeights.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerWeights.baseCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerWeights.momentSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerWeights.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
