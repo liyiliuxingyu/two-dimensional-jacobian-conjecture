@@ -1,0 +1,8 @@
+'EvenFace.oddEndpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFace.exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFace.highParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFace.swapParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFace.bigGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFace.strictRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFace.uniqueDrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenFace.noTie' depends on axioms: [propext, Classical.choice, Quot.sound]
