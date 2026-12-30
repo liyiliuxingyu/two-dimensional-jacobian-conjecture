@@ -17,7 +17,7 @@ $$
 
 ## G4072b　其余等式
 
-仍有 $\Omega=c_2(T-S)dS\wedge dT$。故 G4054 中的对数行列式不变，另一式用 $L_1(S,T),L_1(T,S)$ 直接替换原来的 $L_0^m$。特别
+仍有 $\Omega=c_2(T-S)dS\wedge dT$，故 G4054 的对数行列式不变。将第二个行列式中的 $L_0^m$ 换为 $L_1$，保持两个自变量原来的次序，就得到
 $$
       H=-L_1(T,S)/L_1(S,T),\qquad
       \operatorname{Jac}(V,D_-)_*=c_7 Q_*^{mh}(S^a+T^a).
