@@ -1,0 +1,6 @@
+'TerminalWindow.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalWindow.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalWindow.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalWindow.side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalWindow.low_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalWindow.saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
