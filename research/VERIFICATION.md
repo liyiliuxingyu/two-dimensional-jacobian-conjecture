@@ -1,5 +1,9 @@
 # 验证记录 · 2026-12-14
 
+## 第 10–68 卷默认历史链 · 实测完成
+
+在仓库根执行 `python -B research/punctured-chart-20261230/replay68.py --previous`，进程以零退出。[实际输出](./mixed-cubic-20261230/previous.log)与[下一卷所需的预期文本](./mixed-cubic-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `cf0dfe7c9d3579e35b08acf0283ba2968823c276f407d1dac55d9ec07fa12f9a`。另核对输出中各文件的摘要。只核验默认链，未运行可选扩展穷举。
+
 ## 第七十二卷 · 单卷与独立全量实测
 
 使用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 及配套 Mathlib。从根目录启用断言，先后执行 `python -B research/coordinate-support-20261230/verify.py` 与 `python -B research/coordinate-support-20261230/replay72.py`。两轮均以零退出，七个程序和七份 Lean 文件的输出与记录逐字一致。核对 80 条局部定理的公理报告。按 UTF-8 和 LF 取 SHA-256，[首轮](./coordinate-support-20261230/verify.log)为 `090f6b4c644d4079e8973422244f834bec4a7a39dc94394692486aa3c55b6081`，[第二轮](./coordinate-support-20261230/replay.log)为 `d10406a9c0db977036f5fa9ca84258c03f6980e00717629e2db281877b492b5f`。
