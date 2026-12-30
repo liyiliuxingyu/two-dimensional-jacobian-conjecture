@@ -1,5 +1,13 @@
 # 失败方案与限制
 
+## 第七十六卷 · 失效的判据和工具更正
+
+- [G4694](./odd-obstructions-20261230/twoshapes76.md)的两类约化都满足剩余域关系。最高次数为奇数指约化后，原次数可能更高。
+- [G4716](./odd-obstructions-20261230/threesupport76.md)的半群在间距一、二、三且互素时已包含所需区间。还须比较实际系数。[G4727](./odd-obstructions-20261230/trigap76.md)在 $q=8,\ D=4$ 存在两种贡献，漏加一项会误用唯一表示。
+- [G4739](./odd-obstructions-20261230/secondranks76.md)的 $q=7$ 初试中，权 43 时有 4965 行、4935 列，但秩只有 4729。秩证书用提高权以后的满秩和余下坐标检查。行数本身没有排除力。
+- [G4755](./odd-obstructions-20261230/realray76.md)在 $z_0<0$ 时须取水平一。[G4765](./odd-obstructions-20261230/lastadjacent76.md)中的实轴结论要求 $m$ 实，尚不能直接用于复参数。
+- 第一次整卷检查发现[TopSupport.lean](./odd-obstructions-20261230/TopSupport.lean)中 `positive` 与带撇号的同名定理都已编译，但生成打印命令时截掉了撇号，重复报告了第一个。第二个已改名 `lastPositive`，重新生成[topsupportlean.log](./odd-obstructions-20261230/topsupportlean.log)，更正后单卷再验通过。数学内容未变。
+
 ## 第七十五卷 · 更正与不充分的推法
 
 - [G4622](./residual-poles-20261230/firstverify75.md)在十一进样本中可忽略的常数在二十九进并不为零。提取 $Z^{M-c_0}$ 后，Euler 对数导数必须加回 $M-c_0$。保留相对系数后四组重算通过。

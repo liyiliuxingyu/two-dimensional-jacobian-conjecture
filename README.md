@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第七十六卷 · 一元必要方程的系数限制
+
+**二维雅可比猜想仍未解决。** [中文论文](research/odd-obstructions-20261230/book.pdf)与[ctexbook 源码](research/odd-obstructions-20261230/book.tex)收录 G4688–4767。[G4763](research/odd-obstructions-20261230/supportresult76.md)给出一条可独立核查的计算机辅助结论。若复多项式满足[G4688](research/odd-obstructions-20261230/odelift76.md)的全部条件，则 $q=\deg B\ge8$，且 $B$ 至少有三个非零项。恰有三项时，最高两项必须相邻。
+
+- [G4700](research/odd-obstructions-20261230/bottomrun76.md)从两端得到非零指数差的限制。[G4712](research/odd-obstructions-20261230/binomial76.md)和[G4722](research/odd-obstructions-20261230/secondbin76.md)分别用二进赋值和严格对数凸性排除二项式。
+- [G4731](research/odd-obstructions-20261230/fullrank76.md)给出固定次数下缩放轨道的有限性。[G4736](research/odd-obstructions-20261230/matrixfirst76.md)至[G4739](research/odd-obstructions-20261230/secondranks76.md)用两组不同素数的秩证书排除 $2\le q\le7$ 的全部系数。
+- [G4727](research/odd-obstructions-20261230/trigap76.md)和[G4761](research/odd-obstructions-20261230/signsproof76.md)处理最高间距为三和二的三项式。[G4765](research/odd-obstructions-20261230/lastadjacent76.md)与[G4766](research/odd-obstructions-20261230/adjacentmatrix76.md)仅给相邻情形的必要条件。
+
+按[G4767](research/odd-obstructions-20261230/nextadjacent76.md)的几何前提，单支撑、单匹配根、负方向分支的支撑次数须至少为 33。这一结论仍须连同上游归约复核。十个 Python 程序与 73 条 Lean 局部命题的实测见[验证](research/VERIFICATION.md)。另见[依赖](research/PROOF_DEPENDENCIES.md)、[失败记录](research/FAILED_APPROACHES.md)、[下一轮](research/NEXT_TASK.md)与 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。
+
 ## 第七十五卷 · 临界值范数与匹配根
 
 **二维雅可比猜想仍未解决。** [中文论文](research/residual-poles-20261230/book.pdf)与[ctexbook 源码](research/residual-poles-20261230/book.tex)收录 G4608–4687。几何推导均依赖特定中间层、分歧短截面、一根及非一次解等条件，仍须独立复核。

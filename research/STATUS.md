@@ -1,5 +1,19 @@
 # 续研记录
 
+## 第七十六卷 · G4767
+
+**一般情形未决，未找到反例。** 本卷在[G4688](./odd-obstructions-20261230/odelift76.md)的次数、常数项和 $c\ne0$ 下研究一元方程，见[论文](./odd-obstructions-20261230/book.pdf)。
+
+| 问题 | 本轮结果 | 适用范围 |
+|---|---|---|
+| [G4694](./odd-obstructions-20261230/twoshapes76.md)、[G4700](./odd-obstructions-20261230/bottomrun76.md) | 两类首个非零约化与下降量半群的一段连续整数 | 约化次数可能降低 |
+| [G4712](./odd-obstructions-20261230/binomial76.md)、[G4722](./odd-obstructions-20261230/secondbin76.md) | 全部二项式排除，有两条独立比较路线 | 特征零，多项式允许复系数 |
+| [G4731](./odd-obstructions-20261230/fullrank76.md)、[G4732](./odd-obstructions-20261230/goodprime76.md) | 各次数仅有限个缩放轨道，大素数处归一化系数整 | 固定次数。整性要求 $p>N$ 且 $p\nmid 2N-1$ |
+| [G4739](./odd-obstructions-20261230/secondranks76.md)、[G4763](./odd-obstructions-20261230/supportresult76.md) | $q\ge8$，至少三项。三项要求最高两项相邻 | 含有限秩、最大公因式和整数区间的计算机辅助推导 |
+| [G4764](./odd-obstructions-20261230/freshcheck76.md)至[G4767](./odd-obstructions-20261230/nextadjacent76.md) | 负方向单支撑单匹配根分支须 $d\ge25,\ n\ge33$ | 依赖曲面归约。尚未排除相邻三项与四项以上 |
+
+[形式验证](VERIFICATION.md)仅覆盖局部命题。高次数伴随分量、多匹配根与一般算术路线仍需推进。
+
 ## 第七十五卷 · G4687
 
 **一般性证明及反例均未得到。** [论文](./residual-poles-20261230/book.pdf)的算术部分与几何部分使用不同输入。下表的全局推导尚待独立审查。

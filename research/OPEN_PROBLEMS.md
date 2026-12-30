@@ -1,5 +1,12 @@
 # 未决问题
 
+## 第七十六卷 · 仍须区分的四个问题
+
+1. [G4766](./odd-obstructions-20261230/adjacentmatrix76.md)的齐次线性系统何时列满秩？即使不满秩，可否利用幂次向量条件和 $T_{N-1}^2$ 的等式排除所有复系数相邻三项？实参数时另有[G4765](./odd-obstructions-20261230/lastadjacent76.md)的严格反号。
+2. 对四项以上，[G4730](./odd-obstructions-20261230/homoboundary76.md)排除齐次边界，却没有排除 $v=1$。能否从无共振递推或两类二进约化得到统一的无解判据？目前[G4739](./odd-obstructions-20261230/secondranks76.md)的全系数计算只覆盖六个次数。
+3. 几何上独立复核 [G4678](./residual-poles-20261230/tworoots75.md)、[G4682](./residual-poles-20261230/highweight75.md)、[G4683](./residual-poles-20261230/directionbound75.md) 的特殊水平、补点与高权分支。多个匹配根时回到 [G4660](./residual-poles-20261230/integerbalance75.md) 的临界值范数，分别研究 $J=q$ 与 $J>q$。三条以上支撑总次数七的可能性仍未排除。
+4. 一般路线的 [G4621](./residual-poles-20261230/firstresult75.md) 仅限同时例外中的第一族。第二族共同边须另判残余因子及提升，保留无共同边时与最后一层之间的逻辑缺口。
+
 ## 第七十五卷 · 待复核与未决问题
 
 1. **独立审查。** 复核[G4615](./residual-poles-20261230/simplezero75.md)的三次项和[G4618](./residual-poles-20261230/tievalue75.md)的相对单位。检查[G4630](./residual-poles-20261230/crosslength75.md)的两次取阶、[G4631](./residual-poles-20261230/twoevaluate75.md)在相同特殊值下的两组交数、[G4634](./residual-poles-20261230/twonorm75.md)的幂次和[G4640](./residual-poles-20261230/samebase75.md)的闭线假设。再查[G4662](./residual-poles-20261230/centerestimate75.md)中心多项式的次数极限、[G4674](./residual-poles-20261230/newplane75.md)的逆向延拓、[G4678](./residual-poles-20261230/tworoots75.md)两个水平的赋值与[G4682](./residual-poles-20261230/highweight75.md)的权赋值。

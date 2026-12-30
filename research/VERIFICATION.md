@@ -1,5 +1,33 @@
 # 验证记录 · 2026-12-14
 
+## 第七十六卷 · 整卷实测与报告更正
+
+环境为 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 与配套 Mathlib。仓库根启用断言执行 `python -B research/odd-obstructions-20261230/verify.py` 及 `python -B research/odd-obstructions-20261230/replay76.py`。更正[TopSupport.lean](./odd-obstructions-20261230/TopSupport.lean)中重复打印的定理名后，两次都以零退出。十个程序、七份 Lean 源码共 73 条局部定理的输出完全匹配。UTF-8、LF 下的 SHA-256 为[整卷实测](./odd-obstructions-20261230/verify.log) `b1bc1de071959044f6280ed5bd13ff7d134b6bb747e43616bd3c9b227265c0fe` 和[单卷重放](./odd-obstructions-20261230/replay.log) `775f8e929696cb691e6acd5a08635217fc862b6b459fc3ad7b2e01b19005704f`。
+
+| 源文件 | 实测 | 范围 |
+|---|---|---|
+| [TwoDisk.lean](./odd-obstructions-20261230/TwoDisk.lean) | [twodisklean.log](./odd-obstructions-20261230/twodisklean.log) | 二进缩放、奇偶分解和约化，10 条 |
+| [firstdisk76.py](./odd-obstructions-20261230/firstdisk76.py) | [firstdisk.log](./odd-obstructions-20261230/firstdisk.log) | 约化与小次数限制 |
+| [TopSupport.lean](./odd-obstructions-20261230/TopSupport.lean) | [topsupportlean.log](./odd-obstructions-20261230/topsupportlean.log) | 首项、无共振与连续区间，9 条 |
+| [binomial76.py](./odd-obstructions-20261230/binomial76.py) | [binomial.log](./odd-obstructions-20261230/binomial.log) | 二项式恒等式和两类平移 |
+| [RatioDigits.lean](./odd-obstructions-20261230/RatioDigits.lean) | [ratiodigitslean.log](./odd-obstructions-20261230/ratiodigitslean.log) | 数位、赋值和反号条件，14 条 |
+| [topratio76.py](./odd-obstructions-20261230/topratio76.py) | [topratio.log](./odd-obstructions-20261230/topratio.log) | 间距三及边界的有理式符号 |
+| [finitegap76.py](./odd-obstructions-20261230/finitegap76.py) | [finitegap.log](./odd-obstructions-20261230/finitegap.log) | 间距三最后重叠的两种根 |
+| [Renewal.lean](./odd-obstructions-20261230/Renewal.lean) | [renewallean.log](./odd-obstructions-20261230/renewallean.log) | 从卷积到严格对数凸性，12 条 |
+| [BoundaryRank.lean](./odd-obstructions-20261230/BoundaryRank.lean) | [boundaryranklean.log](./odd-obstructions-20261230/boundaryranklean.log) | 小间距、零阶与权，10 条 |
+| [weightcert76.py](./odd-obstructions-20261230/weightcert76.py) | [weightcert.log](./odd-obstructions-20261230/weightcert.log) | 六个次数的分裂素数秩证书 |
+| [weightdual76.py](./odd-obstructions-20261230/weightdual76.py) | [weightdual.log](./odd-obstructions-20261230/weightdual.log) | 换素数与第二种构造复算 |
+| [uniform76.py](./odd-obstructions-20261230/uniform76.py) | [uniform.log](./odd-obstructions-20261230/uniform.log) | 差分递推和整数区间包含 |
+| [sparsecheck76.py](./odd-obstructions-20261230/sparsecheck76.py) | [sparsecheck.log](./odd-obstructions-20261230/sparsecheck.log) | 间距二的 5396 组有限域核验 |
+| [twoends76.py](./odd-obstructions-20261230/twoends76.py) | [twoends.log](./odd-obstructions-20261230/twoends.log) | 间距二的两个小矩形符号 |
+| [shiftcheck76.py](./odd-obstructions-20261230/shiftcheck76.py) | [shiftcheck.log](./odd-obstructions-20261230/shiftcheck.log) | 346 步与六个末端比 |
+| [FiniteSteps.lean](./odd-obstructions-20261230/FiniteSteps.lean) | [finitestepslean.log](./odd-obstructions-20261230/finitestepslean.log) | 区间、行列式和递推局部恒等式，8 条 |
+| [AdjacentOnly.lean](./odd-obstructions-20261230/AdjacentOnly.lean) | [adjacentonlylean.log](./odd-obstructions-20261230/adjacentonlylean.log) | 实性、实轴与消元符号，10 条 |
+
+[论文](./odd-obstructions-20261230/book.pdf)共 86 页，核对 80 章、160 小节的编排并另抽看六页。无排版警告、缺字或空白页。PDF 的 SHA-256 为 `b5511b085859ffcdd21fb1f769dabfcf5bbbd1eab1c701bbe09dc078f2568d45`。
+
+[previous.expected](./odd-obstructions-20261230/previous.expected)是第 10–75 卷默认链的预期文本。本卷单卷复算未加 `--previous`。历史链实测已到第 72 卷，第 10–73 卷单独运行。可选长测按各次记录单列。
+
 ## 第 10–72 卷默认历史链 · 实测完成
 
 在仓库根执行 `python -B research/coordinate-support-20261230/replay72.py --previous`，进程以零退出。[实际输出](./digit-edges-20261230/previous.log)与[下一卷所需的预期文本](./digit-edges-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `9ba1a6c74cc2298920b21752c7278b37d452daa9ee2f601964fd92ae5cb6bb33`。另核对输出中各文件的摘要。仅默认历史链，未另行运行可选穷举。

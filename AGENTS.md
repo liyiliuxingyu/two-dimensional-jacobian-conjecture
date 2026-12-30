@@ -1,5 +1,14 @@
 # 二维雅可比猜想研究
 
+## 第七十六卷后的研究约定
+
+固定在 G 盘本项目 `work/checkout` 的 `research/20261229-contracted-lines` 继续。GitHub 是唯一持久化研究区。沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，保持开放，保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 及已有历史。不重置、不清理、不操作旧盘、其他项目与迁移核验目录。
+
+1. 先核对本地和远端提交、PR 状态、已有重放进程和[验证记录](research/VERIFICATION.md)。读[G4763](research/odd-obstructions-20261230/supportresult76.md)至[G4767](research/odd-obstructions-20261230/nextadjacent76.md)和[下一轮任务](research/NEXT_TASK.md)，从 G4768 继续。
+2. 仓库根执行 `python -B research/odd-obstructions-20261230/replay76.py` 复算本卷，需要 SymPy、python-flint、Lean 及配套 Mathlib。加 `--previous` 才先重放第 10–75 卷默认链。分开记录预期、单卷实测、历史实测和可选长测。检查打印的每个 Lean 定理全名与源码一一对应，勿遗漏带撇号的名字。
+3. [G4763](research/odd-obstructions-20261230/supportresult76.md)只约束[G4688](research/odd-obstructions-20261230/odelift76.md)的一元必要方程。回到曲面时必须沿用[G4767](research/odd-obstructions-20261230/nextadjacent76.md)的前提。[G4748](research/odd-obstructions-20261230/intervalproof76.md)的区间包含、[G4753](research/odd-obstructions-20261230/twovars76.md)的有限域消去及上游几何推导均须独立复核。不能将相邻三项或更多项遗漏。
+4. 保持独立审查、分量几何与一般路线并进。保存推导、精确程序、验证日志、更正、失败记录和中文 ctexbook 论文，更新九份研究入口。不得用证明占位、未证公理、有限检验或未经完整复核的推导宣布解决猜想。
+
 ## 第七十五卷后的研究约定
 
 只在 G 盘本项目 `work/checkout` 的 `research/20261229-contracted-lines` 分支工作。GitHub 为唯一持久化研究区。沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，不合并，不重置，保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不操作旧盘、迁移核验目录与其他项目。

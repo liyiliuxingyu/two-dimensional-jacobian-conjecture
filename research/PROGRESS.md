@@ -1,5 +1,14 @@
 # 研究进展
 
+## 第七十六卷 · 从两端比较一元方程
+
+1. [G4688](./odd-obstructions-20261230/odelift76.md)从 [G4687](./residual-poles-20261230/nextproblem75.md) 的标量方程恢复整除与坐标图内的多项式关系。[G4694](./odd-obstructions-20261230/twoshapes76.md)找到两类初始二进约化，它们本身都有解。
+2. [G4698](./odd-obstructions-20261230/toplinear76.md)从最高项唯一确定正次系数，[G4700](./odd-obstructions-20261230/bottomrun76.md)从常数端得到连续的非零段。[G4712](./odd-obstructions-20261230/binomial76.md)与[G4722](./odd-obstructions-20261230/secondbin76.md)分别以二进数位和严格对数凸性排除相邻二项式。[Renewal.lean](./odd-obstructions-20261230/Renewal.lean)证明卷积序列的严格比值结论。
+3. [G4716](./odd-obstructions-20261230/threesupport76.md)先将三项式的最高间距限至三。[G4727](./odd-obstructions-20261230/trigap76.md)处理间距三的最后一个重叠。[G4729](./odd-obstructions-20261230/allcoeff76.md)至[G4739](./odd-obstructions-20261230/secondranks76.md)另用带权消去覆盖 $2\le q\le7$ 的全系数问题。
+4. [G4740](./odd-obstructions-20261230/gapsetup76.md)至[G4761](./odd-obstructions-20261230/signsproof76.md)分有限次数、连续区间包围与固定小间距处理间距二，[G4763](./odd-obstructions-20261230/supportresult76.md)列出全部分支。[G4764](./odd-obstructions-20261230/freshcheck76.md)回查上游三个步骤，[G4765](./odd-obstructions-20261230/lastadjacent76.md)至[G4767](./odd-obstructions-20261230/nextadjacent76.md)留下相邻三项的复系数消元条件。
+
+整卷复算发现一处 Lean 定理名打印重复，已改名并重新实测。见[验证](VERIFICATION.md)与[失败记录](FAILED_APPROACHES.md)。
+
 ## 第七十五卷 · 两种临界值范数
 
 1. [G4608](./residual-poles-20261230/sample75.md)先从十一进样本重新构造四重整除的减项。[G4614](./residual-poles-20261230/regularvalue75.md)至[G4618](./residual-poles-20261230/tievalue75.md)检验共同根处的低阶项，[G4619](./residual-poles-20261230/factorial75.md)、[G4620](./residual-poles-20261230/paritysum75.md)用中心二项式和有限域幂和限制传递系数。[G4621](./residual-poles-20261230/firstresult75.md)将允许的第一族位置压至至多一个。

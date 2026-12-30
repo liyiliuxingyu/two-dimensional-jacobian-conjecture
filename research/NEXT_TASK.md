@@ -1,5 +1,15 @@
 # 下一轮起点
 
+## 从 G4768 继续
+
+先核对分支、PR、历史重放进程及[验证](VERIFICATION.md)，保留既有检查点。读[G4763](./odd-obstructions-20261230/supportresult76.md)至[G4767](./odd-obstructions-20261230/nextadjacent76.md)。**一般二维雅可比猜想仍未解决。**
+
+1. 独立复核[G4748](./odd-obstructions-20261230/intervalproof76.md)的离散区间归纳和[G4753](./odd-obstructions-20261230/twovars76.md)的约化退化轴。给[G4715](./odd-obstructions-20261230/strictconvex76.md)的卷积尝试任意阶矩阵正性证明，检查是否可控制长段低次项。
+2. 相邻三项令 $r=1,\ D=q-s,\ m=Y/X^D$。从[G4766](./odd-obstructions-20261230/adjacentmatrix76.md)的 $N,N+1,N+2$ 下降量开始，先处理 $D>2s+3$ 的二次多项式。检查消去线性项后是否可迫使 $m$ 实。再与[G4765](./odd-obstructions-20261230/lastadjacent76.md)的反号比较。有限次数从[sparsecheck76.py](./odd-obstructions-20261230/sparsecheck76.py)改造，保留首个变量约化为零的检查。
+3. 继续审查多匹配根临界值、特殊水平、补点和三条以上支撑。一般路线回查上一卷第二族的残余因子。独立记录每一步的前提、反例搜索、形式验证和仍存的缺口。
+
+下一卷保存精确源码、实测、中文 ctexbook 及九个入口，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。
+
 ## 第七十五卷后的起点 · G4688
 
 在 G 盘本项目 `work/checkout`、`research/20261229-contracted-lines` 继续，核对本地与远端、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、[实测](VERIFICATION.md)、[G4685](./residual-poles-20261230/oddpart75.md)至[G4687](./residual-poles-20261230/nextproblem75.md)和现有进程。保留全部历史、未跟踪的 `PAUSE.md` 及已有改动。仍未解决一般猜想。

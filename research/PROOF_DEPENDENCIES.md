@@ -1,5 +1,14 @@
 # 命题依赖与证据边界
 
+## 第七十六卷 · G4688–4767 的依赖
+
+- [G4685](./residual-poles-20261230/oddpart75.md) 至 [G4687](./residual-poles-20261230/nextproblem75.md) → [G4688](./odd-obstructions-20261230/odelift76.md)。以下的系数问题可单独以[G4763](./odd-obstructions-20261230/supportresult76.md)的输入为假设。几何解释还须检查 [G4641](./residual-poles-20261230/onlystar75.md) 的单支撑、负方向及匹配根归约。
+- [G4689](./odd-obstructions-20261230/valfield76.md)至[G4694](./odd-obstructions-20261230/twoshapes76.md)给出二进约化，独立于下述主要排除。[G4698](./odd-obstructions-20261230/toplinear76.md)→[G4699](./odd-obstructions-20261230/stepsupport76.md)→[G4700](./odd-obstructions-20261230/bottomrun76.md)给出半群约束，进而排除单项式、非相邻二项式并得到[G4716](./odd-obstructions-20261230/threesupport76.md)。
+- [G4704](./odd-obstructions-20261230/digitclaim76.md)至[G4712](./odd-obstructions-20261230/binomial76.md)及[G4713](./odd-obstructions-20261230/ratioaudit76.md)至[G4715](./odd-obstructions-20261230/strictconvex76.md)加[G4722](./odd-obstructions-20261230/secondbin76.md)分别排除相邻二项式。[G4717](./odd-obstructions-20261230/multijet76.md)、[G4721](./odd-obstructions-20261230/rectproof76.md)、[G4725](./odd-obstructions-20261230/fourdet76.md)和[G4727](./odd-obstructions-20261230/trigap76.md)排除间距三。
+- [G4729](./odd-obstructions-20261230/allcoeff76.md)→[G4730](./odd-obstructions-20261230/homoboundary76.md)→[G4731](./odd-obstructions-20261230/fullrank76.md)、[G4732](./odd-obstructions-20261230/goodprime76.md)。[G4733](./odd-obstructions-20261230/expelv76.md)至[G4739](./odd-obstructions-20261230/secondranks76.md)的有限域秩计算用到分母检查。只有矩阵达到所需秩才可排除。
+- 间距二的 $8\le q\le106$ 用[G4753](./odd-obstructions-20261230/twovars76.md)。更高次数且 $D\ge7$ 用[G4744](./odd-obstructions-20261230/sumsgrid76.md)、[G4748](./odd-obstructions-20261230/intervalproof76.md)的离散区间归纳，结合[G4749](./odd-obstructions-20261230/testdet76.md)与[G4752](./odd-obstructions-20261230/pureend76.md)。$D=5,3$ 用[G4755](./odd-obstructions-20261230/realray76.md)至[G4761](./odd-obstructions-20261230/signsproof76.md)。[G4762](./odd-obstructions-20261230/signcheck76.md)仅形式化若干消元和符号环节。
+- 合并得[G4763](./odd-obstructions-20261230/supportresult76.md)。回代 [G4687](./residual-poles-20261230/nextproblem75.md) 得[G4767](./odd-obstructions-20261230/nextadjacent76.md)的条件下界。[G4764](./odd-obstructions-20261230/freshcheck76.md)只复核上游若干步骤。[G4765](./odd-obstructions-20261230/lastadjacent76.md)和[G4766](./odd-obstructions-20261230/adjacentmatrix76.md)未排除剩余相邻情形。
+
 ## 第七十五卷 · 条件依赖
 
 | 前提 | 关键推导 | 输出 |
