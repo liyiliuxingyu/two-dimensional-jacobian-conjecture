@@ -1,0 +1,12 @@
+fixed 1 -1 24 25
+fixed 1 1 24 25
+fixed 1 -1 26 27
+fixed 1 1 26 27
+fixed 2 -1 35 36
+fixed 2 1 35 36
+fixed 2 -1 37 38
+fixed 2 1 37 38
+pure -1 leaves and max depth (16, 4)
+mixed -1 leaves and max depth (227, 10)
+pure 1 leaves and max depth (131, 11)
+mixed 1 leaves and max depth (1262, 13)
