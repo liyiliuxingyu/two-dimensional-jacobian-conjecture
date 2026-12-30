@@ -1,5 +1,15 @@
 # 命题依赖与证据边界
 
+## 第六十六卷 · 两组额外假设
+
+箭头表示手写推导的输入，几何结论未获完整形式化。
+
+1. 第 64–65 卷 G3794、G3817、G3877、G3881–3886 与 $b=1$ → [G3889](./volume-form-20261230/contour66.md)至[G3896](./volume-form-20261230/low66.md)的边界和体积项 → [G3900](./volume-form-20261230/iteration66.md)的迭代与[G3906](./volume-form-20261230/shape66.md)的首项 → [G3911](./volume-form-20261230/obstruction66.md)和[G3912](./volume-form-20261230/critical66.md)。奇偶排除先于反向串的恢复。
+2. 同一迭代与[G3913](./volume-form-20261230/induction66.md)的图假设 → [G3916](./volume-form-20261230/tos66.md)、[G3920](./volume-form-20261230/backtow66.md)交替降次 → [G3921](./volume-form-20261230/exceptional66.md)至[G3926](./volume-form-20261230/start66.md)的低次端点、留数与初始环 → [G3927](./volume-form-20261230/statement66.md)连接 G630。第 65 卷的真轴和单值群结论只在完整反向恒等式下调用。
+3. 另取 $\rho=2$。G3668、G3819–3822 → [G3930](./volume-form-20261230/product66.md)的有限商面与[G3934](./volume-form-20261230/logform66.md)的对数形式 → [G3935](./volume-form-20261230/ramcount66.md)至[G3941](./volume-form-20261230/uniform66.md)的次数界。G244 和原始低次坐标微分 → [G3943](./volume-form-20261230/fixed66.md)、[G3944](./volume-form-20261230/variation66.md)。一般直线与底线交数 → [G3946](./volume-form-20261230/intersect66.md)至[G3951](./volume-form-20261230/zerocost66.md)。
+4. G3824 的奇偶性、G3886 的全部真轴同号及原目标纤维的几何整性 → [G3952](./volume-form-20261230/signed66.md)。再用[G3944](./volume-form-20261230/variation66.md) → [G3953](./volume-form-20261230/distinct66.md)、[G3954](./volume-form-20261230/twoends66.md) → [G3955](./volume-form-20261230/prefix66.md)至[G3957](./volume-form-20261230/mobius66.md)一次分式。未调用第 2 项的反向归约。
+5. 第 4 项、长边[G3895](./volume-form-20261230/ruling66.md)、G243 的极阶估计 → [G3959](./volume-form-20261230/conjugate66.md)。局部幂零性与仿射性 → [G3960](./volume-form-20261230/scaledroot66.md)、[G3961](./volume-form-20261230/polynomialring66.md) → [G3962](./volume-form-20261230/sole66.md)的循环参数 → [G3963](./volume-form-20261230/covercase66.md)至[G3965](./volume-form-20261230/invariants66.md)的根与次数限制。
+
 ## 第六十五卷 · 两个方向的依赖
 
 以下箭头表示手写推导使用的输入。外部输入和未核对处须随之保留。

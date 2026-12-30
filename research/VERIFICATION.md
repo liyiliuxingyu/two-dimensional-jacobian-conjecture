@@ -1,5 +1,34 @@
 # 验证记录 · 2026-12-14
 
+## 第六十六卷 · 两轮单卷实测
+
+Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及相应 Mathlib，断言开启。从仓库根依次运行以下命令，两次都零退出。第二次重新运行本卷各项检查。
+
+```text
+python -B research/volume-form-20261230/verify.py
+python -B research/volume-form-20261230/replay66.py
+```
+
+按 UTF-8 和 LF，[首次汇总](./volume-form-20261230/verify.log)的 SHA-256 为 `54dd925118a41a55446bb71a23a2e88964356f59078dbf8234d56b567748d59d`，[第二轮汇总](./volume-form-20261230/replay.log)为 `5d907891b314dab8155f3d95e63243bae783a25af33e43cb8d950dcee72ed9f5`。[verify.py](./volume-form-20261230/verify.py)复算 5 个精确程序、6 个 Lean 文件的 54 条局部命题，并核对逐条定理和基础公理输出。
+
+| 源码 | 实际记录 | 范围 |
+|---|---|---|
+| [VolumeOrder.lean](./volume-form-20261230/VolumeOrder.lean) | [volumeorderlean.log](./volume-form-20261230/volumeorderlean.log) | 特殊轴与权，7 条 |
+| [FirstSlope.lean](./volume-form-20261230/FirstSlope.lean) | [firstslopelean.log](./volume-form-20261230/firstslopelean.log) | 斜率和整除，11 条 |
+| [slope66.py](./volume-form-20261230/slope66.py) | [slope.log](./volume-form-20261230/slope.log) | 斜率试验 |
+| [ChartDrop.lean](./volume-form-20261230/ChartDrop.lean) | [chartdroplean.log](./volume-form-20261230/chartdroplean.log) | 交替降次，10 条 |
+| [ends66.py](./volume-form-20261230/ends66.py) | [ends.log](./volume-form-20261230/ends.log) | 端点试验 |
+| [OrderGap.lean](./volume-form-20261230/OrderGap.lean) | [ordergaplean.log](./volume-form-20261230/ordergaplean.log) | 亏格与抵消界，9 条 |
+| [sharp66.py](./volume-form-20261230/sharp66.py) | [sharp.log](./volume-form-20261230/sharp.log) | 取等族 |
+| [BranchCost.lean](./volume-form-20261230/BranchCost.lean) | [branchcostlean.log](./volume-form-20261230/branchcostlean.log) | 交数和赋值指标，9 条 |
+| [profiles66.py](./volume-form-20261230/profiles66.py) | [profiles.log](./volume-form-20261230/profiles.log) | 交数表枚举 |
+| [OtherEnd.lean](./volume-form-20261230/OtherEnd.lean) | [otherendlean.log](./volume-form-20261230/otherendlean.log) | 对合端的极阶，8 条 |
+| [otherend66.py](./volume-form-20261230/otherend66.py) | [otherend.log](./volume-form-20261230/otherend.log) | 两类局部方程 |
+
+[论文](./volume-form-20261230/book.pdf)经三次 XeLaTeX 编译共 86 页。检查全部 80 章、160 个小节的页内位置，无空页或编译警告，另抽查 7 页。PDF 的 SHA-256 为 `741d9ca6f5023c284f828205f8b1ea18ebf2e581c2fd655cb10609b5c3c601c4`。
+
+[previous.expected](./volume-form-20261230/previous.expected)是 `replay66.py --previous` 所需第 10–65 卷默认链的预期输出。本节两轮均只验证第 66 卷。历史递归实测已完成到第 62 卷，第 63 卷在途。程序未覆盖整套几何推导。
+
 ## 第 10–62 卷默认历史链 · 实测完成
 
 在仓库根执行 `python -B research/pencil-monodromy-20261229/replay62.py --previous`，进程以零退出。[实际输出](./intermediate-orbits-20261229/previous.log)与[下一卷所需的预期文本](./intermediate-orbits-20261229/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `dce1fdce5f2438c4082514003589b50733561b614a4608f669de9244682e4ffa`。另核对输出中各文件的摘要。此前一次运行被中断，另一次缺少 python-flint 导入路径。确认没有遗留进程后补齐路径并从头重跑，仅登记成功运行。未启动各卷的可选扩展穷举。

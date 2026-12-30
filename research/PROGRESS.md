@@ -1,5 +1,13 @@
 # 研究进展
 
+## 第六十六卷 · G3888–3967
+
+1. [G3888](./volume-form-20261230/interface66.md)至[G3896](./volume-form-20261230/low66.md)核对全体真轴极限、短截面处的单位、轴权和长边的几何输入。[G3897](./volume-form-20261230/roots66.md)至[G3912](./volume-form-20261230/critical66.md)通过局部幂零导数与最高权的下一项排除 $b=1$ 的两种同值行。
+2. [G3913](./volume-form-20261230/induction66.md)至[G3927](./volume-form-20261230/statement66.md)在两个图之间降低正整数次数，低次端点用外积的有理原函数留数处理。此组补充第 65 卷遗留的条件连接，仍须独立审查。
+3. [G3929](./volume-form-20261230/ramified66.md)至[G3944](./volume-form-20261230/variation66.md)转到 $\rho=2$。有限商面上的对数形式拉回后恰沿分歧曲线有零，变化阶 $I$ 至少二。[G3945](./volume-form-20261230/weights66.md)至[G3951](./volume-form-20261230/zerocost66.md)按特殊线交数限制判别式的宽度和重数。
+4. [G3952](./volume-form-20261230/signed66.md)至[G3958](./volume-form-20261230/costchecks66.md)排除体积形式相差常数，推出两底代数独立和两份不同的无穷赋值。在不变域限制的剩余域上得到一次分式。
+5. [G3959](./volume-form-20261230/conjugate66.md)至[G3967](./volume-form-20261230/exit66.md)在对合端导出局部幂零的首系数，从其商恢复整个开根域，再研究循环覆盖的两个固定点。第二个特殊值的局部例子已用精确算术核对。
+
 ## 第六十五卷 · G3808–3887
 
 1. [G3808](./double-model-20261230/sheets65.md)至[G3825](./double-model-20261230/diskcount65.md)比较二次判别式的最高权、短截面系数和特殊值。在 $b=1$ 时记 $M=2a+1$，得到 $n=qMe$ 和 $2p=(qM-1)e$。同一最高值的两种情形都要求 $e$ 偶。

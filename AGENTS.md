@@ -1,5 +1,14 @@
 # 二维雅可比猜想研究
 
+## 第六十六卷后的接续指令
+
+只在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 上接续。保留 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 开放，不合并，保留所有新旧成果和未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不访问旧盘、迁移目录或其他项目。只以本仓库作为长期研究记录。
+
+1. 核对本地及远端分支、PR、在途进程、[验证记录](research/VERIFICATION.md)和[下一步](research/NEXT_TASK.md)。读[G3967](research/volume-form-20261230/exit66.md)，从 G3968 开始。避免重复启动历史重放。
+2. 本卷[论文](research/volume-form-20261230/book.pdf)、[排版源](research/volume-form-20261230/book.tex)和复算源码同目录。仓库根执行 `python -B research/volume-form-20261230/replay66.py`。可选 `--previous` 先重放第 10–65 卷默认链。把预期摘要和 UTF-8、LF 实测分开。
+3. 区分[G3927](research/volume-form-20261230/statement66.md)的判别式一次和[G3929](research/volume-form-20261230/ramified66.md)的分歧短截面。两者可以相交，互不蕴含。降次后 `V` 未必仍是低次目标。用[G3959](research/volume-form-20261230/conjugate66.md)起的导子论证时必须核对长边条件或另证底值有限。
+4. 研究须独立审查、保存失败和反例、标注局部形式化边界。不得用占位或未证公理。每轮保存推导、可复算源码、实测记录、中文 ctexbook，更新九份接续记录及 PR。完整独立复核之前不得宣称解决。
+
 ## 第六十五卷后的接续指令
 
 只在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支接续，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，不合并。保留历史、全部现有改动和未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不使用旧盘、迁移目录或其他项目。研究成果只在本仓库持久化。

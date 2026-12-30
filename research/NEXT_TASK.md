@@ -1,5 +1,15 @@
 # 下一轮起点
 
+## 从 G3968 开始 · 对合端的根与全局轴
+
+核对分支头、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、未跟踪暂停文件、[验证进度](VERIFICATION.md)和在途进程。读[G3967](./volume-form-20261230/exit66.md)、[G3959](./volume-form-20261230/conjugate66.md)至[G3965](./volume-form-20261230/invariants66.md)以及[G3949](./volume-form-20261230/width66.md)。继续已有进程，避免重复。
+
+1. **路线 A**　独立复核对合端的符号、$\xi$ 的选取、循环扩张次数与极点位置。分开 $a=0$ 和 $a\ne0$。检查 $H^J T_1$ 清极点时是否遗漏非真轴。反向归约另查[G3924](./volume-form-20261230/lastw66.md)的原函数障碍。
+2. **路线 B**　沿 $t-\beta=z_0^r$ 将 $y$ 写成与 $\xi$ 仿射相关的首段。比较 $H$、$t^\iota$ 的有限极点与 $\iota D_i$ 的交数，检验[G3964](./volume-form-20261230/polefactor66.md)的正阶能否改为精确重数。合并[G3956](./volume-form-20261230/generator66.md)和[G3965](./volume-form-20261230/invariants66.md)对零点的限制。
+3. **路线 C**　将首系数生成扩张域的论证拆出，辨清哪些结论可用于没有二次对合的正规对应。回查多短截面和 $n\ge3p$，避免偷用 $b=1$ 或 $\rho=2$。
+
+保存来源、推导、失败、源码、实测记录和中文论文。更新九份接续文件与原分支 PR，不合并。
+
 ## 从 G3888 开始 · 四生成元环的额外结构
 
 先核对分支头、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、未跟踪暂停文件和[重放进度](VERIFICATION.md)。读[G3887](./double-model-20261230/breakpoint65.md)、[G3877](./double-model-20261230/uniformaxes65.md)和[G3882](./double-model-20261230/sproper65.md)。沿用当前进程，避免重复启动。

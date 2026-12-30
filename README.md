@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第六十六卷 · 体积形式与二次商面
+
+**二维雅可比猜想仍未解决。** [中文论文 · 86 页](research/volume-form-20261230/book.pdf) · [排版源](research/volume-form-20261230/book.tex) · [验证](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+本卷 G3888–3967 仍在 $2p<n<3p$ 的中间层中工作。以下为有条件的手写推导，须独立复核。
+
+- 若二次判别式对原低次目标为一次，[G3911](research/volume-form-20261230/obstruction66.md)排除同值行，[G3927](research/volume-form-20261230/statement66.md)通过两张图的交替降次和留数回到第 30 卷的反向方程。剩余方程的完整解是否存在尚未确定。
+- 若短截面处开根函数的差有二阶零，[G3930](research/volume-form-20261230/product66.md)构造到 $WT=P(V)$ 的有限二次映射。[G3949](research/volume-form-20261230/width66.md)扣除特殊底线交数。[G3956](research/volume-form-20261230/generator66.md)给出首个变系数的一次分式限制。选长边后，[G3963](research/volume-form-20261230/covercase66.md)给出体积比首系数至多两个有限零点的限制。
+- 5 份精确程序与 6 份 Lean 源码中 54 条局部定理完成两轮核对。[第二轮输出](research/volume-form-20261230/replay.log)只涉及本卷的程序检查。
+
 ## 第六十五卷 · 二次模型与反向行列式
 
 **二维雅可比猜想仍未解决。** [中文论文 · 86 页](research/double-model-20261230/book.pdf) · [排版源](research/double-model-20261230/book.tex) · [验证](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
