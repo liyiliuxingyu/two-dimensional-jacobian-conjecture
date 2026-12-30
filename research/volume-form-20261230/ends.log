@@ -1,0 +1,3 @@
+local residues and node pullbacks 1..7: passed
+balances 400 above threshold ruled out 3953
+Exact endpoint checks passed.
