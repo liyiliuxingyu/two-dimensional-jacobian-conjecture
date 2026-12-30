@@ -1,0 +1,6 @@
+'SupportStep.spare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportStep.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportStep.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportStep.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportStep.special' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportStep.third' depends on axioms: [propext, Classical.choice, Quot.sound]
