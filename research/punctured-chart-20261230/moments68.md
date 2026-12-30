@@ -12,7 +12,7 @@ $$
 
 ## G4098b　改变展开的求法
 
-取 $T_i=F^i[z^i](1+Gz/F+cz^2/F)^\delta$。对 $z$ 求导并乘回括号内的多项式，得 $T_0=1,T_1=\delta G$，以及
+取 $T_i=F^i[z^i] (1+Gz/F+cz^2/F)^\delta$。对 $z$ 求导并乘回括号内的多项式，得 $T_0=1,T_1=\delta G$，以及
 $$
       iT_i=(\delta-i+1)G T_{i-1}+(2\delta-i+2)cF T_{i-2}
                                 \quad(i\ge2) .
