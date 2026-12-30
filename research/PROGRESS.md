@@ -1,5 +1,12 @@
 # 研究进展
 
+## 第七十九卷 · 从极限系数到有限覆盖
+
+1. [G4928](./shift-relations-20261230/twoangles79.md)至[G4941](./shift-relations-20261230/alternations79.md)研究相邻平移的行列式和方向的变号数。[G4942](./shift-relations-20261230/signproblem79.md)至[G4955](./shift-relations-20261230/twoconstant79.md)给出标号展开的同号估计及极限关系的两列排除。
+2. [G4956](./shift-relations-20261230/quadraticagain79.md)至[G4968](./shift-relations-20261230/leanbound79.md)将偏导的公共零点长度和临界线上的次数比较，排除一种首项平衡并约束另一种。[G4969](./shift-relations-20261230/criticalimage79.md)至[G4985](./shift-relations-20261230/rhcheck79.md)比较临界值的奇次项，核对两张图的有限性、一般水平的次数和全对称单值群。
+3. [G4986](./shift-relations-20261230/compstatement79.md)至[G4993](./shift-relations-20261230/oneclosegroup79.md)分开一次模型的三条近支和其余远支。[G4994](./shift-relations-20261230/fartraces79.md)至[G5002](./shift-relations-20261230/onecomponent79.md)比较四次参数下的迹与 Newton 恒等式，排除只有远支的伴随分量。[G5003](./shift-relations-20261230/checkprojection79.md)至[G5007](./shift-relations-20261230/overview79.md)保留投影重数修正、复算、交数及下一步。
+4. [86 页中文论文](./shift-relations-20261230/book.pdf)和[实测记录](./shift-relations-20261230/verify.log)已保存。所有几何结论均保留输入假设，待独立复核。
+
 ## 第七十八卷 · G4848–G4927
 
 - [G4848](./sparse-root-scales-20261230/sparsity78.md)至[G4871](./sparse-root-scales-20261230/auditweight78.md)对照高次与低次递推。靠近一个最小模根放大，求逆得到四次幂的微分方程，以非平方性和低次序列的极限相矛盾。

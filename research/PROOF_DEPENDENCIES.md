@@ -1,5 +1,17 @@
 # 命题依赖与证据边界
 
+## 第七十九卷的条件依赖
+
+| 目标 | 依赖与额外条件 |
+|---|---|
+| [G4941](./shift-relations-20261230/alternations79.md)方向变号 | [G4928](./shift-relations-20261230/twoangles79.md)的极限假设与线性、常数组，[G4937](./shift-relations-20261230/fivefunctions79.md)的函数正交，[G4938](./shift-relations-20261230/rollefive79.md)的行列式符号 |
+| [G4955](./shift-relations-20261230/twoconstant79.md)排除两个常数组 | [G4949](./shift-relations-20261230/induction79.md)的符号估计，[G4952](./shift-relations-20261230/supporttest79.md)至[G4954](./shift-relations-20261230/secondterm79.md)的平移二处比较，前卷低次分析 |
+| [G4966](./shift-relations-20261230/thirddivdiff79.md)次数上界 | [G4956](./shift-relations-20261230/quadraticagain79.md)的交环条件，[G4957](./shift-relations-20261230/centerreview79.md)的五式，[G4961](./shift-relations-20261230/exactlength79.md)的长度，[G4964](./shift-relations-20261230/exceptiondrop79.md)排除另一平衡，[G4965](./shift-relations-20261230/ordinaryshift79.md)无穷首项 |
+| [G4984](./shift-relations-20261230/transpositions79.md)平面单值群 | [G4972](./shift-relations-20261230/primitive79.md)本原性，[G4979](./shift-relations-20261230/properness79.md)有限性，[G4980](./shift-relations-20261230/onecurve79.md)单个换位，[G4981](./shift-relations-20261230/fibers79.md)一般水平的连通性 |
+| [G5002](./shift-relations-20261230/onecomponent79.md)一次模型的不可约性 | [G4986](./shift-relations-20261230/compstatement79.md)拉回重数，[G4988](./shift-relations-20261230/projection79.md)中心长度，[G4993](./shift-relations-20261230/oneclosegroup79.md)近支迹，[G4994](./shift-relations-20261230/fartraces79.md)至[G4999](./shift-relations-20261230/newtontrace79.md)远支迹，[G5000](./shift-relations-20261230/shortcomponent79.md)、[G5001](./shift-relations-20261230/complement79.md)的互补计数 |
+
+[G5004](./shift-relations-20261230/twoaxes79.md)为独立交数检验。[G5005](./shift-relations-20261230/checkingtrace79.md)仅说明局部形式验证的覆盖范围。所有行均不能推出存在满足模型的输入。
+
 ## 第七十八卷的依赖
 
 1. [G4849](./sparse-root-scales-20261230/normalization78.md)、[G4850](./sparse-root-scales-20261230/twoexpressions78.md)的两个递推与前卷正序列给出[G4852](./sparse-root-scales-20261230/powerlimit78.md)至[G4854](./sparse-root-scales-20261230/abstractlimit78.md)。[G4855](./sparse-root-scales-20261230/exponentialsum78.md)至[G4864](./sparse-root-scales-20261230/residuetest78.md)独立构造非零整函数极限，二者在[G4865](./sparse-root-scales-20261230/sparsebound78.md)冲突。[G4867](./sparse-root-scales-20261230/inversetheorem78.md)形式化求逆和非平方性。

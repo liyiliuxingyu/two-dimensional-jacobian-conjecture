@@ -1,5 +1,14 @@
 # 二维雅可比猜想研究
 
+## 第七十九卷后的续研约定
+
+只在 G 盘本项目的 `work/checkout` 和 `research/20261229-contracted-lines` 上工作，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留 `research/contracted-lines-20261229/PAUSE.md` 未跟踪状态和全部既有成果。禁止擅自合并、重置、清理或使用旧盘、其他项目及迁移核验目录。
+
+1. 先核对当前本地、远端及重放记录，读[G5007](research/shift-relations-20261230/overview79.md)、[G5006](research/shift-relations-20261230/auditpoints79.md)和[当前任务](research/NEXT_TASK.md)。从 G5008 或其后最新已核实断点继续。
+2. 在仓库根执行 `python -B research/shift-relations-20261230/replay79.py`，启用断言，另加 `--previous` 才串联第 10–78 卷的默认验证。逐条检查 Lean 公理，区分单卷、完整默认链及可选穷举的记录。
+3. 对[G4949](research/shift-relations-20261230/induction79.md)的混合系数界、[G4961](research/shift-relations-20261230/exactlength79.md)的有限长度、[G4994](research/shift-relations-20261230/fartraces79.md)至[G5002](research/shift-relations-20261230/onecomponent79.md)的迹与重数做独立检查。一次与偶次首系数的次数参数不同。区分平面单值群、伴随曲线是否不可约、其正规化覆盖的单值群。
+4. 保持审查、多个匹配分量和一般理论并行。每轮在仓库中保留中文 ctexbook、九个入口、推导、代码、验证与失败记录。禁止以计算样本、待复核的引理或无实例的充分条件代替一般证明。
+
 ## 第七十八卷后的研究约定
 
 本项目只用 G 盘的 `work/checkout`，分支为 `research/20261229-contracted-lines`，通过 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 持续交付。保留原有未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。禁止擅自合并、重置、清理或触及旧盘、其他项目和迁移核验目录。

@@ -1,5 +1,31 @@
 # 验证记录 · 2026-12-14
 
+## 第七十九卷的复算
+
+在仓库根用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 与配套 Mathlib，开启断言运行 `python -B research/shift-relations-20261230/verify.py` 及 `python -B research/shift-relations-20261230/replay79.py`。二者以零退出，六份精确脚本和七份 Lean 文件共 71 条命题与记录一致。局部验证的边界见[G5005](./shift-relations-20261230/checkingtrace79.md)、[G5006](./shift-relations-20261230/auditpoints79.md)。
+
+按 UTF-8、LF 计，[整卷复算](./shift-relations-20261230/verify.log)的 SHA-256 为 `561151892d8848edf6660f4209822a97c1fe66c4d01369e1aaff3fee48aa3024`，[单卷重放](./shift-relations-20261230/replay.log)的 SHA-256 为 `94f6d54c5c411a6b9be30c3878ac48166cd731a51f1d957bc4c1ac75c5c0dcb8`。
+
+| 源文件 | 输出 | 检查范围 |
+|---|---|---|
+| [LogGap.lean](./shift-relations-20261230/LogGap.lean) | [loggaplean.log](./shift-relations-20261230/loggaplean.log) | 实根间距与变号中的不等式，15 条 |
+| [rootpairs79.py](./shift-relations-20261230/rootpairs79.py) | [rootpairs.log](./shift-relations-20261230/rootpairs.log) | 根与相邻平移的样本 |
+| [momentcheck79.py](./shift-relations-20261230/momentcheck79.py) | [momentcheck.log](./shift-relations-20261230/momentcheck.log) | 标号展开与低阶矩 |
+| [CentralBounds.lean](./shift-relations-20261230/CentralBounds.lean) | [centralboundslean.log](./shift-relations-20261230/centralboundslean.log) | 归一化递推的上下界，15 条 |
+| [LeadingRange.lean](./shift-relations-20261230/LeadingRange.lean) | [leadingrangelean.log](./shift-relations-20261230/leadingrangelean.log) | 系数界的归纳闭合，5 条 |
+| [second79.py](./shift-relations-20261230/second79.py) | [second.log](./shift-relations-20261230/second.log) | 二阶系数及重合条件 |
+| [CriticalDegree.lean](./shift-relations-20261230/CriticalDegree.lean) | [criticaldegreelean.log](./shift-relations-20261230/criticaldegreelean.log) | 次数比较，6 条 |
+| [QuadraticCut.lean](./shift-relations-20261230/QuadraticCut.lean) | [quadraticcutlean.log](./shift-relations-20261230/quadraticcutlean.log) | 两类平衡与参数限制，10 条 |
+| [vertical79.py](./shift-relations-20261230/vertical79.py) | [vertical.log](./shift-relations-20261230/vertical.log) | 竖直偏导与首项 |
+| [OddCritical.lean](./shift-relations-20261230/OddCritical.lean) | [oddcriticallean.log](./shift-relations-20261230/oddcriticallean.log) | 临界参数奇次项，8 条 |
+| [oddjet79.py](./shift-relations-20261230/oddjet79.py) | [oddjet.log](./shift-relations-20261230/oddjet.log) | 有理局部模型及次数 |
+| [CompanionTerms.lean](./shift-relations-20261230/CompanionTerms.lean) | [companiontermslean.log](./shift-relations-20261230/companiontermslean.log) | 近支修正、迹的系数和 Newton 递推，12 条 |
+| [trace79.py](./shift-relations-20261230/trace79.py) | [trace.log](./shift-relations-20261230/trace.log) | 最高权投影与精确余式 |
+
+[中文论文](./shift-relations-20261230/book.pdf)经 XeLaTeX 三次编译，最后一遍无警告、缺字或空页。核对 86 页、80 章、160 节的位置并抽看九页。PDF SHA-256 为 `81e0b085cece129cd3b3f2935f800f79b5ad158977fdc3cd84daa77f1de806f1`。
+
+[previous.expected](./shift-relations-20261230/previous.expected)对应第 10–78 卷默认链，单卷重放未加 `--previous`。历史实测已保存至第 75 卷，第 10–76 卷单独运行。
+
 ## 第 10–75 卷默认历史链 · 实测完成
 
 在仓库根执行 `python -B research/residual-poles-20261230/replay75.py --previous`，进程以零退出。[实际输出](./odd-obstructions-20261230/previous.log)与[下一卷所需的预期文本](./odd-obstructions-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `d187c0028c29ff13d3125ee1592c9bdd150f2ee680ae78bd07626777eecea416`。另核对输出中各文件的摘要。仅运行默认历史链，未另行运行可选穷举。

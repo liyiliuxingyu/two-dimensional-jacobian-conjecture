@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 第七十九卷后从 G5008 接续
+
+核对分支、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 和历史实测。读[G5007](./shift-relations-20261230/overview79.md)、[G5006](./shift-relations-20261230/auditpoints79.md)、[G4956](./shift-relations-20261230/quadraticagain79.md)、[G4983](./shift-relations-20261230/fiberdegree79.md)、[G5002](./shift-relations-20261230/onecomponent79.md)。沿用本项目 G 盘工作区，保留未跟踪的暂停记录。
+
+1. 重算[G4949](./shift-relations-20261230/induction79.md)的标号常数、[G4961](./shift-relations-20261230/exactlength79.md)的局部长度及[G4994](./shift-relations-20261230/fartraces79.md)至[G5001](./shift-relations-20261230/complement79.md)的误差和重数。优先记录可能改变结论的漏洞。
+2. 在一次模型中计算临界参数导数的公因子、伴随覆盖的有限分歧和亏格，区分自身分支和相交的另一参数。
+3. 在偶次模型中用 $V$ 固定的方向导数重建首项，核对尺度、重中心和总片数。保留未解的稀疏情形。
+4. 另考察一般非固有分量的正规化、不同分量间的交数及分歧限制。每一条命题写明是否真的需要这两张图或二次形式。
+
 ## 从 G4928 接续
 
 先核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、本地状态、已运行的重放与[复算记录](VERIFICATION.md)，保留旧断点，读[G4927](./sparse-root-scales-20261230/nextgroups78.md)和[G4925](./sparse-root-scales-20261230/sixsparse78.md)。**二维雅可比猜想仍未解决。**

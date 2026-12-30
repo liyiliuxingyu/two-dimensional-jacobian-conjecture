@@ -1,5 +1,13 @@
 # 失败方案与限制
 
+## 第七十九卷保留的失败方案
+
+- 仅对平移量的个数计数会漏掉同一阶的多个表示。[G4941](./shift-relations-20261230/alternations79.md)只处理最高次支集共线，[G4955](./shift-relations-20261230/twoconstant79.md)另用首项符号和下一阶偏差。
+- 在分母消去后只算有理函数的零点会丢失竖直偏导的公共长度。[G4961](./shift-relations-20261230/exactlength79.md)须计入非零公共根处的贡献。
+- 将参数四次映射的四个共轭只按奇偶性分类会混淆不同系数。[G4995](./shift-relations-20261230/slots79.md)先在四次扩张的基上分解，再按[G4997](./shift-relations-20261230/whichvisible79.md)的精度逐项比较。
+- 断言 $W=1$ 的投影重数总为五是错误的。[G5003](./shift-relations-20261230/checkprojection79.md)在 $q=2,\rho=-1$ 时给出六重投影。[G5001](./shift-relations-20261230/complement79.md)按实际点而非不同投影值计数，中心本身的长度仍为五。
+- [G4984](./shift-relations-20261230/transpositions79.md)给平面单值群，不能据此宣称沿临界像的剩余覆盖可迁。[G5002](./shift-relations-20261230/onecomponent79.md)还需独立的迹论证。
+
 ## 第七十八卷的失效步骤
 
 - [G4868](./sparse-root-scales-20261230/multipleroot78.md)表明逆微分方程的解可能有重根。非平方性只依赖奇数重数，不能用平方自由性替换。

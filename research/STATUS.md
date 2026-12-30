@@ -1,5 +1,13 @@
 # 续研记录
 
+## 第七十九卷 · G4928–5007
+
+开放。没有得到一般证明或实际反例。[论文](./shift-relations-20261230/book.pdf)及[结论](./shift-relations-20261230/overview79.md)随 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 保存。
+
+- **手写论证待复核。** 在[G4956](./shift-relations-20261230/quadraticagain79.md)的模型中，$\deg A>1$ 时 $\deg A=2j$，$j$ 为正偶数，$z=\deg_\infty(D/A)\ge1$，$9j\le28z+18$。补回临界线后为有限映射，临界像有本原参数，一般单值群为 $S_d$。见[G4966](./shift-relations-20261230/thirddivdiff79.md)、[G4972](./shift-relations-20261230/primitive79.md)、[G4979](./shift-relations-20261230/properness79.md)、[G4984](./shift-relations-20261230/transpositions79.md)。
+- **附加限制。** $A=w$，$q=\deg(D/A)$ 时，[G5002](./shift-relations-20261230/onecomponent79.md)推出唯一的伴随分量，正规化到参数直线次数为 $6q+1$，无穷上全不分歧。未确定其有限分歧型和单值群。稀疏极限的[G4941](./shift-relations-20261230/alternations79.md)、[G4955](./shift-relations-20261230/twoconstant79.md)仍留下三个或四个正平移量的分组。
+- **机械核验。** [六份脚本与 71 条局部命题](./shift-relations-20261230/verify.log)和[单卷重放](./shift-relations-20261230/replay.log)通过。另见[G5005](./shift-relations-20261230/checkingtrace79.md)、[G5006](./shift-relations-20261230/auditpoints79.md)对验证边界的说明。
+
 ## 第七十八卷完成至 G4927
 
 [G4848](./sparse-root-scales-20261230/sparsity78.md)的输入仍未知。手写推导提出三个可独立复核的结果。记 $q=\deg B$，$r$ 为非零项数，$D$ 为最高与最低次数之差，$g$ 为最高两项的次数差。

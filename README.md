@@ -1,5 +1,17 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第七十九卷 · 二次坐标与伴随曲线
+
+**二维雅可比猜想仍未解决。** [中文论文](research/shift-relations-20261230/book.pdf) · [排版源文件](research/shift-relations-20261230/book.tex) · [本卷结论](research/shift-relations-20261230/overview79.md) · [验证范围](research/VERIFICATION.md) · [续研入口](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。
+
+本卷研究一类条件模型，在两张图上有多项式表达式，且满足
+$$
+ V=A(w)X^2-2D(w)X+G(w),\qquad V_w U_X-V_XU_w=wX^4-4X^2+16c,\quad c\ne0 .
+$$
+尚无满足全部条件的实际输入。[G4966](research/shift-relations-20261230/thirddivdiff79.md)给出高次首系数的新限制。[G4979](research/shift-relations-20261230/properness79.md)、[G4984](research/shift-relations-20261230/transpositions79.md)研究补回临界线后的有限映射和单值群。[G5002](research/shift-relations-20261230/onecomponent79.md)在 $A=w$ 时用无穷展开和多项式迹论证伴随曲线不可约。这些手写推导待独立复核。[G4955](research/shift-relations-20261230/twoconstant79.md)还缩小了六项稀疏输入的未决范围。
+
+六份精确程序和七份 Lean 文件中的 71 条局部命题已重放。完整几何论证和稀疏极限分析没有全部形式化。
+
 ## 第七十八卷 · 稀疏输入的次数有限性
 
 **二维雅可比猜想仍未解决。** [G4848](research/sparse-root-scales-20261230/sparsity78.md)研究一个足以产生平面反例的一元方程。从[G4865](research/sparse-root-scales-20261230/sparsebound78.md)的相对宽度下界和[G4879](research/sparse-root-scales-20261230/gaprate78.md)的首个缺口上界出发，[G4913](research/sparse-root-scales-20261230/five78.md)给出如下手写证明，尚待独立复核。若输入多项式 $B$ 至多含五个非零项，可能的次数只有有限多个。没有给出有效上界，也没有找到一组实际输入。
