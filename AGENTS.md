@@ -1,5 +1,14 @@
 # 二维雅可比猜想研究
 
+## 第六十八卷后的接续指令
+
+仅在本项目 G 盘的 `work/checkout` 使用 `research/20261229-contracted-lines`，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，不合并。只以本仓库作为持久研究工作区。保留历史和未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 原样，不操作旧盘、迁移资料或其他项目。
+
+1. 核对分支头、远端、PR 和在途进程。先读[验证记录](research/VERIFICATION.md)、[下一步](research/NEXT_TASK.md)、[G4127](research/punctured-chart-20261230/exit68.md)，避免重复启动递归重放。从 G4128 继续。
+2. [中文论文](research/punctured-chart-20261230/book.pdf)、[排版源](research/punctured-chart-20261230/book.tex)与本卷复算代码同目录。在仓库根运行 `python -B research/punctured-chart-20261230/replay68.py`。另加 `--previous` 将先重放第 10–67 卷默认链，预期摘要和实测日志分列。
+3. [G4096](research/punctured-chart-20261230/summary68.md)需要一根、非一次、单支撑与幂次方程。[G4116](research/punctured-chart-20261230/rank1768.md)至[G4125](research/punctured-chart-20261230/strictbound68.md)的三次结论需要判别式一次、反向归约和 $\beta=0$。[G4126](research/punctured-chart-20261230/allodd68.md)在更高奇数时额外要求同图加权齐次。混合型从[G4111](research/punctured-chart-20261230/gammaterm68.md)核对第二层，保留最高项和误差项。
+4. 并行推进独立审查、一般多分量及其他普遍路线。保存所有推导、失败记录、精确程序和实测日志，更新中文论文、九份接续文件及同一 PR。严禁证明占位与未证公理。未经完整独立复核不宣称解决。
+
 ## 第六十七卷后的接续指令
 
 仅在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 工作。沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，不合并。原成果、历史和未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 原样保留。不访问旧盘、迁移目录或其他项目。只以该仓库为持久化研究记录。

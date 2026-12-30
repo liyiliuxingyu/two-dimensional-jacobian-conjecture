@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第六十八卷 · 穿孔直线与三次低目标
+
+**二维雅可比猜想仍未解决。** [中文论文 · 86 页](research/punctured-chart-20261230/book.pdf) · [排版源](research/punctured-chart-20261230/book.tex) · [验证记录](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+本卷研究 $2p<N<3p$ 的中间层，给出两项有前提的证明候选。
+
+- [G4096](research/punctured-chart-20261230/summary68.md)在前卷一根且非一次的开平面上，排除以 $b^k w+g(b)=0$ 为唯一分母支撑的情形，$g(0)\ne0$。允许底坐标为任意平面坐标。一般有理曲线和多支撑尚未覆盖。
+- [G4108](research/punctured-chart-20261230/branchcase68.md)至[G4125](research/punctured-chart-20261230/strictbound68.md)在判别式关于低次目标一次、接受第 66 卷反向归约的前提下，排除 $q=3,\beta=0$。[G4126](research/punctured-chart-20261230/allodd68.md)把其中的两个零系数论证推广到任意已加权齐次的奇数低次目标。混合型的额外项见[G4113](research/punctured-chart-20261230/merger68.md)。
+- 10 份精确程序及 7 份 Lean 文件的 56 条局部定理经过两轮复算。[G4099](research/punctured-chart-20261230/twomethods68.md)用第二种展开法核对消元表。新旧几何证明和计算到原问题的对应仍需独立复核。
+
 ## 第六十七卷 · 对合端与真轴
 
 **二维雅可比猜想仍未解决。** [中文论文 · 86 页](research/conjugate-axis-20261230/book.pdf) · [排版源](research/conjugate-axis-20261230/book.tex) · [验证记录](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)

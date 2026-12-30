@@ -1,5 +1,15 @@
 # 下一轮起点
 
+## 从 G4128 开始 · 独立复核与混合型
+
+先核对分支头、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、未跟踪的暂停文件、[验证记录](VERIFICATION.md)与在途进程。继续已经启动的历史重放。读[G4127](./punctured-chart-20261230/exit68.md)、[G4108](./punctured-chart-20261230/branchcase68.md)至[G4113](./punctured-chart-20261230/merger68.md)及第 66 卷 G3906–3912。
+
+1. **路线 A**　由行列式的原始齐次分量独立重建[G4114](./punctured-chart-20261230/seventh68.md)至[G4116](./punctured-chart-20261230/rank1768.md)的符号和整数证书。另从有限和证明[G4121](./punctured-chart-20261230/finitehyper68.md)的递推，核对[G4124](./punctured-chart-20261230/dirichlet68.md)两端的权及[G4125](./punctured-chart-20261230/strictbound68.md)的 $h=1$。复查旧卷中有关 $D(0)$ 和直线纤维化的前提。
+2. **路线 B**　由第 67 卷 G4039–4044 检查总支撑次数四的各分拆，保留分数极阶与多条匹配分量。[G4096](./punctured-chart-20261230/summary68.md)只排除单支撑且具有幂次方程的一族。另查两个特殊值和非线性底中的高次伴随分量。
+3. **路线 C**　取 $q=3,\beta\ne0$。从[G4111](./punctured-chart-20261230/gammaterm68.md)的 $\gamma X$ 开始保留混合型第二层的两项修正。在余一类先用 $G=0$，余二类先用[G4113](./punctured-chart-20261230/merger68.md)的 $\Delta_\gamma=0$。再检查 $q>3$ 的低权下降，尝试把[G4126](./punctured-chart-20261230/allodd68.md)推广到未齐次化的情形。保留更高判别式次数、多个短截面和 $N\ge3p$ 的独立研究。
+
+按卷更新中文 ctexbook、九份接续记录、推导、失败、源码和实测日志，分批提交同一独立分支并更新 PR，不合并。
+
 ## 从 G4048 开始 · 穿孔直线与一般分母
 
 核对分支头、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、未跟踪暂停文件、[验证记录](VERIFICATION.md)和在途进程，继续原重放，避免重复。先读[G3968](./conjugate-axis-20261230/scope67.md)、[G4000](./conjugate-axis-20261230/onepole67.md)、[G4010](./conjugate-axis-20261230/determinant67.md)至[G4013](./conjugate-axis-20261230/constanttrace67.md)、[G4043](./conjugate-axis-20261230/puncture67.md)至[G4047](./conjugate-axis-20261230/exit67.md)。

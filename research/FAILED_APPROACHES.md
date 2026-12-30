@@ -1,5 +1,13 @@
 # 失败方案与限制
 
+## 第六十八卷 · 作废推断与有条件的检查
+
+1. [G4058](./punctured-chart-20261230/antidiagonal68.md)涉及的反对角方向可能对应有限中心。非线性底改用[G4075](./punctured-chart-20261230/reversalcost68.md)的最高方向导数，不沿用固定符号。[G4096](./punctured-chart-20261230/summary68.md)也不允许将单支撑等同于有幂次方程。
+2. [G4089](./punctured-chart-20261230/scalefifth68.md)以 $A=F^{\alpha-1}/l$ 为基，$z_3=c_3/(c_0\alpha)$。再除以 $l$ 会重复归一化。[G4097](./punctured-chart-20261230/fourless68.md)至[G4099](./punctured-chart-20261230/twomethods68.md)的独立复算需保留到 $n-10$，最初截到 $n-9$ 时长度断言失败。
+3. [G4091](./punctured-chart-20261230/threeeq68.md)中 $r_0$ 可以为零。消元时保留交叉乘积。[G4105](./punctured-chart-20261230/reduced68.md)的 $h=2$ 不能从一般结果式直接排除，先去掉不允许的因子 $u$。$n=7$ 时用[G4088](./punctured-chart-20261230/twocase68.md)避开负下标。
+4. [G4107](./punctured-chart-20261230/extra68.md)的 $A_5$ 可以非零。把它省略会误用第二个七次式。[G4115](./punctured-chart-20261230/newminor68.md)保留 $2J_{5,3}/3$ 并计算第七层。[G4113](./punctured-chart-20261230/merger68.md)的两个残差始终相关，漏掉[G4111](./punctured-chart-20261230/gammaterm68.md)的最高次修正会错误推出 $\gamma=0$。
+5. [G4123](./punctured-chart-20261230/nonreal68.md)只在比较两个区间的虚部后才取实参数。[G4124](./punctured-chart-20261230/dirichlet68.md)的边界值为零，端权仍必须计入对角项。[G4126](./punctured-chart-20261230/allodd68.md)需要同图齐次，不能仅通过删去低权项取得。
+
 ## 第六十七卷 · 易错的推断
 
 1. [G3974](./conjugate-axis-20261230/single67.md)只有一个根时，微分方程的解仍可能含高次齐次项。不可自由更换完整展开给出的解。[G3993](./conjugate-axis-20261230/forced67.md)的第二个特殊值也不能直接删去。

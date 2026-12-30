@@ -1,5 +1,13 @@
 # 研究进展
 
+## 第六十八卷 · G4048–4127
+
+1. [G4048](./punctured-chart-20261230/scope68.md)至[G4053](./punctured-chart-20261230/linebudget68.md)从幂次模型检查补线、孤立固定点和次数。[G4054](./punctured-chart-20261230/forms68.md)至[G4061](./punctured-chart-20261230/collapse68.md)通过行列式的对角非消失与反对角零阶排除高次，[G4062](./punctured-chart-20261230/linearjet68.md)至[G4067](./punctured-chart-20261230/linearend68.md)先处理线性底下的三次方程。
+2. [G4068](./punctured-chart-20261230/unrestricted68.md)至[G4071](./punctured-chart-20261230/second68.md)以最短坐标链描述一般底，[G4075](./punctured-chart-20261230/reversalcost68.md)给出补线上 Taylor 系数的反向界。[G4077](./punctured-chart-20261230/cubical68.md)和[G4078](./punctured-chart-20261230/period68.md)将几何输入归入[G4079](./punctured-chart-20261230/problem68.md)的多项式方程。
+3. [G4083](./punctured-chart-20261230/required68.md)的十个系数、[G4088](./punctured-chart-20261230/twocase68.md)的常数证书及[G4092](./punctured-chart-20261230/denominators68.md)的两张整数表给出[G4095](./punctured-chart-20261230/cubicend68.md)。[G4094](./punctured-chart-20261230/integer68.md)用先验次数界复查正性。[G4097](./punctured-chart-20261230/fourless68.md)至[G4099](./punctured-chart-20261230/twomethods68.md)由低指数边值和另一递推复得 96 个系数。
+4. [G4100](./punctured-chart-20261230/wide68.md)至[G4107](./punctured-chart-20261230/extra68.md)把两个次数分开，用总次数至多 70 的二元差分证明结果式非零。[G4108](./punctured-chart-20261230/branchcase68.md)至[G4110](./punctured-chart-20261230/exceptions68.md)检查第 66 卷的体积等式，另以[G4111](./punctured-chart-20261230/gammaterm68.md)至[G4113](./punctured-chart-20261230/merger68.md)修正混合型约束。
+5. [G4114](./punctured-chart-20261230/seventh68.md)至[G4116](./punctured-chart-20261230/rank1768.md)保留第五层误差，以十七阶行列式处理 $a=1$ 最后一行。[G4117](./punctured-chart-20261230/fourth68.md)及[G4118](./punctured-chart-20261230/modthree68.md)用第四层和模三运算完成 $a\ge2$ 的齐次化。[G4119](./punctured-chart-20261230/separate68.md)至[G4126](./punctured-chart-20261230/allodd68.md)由两个单项式得两个递推零点，分别用虚部和区间平方和排除。
+
 ## 第六十七卷 · G3968–4047
 
 1. [G3969](./conjugate-axis-20261230/residue67.md)独立复算反向原函数的留数。[G3970](./conjugate-axis-20261230/ends67.md)在固定低次目标的所有补点证明单位性，[G3977](./conjugate-axis-20261230/transport67.md)至[G3978](./conjugate-axis-20261230/lost67.md)把普通底值的根重数写成真轴上的次数和。

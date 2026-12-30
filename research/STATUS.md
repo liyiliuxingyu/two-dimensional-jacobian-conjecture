@@ -1,5 +1,17 @@
 # 续研记录
 
+## 第六十八卷末 · G4127
+
+[本卷论文](./punctured-chart-20261230/book.pdf)分开处理下列模型，均以 $2p<N<3p$ 的中间层为背景。结论为证明候选，尚未推出猜想的一般结论。
+
+| 附加输入 | 当前结果 | 保留情形 |
+|---|---|---|
+| 第 67 卷 G3968、G4000 的分歧短截面、一根、非一次，分母仅一个支撑 | [G4096](./punctured-chart-20261230/summary68.md)排除 $b^k w+g(b)$ 型支撑 | 一般单条曲线、多支撑、第二个特殊值 |
+| [G4108](./punctured-chart-20261230/branchcase68.md)的判别式一次、G3927 反向归约、$q=3,\beta=0$ | [G4116](./punctured-chart-20261230/rank1768.md)排除 $a=1$，[G4118](./punctured-chart-20261230/modthree68.md)至[G4125](./punctured-chart-20261230/strictbound68.md)排除 $a\ge2$ | 混合型 $\beta\ne0$ |
+| 同一平移后的图已加权齐次，$\beta=0$ | [G4126](./punctured-chart-20261230/allodd68.md)排除所有奇数 $q\ge3$ | 含低权修正的 $q\ge5$ |
+
+其他判别式次数、多短截面及 $N\ge3p$ 仍需独立研究。见[验证记录](VERIFICATION.md)和[问题表](OPEN_PROBLEMS.md)。
+
 ## 第六十七卷末 · G4047
 
 [本卷论文](./conjugate-axis-20261230/book.pdf)使用 $2p<N<3p$ 的中间层和一条分歧短截面。下表均为手写证明候选。一般情形仍未决。

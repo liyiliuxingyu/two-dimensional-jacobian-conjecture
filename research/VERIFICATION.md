@@ -1,5 +1,35 @@
 # 验证记录 · 2026-12-14
 
+## 第六十八卷 · 单卷实测与递归链
+
+Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 和对应 Mathlib。开启断言，从仓库根运行 `python -B research/punctured-chart-20261230/verify.py` 和 `python -B research/punctured-chart-20261230/replay68.py`，两轮均以零退出。
+
+[verify.py](./punctured-chart-20261230/verify.py)逐项对照 10 份精确程序与 7 份 Lean 源码，检查 56 个定理的基础公理依赖。以 UTF-8、LF 计，[首轮汇总](./punctured-chart-20261230/verify.log)的 SHA-256 为 `45f7d278a7fa8afa3efcb468859f13d5f4ad88ce7c170087baacf5884b12cb66`，[第二轮汇总](./punctured-chart-20261230/replay.log)为 `bd47585a010835cc519b6a127855a945b1b584f6ff039b95282fe9e8b0f9a55e`。
+
+| 源码 | 实测 | 范围 |
+|---|---|---|
+| [cubic68.py](./punctured-chart-20261230/cubic68.py) | [cubic.log](./punctured-chart-20261230/cubic.log) | 低次项与常数矛盾 |
+| [LowBracket.lean](./punctured-chart-20261230/LowBracket.lean) | [lowbracketlean.log](./punctured-chart-20261230/lowbracketlean.log) | 线性底的代数约束，8 条 |
+| [DirectionCost.lean](./punctured-chart-20261230/DirectionCost.lean) | [directioncostlean.log](./punctured-chart-20261230/directioncostlean.log) | 方向的重数和次数，10 条 |
+| [extent68.py](./punctured-chart-20261230/extent68.py) | [extent.log](./punctured-chart-20261230/extent.log) | 补线 Taylor 系数和留数 |
+| [RootOrders.lean](./punctured-chart-20261230/RootOrders.lean) | [rootorderslean.log](./punctured-chart-20261230/rootorderslean.log) | 极阶与剩余参数，8 条 |
+| [quadratic68.py](./punctured-chart-20261230/quadratic68.py) | [quadratic.log](./punctured-chart-20261230/quadratic.log) | 第二层恒等式与小次数结果式 |
+| [six68.py](./punctured-chart-20261230/six68.py) | [six.log](./punctured-chart-20261230/six.log) | 六层消元与整系数平移 |
+| [ExceptionalTwo.lean](./punctured-chart-20261230/ExceptionalTwo.lean) | [exceptionaltwolean.log](./punctured-chart-20261230/exceptionaltwolean.log) | 次数二的 Bézout 等式，5 条 |
+| [bareiss68.py](./punctured-chart-20261230/bareiss68.py) | [bareiss.log](./punctured-chart-20261230/bareiss.log) | 整数行列式与差分 |
+| [moment68.py](./punctured-chart-20261230/moment68.py) | [moment.log](./punctured-chart-20261230/moment.log) | 用边值和形式求导重建矩阵 |
+| [LayerRecurrence.lean](./punctured-chart-20261230/LayerRecurrence.lean) | [layerrecurrencelean.log](./punctured-chart-20261230/layerrecurrencelean.log) | 层次数与消元等式，9 条 |
+| [many68.py](./punctured-chart-20261230/many68.py) | [many.log](./punctured-chart-20261230/many.log) | 双参数消元和三角形差分 |
+| [residual68.py](./punctured-chart-20261230/residual68.py) | [residual.log](./punctured-chart-20261230/residual.log) | 混合第二层的两个修正 |
+| [LayerWeights.lean](./punctured-chart-20261230/LayerWeights.lean) | [layerweightslean.log](./punctured-chart-20261230/layerweightslean.log) | 低权项、整除与混合恒等式，8 条 |
+| [seventh68.py](./punctured-chart-20261230/seventh68.py) | [seventh.log](./punctured-chart-20261230/seventh.log) | 第七层的十七阶行列式 |
+| [homogeneous68.py](./punctured-chart-20261230/homogeneous68.py) | [homogeneous.log](./punctured-chart-20261230/homogeneous.log) | 第四层恒等式与递推抽查 |
+| [ShortInterval.lean](./punctured-chart-20261230/ShortInterval.lean) | [shortintervallean.log](./punctured-chart-20261230/shortintervallean.log) | 区间下界和消元，8 条 |
+
+[中文论文](./punctured-chart-20261230/book.pdf)由 XeLaTeX 编译。调整[G4072](./punctured-chart-20261230/generalforms68.md)一处段落后重新编译两次，86 页、80 章、160 节。逐页核对小节编号并抽看八页，最终日志无排版警告或缺字，未发现空白页。PDF 的 SHA-256 为 `f8db4c0ec44a9e153c66ff3e5901661344415eea490670e09c876b750bf28310`。
+
+[previous.expected](./punctured-chart-20261230/previous.expected)是 `replay68.py --previous` 所需的前卷预期文本。当前两次单卷复算都未调用该开关。第 10–64 卷默认链已实测，第 10–65 卷重放仍在运行。有限试验没有证明一般结论，局部 Lean 文件也未涵盖几何归约。
+
 ## 第 10–64 卷默认历史链 · 实测完成
 
 在仓库根执行 `python -B research/split-scales-20261230/replay64.py --previous`，进程以零退出。[实际输出](./double-model-20261230/previous.log)与[下一卷所需的预期文本](./double-model-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `ddce1726378664d84f9e10370d2bdd02a0f46962b231f233b329ce9c771edf49`。另核对输出中各文件的摘要。本轮只运行默认链，不含可选扩展穷举。

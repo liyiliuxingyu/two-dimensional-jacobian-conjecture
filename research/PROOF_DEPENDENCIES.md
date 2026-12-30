@@ -1,5 +1,15 @@
 # 命题依赖与证据边界
 
+## 第六十八卷 · 三次行列式与齐次递推
+
+这些箭头列出手证和计算的逻辑输入，便于按结论独立复核。
+
+1. 第 67 卷 G3968、G4000、G4010–4013、G4043–4047 → [G4048](./punctured-chart-20261230/scope68.md)至[G4053](./punctured-chart-20261230/linebudget68.md)的覆盖、固定点与补线。[G4054](./punctured-chart-20261230/forms68.md)的两行列式、[G4059](./punctured-chart-20261230/linecost68.md)的补线限制 → [G4061](./punctured-chart-20261230/collapse68.md)与[G4067](./punctured-chart-20261230/linearend68.md)的线性情形。
+2. [G4068](./punctured-chart-20261230/unrestricted68.md)至[G4072](./punctured-chart-20261230/generalforms68.md)的坐标链、[G4073](./punctured-chart-20261230/degreecheck68.md)的最高方向、[G4075](./punctured-chart-20261230/reversalcost68.md)的反向界 → [G4076](./punctured-chart-20261230/largedrop68.md)至[G4078](./punctured-chart-20261230/period68.md)的三次模型。[G4079](./punctured-chart-20261230/problem68.md)至[G4085](./punctured-chart-20261230/resonance68.md) → [G4087](./punctured-chart-20261230/secondlevel68.md) → [G4088](./punctured-chart-20261230/twocase68.md)或[G4092](./punctured-chart-20261230/denominators68.md)。[G4093](./punctured-chart-20261230/resultant68.md)和[G4094](./punctured-chart-20261230/integer68.md)共用两张表，同得[G4095](./punctured-chart-20261230/cubicend68.md) → [G4096](./punctured-chart-20261230/summary68.md)。[G4099](./punctured-chart-20261230/twomethods68.md)独立复算表的来源。
+3. [G4101](./punctured-chart-20261230/widetail68.md)和[G4102](./punctured-chart-20261230/coefficients68.md) → [G4103](./punctured-chart-20261230/bidegree68.md)的次数界 → [G4104](./punctured-chart-20261230/triangle68.md)和[G4105](./punctured-chart-20261230/reduced68.md)的差分证书。[G4106](./punctured-chart-20261230/firstsize68.md)另用四层。第 66 卷 G3906、G3908、G3912、G3927 → [G4108](./punctured-chart-20261230/branchcase68.md)与[G4109](./punctured-chart-20261230/fall68.md)的输入。只有 $\beta=0$ 可接[G4110](./punctured-chart-20261230/exceptions68.md)。混合型另见[G4113](./punctured-chart-20261230/merger68.md)。
+4. [G4107](./punctured-chart-20261230/extra68.md)的误差和[G4110](./punctured-chart-20261230/exceptions68.md)的例外 → [G4114](./punctured-chart-20261230/seventh68.md)和[G4115](./punctured-chart-20261230/newminor68.md)的两个行列式 → [G4116](./punctured-chart-20261230/rank1768.md)。当 $a\ge2$ 时，[G4110](./punctured-chart-20261230/exceptions68.md) → [G4117](./punctured-chart-20261230/fourth68.md) → [G4118](./punctured-chart-20261230/modthree68.md)。这两路都需要 $D(0)\ne0$。
+5. 已加权齐次、G3906 的权界及 G3904 的整除 → [G4119](./punctured-chart-20261230/separate68.md)至[G4121](./punctured-chart-20261230/finitehyper68.md)的两个零系数 → [G4122](./punctured-chart-20261230/intervals68.md)的两个区间 → [G4123](./punctured-chart-20261230/nonreal68.md)与[G4124](./punctured-chart-20261230/dirichlet68.md) → [G4125](./punctured-chart-20261230/strictbound68.md)的严格矛盾。[G4126](./punctured-chart-20261230/allodd68.md)只替换首式和指数，不承诺高次也可照搬[G4118](./punctured-chart-20261230/modthree68.md)。
+
 ## 第六十七卷 · 从单位性到分母支撑
 
 箭头是手写证明所需的输入。小范围程序和 Lean 未独立证明这些几何桥接。
