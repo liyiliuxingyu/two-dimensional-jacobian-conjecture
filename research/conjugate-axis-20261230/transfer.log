@@ -1,0 +1,3 @@
+P'=1/P, Q'=P^3 Q+b(P-P^2): square=id, J=-P, fixed F=P-1
+1<=h<=8: residue=b*(B(0)-1), affine parameter slope=1 after B(0)=1
+1<=h,d<=34: no multiple leading roots, all lower terms have strict gap

@@ -1,0 +1,6 @@
+2<=A<=250, positive B,c,m with Bc=A^2-1, c>=mA, A-1>=mB: 65774
+after ordinary second line and simple zero at meeting: [(2, 1, 3, 1)]
+two chart inversions, determinant and degree 5 bracket verified
+L+L' = C*S**4*T + C*S*T**4 + S**2 - S*delta + T**2 - T*delta - 2*alpha
+total degree <= 3 extra poles: []
+total degree <= 4 extra poles: [(3, 1)]
