@@ -1,0 +1,8 @@
+'RootOrders.division' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootOrders.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootOrders.poleTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootOrders.layerCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootOrders.highest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootOrders.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootOrders.contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootOrders.cubicCoordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
