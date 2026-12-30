@@ -1,5 +1,14 @@
 # 二维雅可比猜想研究
 
+## 第七十一卷后的接续指令
+
+只在本项目 G 盘 `work/checkout`、分支 `research/20261229-contracted-lines` 工作。GitHub 仓库为唯一持久化研究区，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，不合并。不访问旧盘或其他项目。保留所有历史、未提交改动及未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。
+
+1. 核对分支、远端、PR 与活动进程，再查[核验记录](research/VERIFICATION.md)、[接续任务](research/NEXT_TASK.md)和[G4367](research/quartic-support-20261230/handoff71.md)。下一段从 G4368 开始。历史链按卷接续，不重复启动。
+2. 在仓库根用 `python -B research/quartic-support-20261230/replay71.py` 核验本卷，需要 SymPy、python-flint、Lean 和配套 Mathlib。加 `--previous` 会先重放第 10–70 卷默认链。区分预期输出与实测。
+3. [G4345](research/quartic-support-20261230/boundall71.md)的六次下界必须保留[G4288](research/quartic-support-20261230/scope71.md)的几何前提。[G4364](research/quartic-support-20261230/arithmeticfamily71.md)只涉及[G4351](research/quartic-support-20261230/shiftsetup71.md)的非整数层和指定素数幂。[G4358](research/quartic-support-20261230/realwarning71.md)的反例少了几何整数关系。独立复核前不得将手写候选提升为定论。
+4. 持续推进证明审查、多分量几何与一般路线。保存失败尝试、推导、程序、核验输出与[中文论文](research/quartic-support-20261230/book.pdf)续卷，更新全部入口。不得用局部形式化或有限计算代替一般证明，禁止证明占位和未证公理。
+
 ## 第七十卷后的接续指令
 
 固定使用本项目 G 盘 `work/checkout` 中的 `research/20261229-contracted-lines` 分支。GitHub 仓库为唯一持久化研究区，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，不合并。保留全部历史、未提交改动及未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不操作旧盘、其他项目或迁移参照。

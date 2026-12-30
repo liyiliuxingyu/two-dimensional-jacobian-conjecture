@@ -1,5 +1,18 @@
 # 续研记录
 
+## 第七十一卷 · G4367
+
+**一般情形仍未解决，未发现真实的二维多项式反例。** 本卷[论文](./quartic-support-20261230/book.pdf)的结论分为以下几组。
+
+| 范围 | 进展 | 限制 |
+|---|---|---|
+| [G4288](./quartic-support-20261230/scope71.md)至[G4304](./quartic-support-20261230/boundfive71.md) | 复核前卷多支撑四次排除，补单条四次 | 需要指定中间层和对合 |
+| [G4305](./quartic-support-20261230/residue71.md)至[G4314](./quartic-support-20261230/onesix71.md) | 曲线微分的零阶限制与一般纤维比较 | 这里的除子计算依赖单支撑 |
+| [G4316](./quartic-support-20261230/oneline71.md)至[G4345](./quartic-support-20261230/boundall71.md) | 投影范数处理一次图线，消元处理二次加三次。合并得 $\sum n_i\ge6$ 的候选 | 没有排除任意高次的支撑或两个根的另一张图 |
+| [G4346](./quartic-support-20261230/energy71.md)至[G4366](./quartic-support-20261230/generalcheck71.md) | 奇次缺项、子环正则性、根间距及部分算术排除 | 正实根之外仍有未决参数，整数列与后续层未解 |
+
+两轮单卷核验通过，详见[记录](VERIFICATION.md)。几何推导和无限参数命题仍须逐项检查。接续见[G4367](./quartic-support-20261230/handoff71.md)。
+
 ## 第七十卷 · 截至 G4287
 
 **总问题未解。** 暂无覆盖一般情形的严格证明或真实反例。[论文](./axis-contact-20261230/book.pdf)中的结论分属不同假设。

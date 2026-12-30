@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第七十一卷 · 补线上的微分与根间距
+
+**二维雅可比猜想尚未解决。** [中文论文](research/quartic-support-20261230/book.pdf)与[ctexbook 源码](research/quartic-support-20261230/book.tex)收录 G4288–4367。主要手写论证仍待独立复核。
+
+- [G4306](research/quartic-support-20261230/axisextension71.md)在正规曲面上先延拓两个商，再把雅可比形式限制到曲线，控制补点的零阶。[G4314](research/quartic-support-20261230/onesix71.md)据此和一般纤维的相对微分处理单条五次支撑。
+- 若分母只有两条支撑，[G4330](research/quartic-support-20261230/ratio71.md)排除其中一条关于 $u$ 为一次的情形，另一条的次数任意。[G4345](research/quartic-support-20261230/boundall71.md)在[G4288](research/quartic-support-20261230/scope71.md)的单分歧短截面、一根和非一次解等条件下，得到不同支撑的 $u$ 次数和至少六的证明候选。
+- [G4354](research/quartic-support-20261230/spacing71.md)用格点正交性排除一类正实共同根。[G4358](research/quartic-support-20261230/realwarning71.md)给出删掉整数条件后在负轴上的有理反例。[G4361](research/quartic-support-20261230/threeresidue71.md)和[G4364](research/quartic-support-20261230/arithmeticfamily71.md)用素数约化和不可约性处理部分复方向。
+
+从仓库根运行 `python -B research/quartic-support-20261230/replay71.py`。本卷重放包含七份精确计算程序和五份 Lean 文件中的 67 条局部定理。详见[命题依赖](research/PROOF_DEPENDENCIES.md)、[核验记录](research/VERIFICATION.md)、[后续任务](research/NEXT_TASK.md)和 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。
+
 ## 第七十卷 · 真轴接触与分母多支撑
 
 **二维雅可比猜想尚未解决。** 本卷整理了两类退化临界点的计算与对合分母的几何约束。[中文 ctexbook 论文](research/axis-contact-20261230/book.pdf)与[排版源](research/axis-contact-20261230/book.tex)收录 G4208–4287。主要结论仍须独立复核。

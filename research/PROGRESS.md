@@ -1,5 +1,13 @@
 # 研究进展
 
+## 第七十一卷 · 从四次和五次支撑到算术限制
+
+1. [G4289](./quartic-support-20261230/logderivative71.md)至[G4296](./quartic-support-20261230/diagonal71.md)回读[G4287](./axis-contact-20261230/summary70.md)。在[G4297](./quartic-support-20261230/genericline71.md)至[G4304](./quartic-support-20261230/boundfive71.md)中按相对投影和 Puiseux 根的接触分类，处理未覆盖的单条四次曲线。
+2. [G4306](./quartic-support-20261230/axisextension71.md)至[G4308](./quartic-support-20261230/nearest71.md)利用余微分辨认必须同轨的两根。[G4312](./quartic-support-20261230/fiberpoles71.md)在一般水平完备化上辨认两个极点与唯一零点，[G4313](./quartic-support-20261230/fifthpower71.md)用基域中的整除排除剩余五次式。
+3. [G4323](./quartic-support-20261230/normalign71.md)比较范数中唯一最高项与非负指数，[G4324](./quartic-support-20261230/constantvalues71.md)至[G4330](./quartic-support-20261230/ratio71.md)分临界值固定与环面情形。[G4332](./quartic-support-20261230/threefactors71.md)处理一次加两条二次。[G4341](./quartic-support-20261230/twenty71.md)列出二次加三次的二十组可能最高项，[G4342](./quartic-support-20261230/minors71.md)以二次整数环中的子式消去十九组，最后一组另验正则性。[G4345](./quartic-support-20261230/boundall71.md)汇总。
+4. [G4346](./quartic-support-20261230/energy71.md)至[G4350](./quartic-support-20261230/polecounter71.md)复查权方程并保留子环判据的反例。[G4354](./quartic-support-20261230/spacing71.md)以三点差分排除间距至多一的一对实根。[G4358](./quartic-support-20261230/realwarning71.md)给有理反例，[G4361](./quartic-support-20261230/threeresidue71.md)与[G4364](./quartic-support-20261230/arithmeticfamily71.md)另按素数分析。[G4365](./quartic-support-20261230/localexample71.md)保留程序修正。
+5. [第七十一卷论文](./quartic-support-20261230/book.pdf)、七份程序与 67 条局部 Lean 定理的两轮单卷实测已保存。第 10–67 卷默认链的实测另见[验证记录](VERIFICATION.md)。未解决一般情形。
+
 ## 第七十卷 · 2026 年 12 月 30 日（UTC） · G4208–4287
 
 - [G4209](./axis-contact-20261230/directbracket70.md)至[G4217](./axis-contact-20261230/degree70.md)从仿射向量场重新算出齐次系数，改用差商行列式和逐点的多项式 Sylvester 矩阵。四个恒等式的 $h$ 次数界分别是 83、100、111、128。[G4218](./axis-contact-20261230/cones70.md)至[G4223](./axis-contact-20261230/exception70.md)回查循环覆盖上的二次项、原平面边界与中间层计数。

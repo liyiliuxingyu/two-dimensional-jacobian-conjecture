@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 第七十一卷后的起点 · G4368
+
+核对 `research/20261229-contracted-lines`、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、未跟踪的暂停记录与运行中的重放。读[G4367](./quartic-support-20261230/handoff71.md)、[G4345](./quartic-support-20261230/boundall71.md)、[G4366](./quartic-support-20261230/generalcheck71.md)及[验证记录](VERIFICATION.md)。只在本项目 G 盘的原工作区继续。
+
+1. **复核。** 独立推导[G4306](./quartic-support-20261230/axisextension71.md)的两个商和[G4308](./quartic-support-20261230/nearest71.md)的根差界，检查[G4312](./quartic-support-20261230/fiberpoles71.md)的相对微分、[G4323](./quartic-support-20261230/normalign71.md)的范数指数及[G4341](./quartic-support-20261230/twenty71.md)的覆盖。另查[G4355](./quartic-support-20261230/countreal71.md)与[G4363](./quartic-support-20261230/strictedge71.md)并保留第六十九卷高次正性证书的独立复算任务。
+2. **分量。** 从[G4316](./quartic-support-20261230/oneline71.md)和[G4330](./quartic-support-20261230/ratio71.md)检查一般坐标曲线与另一支撑。明确换元后哪些极阶和范数公式仍成立，尝试以[G4308](./quartic-support-20261230/nearest71.md)的同轨约束限制总次数六及以上。保留两个根、多个匹配分量及高次伴随分量。
+3. **一般路线。** 扩展[G4362](./quartic-support-20261230/primepower71.md)的首项赋值至非素数幂，保留[G4351](./quartic-support-20261230/shiftsetup71.md)的完整参数条件。另查整数幂列、第 $q$ 层相容性、其他判别式次数和域次数。
+4. 从仓库根运行 `python -B research/quartic-support-20261230/replay71.py`。加 `--previous` 会先重放第 10–70 卷的默认链。避免重复启动。保存源码、实测、中文论文、依赖、失败与未决问题，沿用未合并 PR。
+
 ## 第七十卷后的起点 · G4288
 
 先核对 `research/20261229-contracted-lines`、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、未跟踪的暂停记录及在运行的重放进程，再读[G4287](./axis-contact-20261230/summary70.md)与[核验记录](VERIFICATION.md)。沿用工作区与已有改动，保持原始归档只读。

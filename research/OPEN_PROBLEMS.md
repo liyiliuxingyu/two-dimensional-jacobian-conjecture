@@ -1,5 +1,11 @@
 # 未决问题
 
+## 第七十一卷 · 尚待验证和突破的范围
+
+- **独立复核。** [G4306](./quartic-support-20261230/axisextension71.md)的曲面局部商与[G4308](./quartic-support-20261230/nearest71.md)的同轨结论，[G4312](./quartic-support-20261230/fiberpoles71.md)的对合在一般纤维上的作用，[G4323](./quartic-support-20261230/normalign71.md)的范数幂，[G4341](./quartic-support-20261230/twenty71.md)的分支覆盖和[G4355](./quartic-support-20261230/countreal71.md)的正交求导。保留[G4187](./mixed-cubic-20261230/lastsign69.md)的高次正性证书独立复算。
+- **多分量。** 在[G4288](./quartic-support-20261230/scope71.md)的输入下，[G4345](./quartic-support-20261230/boundall71.md)尚留六次及以上。能否将[G4330](./quartic-support-20261230/ratio71.md)的一次投影换成任意坐标曲线？多条支撑时，[G4306](./quartic-support-20261230/axisextension71.md)的局部商何时仍能控制极点？同时保留两个根、多个匹配分量及高次伴随情形。
+- **一般理论。** [G4351](./quartic-support-20261230/shiftsetup71.md)的非整数参数在负轴和非实方向是否有共同根？能否扩展[G4363](./quartic-support-20261230/strictedge71.md)的赋值法至非素数幂？[G4270](./axis-contact-20261230/latesystem70.md)的整数列和第 $q$ 层需要独立相容条件。即便一次判别式归约完成，更高判别式次数、其余域次数和没有此种对合的分支仍未解决。
+
 ## 第七十卷 · 待解问题
 
 1. 在[G4272](./axis-contact-20261230/support70.md)下，总次数四还能否由一条曲线实现？目标为首一不可约四次 $f$，其零曲线光滑且为仿射线的开集。此时 $f^\iota=c/f$，故 $\rho(f)=-4$。先穷尽无穷远根的匹配与接触，再处理总次数五的多支撑分拆。须保留多个匹配分量、高次数伴随分量和两个根的情形。

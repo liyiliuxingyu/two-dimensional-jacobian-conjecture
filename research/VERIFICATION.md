@@ -1,5 +1,28 @@
 # 验证记录 · 2026-12-14
 
+## 第七十一卷 · 单卷实测
+
+使用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 和配套 Mathlib。仓库根开启断言，先后执行 `python -B research/quartic-support-20261230/verify.py` 与 `python -B research/quartic-support-20261230/replay71.py`。两轮均以零退出，比较七个程序与五份 Lean 源文件的输出，含 67 条局部定理的公理报告。按 UTF-8 和 LF 计算，[首轮输出](./quartic-support-20261230/verify.log)的 SHA-256 为 `2d544566bb89a9467aea8445f24b17e9fd34f89cd9a2058564e2920778641bc3`，[第二轮输出](./quartic-support-20261230/replay.log)为 `a4607ab2213c4efe79e1331efdd92718d3a4eb845d1d01521d948736546cd99e`。
+
+| 源码 | 实测 | 范围 |
+|---|---|---|
+| [QuarticContact.lean](./quartic-support-20261230/QuarticContact.lean) | [quarticcontactlean.log](./quartic-support-20261230/quarticcontactlean.log) | 四次接触与次数关系，15 条 |
+| [profiles71.py](./quartic-support-20261230/profiles71.py) | [profiles.log](./quartic-support-20261230/profiles.log) | 至五次的首指数及二次换元 |
+| [AxisResidue.lean](./quartic-support-20261230/AxisResidue.lean) | [axisresiduelean.log](./quartic-support-20261230/axisresiduelean.log) | 余微分、零极阶与整除，14 条 |
+| [differential71.py](./quartic-support-20261230/differential71.py) | [differential.log](./quartic-support-20261230/differential.log) | 一般水平外积与 63250 组不等式检查 |
+| [projection71.py](./quartic-support-20261230/projection71.py) | [projection.log](./quartic-support-20261230/projection.log) | 投影范数、9936 个非恒定变换向量及三张图 |
+| [NormProjection.lean](./quartic-support-20261230/NormProjection.lean) | [normprojectionlean.log](./quartic-support-20261230/normprojectionlean.log) | 投影与指数关系，12 条 |
+| [fifthray71.py](./quartic-support-20261230/fifthray71.py) | [fifthray.log](./quartic-support-20261230/fifthray.log) | 二十组首项及二次整数环子式 |
+| [FiniteDirections.lean](./quartic-support-20261230/FiniteDirections.lean) | [finitedirectionslean.log](./quartic-support-20261230/finitedirectionslean.log) | 方向和系数，12 条 |
+| [companion71.py](./quartic-support-20261230/companion71.py) | [companion.log](./quartic-support-20261230/companion.log) | 二重覆盖判别式与反对称系数 |
+| [ShiftSeparation.lean](./quartic-support-20261230/ShiftSeparation.lean) | [shiftseparationlean.log](./quartic-support-20261230/shiftseparationlean.log) | 间距与素数幂赋值，14 条 |
+| [oddcheck71.py](./quartic-support-20261230/oddcheck71.py) | [oddcheck.log](./quartic-support-20261230/oddcheck.log) | 16368 列缺项检验、微分差分与反例 |
+| [prime71.py](./quartic-support-20261230/prime71.py) | [prime.log](./quartic-support-20261230/prime.log) | 3196 组模检验与 33852 个系数阶 |
+
+[中文论文](./quartic-support-20261230/book.pdf)最后两轮 XeLaTeX 编译均为 86 页。按页核对 80 章、160 个小节并抽看七页。最终无缺字、空白页及排版警告。PDF 的 SHA-256 为 `1c2d1c6a6542715b8fa54d834b9a1e0c9e031b6008486c2fa7a9c99e7380e5be`。
+
+[previous.expected](./quartic-support-20261230/previous.expected)是加 `--previous` 时第 10–70 卷默认链的预期结果。上述两轮单卷实测未加此开关。第 10–67 卷默认链已经实测，编写本条时第 10–68 卷在运行。重放与局部 Lean 验证不能替代完整几何证明。
+
 ## 第 10–67 卷默认历史链 · 实测完成
 
 在仓库根执行 `python -B research/conjugate-axis-20261230/replay67.py --previous`，进程以零退出。[实际输出](./punctured-chart-20261230/previous.log)与[下一卷所需的预期文本](./punctured-chart-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `094db0ec93e9bdce56660d0261a50a98f0d8a55512001fd43419febe328e84b2`。另核对输出中各文件的摘要。本轮只运行默认链，不含可选扩展穷举。

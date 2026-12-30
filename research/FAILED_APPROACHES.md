@@ -1,5 +1,13 @@
 # 失败方案与限制
 
+## 第七十一卷 · 几种不能省掉的条件
+
+- [G4306](./quartic-support-20261230/axisextension71.md)需要沿补线控制分母。多支撑时某个因子在其他补线上的阶须先核对，不能直接沿用单支撑的 $-1$。
+- [G4312](./quartic-support-20261230/fiberpoles71.md)的相对微分保存极点对和零点。只算亏格无法识别这几个点。在代数闭包中先给 $D/v^2$ 开根也会失去[G4313](./quartic-support-20261230/fifthpower71.md)的整除矛盾。
+- [G4342](./quartic-support-20261230/minors71.md)的二十组里有一组首项相容。仅靠最高次子式没有排完，还需要沿删线检查一次极点。
+- [G4350](./quartic-support-20261230/polecounter71.md)给出两种外积正则却仍有函数极点的例子。[G4353](./quartic-support-20261230/discretezeros71.md)两根间含整数尚不足以推出间距大于一，需要[G4354](./quartic-support-20261230/spacing71.md)的差分式。
+- [G4358](./quartic-support-20261230/realwarning71.md)在 $q=29$ 时构造负轴共同根。它不满足 $n-1=(2a+1)h$。[G4365](./quartic-support-20261230/localexample71.md)以 $q=15,\ p-i=198$ 纠正三进阶的误判，必须分别计算公因数和缩放参数的阶。
+
 ## 第七十卷 · 不能沿用的推断
 
 - **只解首项就宣称形式可积。** [G4253](./axis-contact-20261230/obstruction70.md)在 $V=YX^2+Y^3$、$m=3$、$E=1+Y$ 下给出反例。首项通过，轴由偶次部分唯一确定，奇次部分仍有非零余式。[G4241](./axis-contact-20261230/lift70.md)也不能保证指定不动的轴可延拓。

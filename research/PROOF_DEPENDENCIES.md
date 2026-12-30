@@ -1,5 +1,20 @@
 # 命题依赖与证据边界
 
+## 第七十一卷 · 从条件到结论
+
+箭头表示使用了前项，整组仍以引用的几何归约为前提。
+
+| 输入 | 中间论证 | 输出 |
+|---|---|---|
+| [G3968](./conjugate-axis-20261230/scope67.md)、[G4000](./conjugate-axis-20261230/onepole67.md)、[G4288](./quartic-support-20261230/scope71.md) | [G4289](./quartic-support-20261230/logderivative71.md)至[G4296](./quartic-support-20261230/diagonal71.md)复核多支撑，[G4297](./quartic-support-20261230/genericline71.md)至[G4303](./quartic-support-20261230/finiteprofiles71.md)处理单支撑 | [G4304](./quartic-support-20261230/boundfive71.md)条件下界五 |
+| [G4305](./quartic-support-20261230/residue71.md)单支撑除子与正规性 | [G4306](./quartic-support-20261230/axisextension71.md)局部商 → [G4307](./quartic-support-20261230/polebudget71.md)零极阶 → [G4308](./quartic-support-20261230/nearest71.md)同轨 → [G4310](./quartic-support-20261230/quintic71.md)的五次形状 | [G4312](./quartic-support-20261230/fiberpoles71.md)一般水平与[G4313](./quartic-support-20261230/fifthpower71.md)比例整除 → [G4314](./quartic-support-20261230/onesix71.md)单条至少六 |
+| [G4316](./quartic-support-20261230/oneline71.md)一次图线与另一支撑 | [G4320](./quartic-support-20261230/projectionnorm71.md)至[G4324](./quartic-support-20261230/constantvalues71.md)范数与临界值 → [G4326](./quartic-support-20261230/primitivecurve71.md)，或[G4328](./quartic-support-20261230/threeindices71.md)第三张图与无穷斜率 | [G4330](./quartic-support-20261230/ratio71.md)任意另一条次数的排除 |
+| [G4317](./quartic-support-20261230/twolines71.md)、[G4332](./quartic-support-20261230/threefactors71.md)、[G4333](./quartic-support-20261230/twothree71.md)及[G4042](./conjugate-axis-20261230/cubicminus67.md) | [G4336](./quartic-support-20261230/branchtorus71.md)分歧像 → [G4340](./quartic-support-20261230/ninth71.md)方向 → [G4341](./quartic-support-20261230/twenty71.md)至[G4344](./quartic-support-20261230/realmiddle71.md) | 联合上三行给[G4345](./quartic-support-20261230/boundall71.md) |
+| [G4270](./axis-contact-20261230/latesystem70.md)与[G4351](./quartic-support-20261230/shiftsetup71.md)非整数层 | [G4352](./quartic-support-20261230/discrete71.md)正交 → [G4354](./quartic-support-20261230/spacing71.md)间距 → [G4355](./quartic-support-20261230/countreal71.md)计数。[G4356](./quartic-support-20261230/negativeone71.md)至[G4358](./quartic-support-20261230/realwarning71.md)另看负轴 | 正实共同根排除，负轴为必要条件 |
+| [G4359](./quartic-support-20261230/localprime71.md)至[G4360](./quartic-support-20261230/primeexception71.md)赋值 | [G4361](./quartic-support-20261230/threeresidue71.md)约分条件，另由[G4362](./quartic-support-20261230/primepower71.md)至[G4363](./quartic-support-20261230/strictedge71.md)严格下边 | [G4364](./quartic-support-20261230/arithmeticfamily71.md)指定素数幂下全复方向排除 |
+
+[G4346](./quartic-support-20261230/energy71.md)至[G4350](./quartic-support-20261230/polecounter71.md)另复核权方程、缺项与正则性。有限计算和局部形式化的范围见[验证记录](VERIFICATION.md)。没有从这些分支到一般雅可比猜想的完备推理链。
+
 ## 第七十卷 · 依赖及隔离的前提
 
 - **三次证书。** [G4163](./mixed-cubic-20261230/thirddata69.md) 与 [G4181](./mixed-cubic-20261230/allindices69.md) 的输入及初值，经[G4212](./axis-contact-20261230/affine70.md)和[G4213](./axis-contact-20261230/origin70.md)导出[G4214](./axis-contact-20261230/compare70.md)。[G4215](./axis-contact-20261230/minor70.md)复查差商矩阵及指定秩界。[G4184](./mixed-cubic-20261230/bothproducts69.md) 的四等式由[G4216](./axis-contact-20261230/nonpositive70.md)和[G4217](./axis-contact-20261230/degree70.md)重建。未从这些等式推断 [G4187](./mixed-cubic-20261230/lastsign69.md) 的正性。
