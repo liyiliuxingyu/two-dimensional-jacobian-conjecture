@@ -1,0 +1,8 @@
+'AxisChain.stepA' depends on axioms: [propext, Quot.sound]
+'AxisChain.stepC' depends on axioms: [propext]
+'AxisChain.stepE' depends on axioms: [propext, Quot.sound]
+'AxisChain.weightW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxisChain.weightS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxisChain.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxisChain.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxisChain.oddEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
