@@ -1,5 +1,9 @@
 # 验证记录 · 2026-12-14
 
+## 第 10–72 卷默认历史链 · 实测完成
+
+在仓库根执行 `python -B research/coordinate-support-20261230/replay72.py --previous`，进程以零退出。[实际输出](./digit-edges-20261230/previous.log)与[下一卷所需的预期文本](./digit-edges-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `9ba1a6c74cc2298920b21752c7278b37d452daa9ee2f601964fd92ae5cb6bb33`。另核对输出中各文件的摘要。仅默认历史链，未另行运行可选穷举。
+
 ## 第 10–71 卷默认历史链 · 实测完成
 
 在仓库根执行 `python -B research/quartic-support-20261230/replay71.py --previous`，进程以零退出。[实际输出](./coordinate-support-20261230/previous.log)与[下一卷所需的预期文本](./coordinate-support-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `cb7bf096d28452e49419dffee678476bc40d5f77509421524bad7ae166a24460`。另核对输出中各文件的摘要。只含默认链，未另行运行可选扩展穷举。
