@@ -1,0 +1,4 @@
+One-match (h,a,last) [(4, 1, 1)] ; repeated (h,t) (2, 2)
+11 nonzero shifts and 11 contractions, including the lost k
+10 quadratic covers; leading even and first odd coefficients
+Exact local checks only.
