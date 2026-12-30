@@ -1,0 +1,6 @@
+Layer 2: all three boundary entries. Layer 3: normalized initial value.
+Slopes in the free coefficient checked; parameter determinant 9*h^2 + 36*h*w + 9*h + 36*w^2 + 18*w
+Degrees in x and y, degree in (h,w), number of terms
+(3, 5) 3 95
+(4, 5) 5 346
+(4, 5) 5 348
