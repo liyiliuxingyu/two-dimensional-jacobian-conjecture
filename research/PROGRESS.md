@@ -1,5 +1,14 @@
 # 研究进展
 
+## 第七十二卷 · 从补点的极阶到同下标系数
+
+1. [G4369](./coordinate-support-20261230/bezout72.md)至[G4372](./coordinate-support-20261230/propagate72.md)以阶数 49 的 Bézout 矩阵重新计算次数为 35、49 的两个多项式的结果式，核对符号和首项幂，并证明高阶差分符号如何传递。
+2. [G4374](./coordinate-support-20261230/lift72.md)至[G4377](./coordinate-support-20261230/weighted72.md)在多个补点上同时利用分母与外积，得到区分根轨道的加权不等式。[G4383](./coordinate-support-20261230/mixed72.md)保留普通微分所需符号的矩阵反例。
+3. [G4387](./coordinate-support-20261230/twobranches72.md)至[G4388](./coordinate-support-20261230/derivative72.md)由两个固定的无穷点与最高项雅可比式比较极阶。[G4394](./coordinate-support-20261230/norm72.md)重新推导投影范数，[G4398](./coordinate-support-20261230/chains72.md)沿坐标链恢复原底。[G4406](./coordinate-support-20261230/twosupport72.md)合并高次和一次投影，扩展 [G4330](./quartic-support-20261230/ratio71.md)。
+4. [G4410](./coordinate-support-20261230/triple72.md)至[G4420](./coordinate-support-20261230/invariant72.md)用单位生成的子域与环面上的外积处理三条二次、一次加二次加三次。[G4422](./coordinate-support-20261230/six72.md)至[G4429](./coordinate-support-20261230/smallD72.md)对单条六次用轨道、配方与一般水平处理剩余七组，合并见[G4430](./coordinate-support-20261230/seven72.md)。
+5. [G4432](./coordinate-support-20261230/realreview72.md)回查正实参数根的变动。[G4436](./coordinate-support-20261230/minima72.md)区分带与不带导数的权，[G4439](./coordinate-support-20261230/filtration72.md)构造有限维代数，[G4442](./coordinate-support-20261230/lowest72.md)和[G4444](./coordinate-support-20261230/separate72.md)分别处理单位余数相同与不同。[G4445](./coordinate-support-20261230/smallfactor72.md)应用于 [G4270](./axis-contact-20261230/latesystem70.md) 的一批非整指数层。
+6. [论文](./coordinate-support-20261230/book.pdf)和两轮单卷实测已保存。七个计算程序与 80 条 Lean 局部命题的范围见[记录](VERIFICATION.md)。独立审查尚须继续。
+
 ## 第七十一卷 · 从四次和五次支撑到算术限制
 
 1. [G4289](./quartic-support-20261230/logderivative71.md)至[G4296](./quartic-support-20261230/diagonal71.md)回读[G4287](./axis-contact-20261230/summary70.md)。在[G4297](./quartic-support-20261230/genericline71.md)至[G4304](./quartic-support-20261230/boundfive71.md)中按相对投影和 Puiseux 根的接触分类，处理未覆盖的单条四次曲线。

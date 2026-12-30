@@ -1,5 +1,14 @@
 # 二维雅可比猜想研究
 
+## 第七十二卷后的接续指令
+
+本项目只在 G 盘既有 `work/checkout` 的 `research/20261229-contracted-lines` 分支工作。使用 GitHub 仓库作为唯一持久研究区，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，不合并。不访问旧盘、迁移存档或其他项目。保留历史、已有改动与未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。
+
+1. 从[G4447](research/coordinate-support-20261230/handoff72.md)和[下一任务](research/NEXT_TASK.md)接续 G4448。先核对远端分支、PR、工作区和现有任务，避免重复启动。核验范围见[验证记录](research/VERIFICATION.md)。
+2. 在根目录执行 `python -B research/coordinate-support-20261230/replay72.py`，需要 SymPy、python-flint、Lean 与配套 Mathlib。加 `--previous` 时额外重放第 10–71 卷默认链。[bezout72.py](research/coordinate-support-20261230/bezout72.py)的 `--full` 为独立长测。严格区分实测、预期与未执行。
+3. [G4430](research/coordinate-support-20261230/seven72.md)的七次下界依赖[G4373](research/coordinate-support-20261230/open72.md)的全部输入。[G4445](research/coordinate-support-20261230/smallfactor72.md)是特定分母与下标条件下两参数无共同根的手写证明。它在一次判别式上的应用另需非整数指数。不得将任一项推成一般解答。
+4. 并行保留独立审查、分量几何与一般路线。保存推导、复算源码、输出、[中文论文](research/coordinate-support-20261230/book.pdf)续卷和九份入口。标明引用、输入和失败记录。禁止以证明占位、未证公理或有限实验充当完整证明。
+
 ## 第七十一卷后的接续指令
 
 只在本项目 G 盘 `work/checkout`、分支 `research/20261229-contracted-lines` 工作。GitHub 仓库为唯一持久化研究区，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，不合并。不访问旧盘或其他项目。保留所有历史、未提交改动及未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。

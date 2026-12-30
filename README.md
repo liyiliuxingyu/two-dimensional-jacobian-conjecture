@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第七十二卷 · 坐标曲线与分块系数
+
+**二维雅可比猜想尚未解决。** [中文论文](research/coordinate-support-20261230/book.pdf)与[ctexbook 源码](research/coordinate-support-20261230/book.tex)收录 G4368–4447。本卷的几何和无限参数论证仍需独立复核。
+
+- [G4371](research/coordinate-support-20261230/diagonal72.md)用四十九阶 Bézout 矩阵和反向差分回查高次消元，[G4372](research/coordinate-support-20261230/propagate72.md)把有限个差分符号向整个整数半轴传递的步骤形式化。
+- [G4377](research/coordinate-support-20261230/weighted72.md)给出每条分母支撑上加权根差的两个界。[G4406](research/coordinate-support-20261230/twosupport72.md)在恰有两条支撑时排除其中一条为平面坐标的情形。结合[G4421](research/coordinate-support-20261230/many72.md)和单条六次的分类，在[G4373](research/coordinate-support-20261230/open72.md)的中间层、短截面、一根与非一次解等条件下，[G4430](research/coordinate-support-20261230/seven72.md)给出不同支撑的纤维次数和至少七的证明候选。
+- [G4445](research/coordinate-support-20261230/smallfactor72.md)对 $M=c\pi^b$、素数 $\pi\ge5$、$b\ge1$、$1\le c\le(\pi-1)/2$，研究两个有理参数的有限和。若参数不同，且至少一个参数的最简分母含 $\pi$，由分块、差商与交叉导数排除共同复根。[G4446](research/coordinate-support-20261230/limits72.md)说明扩大 $c$ 时原论证的局限。
+
+在仓库根运行 `python -B research/coordinate-support-20261230/replay72.py`，覆盖七份计算程序和七份 Lean 文件中的 80 条局部命题。详见[核验范围](research/VERIFICATION.md)、[命题依赖](research/PROOF_DEPENDENCIES.md)、[接续任务](research/NEXT_TASK.md)与 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。
+
 ## 第七十一卷 · 补线上的微分与根间距
 
 **二维雅可比猜想尚未解决。** [中文论文](research/quartic-support-20261230/book.pdf)与[ctexbook 源码](research/quartic-support-20261230/book.tex)收录 G4288–4367。主要手写论证仍待独立复核。

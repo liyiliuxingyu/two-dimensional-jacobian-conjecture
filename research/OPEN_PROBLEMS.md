@@ -1,5 +1,11 @@
 # 未决问题
 
+## 第七十二卷 · 待核实与未解
+
+- **独立审查。** [G4387](./coordinate-support-20261230/twobranches72.md)中两个补点对应不同分支是否有遗漏，[G4398](./coordinate-support-20261230/chains72.md)的坐标链是否始终避免同阶抵消，[G4414](./coordinate-support-20261230/residue72.md)两个外积的符号和指数、[G4419](./coordinate-support-20261230/smoothproduct72.md)两点处的正规延拓及[G4428](./coordinate-support-20261230/relative72.md)一般水平上的函数比例都需独立核对。另查[G4436](./coordinate-support-20261230/minima72.md)两种权最小值与[G4443](./coordinate-support-20261230/firstorder72.md)的共同因子平方。
+- **多分量。** 在[G4373](./coordinate-support-20261230/open72.md)下，[G4430](./coordinate-support-20261230/seven72.md)把最低待查总次数移至七。放开[G4413](./coordinate-support-20261230/onetwothree72.md)第三条支撑的次数时，环面置换和[G4415](./coordinate-support-20261230/width72.md)的指数宽度能否限制它？单条高次能否由微分的极点和一般水平的自同构统一处理？两个根的另一张图、多个匹配根、不同匹配分量和高次伴随分量仍未排除。
+- **一般路线。** [G4445](./coordinate-support-20261230/smallfactor72.md)只涉及小整数乘素数幂。任意下标应分开各下边，检查余数有限和的重根。[G4351](./quartic-support-20261230/shiftsetup71.md) 的全部整数约束仍须保留。[G4270](./axis-contact-20261230/latesystem70.md) 的整数指数列和第 $q$ 层尚缺一般相容性判据。还须独立检查更高判别式次数、其他域次数及不预设这些图的统一方法。
+
 ## 第七十一卷 · 尚待验证和突破的范围
 
 - **独立复核。** [G4306](./quartic-support-20261230/axisextension71.md)的曲面局部商与[G4308](./quartic-support-20261230/nearest71.md)的同轨结论，[G4312](./quartic-support-20261230/fiberpoles71.md)的对合在一般纤维上的作用，[G4323](./quartic-support-20261230/normalign71.md)的范数幂，[G4341](./quartic-support-20261230/twenty71.md)的分支覆盖和[G4355](./quartic-support-20261230/countreal71.md)的正交求导。保留[G4187](./mixed-cubic-20261230/lastsign69.md)的高次正性证书独立复算。

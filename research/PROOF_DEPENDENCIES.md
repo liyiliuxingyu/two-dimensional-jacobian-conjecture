@@ -1,5 +1,19 @@
 # 命题依赖与证据边界
 
+## 第七十二卷 · 命题依赖与分支
+
+| 输入 | 推导顺序 | 当前结论 |
+|---|---|---|
+| [G4184](./mixed-cubic-20261230/bothproducts69.md) 的两个多项式及次数 | [G4369](./coordinate-support-20261230/bezout72.md)至[G4371](./coordinate-support-20261230/diagonal72.md)矩阵缩放、反向差分 → [G4372](./coordinate-support-20261230/propagate72.md)有限符号传递 | 核对 [G4187](./mixed-cubic-20261230/lastsign69.md) 的末端正性，复算边界见[记录](VERIFICATION.md) |
+| [G4288](./quartic-support-20261230/scope71.md)、[G4292](./quartic-support-20261230/punctures71.md)、[G4373](./coordinate-support-20261230/open72.md) | [G4374](./coordinate-support-20261230/lift72.md)曲面线性组合 → [G4376](./coordinate-support-20261230/tensor72.md)加权消去 → [G4377](./coordinate-support-20261230/weighted72.md)曲线阶与根差 | 每条支撑恰一个轨道低于阈值。[G4381](./coordinate-support-20261230/localpair72.md)的另一估计需矩阵符号 |
+| [G4384](./coordinate-support-20261230/twoends72.md)的交换图与两点 | [G4385](./coordinate-support-20261230/directions72.md)方向 → [G4386](./coordinate-support-20261230/highest72.md)最高项外积 → [G4387](./coordinate-support-20261230/twobranches72.md)局部分支 | [G4388](./coordinate-support-20261230/derivative72.md)两极阶相等，与指定输入矛盾 |
+| [G4391](./coordinate-support-20261230/coordinate72.md)恰有两条且其一是坐标 | [G4394](./coordinate-support-20261230/norm72.md)至[G4399](./coordinate-support-20261230/square72.md)投影范数、平方与坐标链，或[G4400](./coordinate-support-20261230/torus72.md)至[G4405](./coordinate-support-20261230/apply72.md)交换图加[G4388](./coordinate-support-20261230/derivative72.md) | [G4406](./coordinate-support-20261230/twosupport72.md)任意坐标排除 |
+| [G4345](./quartic-support-20261230/boundall71.md)、[G4406](./coordinate-support-20261230/twosupport72.md)、[G4407](./coordinate-support-20261230/consequence72.md) | [G4408](./coordinate-support-20261230/four72.md)至[G4409](./coordinate-support-20261230/partition72.md)分拆 → [G4410](./coordinate-support-20261230/triple72.md)至[G4412](./coordinate-support-20261230/units72.md)三条二次，或[G4414](./coordinate-support-20261230/residue72.md)环面三形式 → [G4419](./coordinate-support-20261230/smoothproduct72.md)正规曲面与[G4420](./coordinate-support-20261230/invariant72.md)无穷符号 | [G4421](./coordinate-support-20261230/many72.md)多支撑七次下界 |
+| [G4373](./coordinate-support-20261230/open72.md)、[G4381](./coordinate-support-20261230/localpair72.md)及 [G4299](./quartic-support-20261230/normalcontact71.md) | [G4422](./coordinate-support-20261230/six72.md)至[G4427](./coordinate-support-20261230/discriminant72.md)七种组合 → [G4428](./coordinate-support-20261230/relative72.md)相对微分与[G4429](./coordinate-support-20261230/smallD72.md)判别式 | 合并[G4421](./coordinate-support-20261230/many72.md)得[G4430](./coordinate-support-20261230/seven72.md)条件下界 |
+| [G4433](./coordinate-support-20261230/multiple72.md)分母与下标 | [G4434](./coordinate-support-20261230/reciprocal72.md)缩放 → [G4435](./coordinate-support-20261230/block72.md)至[G4438](./coordinate-support-20261230/adjacent72.md)权与有限和 → [G4439](./coordinate-support-20261230/filtration72.md)至[G4440](./coordinate-support-20261230/unit72.md)过滤消去 → [G4442](./coordinate-support-20261230/lowest72.md)或[G4444](./coordinate-support-20261230/separate72.md) | [G4445](./coordinate-support-20261230/smallfactor72.md)两参数分离。应用另依赖 [G4351](./quartic-support-20261230/shiftsetup71.md) 非整指数 |
+
+箭头只说明使用关系。各几何归约、手写无限参数证明及程序构造还须独立复核。没有通向一般雅可比猜想的完整链。
+
 ## 第七十一卷 · 从条件到结论
 
 箭头表示使用了前项，整组仍以引用的几何归约为前提。

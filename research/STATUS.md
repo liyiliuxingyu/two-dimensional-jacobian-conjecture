@@ -1,5 +1,19 @@
 # 续研记录
 
+## 第七十二卷 · G4447
+
+**一般证明与真实二维多项式反例均未得到。** 见[本卷论文](./coordinate-support-20261230/book.pdf)。
+
+| 范围 | 新进展 | 边界 |
+|---|---|---|
+| [G4368](./coordinate-support-20261230/restart72.md)至[G4372](./coordinate-support-20261230/propagate72.md) | 以另一种行列式和反向差分核查 [G4187](./mixed-cubic-20261230/lastsign69.md) | 两个输入多项式仍共用前卷生成程序 |
+| [G4373](./coordinate-support-20261230/open72.md)至[G4383](./coordinate-support-20261230/mixed72.md) | 加权余数微分区分每条支撑的无穷点 | 普通余微分的更强结论须检查矩阵符号 |
+| [G4384](./coordinate-support-20261230/twoends72.md)至[G4407](./coordinate-support-20261230/consequence72.md) | 交换平面的两个补点排除与两条支撑的任意坐标排除 | 未推广到任意有理曲线 |
+| [G4408](./coordinate-support-20261230/four72.md)至[G4431](./coordinate-support-20261230/scope72.md) | 三支撑指数、曲面的光滑性以及单条六次的七种首项。合并给出 $\sum n_i\ge7$ 的候选 | 仅在[G4373](./coordinate-support-20261230/open72.md)全部几何假设下 |
+| [G4432](./coordinate-support-20261230/realreview72.md)至[G4447](./coordinate-support-20261230/handoff72.md) | 特定素数幂倍数下的两有理参数分离 | 未处理任意下标、整指数列或第 $q$ 层 |
+
+单卷两轮重放通过。长测、局部形式化和复核的范围见[记录](VERIFICATION.md)。
+
 ## 第七十一卷 · G4367
 
 **一般情形仍未解决，未发现真实的二维多项式反例。** 本卷[论文](./quartic-support-20261230/book.pdf)的结论分为以下几组。

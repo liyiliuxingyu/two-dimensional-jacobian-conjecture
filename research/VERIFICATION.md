@@ -1,5 +1,32 @@
 # 验证记录 · 2026-12-14
 
+## 第七十二卷 · 单卷与独立全量实测
+
+使用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 及配套 Mathlib。从根目录启用断言，先后执行 `python -B research/coordinate-support-20261230/verify.py` 与 `python -B research/coordinate-support-20261230/replay72.py`。两轮均以零退出，七个程序和七份 Lean 文件的输出与记录逐字一致。核对 80 条局部定理的公理报告。按 UTF-8 和 LF 取 SHA-256，[首轮](./coordinate-support-20261230/verify.log)为 `090f6b4c644d4079e8973422244f834bec4a7a39dc94394692486aa3c55b6081`，[第二轮](./coordinate-support-20261230/replay.log)为 `d10406a9c0db977036f5fa9ca84258c03f6980e00717629e2db281877b492b5f`。
+
+| 源码 | 实测 | 范围 |
+|---|---|---|
+| [bezout72.py](./coordinate-support-20261230/bezout72.py) | [bezout.log](./coordinate-support-20261230/bezout.log) | 28 个 Sylvester 矩阵及七点短测 |
+| [DiagonalSigns.lean](./coordinate-support-20261230/DiagonalSigns.lean) | [diagonalsignslean.log](./coordinate-support-20261230/diagonalsignslean.log) | 反向差分、次数界与整数半轴传递，9 条 |
+| [WeightedResidue.lean](./coordinate-support-20261230/WeightedResidue.lean) | [weightedresiduelean.log](./coordinate-support-20261230/weightedresiduelean.log) | 加权零极阶、排序和两条支撑的符号，11 条 |
+| [weighted72.py](./coordinate-support-20261230/weighted72.py) | [weighted.log](./coordinate-support-20261230/weighted.log) | 39312 组下界、矩阵和穿孔曲线的微分 |
+| [branches72.py](./coordinate-support-20261230/branches72.py) | [branches.log](./coordinate-support-20261230/branches.log) | 两个形式分支、5005 组齐次项和二十个旧方向 |
+| [DistinctEnds.lean](./coordinate-support-20261230/DistinctEnds.lean) | [distinctendslean.log](./coordinate-support-20261230/distinctendslean.log) | 分支、交数与首项外积，12 条 |
+| [coordinate72.py](./coordinate-support-20261230/coordinate72.py) | [coordinate.log](./coordinate-support-20261230/coordinate.log) | 9120 个范数指数、三种图和 180 组平方约束 |
+| [OldBase.lean](./coordinate-support-20261230/OldBase.lean) | [oldbaselean.log](./coordinate-support-20261230/oldbaselean.log) | 原底和补线的极阶、范数及整除，12 条 |
+| [triples72.py](./coordinate-support-20261230/triples72.py) | [triples.log](./coordinate-support-20261230/triples.log) | 双曲线方程、49920 组宽度检查与乘积曲面 |
+| [LaurentWidth.lean](./coordinate-support-20261230/LaurentWidth.lean) | [laurentwidthlean.log](./coordinate-support-20261230/laurentwidthlean.log) | 指数、符号及普通补线，12 条 |
+| [sixth72.py](./coordinate-support-20261230/sixth72.py) | [sixth.log](./coordinate-support-20261230/sixth.log) | 七组首项、两次配方和一般水平微分 |
+| [SingleSix.lean](./coordinate-support-20261230/SingleSix.lean) | [singlesixlean.log](./coordinate-support-20261230/singlesixlean.log) | 六次分类、判别式与下界，12 条 |
+| [blocks72.py](./coordinate-support-20261230/blocks72.py) | [blocks.log](./coordinate-support-20261230/blocks.log) | 192 组分块共 299244 个系数，180 对整数多项式最大公因式 |
+| [BlockWeights.lean](./coordinate-support-20261230/BlockWeights.lean) | [blockweightslean.log](./coordinate-support-20261230/blockweightslean.log) | 数位界、两次修正、共同因子平方和过滤消去，12 条 |
+
+另执行 `python -B research/coordinate-support-20261230/bezout72.py --full`，以零退出。[全量日志](./coordinate-support-20261230/bezout-full.log)中 $2\le h\le6127$ 的 6126 次整数行列式求值全部非零，最后一个负值在 $93$。起点 $128$ 的第 $0$ 至 $5828$ 阶差分全部为正，第 $5829$ 至 $5999$ 阶全部为零。[G4369](./coordinate-support-20261230/bezout72.md)的符号与缩放、[G4371](./coordinate-support-20261230/diagonal72.md)的反向差分和[G4372](./coordinate-support-20261230/propagate72.md)的次数传递共同说明有限核查怎样覆盖所有整数 $h\ge2$。两输入仍由前卷程序生成，Lean 没有核验输入的生成和大整数行列式计算。
+
+[论文](./coordinate-support-20261230/book.pdf)末两轮 XeLaTeX 编译均为 86 页。核对 80 章和 160 个小节的位置，抽看八页。无空白页、缺字与排版警告。PDF 的 SHA-256 为 `8d4331225d7fa6d80e1ef42fbc5c7223c560d85e24e53cb0cb66d4a1a119dc5e`。
+
+[previous.expected](./coordinate-support-20261230/previous.expected)是另加 `--previous` 时第 10–71 卷默认链的预期文本。单卷两次实测未加这一开关。第 10–67 卷默认链已经实测，第 10–68 卷另行记录。精确复算和局部形式化均不能单独解决一般情形。
+
 ## 第七十一卷 · 单卷实测
 
 使用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 和配套 Mathlib。仓库根开启断言，先后执行 `python -B research/quartic-support-20261230/verify.py` 与 `python -B research/quartic-support-20261230/replay71.py`。两轮均以零退出，比较七个程序与五份 Lean 源文件的输出，含 67 条局部定理的公理报告。按 UTF-8 和 LF 计算，[首轮输出](./quartic-support-20261230/verify.log)的 SHA-256 为 `2d544566bb89a9467aea8445f24b17e9fd34f89cd9a2058564e2920778641bc3`，[第二轮输出](./quartic-support-20261230/replay.log)为 `a4607ab2213c4efe79e1331efdd92718d3a4eb845d1d01521d948736546cd99e`。

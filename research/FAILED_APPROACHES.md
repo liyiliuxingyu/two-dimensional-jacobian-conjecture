@@ -1,5 +1,13 @@
 # 失败方案与限制
 
+## 第七十二卷 · 未奏效的简化
+
+- [G4383](./coordinate-support-20261230/mixed72.md)给出满足两个对合矩阵恒等式、加权次数也为负而仍有正项的一行。对多条支撑直接套用两行矩阵的符号会误判。[G4376](./coordinate-support-20261230/tensor72.md)改用加权微分。
+- [G4387](./coordinate-support-20261230/twobranches72.md)中同一无穷方向可包含两个相切的不同分支。仅凭最高齐次项只有一个方向，不能认成只有一个补点。需比较正规化后各分支的投影阶。
+- [G4414](./coordinate-support-20261230/residue72.md)若先在曲面上取三形式，等式两边都为零。须在环境余切空间中保留关系式的微分。[G4419](./coordinate-support-20261230/smoothproduct72.md)也需单独核对删去的点，开集同构不足以推出光滑。
+- [G4427](./coordinate-support-20261230/discriminant72.md)中判别式最高次项可能抵消，直接取六次会漏掉一次、二次。[G4429](./coordinate-support-20261230/smallD72.md)用体积倍数和原底的极阶处理降次。
+- [G4446](./coordinate-support-20261230/limits72.md)的模五例子表明两个偶数有限和可能有公共零点。[G4443](./coordinate-support-20261230/firstorder72.md)保留小于一的修正和两倍最低正权。若把乘数增到 $(\pi+1)/2$，原先的整块边已失效。
+
 ## 第七十一卷 · 几种不能省掉的条件
 
 - [G4306](./quartic-support-20261230/axisextension71.md)需要沿补线控制分母。多支撑时某个因子在其他补线上的阶须先核对，不能直接沿用单支撑的 $-1$。

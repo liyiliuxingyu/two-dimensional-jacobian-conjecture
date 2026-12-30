@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 第七十二卷后的起点 · G4448
+
+沿用 G 盘本项目的 `work/checkout` 与 `research/20261229-contracted-lines`，保留未跟踪的 `PAUSE.md`。核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、[验证记录](VERIFICATION.md)、[G4447](./coordinate-support-20261230/handoff72.md)和仍在运行的重放，避免重复启动。
+
+1. **独立核查。** 从[G4431](./coordinate-support-20261230/scope72.md)逐项回推[G4387](./coordinate-support-20261230/twobranches72.md)两个分支、[G4398](./coordinate-support-20261230/chains72.md)短链、[G4414](./coordinate-support-20261230/residue72.md)楔积、[G4419](./coordinate-support-20261230/smoothproduct72.md)延拓与[G4429](./coordinate-support-20261230/smallD72.md)低次判别式。核对[G4436](./coordinate-support-20261230/minima72.md)的进位、[G4439](./coordinate-support-20261230/filtration72.md)的过滤和[G4443](./coordinate-support-20261230/firstorder72.md)的修正。
+2. **支撑。** 从[G4413](./coordinate-support-20261230/onetwothree72.md)的 $a,f=aw+c,g=G(a,f)$ 开始，放开 $g$ 的次数，区分顶点固定或被交换，追踪每一条曲线上的缺点。另由[G4430](./coordinate-support-20261230/seven72.md)研究单条七次及高次一般水平。继续多个根、多条匹配分量和高次伴随分量。
+3. **一般路线。** 从[G4434](./coordinate-support-20261230/reciprocal72.md)的倒数系数计算任意 $M$ 的下边和相邻有限和。不得把[G4445](./coordinate-support-20261230/smallfactor72.md)的一条边推到全部下标。独立检查整指数、第 $q$ 层和其他判别式次数，保留脱离指定图的路线。
+4. 先在仓库根执行 `python -B research/coordinate-support-20261230/replay72.py`。若需第 10–71 卷默认链，另加 `--previous`。大整数独立复算另用 `bezout72.py --full`。保存推导、失败记录、中文论文与精确输出，不合并 PR。
+
 ## 第七十一卷后的起点 · G4368
 
 核对 `research/20261229-contracted-lines`、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、未跟踪的暂停记录与运行中的重放。读[G4367](./quartic-support-20261230/handoff71.md)、[G4345](./quartic-support-20261230/boundall71.md)、[G4366](./quartic-support-20261230/generalcheck71.md)及[验证记录](VERIFICATION.md)。只在本项目 G 盘的原工作区继续。
