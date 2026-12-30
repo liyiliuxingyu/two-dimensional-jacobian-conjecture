@@ -1,0 +1,7 @@
+'EndWeight.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndWeight.binaryEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndWeight.independent' depends on axioms: [propext, Quot.sound]
+'EndWeight.lowPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndWeight.shortPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndWeight.companion' depends on axioms: [propext]
+'EndWeight.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
