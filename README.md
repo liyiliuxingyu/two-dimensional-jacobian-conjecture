@@ -1,5 +1,12 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第七十八卷 · 稀疏输入的次数有限性
+
+**二维雅可比猜想仍未解决。** [G4848](research/sparse-root-scales-20261230/sparsity78.md)研究一个足以产生平面反例的一元方程。从[G4865](research/sparse-root-scales-20261230/sparsebound78.md)的相对宽度下界和[G4879](research/sparse-root-scales-20261230/gaprate78.md)的首个缺口上界出发，[G4913](research/sparse-root-scales-20261230/five78.md)给出如下手写证明，尚待独立复核。若输入多项式 $B$ 至多含五个非零项，可能的次数只有有限多个。没有给出有效上界，也没有找到一组实际输入。
+
+- [第七十八卷中文论文](research/sparse-root-scales-20261230/book.pdf) · [排版源文件](research/sparse-root-scales-20261230/book.tex) · [结论与限制](research/sparse-root-scales-20261230/nextgroups78.md) · [六项时保留的分组](research/sparse-root-scales-20261230/sixsparse78.md)
+- [六份程序及 39 条 Lean 命题的实测](research/sparse-root-scales-20261230/verify.log) · [单卷重放](research/sparse-root-scales-20261230/replay.log) · [依赖关系](research/PROOF_DEPENDENCIES.md) · [续研任务](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
 ## 第七十七卷 · 平面搭档判据与三项式极限
 
 **二维雅可比猜想尚未解决，未获得真实反例。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 保持开放。[中文论文](research/adjacent-coefficients-20261230/book.pdf) · [论文源文件](research/adjacent-coefficients-20261230/book.tex) · [验证](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md)

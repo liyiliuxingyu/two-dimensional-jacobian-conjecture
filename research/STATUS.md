@@ -1,5 +1,15 @@
 # 续研记录
 
+## 第七十八卷完成至 G4927
+
+[G4848](./sparse-root-scales-20261230/sparsity78.md)的输入仍未知。手写推导提出三个可独立复核的结果。记 $q=\deg B$，$r$ 为非零项数，$D$ 为最高与最低次数之差，$g$ 为最高两项的次数差。
+
+- [G4865](./sparse-root-scales-20261230/sparsebound78.md)对固定 $r$ 给出 $D/q$ 的正下界。
+- [G4879](./sparse-root-scales-20261230/gaprate78.md)由缩放刚性给出 $g^{r-1}\le(\sqrt2(4q+1))^{r-2}$。
+- [G4913](./sparse-root-scales-20261230/five78.md)对 $r\le5$ 给出非有效的次数有限性，固定 $c\ne0$ 后相应解集亦有限。
+
+[G4925](./sparse-root-scales-20261230/sixsparse78.md)尚未穷尽六项输入。一般二维雅可比猜想和一元方程的存在性均未解决。[本卷](./sparse-root-scales-20261230/book.pdf)及单卷复算已保存，形式验证仅覆盖局部环节。
+
 ## G4847 后的状态
 
 **总目标未解决。** 在[G4768](./adjacent-coefficients-20261230/criterion77.md)、[G4775](./adjacent-coefficients-20261230/leancriterion77.md)中，构造平面反例的条件蕴含已经 Lean 核验。没有找到满足条件的 $B,p,c$。即使一元方程被完全排除，也仅排除相应族。

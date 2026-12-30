@@ -1,5 +1,13 @@
 # 失败方案与限制
 
+## 第七十八卷的失效步骤
+
+- [G4868](./sparse-root-scales-20261230/multipleroot78.md)表明逆微分方程的解可能有重根。非平方性只依赖奇数重数，不能用平方自由性替换。
+- [G4883](./sparse-root-scales-20261230/tailblock78.md)越过常数项时出现修正列。把前 $N$ 个系数的递推直接向后延长会漏掉它。[G4895](./sparse-root-scales-20261230/normalvectors78.md)先对全部列共同缩放，以免丢掉唯一非零的极限坐标。
+- [G4900](./sparse-root-scales-20261230/twopositive78.md)在公共根处从逐根覆盖推不出乘积整除。[G4921](./sparse-root-scales-20261230/quadraticcover78.md)至[G4922](./sparse-root-scales-20261230/quadraticmatrix78.md)只在固定二次型中核实其余单根，尚不能推广至一般次数。
+- [G4907](./sparse-root-scales-20261230/geometriclabels78.md)需要真实的单项式比例。沿一条整数线的负实根结论不能按线相加，[G4924](./sparse-root-scales-20261230/signchanges78.md)的符号判据也尚不能处理反复交替的系数。
+- 得到次数有限性后，前卷只剩的 $D=2,3$ 无界序列已由[G4865](./sparse-root-scales-20261230/sparsebound78.md)统一排除。继续逐个计算短段的更高阶展开不再是这一结论的必要步骤。
+
 ## 第七十七卷 · 必须避免的推论
 
 - 一元关系给平面反例的充分条件，不自动满足其存在性。只从条件构造出显式公式，不能宣称反例存在。

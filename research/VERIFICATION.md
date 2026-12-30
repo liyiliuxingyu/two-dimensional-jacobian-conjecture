@@ -1,5 +1,28 @@
 # 验证记录 · 2026-12-14
 
+## 第七十八卷的复算
+
+使用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 与配套 Mathlib。在仓库根启用断言，执行 `python -B research/sparse-root-scales-20261230/verify.py` 和 `python -B research/sparse-root-scales-20261230/replay78.py`，均以零退出。六份计算与四份 Lean 文件的 39 条命题逐条与记录相符。Lean 只核验表中列出的局部结论，未形式化整条极限推导。
+
+按 UTF-8、LF 计算，[整卷复算](./sparse-root-scales-20261230/verify.log)的 SHA-256 为 `38bea5ba9689fd6753da0d17f09fd9651bc975196526a1da827dcd382003046e`，[单卷重放](./sparse-root-scales-20261230/replay.log)的 SHA-256 为 `6e02d2f11e1280756d1c67822525b2b46c6d21287768b15bb5eb2144266cc0bb`。
+
+| 源文件 | 输出 | 检查范围 |
+|---|---|---|
+| [InverseFourth.lean](./sparse-root-scales-20261230/InverseFourth.lean) | [inversefourthlean.log](./sparse-root-scales-20261230/inversefourthlean.log) | 逆微分算子的多项式解和非平方性，7 条 |
+| [inverse78.py](./sparse-root-scales-20261230/inverse78.py) | [inverse.log](./sparse-root-scales-20261230/inverse.log) | 两种求逆及重根 |
+| [CollisionWeights.lean](./sparse-root-scales-20261230/CollisionWeights.lean) | [collisionweightslean.log](./sparse-root-scales-20261230/collisionweightslean.log) | 有限解集与整数权，4 条 |
+| [shared78.py](./sparse-root-scales-20261230/shared78.py) | [shared.log](./sparse-root-scales-20261230/shared.log) | 两类结果式系数 |
+| [phase78.py](./sparse-root-scales-20261230/phase78.py) | [phase.log](./sparse-root-scales-20261230/phase.log) | 隔离根和相位界 |
+| [NegativeAxis.lean](./sparse-root-scales-20261230/NegativeAxis.lean) | [negativeaxislean.log](./sparse-root-scales-20261230/negativeaxislean.log) | 负实根与上升阶乘，23 条 |
+| [ShiftAngle.lean](./sparse-root-scales-20261230/ShiftAngle.lean) | [shiftanglelean.log](./sparse-root-scales-20261230/shiftanglelean.log) | 加权角差及复指数，5 条 |
+| [boxangle78.py](./sparse-root-scales-20261230/boxangle78.py) | [boxangle.log](./sparse-root-scales-20261230/boxangle.log) | 有理区间独立核对 |
+| [divisor78.py](./sparse-root-scales-20261230/divisor78.py) | [divisor.log](./sparse-root-scales-20261230/divisor.log) | 十二维矩阵及插值 |
+| [linear78.py](./sparse-root-scales-20261230/linear78.py) | [linear.log](./sparse-root-scales-20261230/linear.log) | 一次和二次因子余式 |
+
+另行执行 `python -B research/sparse-root-scales-20261230/divisor78.py --nested`，[嵌套结果式](./sparse-root-scales-20261230/nested.log)与乘法行列式相符。[论文](./sparse-root-scales-20261230/book.pdf)经 XeLaTeX 编译三遍，86 页、80 章、160 小节，逐页核对章节位置，抽看八页。末遍无编译警告、缺字和空页，PDF SHA-256 为 `7f82679c1a507fdf5d9a4df1e57fa38bca71f42eead72cd33945184750ac6482`。
+
+[previous.expected](./sparse-root-scales-20261230/previous.expected)对应第 10–77 卷默认链。本次单卷重放未加 `--previous`。全链独立实测已保存至第 74 卷，第 10–75 卷另行运行。
+
 ## 第 10–74 卷默认历史链 · 实测完成
 
 在仓库根执行 `python -B research/punctured-graphs-20261230/replay74.py --previous`，进程以零退出。[实际输出](./residual-poles-20261230/previous.log)与[下一卷所需的预期文本](./residual-poles-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `69dcf4f3c699f100f1540dc56a1eb8d5a8c3e17fc3889662196cc162b23731fa`。另核对输出中各文件的摘要。本次只运行默认链，未追加可选长测。

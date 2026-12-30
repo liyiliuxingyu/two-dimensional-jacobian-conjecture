@@ -1,5 +1,15 @@
 # 下一轮起点
 
+## 从 G4928 接续
+
+先核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、本地状态、已运行的重放与[复算记录](VERIFICATION.md)，保留旧断点，读[G4927](./sparse-root-scales-20261230/nextgroups78.md)和[G4925](./sparse-root-scales-20261230/sixsparse78.md)。**二维雅可比猜想仍未解决。**
+
+1. 独立检查[G4865](./sparse-root-scales-20261230/sparsebound78.md)和[G4897](./sparse-root-scales-20261230/rankcriterion78.md)的极限交换、统一界和修正列。对六项输入，先尝试将[G4923](./sparse-root-scales-20261230/linearrankone78.md)的相位判据同时用于两对共轭根，检查能否排除四个非零坐标严格交替的情形。检查三次极限的公共根能否满足两个覆盖条件。
+2. 回到[G4799](./adjacent-coefficients-20261230/quadraticbound77.md)的四次及一般偶次首系数。区分参数化平面族的条件反例、其输入的存在性与未受限制的一般问题。
+3. 继续追踪多个匹配分量、临界值范数与有限缺点。一般路线回查第七十五卷 G4621 两类共同边对任意潜在反例的限制。
+
+保存推导、源码、实测与失败记录，更新中文 ctexbook 和九个入口。分支继续独立，不合并。
+
 ## 从 G4848 继续
 
 先核对独立分支、PR、正在运行的历史链和[验证](VERIFICATION.md)，保留全部改动与原始暂停记录。读[G4846](./adjacent-coefficients-20261230/jointstatement77.md)、[G4847](./adjacent-coefficients-20261230/nextdouble77.md)。**二维雅可比猜想尚未解决。**

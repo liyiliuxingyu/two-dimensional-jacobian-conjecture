@@ -1,5 +1,14 @@
 # 二维雅可比猜想研究
 
+## 第七十八卷后的研究约定
+
+本项目只用 G 盘的 `work/checkout`，分支为 `research/20261229-contracted-lines`，通过 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 持续交付。保留原有未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。禁止擅自合并、重置、清理或触及旧盘、其他项目和迁移核验目录。
+
+1. 续研时核对分支头、远端与已运行的重放，读[G4927](research/sparse-root-scales-20261230/nextgroups78.md)、[G4925](research/sparse-root-scales-20261230/sixsparse78.md)和[当前任务](research/NEXT_TASK.md)，从 G4928 或更新的已复核断点开始。保留过去推导及失败记录。
+2. 在仓库根执行 `python -B research/sparse-root-scales-20261230/replay78.py`。加 `--previous` 才重放第 10–77 卷默认链。保持断言启用，核对 Lean 每个定理的公理输出，分开记录单卷、历史链与可选计算。
+3. [G4913](research/sparse-root-scales-20261230/five78.md)仅是含至多五个非零项的标量输入的非有效有限性论证，须独立复核解析细节。检查[G4854](research/sparse-root-scales-20261230/abstractlimit78.md)的测试函数量词、[G4889](research/sparse-root-scales-20261230/polynomialinverse78.md)的统一估计、[G4896](research/sparse-root-scales-20261230/delayedlaplace78.md)的有限段积分和[G4912](research/sparse-root-scales-20261230/anglecontradiction78.md)的相位比较。形式验证只覆盖指定环节。
+4. 继续独立审查、多匹配分量及一般问题。研究特例时保留原假设。未证明的引理与有限检验均不能充当一般性结论。每轮更新中文 ctexbook、九个入口、计算源码与实测。
+
 ## 第七十七卷后的研究约定
 
 只在 G 盘本项目 `work/checkout` 的 `research/20261229-contracted-lines` 上工作。以 GitHub 为唯一持久化研究区，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。不合并，不重置，不清理，不改动其他项目、旧盘及迁移核验目录，保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。

@@ -1,5 +1,15 @@
 # 研究进展
 
+## 第七十八卷 · G4848–G4927
+
+- [G4848](./sparse-root-scales-20261230/sparsity78.md)至[G4871](./sparse-root-scales-20261230/auditweight78.md)对照高次与低次递推。靠近一个最小模根放大，求逆得到四次幂的微分方程，以非平方性和低次序列的极限相矛盾。
+- [G4872](./sparse-root-scales-20261230/exponents78.md)至[G4879](./sparse-root-scales-20261230/gaprate78.md)将固定次数的归一化有限性用于指数相同的项，得到两个整数行列式界。
+- [G4880](./sparse-root-scales-20261230/blocks78.md)至[G4897](./sparse-root-scales-20261230/rankcriterion78.md)对相对下降量分组。保留通过常数项时出现的修正列，并从消失区间推得逐组有理函数关系。
+- [G4898](./sparse-root-scales-20261230/toporder78.md)至[G4913](./sparse-root-scales-20261230/five78.md)先比较根的极阶，再用负实根与共轭相位处理同阶情形，给出至多五项的非有效有限性。
+- [G4914](./sparse-root-scales-20261230/complexproof78.md)至[G4927](./sparse-root-scales-20261230/nextgroups78.md)形式核验上升阶乘变换及局部角差，用两种精确计算检查二次极限的剩余根，列出六项时未处理的分组。
+
+[论文](./sparse-root-scales-20261230/book.pdf)与[单卷实测](./sparse-root-scales-20261230/replay.log)均已归档。尚无反例或一般证明。
+
 ## 第七十七卷 · G4768–G4847
 
 - G4768–G4783　从一元关系直接造出两个整平面多项式，用参数曲线排除多项式逆。另从开集同构和无极点条件得到[G4780](./adjacent-coefficients-20261230/classification77.md)及[G4782](./adjacent-coefficients-20261230/generator77.md)。

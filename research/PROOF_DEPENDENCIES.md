@@ -1,5 +1,14 @@
 # 命题依赖与证据边界
 
+## 第七十八卷的依赖
+
+1. [G4849](./sparse-root-scales-20261230/normalization78.md)、[G4850](./sparse-root-scales-20261230/twoexpressions78.md)的两个递推与前卷正序列给出[G4852](./sparse-root-scales-20261230/powerlimit78.md)至[G4854](./sparse-root-scales-20261230/abstractlimit78.md)。[G4855](./sparse-root-scales-20261230/exponentialsum78.md)至[G4864](./sparse-root-scales-20261230/residuetest78.md)独立构造非零整函数极限，二者在[G4865](./sparse-root-scales-20261230/sparsebound78.md)冲突。[G4867](./sparse-root-scales-20261230/inversetheorem78.md)形式化求逆和非平方性。
+2. 前卷 G4731 的固定首项有限性与[G4876](./sparse-root-scales-20261230/monomiallean78.md)的缩放判据用于[G4877](./sparse-root-scales-20261230/semigrouprank78.md)至[G4879](./sparse-root-scales-20261230/gaprate78.md)。这里参数 $c$ 也能变化。固定 $c$ 的有限性只够用于[G4872](./sparse-root-scales-20261230/exponents78.md)至[G4875](./sparse-root-scales-20261230/firstgap78.md)的支撑计数。
+3. [G4865](./sparse-root-scales-20261230/sparsebound78.md)和[G4875](./sparse-root-scales-20261230/firstgap78.md)或[G4879](./sparse-root-scales-20261230/gaprate78.md)给[G4880](./sparse-root-scales-20261230/blocks78.md)的分组。[G4883](./sparse-root-scales-20261230/tailblock78.md)的真实列关系、[G4888](./sparse-root-scales-20261230/frozen78.md)至[G4893](./sparse-root-scales-20261230/extracolumn78.md)的解析代表、[G4894](./sparse-root-scales-20261230/translated78.md)至[G4896](./sparse-root-scales-20261230/delayedlaplace78.md)的平移与整函数延拓合成[G4897](./sparse-root-scales-20261230/rankcriterion78.md)。
+4. [G4898](./sparse-root-scales-20261230/toporder78.md)至[G4904](./sparse-root-scales-20261230/smallcases78.md)处理至多两个正极限。三个正极限还需[G4905](./sparse-root-scales-20261230/extremelabels78.md)至[G4912](./sparse-root-scales-20261230/anglecontradiction78.md)的实际单项式向量、负实根和相位界，得到[G4913](./sparse-root-scales-20261230/five78.md)。[G4914](./sparse-root-scales-20261230/complexproof78.md)至[G4918](./sparse-root-scales-20261230/anglelean78.md)给出部分独立验证。[G4919](./sparse-root-scales-20261230/linearcover78.md)至[G4925](./sparse-root-scales-20261230/sixsparse78.md)是六项输入的后续研究，未用于五项结论。
+
+[G4913](./sparse-root-scales-20261230/five78.md)不以第七十七卷末尾的相邻三项短段论证为前提。一般猜想没有从这些条件推得。
+
 ## 第七十七卷 · 命题依赖与独立性
 
 | 结论 | 前提与依赖 |
