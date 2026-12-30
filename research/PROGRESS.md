@@ -1,5 +1,13 @@
 # 研究进展
 
+## 第八十卷 · G5008–5087
+
+- G5008–5018 逐行重算标号系数、有限长度、导数总驻点阶和一次模型的远支。[G5011](./ramification-traces-20261230/jointbound80.md)给 $7L/256$ 的下界，去掉单个权重的上限。
+- G5019–5043 区分同支与异支换底。[G5025](./ramification-traces-20261230/localformula80.md)用交数分段计算。[G5033](./ramification-traces-20261230/selfsign80.md)以法向微扰求自参数符号，[G5040](./ramification-traces-20261230/towerdisc80.md)用局部判别式复算。
+- G5044–5060 把一次模型的驻点、交数、切线和共轭导数放在一起。[G5058](./ramification-traces-20261230/manycoincidences80.md)给出参数对数下界，[G5059](./ramification-traces-20261230/zerogain80.md)另计零底点的消失阶。
+- G5061–5076 求偶次模型的无穷谱。[G5070](./ramification-traces-20261230/evencensus80.md)记录首次少计，[G5072](./ramification-traces-20261230/fullcount80.md)修正，[G5075](./ramification-traces-20261230/poleledger80.md)从导子复核。
+- G5077–5087 研究同尺度解的幂和以及外侧解的范数。[G5085](./ramification-traces-20261230/outerforced80.md)给出分量数的条件上界，[G5086](./ramification-traces-20261230/outeraudit80.md)独立计算六组矩阵的秩。
+
 ## 第七十九卷 · 从极限系数到有限覆盖
 
 1. [G4928](./shift-relations-20261230/twoangles79.md)至[G4941](./shift-relations-20261230/alternations79.md)研究相邻平移的行列式和方向的变号数。[G4942](./shift-relations-20261230/signproblem79.md)至[G4955](./shift-relations-20261230/twoconstant79.md)给出标号展开的同号估计及极限关系的两列排除。

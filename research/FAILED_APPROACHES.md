@@ -1,5 +1,12 @@
 # 失败方案与限制
 
+## 第八十卷保留的失误与限制
+
+- [G5070](./ramification-traces-20261230/evencensus80.md)起初在 $w/T$ 有非零极限与发散两类中合计，少了 $j$ 个解。[G5071](./ramification-traces-20261230/boundedroots80.md)在 $w$ 趋于非零常数、$X$ 与 $T^s$ 同阶处补足。检验符号时这些点都不分歧，故只查奇偶发现不了漏项。
+- [G5033](./ramification-traces-20261230/selfsign80.md)在同支一次参数上给正号。秩零处不能据此推出没有非平凡的偶置换。
+- [G5047](./ramification-traces-20261230/scalarbudget80.md)显示高交数可以只贡献很少分歧。直接用总交数估计不同参数对数缺少每对上界，[G5051](./ramification-traces-20261230/imagegroups80.md)另比较切线。
+- [G5079](./ramification-traces-20261230/clustertrace80.md)按整个中心取迹，[G5082](./ramification-traces-20261230/normouter80.md)按全部外侧解取积。只取一部分时需要另证精度及指数整性。[G5086](./ramification-traces-20261230/outeraudit80.md)的矩阵样本也没有给出实际搭档。
+
 ## 第七十九卷保留的失败方案
 
 - 仅对平移量的个数计数会漏掉同一阶的多个表示。[G4941](./shift-relations-20261230/alternations79.md)只处理最高次支集共线，[G4955](./shift-relations-20261230/twoconstant79.md)另用首项符号和下一阶偏差。

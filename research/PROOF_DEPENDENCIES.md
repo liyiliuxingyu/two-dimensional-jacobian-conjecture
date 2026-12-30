@@ -1,5 +1,19 @@
 # 命题依赖与证据边界
 
+## 第八十卷 · 手写推导的依赖
+
+| 目标 | 所用结果和条件 |
+|---|---|
+| [G5011](./ramification-traces-20261230/jointbound80.md) | [G5008](./ramification-traces-20261230/joint80.md)至[G5010](./ramification-traces-20261230/secant80.md)的偏序递推和逐行估计 |
+| [G5025](./ramification-traces-20261230/localformula80.md) | [G5019](./ramification-traces-20261230/localinput80.md)的光滑源和秩一条件、[G5021](./ramification-traces-20261230/selfbranch80.md)的自身解、[G5022](./ramification-traces-20261230/threezones80.md)至[G5024](./ramification-traces-20261230/highercontact80.md)的交数三段比较 |
+| [G5037](./ramification-traces-20261230/discsquare80.md) | [G5029](./ramification-traces-20261230/cyclicinput80.md)至[G5033](./ramification-traces-20261230/selfsign80.md)的循环商局部符号、[G5035](./ramification-traces-20261230/manyaxes80.md)至[G5036](./ramification-traces-20261230/paritycurve80.md)的多轴条件与导子，另见[G5040](./ramification-traces-20261230/towerdisc80.md) |
+| [G5047](./ramification-traces-20261230/scalarbudget80.md) | [G5015](./ramification-traces-20261230/stationary80.md)、[G5025](./ramification-traces-20261230/localformula80.md)、[G5043](./ramification-traces-20261230/fullram80.md)和[G5045](./ramification-traces-20261230/deltatotal80.md)，亏格单分量写法另用第七十九卷 G5002 |
+| [G5058](./ramification-traces-20261230/manycoincidences80.md) | [G5051](./ramification-traces-20261230/imagegroups80.md)的切线差商、[G5052](./ramification-traces-20261230/fourwronskian80.md)至[G5056](./ramification-traces-20261230/stationarytail80.md)的四个共轭、[G5057](./ramification-traces-20261230/clustercount80.md)的计数，不依赖伴随不可约性 |
+| [G5072](./ramification-traces-20261230/fullcount80.md) | [G5061](./ramification-traces-20261230/evensetup80.md)至[G5069](./ramification-traces-20261230/thirdcenter80.md)、[G5071](./ramification-traces-20261230/boundedroots80.md)及第七十九卷的总次数与折叠，另以[G5075](./ramification-traces-20261230/poleledger80.md)核算 |
+| [G5085](./ramification-traces-20261230/outerforced80.md) | [G5077](./ramification-traces-20261230/nogiant80.md)的附加条件，[G5078](./ramification-traces-20261230/evensimpletrace80.md)至[G5081](./ramification-traces-20261230/allmiddle80.md)的整组幂和，[G5082](./ramification-traces-20261230/normouter80.md)至[G5084](./ramification-traces-20261230/sqrtvisible80.md)的范数及两条零线 |
+
+Lean 核对局部代数及不等式，程序样本的范围见[G5086](./ramification-traces-20261230/outeraudit80.md)等章。几何论证仍待独立复核。
+
 ## 第七十九卷的条件依赖
 
 | 目标 | 依赖与额外条件 |

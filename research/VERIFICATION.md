@@ -1,5 +1,30 @@
 # 验证记录 · 2026-12-14
 
+## 第八十卷的复算
+
+在仓库根用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 与配套 Mathlib，启用断言执行 `python -B research/ramification-traces-20261230/verify.py` 和 `python -B research/ramification-traces-20261230/replay80.py`。两次均以零退出，六份精确程序和六份 Lean 文件合计 59 条命题的输出与记录一致。几何证明的边界见[G5087](./ramification-traces-20261230/auditnext80.md)。
+
+按 UTF-8 和 LF 计，[整卷验证](./ramification-traces-20261230/verify.log)的 SHA-256 为 `e692b00e50b197eda264a7ca29ccb9ef32c1edb72d4b07c71bc627999e1006e0`，[单卷重放](./ramification-traces-20261230/replay.log)的 SHA-256 为 `1e076fb1768cdcd3d36b34751339bedfcdb7b21a02d1bcc5e1aa00f16e3d51ba`。
+
+| 源文件 | 输出 | 检查范围 |
+|---|---|---|
+| [JointLoss.lean](./ramification-traces-20261230/JointLoss.lean) | [jointlosslean.log](./ramification-traces-20261230/jointlosslean.log) | 混合项估计，7 条 |
+| [labeltest80.py](./ramification-traces-20261230/labeltest80.py) | [labeltest.log](./ramification-traces-20261230/labeltest.log) | 标号递推与样本 |
+| [ContactIndex.lean](./ramification-traces-20261230/ContactIndex.lean) | [contactindexlean.log](./ramification-traces-20261230/contactindexlean.log) | 交数比较及奇偶，11 条 |
+| [contact80.py](./ramification-traces-20261230/contact80.py) | [contact.log](./ramification-traces-20261230/contact.log) | 换底的分段公式 |
+| [AxialSign.lean](./ramification-traces-20261230/AxialSign.lean) | [axialsignlean.log](./ramification-traces-20261230/axialsignlean.log) | 自参数与轴的符号，7 条 |
+| [axial80.py](./ramification-traces-20261230/axial80.py) | [axial.log](./ramification-traces-20261230/axial.log) | 商点和置换符号样本 |
+| [Coincidence.lean](./ramification-traces-20261230/Coincidence.lean) | [coincidencelean.log](./ramification-traces-20261230/coincidencelean.log) | 同像参数计数与不等式，13 条 |
+| [wronskian80.py](./ramification-traces-20261230/wronskian80.py) | [wronskian.log](./ramification-traces-20261230/wronskian.log) | 共轭微分与消失阶 |
+| [evenpoints80.py](./ramification-traces-20261230/evenpoints80.py) | [evenpoints.log](./ramification-traces-20261230/evenpoints.log) | 三个尺度的方程和次数 |
+| [EvenFibers.lean](./ramification-traces-20261230/EvenFibers.lean) | [evenfiberslean.log](./ramification-traces-20261230/evenfiberslean.log) | 无穷点、分歧及导子计数，10 条 |
+| [OuterFactor.lean](./ramification-traces-20261230/OuterFactor.lean) | [outerfactorlean.log](./ramification-traces-20261230/outerfactorlean.log) | 迹、范数和重数中的局部推断，11 条 |
+| [outercheck80.py](./ramification-traces-20261230/outercheck80.py) | [outercheck.log](./ramification-traces-20261230/outercheck.log) | 负次系数矩阵的秩 |
+
+[中文论文](./ramification-traces-20261230/book.pdf)由 XeLaTeX 三遍编译，终遍无警告、缺字或空页。核对 86 页、80 章和 160 节的位置，并抽看十二页。PDF SHA-256 为 `b26b7f24787f624fa20f371ca7905af443a6c2f400c80184d8bc1f7a3a3bb43d`。
+
+[previous.expected](./ramification-traces-20261230/previous.expected)对应第 10–79 卷默认链。上述单卷重放未加 `--previous`，各段历史实测独立记录。
+
 ## 第七十九卷的复算
 
 在仓库根用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 与配套 Mathlib，开启断言运行 `python -B research/shift-relations-20261230/verify.py` 及 `python -B research/shift-relations-20261230/replay79.py`。二者以零退出，六份精确脚本和七份 Lean 文件共 71 条命题与记录一致。局部验证的边界见[G5005](./shift-relations-20261230/checkingtrace79.md)、[G5006](./shift-relations-20261230/auditpoints79.md)。

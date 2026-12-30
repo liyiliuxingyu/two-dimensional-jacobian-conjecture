@@ -1,5 +1,15 @@
 # 续研记录
 
+## 第八十卷末的状态
+
+没有得到适用于所有潜在反例的证明，也没有找到常雅可比的真实反例。[G5087](./ramification-traces-20261230/auditnext80.md)汇总条件结论。[G5011](./ramification-traces-20261230/jointbound80.md)改进混合系数界，剩余稀疏配置仍需处理。
+
+- [G5025](./ramification-traces-20261230/localformula80.md)和[G5037](./ramification-traces-20261230/discsquare80.md)分别给出局部分歧量和多轴判别式平方类。秩零处只有符号时不能恢复各循环长度。
+- 在一次模型上，[G5047](./ramification-traces-20261230/scalarbudget80.md)计算伴随亏格，[G5058](./ramification-traces-20261230/manycoincidences80.md)证明若存在次数无界的实例，则同像参数对数 $H$ 满足 $\liminf H/q^2\ge(3-2\sqrt2)/2$。一个像点可以贡献许多对。
+- 在偶次模型上，[G5072](./ramification-traces-20261230/fullcount80.md)计满 $d-2$ 个普通解。[G5085](./ramification-traces-20261230/outerforced80.md)要求 $z\ge 2j-1,\ \gcd(j+z,5j-2)=1$，此时分量数至多为 $\gcd(t,4N)$。
+
+上述手写论证尚待独立复核。[论文](./ramification-traces-20261230/book.pdf)与[验证日志](./ramification-traces-20261230/verify.log)分别保存几何推导和程序实际核对的部分。
+
 ## 第七十九卷 · G4928–5007
 
 开放。没有得到一般证明或实际反例。[论文](./shift-relations-20261230/book.pdf)及[结论](./shift-relations-20261230/overview79.md)随 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 保存。

@@ -1,5 +1,14 @@
 # 二维雅可比猜想研究
 
+## 第八十卷后的工作约定
+
+在 G 盘本项目 `work/checkout` 和 `research/20261229-contracted-lines` 分支接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 和全部既有成果。不得擅自合并、重置、清理，勿触碰旧盘、其他项目与迁移核验目录。
+
+1. 比对本地提交、远端和历史重放，读[G5087](research/ramification-traces-20261230/auditnext80.md)、[G5070](research/ramification-traces-20261230/evencensus80.md)及[当前任务](research/NEXT_TASK.md)。从 G5088 或其后最新已核实断点继续。
+2. 在仓库根以启用断言的 Python 运行 `python -B research/ramification-traces-20261230/replay80.py`。加 `--previous` 才先跑第 10–79 卷默认历史链。逐项核对 Lean 依赖、输出和摘要。可选穷举另记。
+3. 复核[G5025](research/ramification-traces-20261230/localformula80.md)、[G5033](research/ramification-traces-20261230/selfsign80.md)和[G5040](research/ramification-traces-20261230/towerdisc80.md)时写明秩、局部商及参数次数。复核[G5058](research/ramification-traces-20261230/manycoincidences80.md)和[G5085](research/ramification-traces-20261230/outerforced80.md)时区分一次与偶次模型，特别注意有界底点、重中心、取迹前的整组性和乘积误差。
+4. 每轮保留独立审查、多个匹配分量及一般路线，保存中文 ctexbook、九个入口、推导、代码、验证和失败记录。不得用条件式、有限样本或局部形式化宣称解决猜想。
+
 ## 第七十九卷后的续研约定
 
 只在 G 盘本项目的 `work/checkout` 和 `research/20261229-contracted-lines` 上工作，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留 `research/contracted-lines-20261229/PAUSE.md` 未跟踪状态和全部既有成果。禁止擅自合并、重置、清理或使用旧盘、其他项目及迁移核验目录。

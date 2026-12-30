@@ -1,5 +1,13 @@
 # 下一轮起点
 
+## 第八十卷后从 G5088 接续
+
+核对当前分支、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 及历史实测。只用 G 盘本项目已有工作区，保留暂停记录。先看[G5087](./ramification-traces-20261230/auditnext80.md)、[G5070](./ramification-traces-20261230/evencensus80.md)、[G5072](./ramification-traces-20261230/fullcount80.md)和[G5085](./ramification-traces-20261230/outerforced80.md)。
+
+1. 独立复核[G5032](./ramification-traces-20261230/cyclicnormal80.md)的商作用、[G5040](./ramification-traces-20261230/towerdisc80.md)的局部代数及[G5050](./ramification-traces-20261230/localdrop80.md)在两个投影同时分歧时的交长。重算[G5079](./ramification-traces-20261230/clustertrace80.md)、[G5082](./ramification-traces-20261230/normouter80.md)的精度，记录每处整组性。
+2. 研究部分外侧循环的范数和幂和，检验幂次在参数换底前后何时为整数。分别处理重中心、多个外侧循环及较小 $z$。
+3. 探索把[G5051](./ramification-traces-20261230/imagegroups80.md)的切线比较转到多轴情形，另保留稀疏多组问题及不假设二次坐标的一般路线。区分形式验证、有限计算、手写条件证明与仍待证的猜想。
+
 ## 第七十九卷后从 G5008 接续
 
 核对分支、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 和历史实测。读[G5007](./shift-relations-20261230/overview79.md)、[G5006](./shift-relations-20261230/auditpoints79.md)、[G4956](./shift-relations-20261230/quadraticagain79.md)、[G4983](./shift-relations-20261230/fiberdegree79.md)、[G5002](./shift-relations-20261230/onecomponent79.md)。沿用本项目 G 盘工作区，保留未跟踪的暂停记录。

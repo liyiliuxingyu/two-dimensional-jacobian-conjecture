@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第八十卷 · 临界像的分歧与同像参数
+
+**一般二维雅可比猜想仍未解决。** [中文论文](research/ramification-traces-20261230/book.pdf)共 86 页，覆盖 G5008–5087。[G5087](research/ramification-traces-20261230/auditnext80.md)给出阅读顺序和复核起点。沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。
+
+- 怎样从相交的两条像支求分歧？[G5025](research/ramification-traces-20261230/localformula80.md)给光滑源秩一处的分段式。[G5037](research/ramification-traces-20261230/discsquare80.md)用多条轴像的导子、参数判别式和其他像方程求剩余置换的符号。
+- 在二次模型的一次首系数分支，[G5047](research/ramification-traces-20261230/scalarbudget80.md)给伴随亏格公式。[G5058](research/ramification-traces-20261230/manycoincidences80.md)给不同参数同像的无序对数随次数增长的二次下界。
+- 偶次分支的无穷纤维需要三种尺度。[G5072](research/ramification-traces-20261230/fullcount80.md)补回 $j$ 个有界底点。[G5085](research/ramification-traces-20261230/outerforced80.md)在额外次数条件下证明每个伴随分量必须含外侧解。
+
+这些几何推导仍须独立复核。[整卷实测](research/ramification-traces-20261230/verify.log)与[单卷重放](research/ramification-traces-20261230/replay.log)覆盖六份精确计算程序和 59 条 Lean 命题。
+
 ## 第七十九卷 · 二次坐标与伴随曲线
 
 **二维雅可比猜想仍未解决。** [中文论文](research/shift-relations-20261230/book.pdf) · [排版源文件](research/shift-relations-20261230/book.tex) · [本卷结论](research/shift-relations-20261230/overview79.md) · [验证范围](research/VERIFICATION.md) · [续研入口](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。
