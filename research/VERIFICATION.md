@@ -1,5 +1,9 @@
 # 验证记录 · 2026-12-14
 
+## 第 10–73 卷默认历史链 · 实测完成
+
+在仓库根执行 `python -B research/digit-edges-20261230/replay73.py --previous`，进程以零退出。[实际输出](./punctured-graphs-20261230/previous.log)与[下一卷所需的预期文本](./punctured-graphs-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `6db1af073ae0b13b9c47a3bb5a659878ad091391fdfb4626f275e7adbb9c57fa`。另核对输出中各文件的摘要。仅默认历史链，未另行运行可选穷举。
+
 ## 第七十六卷 · 整卷实测与报告更正
 
 环境为 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 与配套 Mathlib。仓库根启用断言执行 `python -B research/odd-obstructions-20261230/verify.py` 及 `python -B research/odd-obstructions-20261230/replay76.py`。更正[TopSupport.lean](./odd-obstructions-20261230/TopSupport.lean)中重复打印的定理名后，两次都以零退出。十个程序、七份 Lean 源码共 73 条局部定理的输出完全匹配。UTF-8、LF 下的 SHA-256 为[整卷实测](./odd-obstructions-20261230/verify.log) `b1bc1de071959044f6280ed5bd13ff7d134b6bb747e43616bd3c9b227265c0fe` 和[单卷重放](./odd-obstructions-20261230/replay.log) `775f8e929696cb691e6acd5a08635217fc862b6b459fc3ad7b2e01b19005704f`。
