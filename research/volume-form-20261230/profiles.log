@@ -1,0 +1,2 @@
+M=2..7 v=2..11 profiles, mixed, jL>=v, interior, zero [125720, 125510, 113939, 65154, 210]
+M=3 v=2..5 half-integer endpoint tests, tight (135261, 907)
