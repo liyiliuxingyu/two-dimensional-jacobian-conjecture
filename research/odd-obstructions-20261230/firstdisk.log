@@ -1,0 +1,7 @@
+OK elimination, normalization, two exact shifts
+OK char 2 split, collapse, two solutions and homogeneous limit
+OK two exceptional coefficients incompatible with the top equation
+q 8 triples passing interval only 12
+q 16 triples passing interval only 29
+q 24 triples passing interval only 47
+q 32 triples passing interval only 64
