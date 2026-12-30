@@ -1,0 +1,12 @@
+'ParameterShift.leftBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParameterShift.rightBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParameterShift.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParameterShift.ratioAtZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParameterShift.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParameterShift.transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParameterShift.derivativeStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParameterShift.oddFactorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParameterShift.binaryCounter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParameterShift.integralRatios' does not depend on any axioms
+'ParameterShift.unitSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParameterShift.distinct' does not depend on any axioms
