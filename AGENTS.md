@@ -1,5 +1,14 @@
 # 二维雅可比猜想研究
 
+## 第七十卷后的接续指令
+
+固定使用本项目 G 盘 `work/checkout` 中的 `research/20261229-contracted-lines` 分支。GitHub 仓库为唯一持久化研究区，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，不合并。保留全部历史、未提交改动及未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不操作旧盘、其他项目或迁移参照。
+
+1. 核对分支、远端、PR 和在运行的核验进程。阅读[验证记录](research/VERIFICATION.md)、[接续任务](research/NEXT_TASK.md)和[G4287](research/axis-contact-20261230/summary70.md)，从 G4288 开始。避免重复重放。
+2. 在仓库根运行 `python -B research/axis-contact-20261230/replay70.py`。需要 python-flint 与 Lean 环境。加 `--previous` 先重放第 10–69 卷的默认链，区分预期文本、单卷实测与递归实测。
+3. [G4247](research/axis-contact-20261230/table70.md)和[G4258](research/axis-contact-20261230/forksummary70.md)限于指定临界点和光滑真轴。[G4241](research/axis-contact-20261230/lift70.md)的延拓允许调整轴的高阶项。[G4272](research/axis-contact-20261230/support70.md)重新列出另一条路线的条件，[G4287](research/axis-contact-20261230/summary70.md)的五次下界需要多条支撑。严禁省略这些量词。
+4. 同时推进独立复核、几何分量与一般理论。保留失败记录，更新[中文论文](research/axis-contact-20261230/book.pdf)的续卷、源码、实测和各研究入口。分开记录条件推导、有限检查、局部形式化和未证结论，不得使用证明占位或未证公理。
+
 ## 第六十九卷后的接续指令
 
 仅使用本项目 G 盘的 `work/checkout` 和 `research/20261229-contracted-lines` 分支。以 GitHub 仓库为唯一持久化研究区，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，不合并。保留原始历史及未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不操作其他项目、旧盘或迁移参照。

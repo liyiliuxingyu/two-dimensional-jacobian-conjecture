@@ -1,5 +1,16 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第七十卷 · 真轴接触与分母多支撑
+
+**二维雅可比猜想尚未解决。** 本卷整理了两类退化临界点的计算与对合分母的几何约束。[中文 ctexbook 论文](research/axis-contact-20261230/book.pdf)与[排版源](research/axis-contact-20261230/book.tex)收录 G4208–4287。主要结论仍须独立复核。
+
+- [G4217](research/axis-contact-20261230/degree70.md)用不同的行列式算法复核上一卷的四个结果式恒等式，说明了取点数如何覆盖次数界。上一卷末端正性证书仍单独列为复核任务。
+- 在光滑曲面上，设 $dV\wedge dU$ 沿一条光滑曲线有给定重数。[G4247](research/axis-contact-20261230/table70.md)与[G4258](research/axis-contact-20261230/forksummary70.md)列出 $V=X^2+Y^s$ 或 $V=YX^2+Y^r$ 时轴上导数之比出现极点的必要条件。[G4253](research/axis-contact-20261230/obstruction70.md)展示了首项可行而高阶无法满足的例子。
+- [G4260](research/axis-contact-20261230/triangular70.md)至[G4266](research/axis-contact-20261230/regularity70.md)把末端图的积分和正则性化为多项式余式与整除。[G4271](research/axis-contact-20261230/separation70.md)只分离了部分奇数次数参数的两组根。
+- 在[G4272](research/axis-contact-20261230/support70.md)的单分歧短截面、一根、非一次解条件下，[G4287](research/axis-contact-20261230/summary70.md)给出多条分母支撑的总次数至少五的手写证明候选。单条四次曲线仍是未决情形。
+
+从仓库根运行 `python -B research/axis-contact-20261230/replay70.py`。本卷有 11 份精确程序和 45 条 Lean 局部定理。参看[命题依赖](research/PROOF_DEPENDENCIES.md)、[验证记录](research/VERIFICATION.md)、[后续任务](research/NEXT_TASK.md)与 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。
+
 ## 第六十九卷 · 混合三次与真轴接触阶
 
 **二维雅可比猜想尚未解决。** 仓库保存了一份带计算证书的条件证明候选。给定次数比 $p:q$、域次数 $2p<N<3p$，在第 66 卷判别式关于低次目标一次的几何归约下，[G4188](research/mixed-cubic-20261230/cubicclaim69.md)排除 $q=3$。在这个范围内，尚余奇数 $q\ge5$。更高判别式次数及其他域次数仍须独立研究。

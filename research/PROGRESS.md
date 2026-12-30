@@ -1,5 +1,14 @@
 # 研究进展
 
+## 第七十卷 · 2026 年 12 月 30 日（UTC） · G4208–4287
+
+- [G4209](./axis-contact-20261230/directbracket70.md)至[G4217](./axis-contact-20261230/degree70.md)从仿射向量场重新算出齐次系数，改用差商行列式和逐点的多项式 Sylvester 矩阵。四个恒等式的 $h$ 次数界分别是 83、100、111、128。[G4218](./axis-contact-20261230/cones70.md)至[G4223](./axis-contact-20261230/exception70.md)回查循环覆盖上的二次项、原平面边界与中间层计数。
+- [G4224](./axis-contact-20261230/germ70.md)至[G4247](./axis-contact-20261230/table70.md)按权分解 $X^2+Y^s$ 的微分算子。三项递推的配对权控制首方向，逐阶可解性取决于轴允许调整的位置。[G4248](./axis-contact-20261230/fork70.md)至[G4259](./axis-contact-20261230/diagonal70.md)换成带一次因子的模型，分离奇偶次约束，并给出高阶障碍。
+- [G4260](./axis-contact-20261230/triangular70.md)至[G4266](./axis-contact-20261230/regularity70.md)从 $Q$ 的最高次直接求余式，并检查 Laurent 展开中的极部。[G4267](./axis-contact-20261230/odddegree70.md)至[G4271](./axis-contact-20261230/separation70.md)在一般奇数 $q\ge5$ 下求前 $q$ 层中两组矩阵的行列式。
+- [G4273](./axis-contact-20261230/partitions70.md)至[G4275](./axis-contact-20261230/missingdiagonal70.md)分析一次与二次支撑。[G4276](./axis-contact-20261230/linearandcubic70.md)至[G4286](./axis-contact-20261230/lastsign70.md)处理一次加三次，先限制环面临界值，再由唯一漏点和第三张图的函数次数产生矛盾。[G4287](./axis-contact-20261230/summary70.md)保留适用范围及待核验位置。
+
+已保存[论文](./axis-contact-20261230/book.pdf)、[排版生成程序](./axis-contact-20261230/make_chapters.py)、[核验程序](./axis-contact-20261230/verify.py)与[重放入口](./axis-contact-20261230/replay70.py)，并保留此前文档及分支历史。
+
 ## 第六十九卷 · 2026-12-30（UTC）
 
 1. [G4128](./mixed-cubic-20261230/boundary69.md)–[G4145](./mixed-cubic-20261230/remaining69.md)重建上卷两个消元式和两个递推区间。混合型保留低次目标的横向一次项，按奇偶拆分后排除一般余一类。

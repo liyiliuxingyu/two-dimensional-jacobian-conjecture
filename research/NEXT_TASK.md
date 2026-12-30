@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 第七十卷后的起点 · G4288
+
+先核对 `research/20261229-contracted-lines`、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、未跟踪的暂停记录及在运行的重放进程，再读[G4287](./axis-contact-20261230/summary70.md)与[核验记录](VERIFICATION.md)。沿用工作区与已有改动，保持原始归档只读。
+
+1. **独立审查。** 从[G4277](./axis-contact-20261230/cubicslope70.md)的偏导和[G4278](./axis-contact-20261230/criticalvalues70.md)的临界值开始，重建[G4283](./axis-contact-20261230/onepoint70.md)的唯一漏点、[G4285](./axis-contact-20261230/smallpair70.md)的正则函数极部与[G4286](./axis-contact-20261230/lastsign70.md)的总次数。另查[G4236](./axis-contact-20261230/modulus70.md)、[G4240](./axis-contact-20261230/separate70.md)、[G4250](./axis-contact-20261230/oddfork70.md)、[G4266](./axis-contact-20261230/regularity70.md)和[G4271](./axis-contact-20261230/separation70.md)。把局部公式、几何前提和全局结论分开。
+2. **多分量。** 从 [G4039](./conjugate-axis-20261230/smallroot67.md) 至 [G4042](./conjugate-axis-20261230/cubicminus67.md) 的根接触计算单条四次支撑，明确 [G4096](./punctured-chart-20261230/summary68.md) 所排除的坐标形。对多支撑列出总次数五的分拆，保留不平行、多个匹配分量、两个根与高次伴随情形。
+3. **一般路线。** 按[G4247](./axis-contact-20261230/table70.md)、[G4258](./axis-contact-20261230/forksummary70.md)检查末端图 $C'$ 的各零点，利用[G4260](./axis-contact-20261230/triangular70.md)的全局余式复核高阶相容性。研究[G4270](./axis-contact-20261230/latesystem70.md)的共同零点和整指数例外，另行审查其他判别式次数。
+4. 从仓库根用 `python -B research/axis-contact-20261230/replay70.py` 重放本卷。加 `--previous` 会先重放第 10–69 卷的默认链，勿与已有进程重复。续写中文 ctexbook、源码、日志、依赖与未决问题，保留本分支和未合并 PR。
+
 ## 从 G4208 开始 · 三次复核、退化临界点与多分量
 
 先核对当前提交、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、未跟踪的暂停文件、[验证记录](VERIFICATION.md)和正在运行的进程。阅读[G4207](./mixed-cubic-20261230/handoff69.md)、[G4188](./mixed-cubic-20261230/cubicclaim69.md)与[G4201](./mixed-cubic-20261230/globalpole69.md)。沿用已启动的递归重放，保留所有历史。

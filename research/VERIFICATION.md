@@ -1,5 +1,31 @@
 # 验证记录 · 2026-12-14
 
+## 第七十卷 · 单卷实测
+
+使用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 和配套 Mathlib。保持 Python 断言开启。在仓库根依次运行 `python -B research/axis-contact-20261230/verify.py` 和 `python -B research/axis-contact-20261230/replay70.py`，分别以零退出。[核验程序](./axis-contact-20261230/verify.py)比较 11 份精确脚本、4 份 Lean 源码及 45 条局部定理的公理报告。按 UTF-8 和 LF 计算，[首轮输出](./axis-contact-20261230/verify.log)的 SHA-256 为 `6730d076b75377c7cfddabf70a6c7104e69ae2e4ac856b16c1e5a7f6e676ffa3`，[第二轮输出](./axis-contact-20261230/replay.log)为 `838fa802e9ce405c10f1b8e52798caaed0723d592964208686aa1bd9d98af4a6`。
+
+| 源码 | 实测 | 范围 |
+|---|---|---|
+| [flow70.py](./axis-contact-20261230/flow70.py) | [flow.log](./axis-contact-20261230/flow.log) | 54 个有理函数恒等式 |
+| [bracket70.py](./axis-contact-20261230/bracket70.py) | [bracket.log](./axis-contact-20261230/bracket.log) | 按两组偏导重算至第七层 |
+| [wedge70.py](./axis-contact-20261230/wedge70.py) | [wedge.log](./axis-contact-20261230/wedge.log) | 逐项乘回差商与 135 个四阶子式 |
+| [sylvester70.py](./axis-contact-20261230/sylvester70.py) | [sylvester.log](./axis-contact-20261230/sylvester.log) | 四个固定次数结果式，合计 426 次完整的多项式比较 |
+| [QuadraticFlow.lean](./axis-contact-20261230/QuadraticFlow.lean) | [quadraticflowlean.log](./axis-contact-20261230/quadraticflowlean.log) | 仿射递推和次数界，11 条 |
+| [power70.py](./axis-contact-20261230/power70.py) | [power.log](./axis-contact-20261230/power.log) | 低接触与高接触的首项检验 |
+| [equal70.py](./axis-contact-20261230/equal70.py) | [equal.log](./axis-contact-20261230/equal.log) | 325 个等权条件多项式 |
+| [WeightedContact.lean](./axis-contact-20261230/WeightedContact.lean) | [weightedcontactlean.log](./axis-contact-20261230/weightedcontactlean.log) | 加权首项、整除与导数，11 条 |
+| [lift70.py](./axis-contact-20261230/lift70.py) | [lift.log](./axis-contact-20261230/lift.log) | 导数互素、自由位置与第二项 |
+| [fork70.py](./axis-contact-20261230/fork70.py) | [fork.log](./axis-contact-20261230/fork.log) | 2000 对权次矩阵、奇偶缺项与高阶障碍 |
+| [ForkOrders.lean](./axis-contact-20261230/ForkOrders.lean) | [forkorderslean.log](./axis-contact-20261230/forkorderslean.log) | 整除、极点和三次关系，12 条 |
+| [normal70.py](./axis-contact-20261230/normal70.py) | [normal.log](./axis-contact-20261230/normal.log) | 多项式余式与配方检验 288 例 |
+| [shifted70.py](./axis-contact-20261230/shifted70.py) | [shifted.log](./axis-contact-20261230/shifted.log) | 两组行列式及 424 组非整指数抽查 |
+| [support70.py](./axis-contact-20261230/support70.py) | [support.log](./axis-contact-20261230/support.log) | 两条二次支撑的结果式、外积、次数及整数指数 |
+| [FourSupports.lean](./axis-contact-20261230/FourSupports.lean) | [foursupportslean.log](./axis-contact-20261230/foursupportslean.log) | 四次分拆的局部等式，11 条 |
+
+[论文](./axis-contact-20261230/book.pdf)以 XeLaTeX 编译三次，末两次 86 页。核对 80 章与 160 个小节在各页的编号，抽看七页。最终无缺字、排版警告或空白页。PDF 的 SHA-256 为 `c0a68735cc5bf3f1e4fa28c4c83fb0bd458807bc71a11ef3a8a35d7502d9b9ac`。
+
+[previous.expected](./axis-contact-20261230/previous.expected)是加 `--previous` 时第 10–69 卷默认递归链的预期结果。以上单卷实测未加该开关。第 10–66 卷默认链实测已入库，第 10–67 卷重放仍在运行。有限抽查、单卷重放和 Lean 局部定理均未验证完整几何证明。
+
 ## 第 10–66 卷默认历史链 · 实测完成
 
 在仓库根执行 `python -B research/volume-form-20261230/replay66.py --previous`，进程以零退出。[实际输出](./conjugate-axis-20261230/previous.log)与[下一卷所需的预期文本](./conjugate-axis-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `f7183875e2fd08d73e0ba9632d4fba31338d8af6a6be246e3fb4ea243b160742`。另核对输出中各文件的摘要。本轮只运行默认链，不含可选扩展穷举。
