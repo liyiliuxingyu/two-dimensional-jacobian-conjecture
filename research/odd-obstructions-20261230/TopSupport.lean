@@ -25,7 +25,7 @@ theorem secondFail (h N : K) (h0 : (1-2*N)*h^2+6*h+3=0)
 theorem positive (N j : ℤ) (hj : 1≤j) :
     3*((N+j-1)^2+6*j-3)≠0 := by nlinarith [sq_nonneg (N+j-1)]
 
-theorem positive' (N : ℤ) (hN : 3≤N) : 6*(N+1)≠0 := by omega
+theorem lastPositive (N : ℤ) (hN : 3≤N) : 6*(N+1)≠0 := by omega
 
 theorem deficit (N i j r : ℤ) (hi : i≤N) (hj : j≤N)
     (he : i+j=N+r) : r≤i ∧ r≤j ∧ (N-i)+(N-j)=N-r := by omega
@@ -60,7 +60,7 @@ theorem adjacent (d a b m : ℤ) (hd : 1≤d) (ha : m=d*a)
 #print axioms firstFail
 #print axioms secondFail
 #print axioms positive
-#print axioms positive
+#print axioms lastPositive
 #print axioms deficit
 #print axioms support
 #print axioms descent

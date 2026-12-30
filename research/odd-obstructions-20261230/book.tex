@@ -1,0 +1,177 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 一元必要方程的系数限制},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}一元必要方程的系数限制}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第七十六卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}一元必要方程的系数限制\par}
+\vspace{4mm}
+{\Large 从两端递推到三项式的支撑\hfill\small G4688--G4767\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 在上一卷单支撑、一个匹配根的负方向分支中，行列式归约留下一个复系数多项式方程。写 $P=-p/4,\ Z=wB^2/4,\ \theta=w\,d/dw$，它成为
+\[
+       (1-\theta)P^2+6ZP+3Z^2-P-3Z+3cw=0 .
+\]
+\noindent\textbf{两端的约束。}
+给定 $B$，最高次项处只有两个选择，之后每个正次系数由递推唯一确定。最低次端的一串系数来自严格对数凸的正有理数列。比较重叠位置可排除全部二项式，并限制三项式的指数差。
+
+\medskip
+\noindent\textbf{实参数和整数。}
+三项式的一个分支需要任意长的递推。本卷把递推精确插值到有界区间，用整数端点包围整段斜率。对指定的小次数，另用带权矩阵把剩余域的满列秩传回特征零。
+
+\medskip
+\noindent\textbf{所得范围。}
+在 $B(0)=0,\ P(0)=1,\ c\ne0,\ \deg P=2\deg B+1$ 的条件下，G4763 给出 $\deg B\ge8$，且若 $B$ 只有三项，最高两项必须相邻。其他支撑及曲面上的上游条件仍须研究。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 30 日（UTC）}\par
+\smallskip
+\noindent 本卷有十份精确计算程序、七份 Lean 文件及 73 条形式命题。计算机辅助论证与手写归约仍有独立复核任务。二维雅可比猜想尚未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　平移与首个二进尺度}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\JCvolumeSection{二　无共振递推与连续区间}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\JCvolumeSection{三　二项式的两端赋值}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\JCvolumeSection{四　对数凸性和三种间距}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\JCvolumeSection{五　间距三的正性证书}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\input{part40}
+\JCvolumeSection{六　带权消元与有限性}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\JCvolumeSection{七　全系数矩阵的核验}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\JCvolumeSection{八　间距二的差分方程}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\JCvolumeSection{九　区间归纳和两个延长项}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\input{part64}
+\input{part65}
+\input{part66}
+\JCvolumeSection{十　实轴符号与剩余方程}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{按结论回读}
+G4688 说明整除如何恢复，G4694 分类第一个二进尺度上的剩余多项式。G4700 把指数差的半群与低次系数相连。G4712 和 G4722 给出排除二项式的两种证明。
+
+G4714 至 G4715 推出严格对数凸性，G4728 说明相应的 Lean 定理。三项式最高指数差至少为三时，用 G4716 和 G4727。间距为二时，G4740 至 G4749 的差分比较、G4750 至 G4752 的延长递推、G4753 的有限域检验与 G4755 至 G4761 的实性判据合用。
+
+G4730 以零阶排除缩放边界。G4731 得到每个固定次数的有限性。G4735 区分两种从有限域回到特征零的理由，G4736 至 G4739 给出两份全系数矩阵证书。
+
+完整的支撑结论汇总于 G4763。G4764 回查几何输入的适用范围。G4765 至 G4767 留下三项式的最后一种间距及其他研究入口。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行本目录下的 \texttt{replay76.py}。加 \texttt{--previous} 会先重放第 10 至 75 卷默认链。已实测的范围见 \texttt{research/VERIFICATION.md}。
+
+本卷目录为 \texttt{research/odd-obstructions-20261230/}。先运行 \texttt{make\_chapters.py} 生成各章文件，再以 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

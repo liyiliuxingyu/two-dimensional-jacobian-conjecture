@@ -2,7 +2,7 @@
 'TopSupport.firstFail' depends on axioms: [propext, Quot.sound]
 'TopSupport.secondFail' depends on axioms: [propext, Quot.sound]
 'TopSupport.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
-'TopSupport.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopSupport.lastPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TopSupport.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TopSupport.support' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TopSupport.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
