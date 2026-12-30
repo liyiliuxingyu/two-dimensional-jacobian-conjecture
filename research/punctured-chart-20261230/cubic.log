@@ -1,0 +1,3 @@
+Jac(V,E): Q*A^3 forces g1=0; A at Q=0 then forces delta=0
+Jac(V,D): residual coefficients Q^(5,4,1,0) = [(3*a**2 - 6*a - 5)/5, 2*h*(4*a - 3)/5, 3*c**2 - 4*g*h, -4*(4*alpha + c*g)]
+h=0, c=0 forces alpha=0

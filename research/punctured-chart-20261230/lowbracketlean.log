@@ -1,0 +1,8 @@
+'LowBracket.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LowBracket.fourthTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LowBracket.firstTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LowBracket.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LowBracket.sumIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LowBracket.differenceIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LowBracket.oddBracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LowBracket.evenBracket' depends on axioms: [propext, Classical.choice, Quot.sound]
