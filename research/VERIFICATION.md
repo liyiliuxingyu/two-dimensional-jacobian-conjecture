@@ -1,5 +1,9 @@
 # 验证记录 · 2026-12-14
 
+## 第 10–63 卷默认历史链 · 实测完成
+
+在仓库根执行 `python -B research/intermediate-orbits-20261229/replay63.py --previous`，进程以零退出。[实际输出](./split-scales-20261230/previous.log)与[下一卷所需的预期文本](./split-scales-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `8c476b6fe269e1f655564401941910c73f94e664166f2c21934f9a4a8b2fa953`。另核对输出中各文件的摘要。本轮仅运行默认链，不含可选扩展穷举。
+
 ## 第六十六卷 · 两轮单卷实测
 
 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及相应 Mathlib，断言开启。从仓库根依次运行以下命令，两次都零退出。第二次重新运行本卷各项检查。
