@@ -1,5 +1,9 @@
 # 验证记录 · 2026-12-14
 
+## 第 10–62 卷默认历史链 · 实测完成
+
+在仓库根执行 `python -B research/pencil-monodromy-20261229/replay62.py --previous`，进程以零退出。[实际输出](./intermediate-orbits-20261229/previous.log)与[下一卷所需的预期文本](./intermediate-orbits-20261229/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `dce1fdce5f2438c4082514003589b50733561b614a4608f669de9244682e4ffa`。另核对输出中各文件的摘要。此前一次运行被中断，另一次缺少 python-flint 导入路径。确认没有遗留进程后补齐路径并从头重跑，仅登记成功运行。未启动各卷的可选扩展穷举。
+
 ## 第六十五卷 · 本卷两轮复算
 
 从仓库根在启用断言的 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 和对应 Mathlib 下执行。两轮均零退出，第二轮重新运行第一轮的各项检查。
