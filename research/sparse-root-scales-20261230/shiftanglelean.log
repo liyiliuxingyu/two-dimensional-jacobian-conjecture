@@ -1,0 +1,5 @@
+'ShiftAngle.rationalBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftAngle.twoRemainders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftAngle.nonrealRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftAngle.phaseConflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftAngle.oneStep' depends on axioms: [propext, Classical.choice, Quot.sound]
