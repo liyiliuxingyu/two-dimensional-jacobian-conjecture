@@ -1,0 +1,8 @@
+'OddCritical.twoTerms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCritical.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCritical.oddPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCritical.stabilizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCritical.scalarExcluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCritical.scalarLead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCritical.chartJac' depends on axioms: [propext, Quot.sound]
+'OddCritical.cuspCount' depends on axioms: [propext, Classical.choice, Quot.sound]
