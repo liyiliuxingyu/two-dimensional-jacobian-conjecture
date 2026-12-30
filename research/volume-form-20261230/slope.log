@@ -1,0 +1,8 @@
+chart 1 2 0 k 4 N 4 terms 5
+chart 1 3 0 k 7 N 7 terms 8
+chart 2 1 1 k 3 N 6 terms 9
+chart 2 2 0 k 8 N 16 terms 40
+chart 3 1 0 k 5 N 15 terms 28
+chart 3 1 1 k 5 N 15 terms 37
+grid after congruences 170031 retained 41 52
+Exact checks passed.
