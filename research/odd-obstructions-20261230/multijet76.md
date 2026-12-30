@@ -7,7 +7,7 @@ $$
        Z=z_0 w^N(1+\lambda w^{-r}+\mu w^{-D})^2,
                   \quad z_0\lambda\mu\ne0 .
 $$
-令 $B_{ij}=[X^iY^j](1+X+Y)^2$，$d_{00}=h$。对 $k=ri+Dj$ 在 $0<k<N$ 的各对，置 $L_k=1-2N+k$，递推为
+令 $B_{ij}=[X^iY^j] (1+X+Y)^2$，$d_{00}=h$。对 $k=ri+Dj$ 在 $0<k<N$ 的各对，置 $L_k=1-2N+k$，递推为
 $$
  \begin{split}
   2(L_kh+3)d_{ij}={}&-L_k[d*d]_{ij}^{\circ}
