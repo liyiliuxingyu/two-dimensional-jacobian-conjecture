@@ -1,0 +1,6 @@
+'FiveEnds.disk_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveEnds.bound_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveEnds.one_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveEnds.two_colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveEnds.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveEnds.last_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]

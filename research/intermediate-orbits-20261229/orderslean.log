@@ -1,0 +1,3 @@
+'OrbitOrders.proper_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitOrders.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitOrders.three' depends on axioms: [propext, Classical.choice, Quot.sound]
