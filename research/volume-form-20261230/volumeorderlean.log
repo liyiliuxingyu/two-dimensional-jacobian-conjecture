@@ -1,0 +1,7 @@
+'VolumeOrder.wedge' depends on axioms: [propext, Quot.sound]
+'VolumeOrder.mixedBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VolumeOrder.mixedNode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VolumeOrder.oddNode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VolumeOrder.oddTotal' depends on axioms: [propext]
+'VolumeOrder.mixedTotal' depends on axioms: [propext]
+'VolumeOrder.positiveShare' depends on axioms: [propext, Classical.choice, Quot.sound]
