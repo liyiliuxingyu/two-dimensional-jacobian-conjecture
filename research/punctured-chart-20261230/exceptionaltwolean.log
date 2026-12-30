@@ -1,0 +1,5 @@
+'ExceptionalTwo.relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalTwo.denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalTwo.nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalTwo.bezout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalTwo.noRoot' depends on axioms: [propext, Classical.choice, Quot.sound]

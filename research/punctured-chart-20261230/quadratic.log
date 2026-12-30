@@ -1,0 +1,4 @@
+second level: residuals = -(3h+1)P/2 and (5h+2)P/6
+P = b*d**2 - 4*b*d*e + e**2 ; d*B[n]+e*B[n-1]=-P
+h=2: scaled polynomials = 405*b**3 - 270*b**2 + 63*b - 5 ; 19289340*b**7 - 38578680*b**6 + 31720248*b**5 - 14220360*b**4 + 3779055*b**3 - 597240*b**2 + 52080*b - 1936
+nonzero resultant = 325788210711162476325
