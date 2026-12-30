@@ -1,5 +1,28 @@
 # 验证记录 · 2026-12-14
 
+## 第七十三卷 · 单卷两次实测
+
+使用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 及配套 Mathlib。根目录启用断言，执行 `python -B research/digit-edges-20261230/verify.py` 和 `python -B research/digit-edges-20261230/replay73.py`。两次均以零退出，六个程序、六份 Lean 源码的输出逐字匹配，核对 73 条局部定理的公理报告。以 UTF-8、LF 取 SHA-256，[首轮](./digit-edges-20261230/verify.log)为 `c77ecc21fcd80f025e378fd4fab3caaafa8495c18376371935db054aa05c18a3`，[第二轮](./digit-edges-20261230/replay.log)为 `f741d2b6eec0b7ed0d537b2ebf7e621bcc92166ed248f4710cc695d4bab1d5c7`。
+
+| 源码 | 实测 | 核查范围 |
+|---|---|---|
+| [differences73.py](./digit-edges-20261230/differences73.py) | [differences.log](./digit-edges-20261230/differences.log) | 四个奇素数各 120 对，素数二反例及 95324 组非整数层输入 |
+| [ParameterShift.lean](./digit-edges-20261230/ParameterShift.lean) | [parametershiftlean.log](./digit-edges-20261230/parametershiftlean.log) | 参数平移、导数比与赋值界，12 条 |
+| [polygon73.py](./digit-edges-20261230/polygon73.py) | [polygon.log](./digit-edges-20261230/polygon.log) | 六个素数各 1209 个下标与下边 |
+| [DigitEdges.lean](./digit-edges-20261230/DigitEdges.lean) | [digitedgeslean.log](./digit-edges-20261230/digitedgeslean.log) | 进位、奇偶和斜率界，12 条 |
+| [wronskian73.py](./digit-edges-20261230/wronskian73.py) | [wronskian.log](./digit-edges-20261230/wronskian.log) | 1908 对交叉式，含五进低权另查 |
+| [CrossPowers.lean](./digit-edges-20261230/CrossPowers.lean) | [crosspowerslean.log](./digit-edges-20261230/crosspowerslean.log) | 交换环多项式的三重与四重整除、权比较，12 条 |
+| [third73.py](./digit-edges-20261230/third73.py) | [third.log](./digit-edges-20261230/third.log) | 1395 组行符号、5128 组换元及乘积图 |
+| [ThreeSupports.lean](./digit-edges-20261230/ThreeSupports.lean) | [threesupportslean.log](./digit-edges-20261230/threesupportslean.log) | 符号、整除及原底放大，12 条 |
+| [pairseven73.py](./digit-edges-20261230/pairseven73.py) | [pairseven.log](./digit-edges-20261230/pairseven.log) | 两类图线各 11 组与 10 个二重覆盖 |
+| [ConicGraph.lean](./digit-edges-20261230/ConicGraph.lean) | [conicgraphlean.log](./digit-edges-20261230/conicgraphlean.log) | 匹配数、临界方程及奇次幂，13 条 |
+| [hyperbola73.py](./digit-edges-20261230/hyperbola73.py) | [hyperbola.log](./digit-edges-20261230/hyperbola.log) | 25 个范数、73 个缩放首式与三段整数比较 |
+| [Hyperbola.lean](./digit-edges-20261230/Hyperbola.lean) | [hyperbolalean.log](./digit-edges-20261230/hyperbolalean.log) | 交换阶数后的算术、指数与整除，12 条 |
+
+[论文](./digit-edges-20261230/book.pdf)末两次 XeLaTeX 运行均为 86 页。核对 80 章、160 个小节及页序，抽看九页。未见缺字、空白页或排版警告。PDF 的 SHA-256 为 `83224e1ca116a8df75d5d08199ab41b4dc33d6c67964fe69a65612439cc84b56`。
+
+[previous.expected](./digit-edges-20261230/previous.expected)是加 `--previous` 后第 10–72 卷默认链的预期摘要。本卷上述两次运行未加此开关。第 10–68 卷默认链已有实测，第 10–69 卷单独运行，完成后另记。有限复算、局部形式化和几何论证的适用范围分开。
+
 ## 第 10–68 卷默认历史链 · 实测完成
 
 在仓库根执行 `python -B research/punctured-chart-20261230/replay68.py --previous`，进程以零退出。[实际输出](./mixed-cubic-20261230/previous.log)与[下一卷所需的预期文本](./mixed-cubic-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `cf0dfe7c9d3579e35b08acf0283ba2968823c276f407d1dac55d9ec07fa12f9a`。另核对输出中各文件的摘要。只核验默认链，未运行可选扩展穷举。

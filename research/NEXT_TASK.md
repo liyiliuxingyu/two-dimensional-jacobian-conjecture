@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 第七十三卷后的起点 · G4528
+
+沿用 G 盘本项目 `work/checkout` 和 `research/20261229-contracted-lines`，保留未跟踪的 `PAUSE.md`。核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、[验证记录](VERIFICATION.md)、[G4527](./digit-edges-20261230/hyperbolareview73.md)和已有重放进程。维护本仓库并保留历史。当前未解决一般猜想。
+
+1. **独立审查。** 从[G4519](./digit-edges-20261230/localdegree73.md)至[G4525](./digit-edges-20261230/limitingnorm73.md)重算光滑曲线交于正规曲面奇点的两次取阶、缺点的方向与范数。另查[G4478](./digit-edges-20261230/twocorrection73.md)的二阶修正、[G4491](./digit-edges-20261230/mixed73.md)的清分母、[G4500](./digit-edges-20261230/normal73.md)的平面图延拓。
+2. **分量几何。** 接续[G4526](./digit-edges-20261230/hyperbolabound73.md)，研究 $A^r B+P(A)$ 的两条支撑情形。投影 $z=g$ 的外积因子为 $A^{-r}$，$A=0$ 上的特殊值是 $P(0)$。先分别处理一般投影的端系数与特殊纤维。另查其余七次分拆和更高次同伴，尤其单条七次。
+3. **一般路线。** 接续[G4479](./digit-edges-20261230/smallbound73.md)、[G4480](./digit-edges-20261230/identity73.md)，检查归一化单位相反且 $2n+1$ 被素数整除时的下一权。返回 [G4270](./axis-contact-20261230/latesystem70.md) 处理整数指数列与第 $q$ 层的相容性。保留不依赖短截面或固定曲线的其他方向。
+4. **核验与入库。** 已实测历史默认链到第 68 卷。后续按进程退出码及实际输出单独核对，再逐卷递进。保留预期与实测的区别。更新中文论文、九份入口、复算源码和实测记录，继续使用独立分支及 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，不合并。
+
 ## 第七十二卷后的起点 · G4448
 
 沿用 G 盘本项目的 `work/checkout` 与 `research/20261229-contracted-lines`，保留未跟踪的 `PAUSE.md`。核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、[验证记录](VERIFICATION.md)、[G4447](./coordinate-support-20261230/handoff72.md)和仍在运行的重放，避免重复启动。

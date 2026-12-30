@@ -1,5 +1,13 @@
 # 失败方案与限制
 
+## 第七十三卷 · 误算与不适用的简化
+
+- [G4455](./digit-edges-20261230/obstruction73.md)给出 $\pi=2,\ M=2,\ C=3,\ A=-3/8,\ A'=-25/8$ 时 $X=16/5$ 的共同根。同余单位论证中的严格赋值不等式不能原样用于二。
+- [G4473](./digit-edges-20261230/short73.md)至[G4474](./digit-edges-20261230/five73.md)中，五进斜率 $3/10$ 的第二次修正可能与目标权竞争。仅查一次修正不够。[G4479](./digit-edges-20261230/smallbound73.md)还须留下两个同余同时发生的例外，不能把共同因子次数界无条件延用。
+- [G4503](./digit-edges-20261230/recheck73.md)给出 $f-1$ 被坐标 $a$ 整除的例子。把环面的本原方程原样搬回平面可能多出不该有的整条轴。
+- [G4507](./digit-edges-20261230/criticalgraph73.md)和[G4514](./digit-edges-20261230/graphreview73.md)修正零平移时的外积误算。由 $b^L g=bf+\kappa b$ 求导漏掉 $\kappa\,db$，会将整条被压缩的直线误认为另一个临界水平。[G4509](./digit-edges-20261230/missingvalue73.md)改查环面中像集补集的闭包。
+- [G4517](./digit-edges-20261230/laurentedges73.md)不能省去 $(1+z)^Q$。[G4521](./digit-edges-20261230/pairedhole73.md)的交点也不能直接作光滑横截处理，需用[G4519](./digit-edges-20261230/localdegree73.md)的局部长度。[G4525](./digit-edges-20261230/limitingnorm73.md)只取指定的非零乘积项，不能预设全部临界值互异。
+
 ## 第七十二卷 · 未奏效的简化
 
 - [G4383](./coordinate-support-20261230/mixed72.md)给出满足两个对合矩阵恒等式、加权次数也为负而仍有正项的一行。对多条支撑直接套用两行矩阵的符号会误判。[G4376](./coordinate-support-20261230/tensor72.md)改用加权微分。

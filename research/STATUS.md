@@ -1,5 +1,19 @@
 # 续研记录
 
+## 第七十三卷 · G4527
+
+**没有一般证明，也没有真实反例。** [论文](./digit-edges-20261230/book.pdf)中的几何结果沿用 [G4373](./coordinate-support-20261230/open72.md) 与 [G4288](./quartic-support-20261230/scope71.md) 的假设。
+
+| 范围 | 已得到的手写论证 | 尚存边界 |
+|---|---|---|
+| [G4453](./digit-edges-20261230/closeunits73.md)、[G4454](./digit-edges-20261230/layer73.md) | 奇素数处分母有负赋值且参数差赋值更高时无共同复根。后段非整数层若有共同根则 $\gcd(q,i)=1$ | 不推广到素数二或整数列 |
+| [G4457](./digit-edges-20261230/coefficients73.md)至[G4479](./digit-edges-20261230/smallbound73.md) | 任意下标的两类下边、步长约化后的单根性及受限的共同因子次数。$\pi\ge5$ 同时整除最简分母与下标时排除共同根 | [G4479](./digit-edges-20261230/smallbound73.md)的两个同余同时成立时尚须另查 |
+| [G4482](./digit-edges-20261230/return73.md)至[G4503](./digit-edges-20261230/recheck73.md) | 复核原底、无穷分支和微分。三条中同时出现 $a$ 与 $a^r w+P(a)$ 的排除覆盖 $1+2+n$ | 恰有三条，$r\ge1,\ P(0)\ne0$，$a,w$ 是平面坐标 |
+| [G4504](./digit-edges-20261230/twoandfive73.md)至[G4514](./digit-edges-20261230/graphreview73.md) | 两条时完成七次分拆的条件排除，得到总次数至少八 | 单条七次及其余多条分拆未由此排除 |
+| [G4515](./digit-edges-20261230/anyhyperbola73.md)至[G4527](./digit-edges-20261230/hyperbolareview73.md) | 两条时用 $AB-1$ 与另一任意次数方程得到矛盾，包含 $2+n$ | 对一般嵌入的穿孔直线尚无此结论 |
+
+[实测](VERIFICATION.md)覆盖六个 Python 程序和 73 条 Lean 局部命题。几何分类、正规曲面的局部取阶和任意下标的全部权估计仍是手写部分。
+
 ## 第七十二卷 · G4447
 
 **一般证明与真实二维多项式反例均未得到。** 见[本卷论文](./coordinate-support-20261230/book.pdf)。

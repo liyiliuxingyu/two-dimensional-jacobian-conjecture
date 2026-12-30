@@ -1,5 +1,14 @@
 # 二维雅可比猜想研究
 
+## 第七十三卷后的接续指令
+
+只在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支工作。GitHub 仓库为唯一持久研究区，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，不合并。保留历史和未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不操作旧盘、迁移核验目录或其他项目。
+
+1. 先核对远端分支、PR、工作区、[验证记录](research/VERIFICATION.md)及现有重放进程。读[G4527](research/digit-edges-20261230/hyperbolareview73.md)和[下一任务](research/NEXT_TASK.md)，接续 G4528。
+2. 根目录运行 `python -B research/digit-edges-20261230/replay73.py`，依赖 SymPy、python-flint、Lean 和配套 Mathlib。另加 `--previous` 会先重放第 10–72 卷默认链。区别单卷实测、历史实测、预期摘要与可选长测，勿重复启动。
+3. [G4475](research/digit-edges-20261230/allmultiples73.md)与[G4479](research/digit-edges-20261230/smallbound73.md)的分母及下标条件须和整数指数层分开。[G4502](research/digit-edges-20261230/result73.md)限定恰有三条支撑。[G4513](research/digit-edges-20261230/sevenpair73.md)和[G4526](research/digit-edges-20261230/hyperbolabound73.md)限定恰有两条支撑，保留中间层、短截面、一根且非一次等输入。它们均未给出一般解答。
+4. 继续独立审查、分量几何与一般路线。每轮保存完整推导、可复算代码、实测、[中文论文](research/digit-edges-20261230/book.pdf)续卷及九份研究入口。记录失败与待证输入。禁止用占位证明、未证公理或有限实测冒充完整证明。
+
 ## 第七十二卷后的接续指令
 
 本项目只在 G 盘既有 `work/checkout` 的 `research/20261229-contracted-lines` 分支工作。使用 GitHub 仓库作为唯一持久研究区，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，不合并。不访问旧盘、迁移存档或其他项目。保留历史、已有改动与未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。

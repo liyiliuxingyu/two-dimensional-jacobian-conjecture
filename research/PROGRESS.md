@@ -1,5 +1,13 @@
 # 研究进展
 
+## 第七十三卷 · 从参数平移到临界值范数
+
+1. [G4450](./digit-edges-20261230/scale73.md)至[G4453](./digit-edges-20261230/closeunits73.md)在同余单位的根代数里先除去一阶差，避免升幂系数首项同消。[G4455](./digit-edges-20261230/obstruction73.md)给出素数二的有理反例，针对的是参数分离命题。
+2. [G4457](./digit-edges-20261230/coefficients73.md)至[G4465](./digit-edges-20261230/angular73.md)按阶乘进位代价复原任意下标的全部 Newton 下边和残余多项式。[G4468](./digit-edges-20261230/cube73.md)、[G4469](./digit-edges-20261230/extra73.md)从方程导出三重与四重整除，[G4473](./digit-edges-20261230/short73.md)、[G4474](./digit-edges-20261230/five73.md)单独处理五进修正。[G4475](./digit-edges-20261230/allmultiples73.md)去掉 [G4445](./coordinate-support-20261230/smallfactor72.md) 中乘数较小的限制，[G4478](./digit-edges-20261230/twocorrection73.md)、[G4479](./digit-edges-20261230/smallbound73.md)保留相反单位的例外。
+3. [G4482](./digit-edges-20261230/return73.md)至[G4484](./digit-edges-20261230/quadratic73.md)重新核对相切分支、坐标链首项和相对微分。[G4485](./digit-edges-20261230/third73.md)至[G4502](./digit-edges-20261230/result73.md)在三维环面上先看指数是否共线，再用约化固定式与两种乘积图完成 $1+2+n$ 的条件排除。
+4. [G4505](./digit-edges-20261230/fiveone73.md)、[G4510](./digit-edges-20261230/fivetwo73.md)用非正行把五次的匹配分类移到双支撑。[G4509](./digit-edges-20261230/missingvalue73.md)以像集缺口修复零平移的临界式误算，[G4512](./digit-edges-20261230/twoterms73.md)以不能消失的奇次项处理二重覆盖。
+5. [G4518](./digit-edges-20261230/escape73.md)先从环面内非固有值集排除 $Q=0$。[G4519](./digit-edges-20261230/localdegree73.md)、[G4521](./digit-edges-20261230/pairedhole73.md)以同一局部长度交换两次取阶，[G4522](./digit-edges-20261230/samehole73.md)获得 $d\mid bt$。[G4523](./digit-edges-20261230/lognorm73.md)至[G4526](./digit-edges-20261230/hyperbolabound73.md)用临界值范数的精确项与整除推得新的双曲线排除。
+
 ## 第七十二卷 · 从补点的极阶到同下标系数
 
 1. [G4369](./coordinate-support-20261230/bezout72.md)至[G4372](./coordinate-support-20261230/propagate72.md)以阶数 49 的 Bézout 矩阵重新计算次数为 35、49 的两个多项式的结果式，核对符号和首项幂，并证明高阶差分符号如何传递。

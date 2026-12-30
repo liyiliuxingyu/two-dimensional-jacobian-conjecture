@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第七十三卷 · 数位下边与双曲线投影
+
+**二维雅可比猜想仍未解决。** [中文论文](research/digit-edges-20261230/book.pdf)及[ctexbook 源码](research/digit-edges-20261230/book.tex)收录 G4448–4527。以下为限定条件下的手写推导，尚须独立复核。
+
+- [G4453](research/digit-edges-20261230/closeunits73.md)用根代数中的差分处理任意正下标的同余单位。[G4475](research/digit-edges-20261230/allmultiples73.md)对 $C=1/2,3/2$ 的两列有限和，若两个不同有理参数之一的最简分母与下标有共同素因子 $\pi\ge5$，则给出无共同复根的论证。[G4479](research/digit-edges-20261230/smallbound73.md)另给共同因子次数界及例外条件。
+- 在既有的一根且非一次等假设下，[G4502](research/digit-edges-20261230/result73.md)处理恰有三条支撑的 $1+2+n$，第三条次数不限。
+- 在同样前提下，[G4513](research/digit-edges-20261230/sevenpair73.md)将恰有两条支撑的总纤维次数下界提高到八。[G4526](research/digit-edges-20261230/hyperbolabound73.md)用双曲线投影、局部交数与临界值范数排除两条中的 $2+n$，不再要求另一条为五次。
+
+本卷六份精确计算与六份 Lean 文件的 73 条局部命题均已两次复算。见[验证](research/VERIFICATION.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[求导错误及修正](research/FAILED_APPROACHES.md)与[下一任务](research/NEXT_TASK.md)。独立分支使用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。
+
 ## 第七十二卷 · 坐标曲线与分块系数
 
 **二维雅可比猜想尚未解决。** [中文论文](research/coordinate-support-20261230/book.pdf)与[ctexbook 源码](research/coordinate-support-20261230/book.tex)收录 G4368–4447。本卷的几何和无限参数论证仍需独立复核。

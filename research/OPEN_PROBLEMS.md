@@ -1,5 +1,12 @@
 # 未决问题
 
+## 第七十三卷 · 待核实与未解
+
+- **独立核查。** [G4465](./digit-edges-20261230/angular73.md)中两族残余式的公因子，[G4474](./digit-edges-20261230/five73.md)五进最低权的右端修正，[G4478](./digit-edges-20261230/twocorrection73.md)取二次项后的误差界，均需独立推导。在几何一侧，另证[G4491](./digit-edges-20261230/mixed73.md)的分母修正与[G4500](./digit-edges-20261230/normal73.md)的双向延拓。直接从赋值和局部环复查[G4519](./digit-edges-20261230/localdegree73.md)至[G4522](./digit-edges-20261230/samehole73.md)的交换取阶，另算[G4523](./digit-edges-20261230/lognorm73.md)的范数符号和[G4525](./digit-edges-20261230/limitingnorm73.md)的轨道重数。
+- **支撑与次数。** [G4513](./digit-edges-20261230/sevenpair73.md)只提高恰有两条时的下界。其余七次分拆，特别是单条七次、$1+3+3$、$2+2+3$，需单独处理。[G4526](./digit-edges-20261230/hyperbolabound73.md)消去平面双曲线，下一类可研究 $A^rB+P(A)$，$r>1,\ P(0)\ne0$，此时对数外积会多出一个 $A$ 的幂。还要检查是否存在不依赖曲线嵌入的投影范数限制。
+- **一般路线。** [G4479](./digit-edges-20261230/smallbound73.md)同时例外包括 $2n+1\equiv0$ 且归一化单位相反的情形。尝试更高阶或不同交叉式。即使排除了此例外，仍需处理个位贡献、整数指数的零列、第 $q$ 层非齐次方程与不同于一次判别式的分支。
+- **全局断点。** 未取得从任意 Keller 映射到这些局部假设的无遗漏归约，也未构造经严格核对的真实反例。
+
 ## 第七十二卷 · 待核实与未解
 
 - **独立审查。** [G4387](./coordinate-support-20261230/twobranches72.md)中两个补点对应不同分支是否有遗漏，[G4398](./coordinate-support-20261230/chains72.md)的坐标链是否始终避免同阶抵消，[G4414](./coordinate-support-20261230/residue72.md)两个外积的符号和指数、[G4419](./coordinate-support-20261230/smoothproduct72.md)两点处的正规延拓及[G4428](./coordinate-support-20261230/relative72.md)一般水平上的函数比例都需独立核对。另查[G4436](./coordinate-support-20261230/minima72.md)两种权最小值与[G4443](./coordinate-support-20261230/firstorder72.md)的共同因子平方。

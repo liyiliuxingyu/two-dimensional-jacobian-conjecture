@@ -1,5 +1,17 @@
 # 命题依赖与证据边界
 
+## 第七十三卷 · 命题依赖与范围
+
+| 起点 | 关键环节 | 结论与边界 |
+|---|---|---|
+| [G4448](./digit-edges-20261230/start73.md)的有理有限和，奇素数处 $\nu(C)\ge0$ | [G4450](./digit-edges-20261230/scale73.md)可分与根代数 → [G4451](./digit-edges-20261230/ratio73.md)平移 → [G4452](./digit-edges-20261230/diffeq73.md)导数分母 | [G4453](./digit-edges-20261230/closeunits73.md)同余单位分离，代入 [G4351](./quartic-support-20261230/shiftsetup71.md) 得[G4454](./digit-edges-20261230/layer73.md)的必要互素条件 |
+| $C=1/2+\epsilon$，$\pi\ge5$ 在至少一个最简分母中 | [G4457](./digit-edges-20261230/coefficients73.md)至[G4465](./digit-edges-20261230/angular73.md)进位及约化 → [G4468](./digit-edges-20261230/cube73.md)至[G4474](./digit-edges-20261230/five73.md)交叉式及五进修正 | [G4475](./digit-edges-20261230/allmultiples73.md)共同因子次数上界及整除时的分离，[G4477](./digit-edges-20261230/second73.md)至[G4479](./digit-edges-20261230/smallbound73.md)缩小例外集 |
+| [G4373](./coordinate-support-20261230/open72.md)、[G4012](./conjugate-axis-20261230/fixedfactor67.md)，恰有三条 | [G4485](./digit-edges-20261230/third73.md)至[G4492](./digit-edges-20261230/double73.md)环面关系与三形式 → [G4493](./digit-edges-20261230/line73.md)至[G4496](./digit-edges-20261230/power73.md)固定曲线 → [G4497](./digit-edges-20261230/twotypes73.md)至[G4501](./digit-edges-20261230/sign73.md)乘积图 | [G4502](./digit-edges-20261230/result73.md)一条坐标与一条一次投影的排除。含 $1+2+n$ |
+| [G4381](./coordinate-support-20261230/localpair72.md)、[G4406](./coordinate-support-20261230/twosupport72.md)、[G4408](./coordinate-support-20261230/four72.md)，恰有两条 | [G4504](./digit-edges-20261230/twoandfive73.md)消去其余分拆 → [G4505](./digit-edges-20261230/fiveone73.md)单匹配与[G4509](./digit-edges-20261230/missingvalue73.md)缺口，或[G4510](./digit-edges-20261230/fivetwo73.md)双匹配与[G4512](./digit-edges-20261230/twoterms73.md)奇次幂 | [G4513](./digit-edges-20261230/sevenpair73.md)双支撑总次数至少八 |
+| [G4375](./coordinate-support-20261230/order72.md)、[G4380](./coordinate-support-20261230/row72.md)，一条为 $AB-1$，另一条非坐标 | [G4516](./digit-edges-20261230/twoends73.md)投影 → [G4518](./digit-edges-20261230/escape73.md)非固有值 → [G4519](./digit-edges-20261230/localdegree73.md)局部长度 → [G4522](./digit-edges-20261230/samehole73.md)整除 → [G4523](./digit-edges-20261230/lognorm73.md)至[G4525](./digit-edges-20261230/limitingnorm73.md)范数与轨道 | [G4526](./digit-edges-20261230/hyperbolabound73.md)排除该配置。另用 [G4029](./conjugate-axis-20261230/conic67.md) 和 [G4406](./coordinate-support-20261230/twosupport72.md) 得所有 $2+n$ 的双支撑排除 |
+
+末行不依赖 [G4513](./digit-edges-20261230/sevenpair73.md)的五次分类。几何三行还有共同的 [G4288](./quartic-support-20261230/scope71.md) 等输入。[验证日志](VERIFICATION.md)仅涉及其中列出的部分。
+
 ## 第七十二卷 · 命题依赖与分支
 
 | 输入 | 推导顺序 | 当前结论 |
