@@ -18,6 +18,6 @@ $$
 对 $U$ 也可先在 $Z_{\rm sm}$ 求和。由 G4191，
 $$
      \sum_{z\in Z_{\rm sm}}(\mu_U(z)-\mu_V(z))
-          =\sum_i m_i\sum_{t\ {\rm 光滑}}\operatorname{ord}_t\rho_i .
+          =\sum_i m_i\sum_{t\in R_i\cap Z_{\rm sm}}\operatorname{ord}_t\rho_i .
 $$
 若直接用全体有限点代替内和，就会多计奇点处可能存在的零阶。G4200 只说没有极点，它没有保证 $\rho_i(0)\ne0$。因此上式计算时仍需扣除这些阶。
