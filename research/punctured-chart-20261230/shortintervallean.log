@@ -1,0 +1,8 @@
+'ShortInterval.averageId' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortInterval.twoIntervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortInterval.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortInterval.crossBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortInterval.endpointSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortInterval.strictCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortInterval.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortInterval.arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
