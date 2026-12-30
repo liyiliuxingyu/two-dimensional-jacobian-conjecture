@@ -1,5 +1,9 @@
 # 验证记录 · 2026-12-14
 
+## 第 10–64 卷默认历史链 · 实测完成
+
+在仓库根执行 `python -B research/split-scales-20261230/replay64.py --previous`，进程以零退出。[实际输出](./double-model-20261230/previous.log)与[下一卷所需的预期文本](./double-model-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `ddce1726378664d84f9e10370d2bdd02a0f46962b231f233b329ce9c771edf49`。另核对输出中各文件的摘要。本轮只运行默认链，不含可选扩展穷举。
+
 ## 第六十七卷 · 两轮单卷实测
 
 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及对应 Mathlib，开启断言。在仓库根分别运行 `python -B research/conjugate-axis-20261230/verify.py` 和 `python -B research/conjugate-axis-20261230/replay67.py`，两次均以零退出。
