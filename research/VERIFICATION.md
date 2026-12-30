@@ -1,5 +1,9 @@
 # 验证记录 · 2026-12-14
 
+## 第 10–74 卷默认历史链 · 实测完成
+
+在仓库根执行 `python -B research/punctured-graphs-20261230/replay74.py --previous`，进程以零退出。[实际输出](./residual-poles-20261230/previous.log)与[下一卷所需的预期文本](./residual-poles-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `69dcf4f3c699f100f1540dc56a1eb8d5a8c3e17fc3889662196cc162b23731fa`。另核对输出中各文件的摘要。本次只运行默认链，未追加可选长测。
+
 ## 第七十七卷 · 整卷实测与单卷重放
 
 使用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 与配套 Mathlib。仓库根启用断言，运行 `python -B research/adjacent-coefficients-20261230/verify.py` 和 `python -B research/adjacent-coefficients-20261230/replay77.py`，均以零退出。六份精确计算、六份 Lean 文件合计 84 条形式命题输出逐字一致。逐条核对定理名及公理清单，识别含撇号的定理名。
