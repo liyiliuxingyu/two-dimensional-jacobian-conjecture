@@ -1,0 +1,7 @@
+reduction prime 1000003 test V only
+j z t 2 3 6 g 1 outer cycles 2 matrix 23 56 rank 23
+j z t 4 7 13 g 1 outer cycles 1 matrix 53 128 rank 53
+j z t 4 8 15 g 6 outer cycles 3 matrix 58 140 rank 58
+j z t 6 11 20 g 1 outer cycles 4 matrix 83 200 rank 83
+j z t 8 15 27 g 1 outer cycles 1 matrix 113 272 rank 113
+j z t 4 16 31 g 2 outer cycles 1 matrix 98 236 rank 98
