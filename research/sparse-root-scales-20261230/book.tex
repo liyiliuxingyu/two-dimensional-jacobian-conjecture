@@ -1,0 +1,178 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 稀疏输入的次数有限性},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}稀疏输入的次数有限性}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第七十八卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}稀疏输入的次数有限性\par}
+\vspace{4mm}
+{\Large 相对宽度、共同极阶与共轭根\hfill\small G4848--G4927\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 考察特征零标量方程在复数上的多项式解，
+\[
+      p(p-2wp')=(6wB^2-4)p-3w^2B^4+12wB^2-48cw,
+\]
+\noindent 其中 $c\ne0,\ B(0)=0,\ p(0)=-4$。前卷给出从真实输入构造平面反例的条件定理。本卷研究这样的输入必须有多复杂。
+
+\medskip
+\noindent\textbf{支撑的两个尺度。}
+设 $B$ 次数为 $q$，非零项数固定。若 $q$ 无界，最高两项之间的距离除以 $q$ 必趋于零，但最高与最低项的相对距离有正下界。前者用指数之间的加法关系，后者比较同一段系数的两个解析极限。
+
+\medskip
+\noindent\textbf{至多五项。}
+把相对下降量极限相同的项合在一起，每一组对应一个局部多项式。不同组的贡献由共同平方根联系。G4913 用最高极阶、负实根和两处共轭相位的冲突，得到至多五项时可能次数的有限性。
+
+\medskip
+\noindent\textbf{仍有缺口。}
+此有限性没有给出可用的次数上界。六项起有新的碰撞情形。即便标量方程全无解，其他平面映射也还须处理。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 30 日（UTC）}\par
+\smallskip
+\noindent 六个精确计算程序、四份 Lean 文件及 39 条形式命题。正文的解析推导仍须独立复核。二维雅可比猜想尚未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　相对宽度问题和低次极限}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\JCvolumeSection{二　局部频率和截断代数}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\JCvolumeSection{三　非平方性与极限复核}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\JCvolumeSection{四　支撑刚性和行列式界}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\JCvolumeSection{五　按相对下降量分组}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\input{part40}
+\JCvolumeSection{六　各列的有理函数条件}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\input{part48}
+\input{part49}
+\JCvolumeSection{七　统一极阶和小项数分类}
+\input{part50}
+\input{part51}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\JCvolumeSection{八　同阶碰撞和共轭相位}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\input{part64}
+\input{part65}
+\JCvolumeSection{九　负实根和角差的独立核验}
+\input{part66}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\JCvolumeSection{十　覆盖界和六项输入}
+\input{part71}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{按结论回读}
+G4848 提出相对宽度下界。G4854 从低次端排除非零整函数极限。G4855 至 G4865 在项数固定且相对宽度趋零时，求得非零整函数极限。G4867 核验其核心非平方引理。
+
+G4872 至 G4879 由支撑给出两种显式不等式。G4880 分组后，截断高次端必须补一列常数修正，见 G4883、G4892。G4897 给出每一组的有理函数关系。
+
+G4898 至 G4904 用极阶完成至多四项的情形。五项的最后一类需要 G4905 至 G4912 的同阶分析。总定理在 G4913。G4914 至 G4918 给出第二种负实根证明及角度核验，G4925 列六项输入尚未处理的分组。
+
+\section*{复算}
+\raggedright
+在仓库根用 \texttt{python -B} 执行本目录的 \texttt{replay78.py}。加 \texttt{--previous} 会先重放第 10 至 77 卷默认链。另测 \texttt{divisor78.py --nested} 用两次结式核对 G4922 的行列式。已实测的范围见 \texttt{research/VERIFICATION.md}。
+
+本卷目录为 \texttt{research/sparse-root-scales-20261230/}。先运行 \texttt{make\_chapters.py} 生成章节，再以 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}
