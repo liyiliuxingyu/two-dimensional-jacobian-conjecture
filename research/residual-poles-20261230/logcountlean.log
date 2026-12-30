@@ -1,0 +1,8 @@
+'LogCount.logMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogCount.logSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogCount.logDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogCount.doubleContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogCount.logEqual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogCount.atZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogCount.positivePole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogCount.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
