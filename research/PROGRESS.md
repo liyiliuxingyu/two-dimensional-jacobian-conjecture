@@ -1,5 +1,13 @@
 # 研究进展
 
+## 第六十七卷 · G3968–4047
+
+1. [G3969](./conjugate-axis-20261230/residue67.md)独立复算反向原函数的留数。[G3970](./conjugate-axis-20261230/ends67.md)在固定低次目标的所有补点证明单位性，[G3977](./conjugate-axis-20261230/transport67.md)至[G3978](./conjugate-axis-20261230/lost67.md)把普通底值的根重数写成真轴上的次数和。
+2. [G3982](./conjugate-axis-20261230/moving67.md)至[G3988](./conjugate-axis-20261230/polecount67.md)在循环开根后计接触根，排除分子分母首项的共同因子。[G3990](./conjugate-axis-20261230/trace67.md)至[G3994](./conjugate-axis-20261230/index67.md)用迹导数去掉所有普通根，确定另一处开根群的阶。
+3. [G4001](./conjugate-axis-20261230/affine67.md)至[G4008](./conjugate-axis-20261230/nonstable67.md)从单极轴构造平面图，以坐标链限制固定方程。[G4010](./conjugate-axis-20261230/determinant67.md)至[G4013](./conjugate-axis-20261230/constanttrace67.md)计算行列式、单位矩阵和正则商。
+4. [G4014](./conjugate-axis-20261230/parallel67.md)至[G4028](./conjugate-axis-20261230/parallelend67.md)处理同一坐标的平行线。注意孤立固定点会改变商面的奇点。[G4031](./conjugate-axis-20261230/mixed67.md)至[G4038](./conjugate-axis-20261230/direction67.md)对两个不同次数的因子用第三张开平面和原点的一次项比较。
+5. [G4039](./conjugate-axis-20261230/smallroot67.md)至[G4044](./conjugate-axis-20261230/four67.md)以分数幂的首次匹配完成三次检查。[G4045](./conjugate-axis-20261230/fixedlevels67.md)至[G4047](./conjugate-axis-20261230/exit67.md)对一族穿孔直线比较固定层与同时开根后的原点消失阶。
+
 ## 第六十六卷 · G3888–3967
 
 1. [G3888](./volume-form-20261230/interface66.md)至[G3896](./volume-form-20261230/low66.md)核对全体真轴极限、短截面处的单位、轴权和长边的几何输入。[G3897](./volume-form-20261230/roots66.md)至[G3912](./volume-form-20261230/critical66.md)通过局部幂零导数与最高权的下一项排除 $b=1$ 的两种同值行。

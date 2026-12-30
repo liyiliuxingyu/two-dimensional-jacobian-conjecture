@@ -1,5 +1,15 @@
 # 下一轮起点
 
+## 从 G4048 开始 · 穿孔直线与一般分母
+
+核对分支头、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、未跟踪暂停文件、[验证记录](VERIFICATION.md)和在途进程，继续原重放，避免重复。先读[G3968](./conjugate-axis-20261230/scope67.md)、[G4000](./conjugate-axis-20261230/onepole67.md)、[G4010](./conjugate-axis-20261230/determinant67.md)至[G4013](./conjugate-axis-20261230/constanttrace67.md)、[G4043](./conjugate-axis-20261230/puncture67.md)至[G4047](./conjugate-axis-20261230/exit67.md)。
+
+1. **路线 A**　独立检查固定层指数、原点开根的正规延拓和 $e-mB$。回查[G4037](./conjugate-axis-20261230/linear67.md)低次项、[G4027](./conjugate-axis-20261230/equalunits67.md)长截面同号以及[G3992](./conjugate-axis-20261230/separation67.md)的中心根排除。
+2. **路线 B**　剩余 $B=1$ 时取 $S=1/b,\ T=f/b$。对合交换两者。先查 $\eta$、$F$ 在共同漏线上的阶，判断新开平面能否覆盖这些线。比较一般 $V$ 在 $(S,T)$ 的最高齐次项、$T/S=-1$ 的有限中心和对角方向的符号。
+3. **路线 C**　[G4040](./conjugate-axis-20261230/matching67.md)的首项匹配适用于多分量。处理四次时区分每个旋转轨道的长度、同首项根数和下一接触阶，不预设零曲线为穿孔直线。另行推进双特殊值、一次解、无二次对合的中间层与高次数情况。
+
+保留推导、失败、源码和实测日志，更新九份接续记录、中文论文及同一 PR，不合并。
+
 ## 从 G3968 开始 · 对合端的根与全局轴
 
 核对分支头、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、未跟踪暂停文件、[验证进度](VERIFICATION.md)和在途进程。读[G3967](./volume-form-20261230/exit66.md)、[G3959](./volume-form-20261230/conjugate66.md)至[G3965](./volume-form-20261230/invariants66.md)以及[G3949](./volume-form-20261230/width66.md)。继续已有进程，避免重复。

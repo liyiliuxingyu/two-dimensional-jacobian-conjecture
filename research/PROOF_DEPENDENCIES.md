@@ -1,5 +1,16 @@
 # 命题依赖与证据边界
 
+## 第六十七卷 · 从单位性到分母支撑
+
+箭头是手写证明所需的输入。小范围程序和 Lean 未独立证明这些几何桥接。
+
+1. 第 64–66 卷 G3794、G3817、G3877–3880、G3929–3934、G3952–3965 → [G3968](./conjugate-axis-20261230/scope67.md)的条件与[G3970](./conjugate-axis-20261230/ends67.md)的体积比。第 18 卷 G243–246 → [G3971](./conjugate-axis-20261230/high67.md)至[G3978](./conjugate-axis-20261230/lost67.md)的高重根和真轴。
+2. [G3972](./conjugate-axis-20261230/table67.md)与 G3960–3965 → [G3982](./conjugate-axis-20261230/moving67.md)至[G3984](./conjugate-axis-20261230/packets67.md)的参数与根数。[G3970](./conjugate-axis-20261230/ends67.md)、[G3984](./conjugate-axis-20261230/packets67.md)、[G3990](./conjugate-axis-20261230/trace67.md)、[G3991](./conjugate-axis-20261230/unit67.md) → [G3992](./conjugate-axis-20261230/separation67.md) → [G3993](./conjugate-axis-20261230/forced67.md)至[G3995](./conjugate-axis-20261230/shape67.md)。[G3987](./conjugate-axis-20261230/denominator67.md)的分母无相消和[G3997](./conjugate-axis-20261230/diagonal67.md)的双有理排除给[G3998](./conjugate-axis-20261230/rminimum67.md)。
+3. [G3974](./conjugate-axis-20261230/single67.md)、[G3993](./conjugate-axis-20261230/forced67.md)与额外条件[G4000](./conjugate-axis-20261230/onepole67.md) → [G4002](./conjugate-axis-20261230/plane67.md)的开平面。[G4004](./conjugate-axis-20261230/neighbours67.md)至[G4007](./conjugate-axis-20261230/maximum67.md)的最短链和[G3990](./conjugate-axis-20261230/trace67.md) → [G4008](./conjugate-axis-20261230/nonstable67.md) → [G4009](./conjugate-axis-20261230/exceptional67.md)至[G4013](./conjugate-axis-20261230/constanttrace67.md)的分母、正则商。
+4. [G4014](./conjugate-axis-20261230/parallel67.md)至[G4017](./conjugate-axis-20261230/euler67.md) → [G4018](./conjugate-axis-20261230/twoexcluded67.md)或[G4019](./conjugate-axis-20261230/isolated67.md)至[G4028](./conjugate-axis-20261230/parallelend67.md)。后者另用 G3803、G3815–3817、G3824 的长短截面首项。[G4021](./conjugate-axis-20261230/primitive67.md)的留数独立于最后的符号排除。
+5. [G4029](./conjugate-axis-20261230/conic67.md)、[G4030](./conjugate-axis-20261230/cylinder67.md)处理单个二次因子。[G4031](./conjugate-axis-20261230/mixed67.md)至[G4036](./conjugate-axis-20261230/quotient67.md)由环面固定字符确定商面。[G4037](./conjugate-axis-20261230/linear67.md)的低次项与[G4036](./conjugate-axis-20261230/quotient67.md)的同号 → [G4038](./conjugate-axis-20261230/direction67.md)。
+6. [G3982](./conjugate-axis-20261230/moving67.md)、[G4011](./conjugate-axis-20261230/units67.md) → [G4039](./conjugate-axis-20261230/smallroot67.md)至[G4043](./conjugate-axis-20261230/puncture67.md)的首次接触和单支撑三次排除。合并前两组得到[G4044](./conjugate-axis-20261230/four67.md)。另在[G4043](./conjugate-axis-20261230/puncture67.md)的幂次和线性假设下，[G4045](./conjugate-axis-20261230/fixedlevels67.md) → [G4046](./conjugate-axis-20261230/shortlist67.md) → [G4047](./conjugate-axis-20261230/exit67.md)。
+
 ## 第六十六卷 · 两组额外假设
 
 箭头表示手写推导的输入，几何结论未获完整形式化。

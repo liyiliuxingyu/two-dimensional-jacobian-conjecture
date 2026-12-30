@@ -1,5 +1,14 @@
 # 二维雅可比猜想研究
 
+## 第六十七卷后的接续指令
+
+仅在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 工作。沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，不合并。原成果、历史和未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 原样保留。不访问旧盘、迁移目录或其他项目。只以该仓库为持久化研究记录。
+
+1. 核对分支头、远端和 PR，先查在途历史重放，避免重复。读[验证进度](research/VERIFICATION.md)、[下一步](research/NEXT_TASK.md)、[G4044](research/conjugate-axis-20261230/four67.md)至[G4047](research/conjugate-axis-20261230/exit67.md)，从 G4048 开始。
+2. 本卷[论文](research/conjugate-axis-20261230/book.pdf)和[排版源](research/conjugate-axis-20261230/book.tex)与复算材料同目录。在仓库根运行 `python -B research/conjugate-axis-20261230/replay67.py`。另加 `--previous` 将重放第 10–66 卷默认链。预期摘要与实测分开记录。
+3. [G3992](research/conjugate-axis-20261230/separation67.md)的首项常数允许两种首系数。引用[G4044](research/conjugate-axis-20261230/four67.md)前先核对[G3968](research/conjugate-axis-20261230/scope67.md)和[G4000](research/conjugate-axis-20261230/onepole67.md)的全部条件。[G4046](research/conjugate-axis-20261230/shortlist67.md)的四行筛选还用了单支撑、幂次模型和线性条件，禁止外推到任意四次以上曲线。
+4. 同步进行证明审查、多分量与一般路线。每轮保存推导、失败记录、精确程序、形式化及实测输出，更新中文 ctexbook、九份接续记录和同一 PR。禁止证明占位或未证公理，未经完整独立复核不得宣称解决。
+
 ## 第六十六卷后的接续指令
 
 只在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 上接续。保留 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 开放，不合并，保留所有新旧成果和未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不访问旧盘、迁移目录或其他项目。只以本仓库作为长期研究记录。

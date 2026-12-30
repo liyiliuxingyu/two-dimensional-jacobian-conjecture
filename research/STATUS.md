@@ -1,5 +1,17 @@
 # 续研记录
 
+## 第六十七卷末 · G4047
+
+[本卷论文](./conjugate-axis-20261230/book.pdf)使用 $2p<N<3p$ 的中间层和一条分歧短截面。下表均为手写证明候选。一般情形仍未决。
+
+| 前提 | 本卷所得 | 未决处 |
+|---|---|---|
+| [G3968](./conjugate-axis-20261230/scope67.md)与第 66 卷的长边 | [G3992](./conjugate-axis-20261230/separation67.md)排除额外的普通根，[G3993](./conjugate-axis-20261230/forced67.md)给两种首系数，[G3998](./conjugate-axis-20261230/rminimum67.md)有 $r\ge2$ | 一次解和第二个特殊值 |
+| 再加[G4000](./conjugate-axis-20261230/onepole67.md) | [G4008](./conjugate-axis-20261230/nonstable67.md)排除保持开平面，[G4044](./conjugate-axis-20261230/four67.md)给 $4\le\sum n_i\le N_T-r$ 及 $r\ge4m+2$ | 总次数至少四的分母 |
+| 再加[G4043](./conjugate-axis-20261230/puncture67.md)的单支撑、幂次及线性式 | [G4046](./conjugate-axis-20261230/shortlist67.md)至[G4047](./conjugate-axis-20261230/exit67.md)只余 $B=1$ 的 $k=4,5$ | 共同漏线、固定集和两个方向的极阶 |
+
+双短截面、非分歧情形及次数至少 $3p$ 的中间层仍需其他输入。单卷复算与递归历史链见[验证记录](VERIFICATION.md)。
+
 ## 第六十六卷末 · G3967
 
 [本卷论文](./volume-form-20261230/book.pdf)的两组手写证明候选从 $2p<n<3p$ 的中间层出发。一般情形未决。

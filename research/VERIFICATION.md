@@ -1,5 +1,28 @@
 # 验证记录 · 2026-12-14
 
+## 第六十七卷 · 两轮单卷实测
+
+Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及对应 Mathlib，开启断言。在仓库根分别运行 `python -B research/conjugate-axis-20261230/verify.py` 和 `python -B research/conjugate-axis-20261230/replay67.py`，两次均以零退出。
+
+[verify.py](./conjugate-axis-20261230/verify.py)对 4 份精确程序和 6 份 Lean 文件的 54 条局部命题逐项比较实际输出和基础公理记录。按 UTF-8 和 LF，[首轮汇总](./conjugate-axis-20261230/verify.log)的 SHA-256 为 `bb15e52506b2c11b9f33ee416f27ab75bd3b4f54ccd6191616fd7d5d33fc2fe1`，[第二轮汇总](./conjugate-axis-20261230/replay.log)为 `18c994a8d3c022b088fd3d81d84ba040aa0a193f331e93b1313dcb43a98b01f3`。
+
+| 源码 | 实测记录 | 范围 |
+|---|---|---|
+| [ConjugateOrder.lean](./conjugate-axis-20261230/ConjugateOrder.lean) | [conjugateorderlean.log](./conjugate-axis-20261230/conjugateorderlean.log) | 极阶和指数恒等式，10 条 |
+| [packets67.py](./conjugate-axis-20261230/packets67.py) | [packets.log](./conjugate-axis-20261230/packets.log) | 根簇与距离枚举 |
+| [ChartChains.lean](./conjugate-axis-20261230/ChartChains.lean) | [chartchainslean.log](./conjugate-axis-20261230/chartchainslean.log) | 链上次数和单位矩阵，9 条 |
+| [transfer67.py](./conjugate-axis-20261230/transfer67.py) | [transfer.log](./conjugate-axis-20261230/transfer.log) | 三次转移与留数 |
+| [TripleTransfer.lean](./conjugate-axis-20261230/TripleTransfer.lean) | [tripletransferlean.log](./conjugate-axis-20261230/tripletransferlean.log) | 次数差与转移，9 条 |
+| [TorusChart.lean](./conjugate-axis-20261230/TorusChart.lean) | [toruschartlean.log](./conjugate-axis-20261230/toruschartlean.log) | 补线阶和第三张图，9 条 |
+| [torus67.py](./conjugate-axis-20261230/torus67.py) | [torus.log](./conjugate-axis-20261230/torus.log) | 环面反射、行列式、次数 |
+| [CubicContact.lean](./conjugate-axis-20261230/CubicContact.lean) | [cubiccontactlean.log](./conjugate-axis-20261230/cubiccontactlean.log) | 首次接触与次数三，9 条 |
+| [punctured67.py](./conjugate-axis-20261230/punctured67.py) | [punctured.log](./conjugate-axis-20261230/punctured.log) | 分数幂试验与整数表 |
+| [FixedLevels.lean](./conjugate-axis-20261230/FixedLevels.lean) | [fixedlevelslean.log](./conjugate-axis-20261230/fixedlevelslean.log) | 固定层整数分类，8 条 |
+
+[论文](./conjugate-axis-20261230/book.pdf)经 XeLaTeX 编译。初版 G3979 的数学下标有中文漏字，改为文本模式后重编两次，共 86 页。80 章、160 个小节编号和页内位置均已核对，无空页或最终编译警告。另抽看九页。PDF 的 SHA-256 为 `b2c05218140c83562d34135bd48597a90771e90ac6b9510a9e1d08397a3935f0`。
+
+[previous.expected](./conjugate-axis-20261230/previous.expected)是 `replay67.py --previous` 所需第 10–66 卷的预期文本。本节两轮都只重放本卷。递归默认链已实测到第 63 卷，第 64 卷仍在运行。有限枚举没有证明几何存在性或一般结论。
+
 ## 第 10–63 卷默认历史链 · 实测完成
 
 在仓库根执行 `python -B research/intermediate-orbits-20261229/replay63.py --previous`，进程以零退出。[实际输出](./split-scales-20261230/previous.log)与[下一卷所需的预期文本](./split-scales-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `8c476b6fe269e1f655564401941910c73f94e664166f2c21934f9a4a8b2fa953`。另核对输出中各文件的摘要。本轮仅运行默认链，不含可选扩展穷举。

@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第六十七卷 · 对合端与真轴
+
+**二维雅可比猜想仍未解决。** [中文论文 · 86 页](research/conjugate-axis-20261230/book.pdf) · [排版源](research/conjugate-axis-20261230/book.tex) · [验证记录](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+- **首系数。** 在[G3968](research/conjugate-axis-20261230/scope67.md)的分歧短截面下，用一般目标曲线上体积比的单位性和高次目标的迹，得到[G3992](research/conjugate-axis-20261230/separation67.md)的首多项式为常数。低次目标的最高系数由[G3993](research/conjugate-axis-20261230/forced67.md)限制为一种单根支撑或一种双根支撑。这里统计不同的根，不表示零点重数为一。
+- **分母下界。** 另加[G4000](research/conjugate-axis-20261230/onepole67.md)的一根、非一次解条件，单极轴给出开平面。在此图上底的对合像有真分母。[G4044](research/conjugate-axis-20261230/four67.md)得到分母素因子的纵次数之和至少四。[G4047](research/conjugate-axis-20261230/exit67.md)在特殊幂次模型中进一步排除两组整数。
+- **验证范围。** 4 份精确程序、6 份 Lean 文件中的 54 条局部命题已两次复算。手写证明依赖前卷的无穷展开、正规化和曲线几何，尚待独立复核。
+
 ## 第六十六卷 · 体积形式与二次商面
 
 **二维雅可比猜想仍未解决。** [中文论文 · 86 页](research/volume-form-20261230/book.pdf) · [排版源](research/volume-form-20261230/book.tex) · [验证](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)

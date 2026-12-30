@@ -1,5 +1,12 @@
 # 失败方案与限制
 
+## 第六十七卷 · 易错的推断
+
+1. [G3974](./conjugate-axis-20261230/single67.md)只有一个根时，微分方程的解仍可能含高次齐次项。不可自由更换完整展开给出的解。[G3993](./conjugate-axis-20261230/forced67.md)的第二个特殊值也不能直接删去。
+2. [G4014](./conjugate-axis-20261230/parallel67.md)两个不交因子中有一个为坐标，不保证另一个平行。$ab-1$ 与 $a$ 无公共点，需用[G4031](./conjugate-axis-20261230/mixed67.md)起的环面计算。
+3. [G4017](./conjugate-axis-20261230/euler67.md)一条固定线加一个孤立点的 Euler 数与两条固定线相同。忽略孤立点会读错商面的根重数。[G4027](./conjugate-axis-20261230/equalunits67.md)中两个长截面交换时，同极阶也不足以证明首项同号。
+4. [G4034](./conjugate-axis-20261230/meeting67.md)和[G4046](./conjugate-axis-20261230/shortlist67.md)提醒两开集仍可共同漏点。[G4045](./conjugate-axis-20261230/fixedlevels67.md)的可约水平集必须单列 $b=0$，漏掉会错删三行。[G4047](./conjugate-axis-20261230/exit67.md)只对幂次且线性模型有效。
+
 ## 第六十六卷 · 保留四个失败判断
 
 1. [G3942](./volume-form-20261230/sharpness66.md)的取等族有六次函数域扩张且 $I=1$。它说明只用乘积环和导子次数界不能严格改进，也不能拿它满足二次 Keller 层的条件。
