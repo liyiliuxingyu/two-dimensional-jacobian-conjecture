@@ -1,5 +1,9 @@
 # 验证记录 · 2026-12-14
 
+## 第 10–75 卷默认历史链 · 实测完成
+
+在仓库根执行 `python -B research/residual-poles-20261230/replay75.py --previous`，进程以零退出。[实际输出](./odd-obstructions-20261230/previous.log)与[下一卷所需的预期文本](./odd-obstructions-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `d187c0028c29ff13d3125ee1592c9bdd150f2ee680ae78bd07626777eecea416`。另核对输出中各文件的摘要。仅运行默认历史链，未另行运行可选穷举。
+
 ## 第七十八卷的复算
 
 使用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 与配套 Mathlib。在仓库根启用断言，执行 `python -B research/sparse-root-scales-20261230/verify.py` 和 `python -B research/sparse-root-scales-20261230/replay78.py`，均以零退出。六份计算与四份 Lean 文件的 39 条命题逐条与记录相符。Lean 只核验表中列出的局部结论，未形式化整条极限推导。
