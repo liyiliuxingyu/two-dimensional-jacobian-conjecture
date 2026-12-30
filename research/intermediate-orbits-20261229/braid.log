@@ -1,0 +1,10 @@
+outer inner fixed total 53 0 0 54
+outer inner fixed total 50 3 0 54
+outer inner fixed total 3 0 54 54
+outer inner fixed total 0 3 54 54
+n p q Q42 Q61 gap 6 4 3 28 98 6
+n p q Q42 Q61 gap 6 5 3 92 242 38
+n p q Q42 Q61 gap 7 7 3 92 354 34
+n p q Q42 Q61 gap 8 7 4 92 536 30
+n p q Q42 Q61 gap 9 9 4 16 632 -12
+The only earlier two-pair split index is 50.

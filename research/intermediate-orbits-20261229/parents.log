@@ -1,0 +1,18 @@
+pure parents of 1 3 [((2, 2, 1, 5), (2, 4)), ((1, 2, 3, 9), (2, 6))]
+pure parents of 2 3 []
+pure parents of 2 4 []
+pure parents of 2 6 [((2, 2, 2, 5), (4, 8))]
+pure parents of 4 8 []
+Mixed edge exclusions checked.
+n p q Q62 D6 10 8 5 720 408
+n p q Q62 D6 10 9 5 1008 552
+n p q Q62 D6 11 11 5 1096 608
+n p q Q62 D6 12 11 6 1212 680
+n p q Q62 D6 13 13 6 1200 690
+n p q Q62 D6 14 12 7 760 488
+n p q Q62 D6 14 13 7 1192 704
+n p q Q62 D6 15 15 7 1032 644
+n p q Q62 D6 16 15 8 852 576
+n p q Q62 D6 17 17 8 496 422
+n p q Q62 D6 18 16 9 -480 -40
+n p q Q62 D6 18 17 9 96 248
