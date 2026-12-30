@@ -1,0 +1,6 @@
+h=1: exact gcd of the two b polynomials is 1
+Minor 2 terms 402 reduced resultant degrees (11, 19)
+Minor 3 terms 582 reduced resultant degrees (18, 24)
+h=4 determinant sign 1
+Negative determinant at h=7+k: differences 0..582 positive, 583..606 zero
+First value modulo 1000000007 325403998
