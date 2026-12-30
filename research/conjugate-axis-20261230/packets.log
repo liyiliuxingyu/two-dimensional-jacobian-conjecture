@@ -1,0 +1,2 @@
+2<=s<=35, 1<=ell<=35, 1<=m<=s, 1<=J<=s/m
+{'after-spacing': 1710, 'root-data': 1710, 'single-pole-equality': 560, 'two-root-data': 357}
