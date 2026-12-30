@@ -1,0 +1,9 @@
+E4 roots mod 5 [1, 3]
+p 5 block tests 24 coefficients 1884
+p 7 block tests 36 coefficients 9612
+p 11 block tests 60 coefficients 87840
+p 13 block tests 72 coefficients 199908
+p 5 exact gcd tests 24
+p 7 exact gcd tests 48
+p 11 exact gcd tests 48
+p 13 exact gcd tests 60

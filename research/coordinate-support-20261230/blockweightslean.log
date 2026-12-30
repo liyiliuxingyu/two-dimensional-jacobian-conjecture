@@ -1,0 +1,12 @@
+'BlockWeights.minAfterDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockWeights.digitBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockWeights.digitExtra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockWeights.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockWeights.wronskian' depends on axioms: [propext, Quot.sound]
+'BlockWeights.correction' depends on axioms: [propext, Quot.sound]
+'BlockWeights.cancelTerms' depends on axioms: [propext, Quot.sound]
+'BlockWeights.consecutive' does not depend on any axioms
+'BlockWeights.noPositiveUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockWeights.raiseStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockWeights.raiseBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockWeights.cancelFiltered' depends on axioms: [propext, Classical.choice, Quot.sound]
