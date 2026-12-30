@@ -1,5 +1,15 @@
 # 下一轮起点
 
+## 从 G4208 开始 · 三次复核、退化临界点与多分量
+
+先核对当前提交、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、未跟踪的暂停文件、[验证记录](VERIFICATION.md)和正在运行的进程。阅读[G4207](./mixed-cubic-20261230/handoff69.md)、[G4188](./mixed-cubic-20261230/cubicclaim69.md)与[G4201](./mixed-cubic-20261230/globalpole69.md)。沿用已启动的递归重放，保留所有历史。
+
+1. **路线 A**　从原始 $dV\wedge dU$ 复核[G4164](./mixed-cubic-20261230/fourlines69.md)和[G4180](./mixed-cubic-20261230/finalseventh69.md)的误差符号。独立检查[G4172](./mixed-cubic-20261230/highcols69.md)的秩特化、[G4185](./mixed-cubic-20261230/interp69.md)的插值和[G4196](./mixed-cubic-20261230/nondegenerate69.md)的切锥。查第 66 卷 G3894–3896、G3916–3927 的输入条件，看是否仍有隐含的平面或单轴假设。
+2. **路线 B**　从第 67 卷 G4039–4044 的多支撑出发，检查总次数四的分拆及分数极阶。保留 G4096 以外的单支撑曲线、两个根、多个极分量及高次数伴随分量。尝试把[G4191](./mixed-cubic-20261230/localindex69.md)的余长比较用到只有一条光滑真轴的局部图，不能对交叉点照搬。
+3. **路线 C**　取 $q\ge5$，写出非齐次低权扰动。对 $V=X^2+Y^s$ 的退化临界点，从加权算子 $2X\partial_Y-sY^{s-1}\partial_X$ 入手，检查首部能否为某光滑曲线方程的幂。另在 $\beta=0$ 的 $W=0$ 图研究 $V=WQ^2-C(W)$ 的临界退化。与[G4202](./mixed-cubic-20261230/commonzeros69.md)、[G4204](./mixed-cubic-20261230/highernodes69.md)、[G4205](./mixed-cubic-20261230/doublenodes69.md)的导数和次数限制联用。保留其他判别式次数、域次数与一般性证明研究。
+
+按卷保存推导、失败入口、精确程序及实测，维护中文 ctexbook 和九份项目记录。分批提交同一分支并更新 PR，不合并。
+
 ## 从 G4128 开始 · 独立复核与混合型
 
 先核对分支头、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、未跟踪的暂停文件、[验证记录](VERIFICATION.md)与在途进程。继续已经启动的历史重放。读[G4127](./punctured-chart-20261230/exit68.md)、[G4108](./punctured-chart-20261230/branchcase68.md)至[G4113](./punctured-chart-20261230/merger68.md)及第 66 卷 G3906–3912。

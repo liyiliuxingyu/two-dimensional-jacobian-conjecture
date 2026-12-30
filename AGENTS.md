@@ -1,5 +1,14 @@
 # 二维雅可比猜想研究
 
+## 第六十九卷后的接续指令
+
+仅使用本项目 G 盘的 `work/checkout` 和 `research/20261229-contracted-lines` 分支。以 GitHub 仓库为唯一持久化研究区，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，不合并。保留原始历史及未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不操作其他项目、旧盘或迁移参照。
+
+1. 核对分支、远端、PR 和正在运行的进程，避免重复启动。读[核验记录](research/VERIFICATION.md)、[接续任务](research/NEXT_TASK.md)和[G4207](research/mixed-cubic-20261230/handoff69.md)，从 G4208 接续。
+2. 在仓库根可运行 `python -B research/mixed-cubic-20261230/replay69.py`，本卷开始使用 `python-flint==0.9.0` 做精确整数运算。保留 Python 断言。加 `--previous` 先递归重放第 10–68 卷的默认链。预期输出和完成后保存的实际日志要分开记录。
+3. [G4188](research/mixed-cubic-20261230/cubicclaim69.md)的三次排除只适用于本项目的一次判别式与指定反向模型。[G4201](research/mixed-cubic-20261230/globalpole69.md)的总界使用面上所有光滑临界点和奇点覆盖。[G4206](research/mixed-cubic-20261230/squaredroots69.md)只限于特定平移次数和根重数组合。区分条件证明、局部形式化、有限试验及未证输入。
+4. 并行保留独立审查、多分量几何和一般性证明三条路线。每轮更新[论文](research/mixed-cubic-20261230/book.pdf)的续卷、研究记录、可复算程序和验证结果。不得用未证明的公理或证明占位冒充已验证结论。
+
 ## 第六十八卷后的接续指令
 
 仅在本项目 G 盘的 `work/checkout` 使用 `research/20261229-contracted-lines`，沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，不合并。只以本仓库作为持久研究工作区。保留历史和未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 原样，不操作旧盘、迁移资料或其他项目。

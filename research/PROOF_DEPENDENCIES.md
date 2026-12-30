@@ -1,5 +1,15 @@
 # 命题依赖与证据边界
 
+## 第六十九卷 · 两条不同的依赖链
+
+**三次低目标。** G3888、G3906、G3912、G3927 给出原假设。第 68 卷 G4127 只提供非混合分支。混合分支先经[G4134](./mixed-cubic-20261230/mixed69.md)、[G4135](./mixed-cubic-20261230/offsets69.md)保留一次项，再分支。
+
+1. 余一类由[G4136](./mixed-cubic-20261230/oddvanish69.md)到[G4145](./mixed-cubic-20261230/remaining69.md)留下两种分母。一次分母用[G4146](./mixed-cubic-20261230/opposite69.md)–[G4151](./mixed-cubic-20261230/shiftpair69.md)，二次分母用[G4152](./mixed-cubic-20261230/degreefive69.md)–[G4158](./mixed-cubic-20261230/sign60669.md)。后者的二项式系数取自 G3906。
+2. 余二类从 G4111–4113 和[G4159](./mixed-cubic-20261230/remainder69.md)–[G4165](./mixed-cubic-20261230/seriescoeff69.md)得到四条仿射式。$a\ge2$ 时全部为零。[G4166](./mixed-cubic-20261230/homogjet69.md)–[G4168](./mixed-cubic-20261230/threepolys69.md)恢复方向，[G4169](./mixed-cubic-20261230/divideddet69.md)–[G4173](./mixed-cubic-20261230/eighthvector69.md)给子式，[G4174](./mixed-cubic-20261230/triangulardiff69.md)、[G4175](./mixed-cubic-20261230/integergrid69.md)证明非零。
+3. $a=1$ 时只用上述四式中两条为零，另两条的数值进入[G4177](./mixed-cubic-20261230/seventhright69.md)。[G4179](./mixed-cubic-20261230/recover69.md)–[G4182](./mixed-cubic-20261230/fiveminors69.md)消元，[G4183](./mixed-cubic-20261230/excepttwo69.md)–[G4185](./mixed-cubic-20261230/interp69.md)同时核对四个乘积，[G4186](./mixed-cubic-20261230/lastresultant69.md)、[G4187](./mixed-cubic-20261230/lastsign69.md)排除本原商共零。所有三次结论会合于[G4188](./mixed-cubic-20261230/cubicclaim69.md)。
+
+**真轴。** 以 G3850–3853、G3881–3883、G3926–3927 的曲面和体积数据为输入，独立于大行列式。[G4190](./mixed-cubic-20261230/gradients69.md)、[G4191](./mixed-cubic-20261230/localindex69.md)用局部梯度理想，[G4192](./mixed-cubic-20261230/finalchart69.md)–[G4194](./mixed-cubic-20261230/lengthproduct69.md)计光滑临界长度。[G4195](./mixed-cubic-20261230/singcover69.md)、[G4196](./mixed-cubic-20261230/nondegenerate69.md)把奇点提到平面，[G4197](./mixed-cubic-20261230/resonance69.md)、[G4198](./mixed-cubic-20261230/firstnondiag69.md)给精确首阶，[G4200](./mixed-cubic-20261230/singcontact69.md)排除奇点极点。[G4201](./mixed-cubic-20261230/globalpole69.md)、[G4202](./mixed-cubic-20261230/commonzeros69.md)据此求和。[G4203](./mixed-cubic-20261230/tangentmaps69.md)–[G4206](./mixed-cubic-20261230/squaredroots69.md)另用 G623 的两类平移和重根输入。
+
 ## 第六十八卷 · 三次行列式与齐次递推
 
 这些箭头列出手证和计算的逻辑输入，便于按结论独立复核。

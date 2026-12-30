@@ -1,5 +1,19 @@
 # 续研记录
 
+## 第六十九卷 · 当前至 G4207
+
+**总目标未解决。** 在第 66 卷 G3888、G3906、G3912 和 G3927 的假设下，结合上卷的非混合型，[G4188](./mixed-cubic-20261230/cubicclaim69.md)给出一次判别式中 $q=3$ 的条件排除。没有把该归约断言为任意二维 Keller 对均满足的假设。
+
+| 范围 | 本卷结论 | 复核边界 |
+|---|---|---|
+| [G4129](./mixed-cubic-20261230/sign69.md)至[G4133](./mixed-cubic-20261230/gap69.md) | 从相邻边值、普通幂和有限和重建前卷的部分计算 | 不替代所有历史证明 |
+| [G4134](./mixed-cubic-20261230/mixed69.md)至[G4158](./mixed-cubic-20261230/sign60669.md) | 混合型 $h\equiv1\bmod3$ 的排除 | 二次分母需要最高权边的第三项 |
+| [G4159](./mixed-cubic-20261230/remainder69.md)至[G4175](./mixed-cubic-20261230/integergrid69.md) | 余二类 $a\ge2$ 的射影消元 | 两个分量方向都需保留，差分用于整数格点 |
+| [G4176](./mixed-cubic-20261230/lastlinear69.md)至[G4188](./mixed-cubic-20261230/cubicclaim69.md) | 一次分母不假设第五层额外项为零 | 依赖两个额外因子不能同时为零及两个本原商的结果式 |
+| [G4189](./mixed-cubic-20261230/axisratio69.md)至[G4207](./mixed-cubic-20261230/handoff69.md) | 极点总界、非退化临界点的接触阶和重根的平移限制 | 局部证明使用光滑点或明确的循环覆盖 |
+
+[论文](./mixed-cubic-20261230/book.pdf)、[验证](VERIFICATION.md)、[下一步](NEXT_TASK.md)与 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 给出复算和后续入口。
+
 ## 第六十八卷末 · G4127
 
 [本卷论文](./punctured-chart-20261230/book.pdf)分开处理下列模型，均以 $2p<N<3p$ 的中间层为背景。结论为证明候选，尚未推出猜想的一般结论。

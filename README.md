@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第六十九卷 · 混合三次与真轴接触阶
+
+**二维雅可比猜想尚未解决。** 仓库保存了一份带计算证书的条件证明候选。给定次数比 $p:q$、域次数 $2p<N<3p$，在第 66 卷判别式关于低次目标一次的几何归约下，[G4188](research/mixed-cubic-20261230/cubicclaim69.md)排除 $q=3$。在这个范围内，尚余奇数 $q\ge5$。更高判别式次数及其他域次数仍须独立研究。
+
+- [中文 ctexbook 论文](research/mixed-cubic-20261230/book.pdf)与[排版源](research/mixed-cubic-20261230/book.tex)收录 G4128–4207。[G4158](research/mixed-cubic-20261230/sign60669.md)处理混合型余一类。[G4175](research/mixed-cubic-20261230/integergrid69.md)与[G4187](research/mixed-cubic-20261230/lastsign69.md)分别给出二元与一元差分证书，使用事先证明的次数界。
+- [G4191](research/mixed-cubic-20261230/localindex69.md)、[G4200](research/mixed-cubic-20261230/singcontact69.md)与[G4201](research/mixed-cubic-20261230/globalpole69.md)把真轴上导数之比的极点和临界长度联系起来。[G4204](research/mixed-cubic-20261230/highernodes69.md)与[G4206](research/mixed-cubic-20261230/squaredroots69.md)限制重根允许的平移。
+- 从仓库根运行 `python -B research/mixed-cubic-20261230/replay69.py`。本卷含 11 份精确程序和 45 条 Lean 局部定理。环境、实测范围和复核入口见[验证记录](research/VERIFICATION.md)、[命题依赖](research/PROOF_DEPENDENCIES.md)、[下一步](research/NEXT_TASK.md)与 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。
+
 ## 第六十八卷 · 穿孔直线与三次低目标
 
 **二维雅可比猜想仍未解决。** [中文论文 · 86 页](research/punctured-chart-20261230/book.pdf) · [排版源](research/punctured-chart-20261230/book.tex) · [验证记录](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)

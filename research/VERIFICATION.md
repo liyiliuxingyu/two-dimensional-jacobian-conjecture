@@ -1,5 +1,34 @@
 # 验证记录 · 2026-12-14
 
+## 第六十九卷 · 单卷实测与新依赖
+
+使用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 与对应的 Mathlib。部分新脚本从 `flint` 导入整数多项式运算。本地通过项目内临时依赖目录提供，重新配置时将 `python-flint==0.9.0` 安装到当前 Python 环境即可。保持断言开启。
+
+从仓库根先后运行 `python -B research/mixed-cubic-20261230/verify.py` 和 `python -B research/mixed-cubic-20261230/replay69.py`。两轮均以零退出。[核验程序](./mixed-cubic-20261230/verify.py)逐项对照 11 份精确脚本、5 份 Lean 源码和 45 条局部定理的公理报告。按 UTF-8 和 LF 计算，[首轮汇总](./mixed-cubic-20261230/verify.log)的 SHA-256 为 `e0ba5e5b03193337c00641eae7c3e3ae93a1858576e4d65e06c41a9bb481af71`，[第二轮汇总](./mixed-cubic-20261230/replay.log)为 `4194ae591227ac094bee7db2ccd01026aae3bf02f688b3e2148d58b6c2af1cec`。
+
+| 源码 | 实测 | 范围 |
+|---|---|---|
+| [rebuild69.py](./mixed-cubic-20261230/rebuild69.py) | [rebuild.log](./mixed-cubic-20261230/rebuild.log) | 独立重建前卷 G4115 的两组行列式 |
+| [fourth69.py](./mixed-cubic-20261230/fourth69.py) | [fourth.log](./mixed-cubic-20261230/fourth.log) | 第四层的双指数条件 |
+| [eight69.py](./mixed-cubic-20261230/eight69.py) | [eight.log](./mixed-cubic-20261230/eight.log) | 余一类三行消元 |
+| [JetSigns.lean](./mixed-cubic-20261230/JetSigns.lean) | [jetsignslean.log](./mixed-cubic-20261230/jetsignslean.log) | 层系数关系与符号，7 条 |
+| [partpair69.py](./mixed-cubic-20261230/partpair69.py) | [partpair.log](./mixed-cubic-20261230/partpair.log) | 一次分母的奇偶分层 |
+| [double69.py](./mixed-cubic-20261230/double69.py) | [double.log](./mixed-cubic-20261230/double.log) | 二次分母的完整最高边 |
+| [OddShift.lean](./mixed-cubic-20261230/OddShift.lean) | [oddshiftlean.log](./mixed-cubic-20261230/oddshiftlean.log) | 小参数、组合系数和平移，9 条 |
+| [six69.py](./mixed-cubic-20261230/six69.py) | [six.log](./mixed-cubic-20261230/six.log) | 余二类前五层 |
+| [dixon69.py](./mixed-cubic-20261230/dixon69.py) | [dixon.log](./mixed-cubic-20261230/dixon.log) | 三十阶差商矩阵及七个核方向 |
+| [ProjectiveJet.lean](./mixed-cubic-20261230/ProjectiveJet.lean) | [projectivelean.log](./mixed-cubic-20261230/projectivelean.log) | 射影方向及测试泛函，10 条 |
+| [lattice69.py](./mixed-cubic-20261230/lattice69.py) | [lattice.log](./mixed-cubic-20261230/lattice.log) | 二十三阶子式及二元整数差分 |
+| [seven69.py](./mixed-cubic-20261230/seven69.py) | [seven.log](./mixed-cubic-20261230/seven.log) | 一次分母第七层的五个子式 |
+| [SingleEdge.lean](./mixed-cubic-20261230/SingleEdge.lean) | [singleedgelean.log](./mixed-cubic-20261230/singleedgelean.log) | 下降来源、单位组合和界，8 条 |
+| [long69.py](./mixed-cubic-20261230/long69.py) | [long.log](./mixed-cubic-20261230/long.log) | 四个结果式和八十四阶行列式 |
+| [AxisOrders.lean](./mixed-cubic-20261230/AxisOrders.lean) | [axisorderslean.log](./mixed-cubic-20261230/axisorderslean.log) | 真轴阶数与切向矩阵，11 条 |
+| [contacts69.py](./mixed-cubic-20261230/contacts69.py) | [contacts.log](./mixed-cubic-20261230/contacts.log) | 共振、局部余长与线性变化抽查 |
+
+[中文论文](./mixed-cubic-20261230/book.pdf)由 XeLaTeX 编译，86 页、80 章、160 节。修正[G4201](./mixed-cubic-20261230/globalpole69.md)的缺字问题后重新编译，逐页核对小节编号，抽看六页。最终无缺字、排版警告及空白页。PDF 的 SHA-256 为 `dfde8b25e4efe3149767adb7c5c797aded56b10937943e0a761f47e96111707f`。
+
+[previous.expected](./mixed-cubic-20261230/previous.expected)记录加 `--previous` 时第 10–68 卷默认重放的预期文本。前述两次单卷实测均未调用此开关。第 10–65 卷的递归链实测已入库，至第 66 卷的重放仍在运行。局部计算与形式化均未验证整个几何归约。
+
 ## 第 10–65 卷默认历史链 · 实测完成
 
 在仓库根执行 `python -B research/double-model-20261230/replay65.py --previous`，进程以零退出。[实际输出](./volume-form-20261230/previous.log)与[下一卷所需的预期文本](./volume-form-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `59420206ac00dd238afdd157a47e41d166b475de93a2a3ed26c1a2af2a3342fe`。另核对输出中各文件的摘要。本轮只运行默认链，不含可选扩展穷举。

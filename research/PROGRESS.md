@@ -1,5 +1,15 @@
 # 研究进展
 
+## 第六十九卷 · 2026-12-30（UTC）
+
+1. [G4128](./mixed-cubic-20261230/boundary69.md)–[G4145](./mixed-cubic-20261230/remaining69.md)重建上卷两个消元式和两个递推区间。混合型保留低次目标的横向一次项，按奇偶拆分后排除一般余一类。
+2. [G4146](./mixed-cubic-20261230/opposite69.md)–[G4158](./mixed-cubic-20261230/sign60669.md)分开一次、二次分母，使用两组首式及整条最高权边补齐余一类。
+3. [G4159](./mixed-cubic-20261230/remainder69.md)–[G4175](./mixed-cubic-20261230/integergrid69.md)以射影方向恢复四个系数方程。Dixon 矩阵的七个固定核方向与真实公共零点的额外方向相互独立。由 23 阶子式和 34,191 个整数行列式的完整差分表排除 $a\ge2$。
+4. [G4176](./mixed-cubic-20261230/lastlinear69.md)–[G4188](./mixed-cubic-20261230/cubicclaim69.md)将低权比较延长至第七层，保留第四、第五次下降的附加项。四个乘积给出两个必要的本原商。84 阶结果式的先验次数界为 5,999，按 128 前后分区排除全部整数。
+5. [G4189](./mixed-cubic-20261230/axisratio69.md)–[G4207](./mixed-cubic-20261230/handoff69.md)在光滑点模去真轴的指定幂，比较梯度理想余长。由奇点覆盖上的非退化二次项和不可整除条件得到轴上驻定，再把导数要求逐步传回变换串。
+
+历史重放另见[验证记录](VERIFICATION.md)。[分支上的 PR](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 保留所有已提交内容，未合并。
+
 ## 第六十八卷 · G4048–4127
 
 1. [G4048](./punctured-chart-20261230/scope68.md)至[G4053](./punctured-chart-20261230/linebudget68.md)从幂次模型检查补线、孤立固定点和次数。[G4054](./punctured-chart-20261230/forms68.md)至[G4061](./punctured-chart-20261230/collapse68.md)通过行列式的对角非消失与反对角零阶排除高次，[G4062](./punctured-chart-20261230/linearjet68.md)至[G4067](./punctured-chart-20261230/linearend68.md)先处理线性底下的三次方程。
