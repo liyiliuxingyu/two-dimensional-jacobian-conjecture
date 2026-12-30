@@ -1,0 +1,8 @@
+'CutoffLimit.branches' depends on axioms: [propext, Quot.sound]
+'CutoffLimit.chart' depends on axioms: [propext, Quot.sound]
+'CutoffLimit.cut' depends on axioms: [propext, Quot.sound]
+'CutoffLimit.first' depends on axioms: [propext, Quot.sound]
+'CutoffLimit.quadratic' depends on axioms: [propext, Quot.sound]
+'CutoffLimit.quartic' depends on axioms: [propext, Quot.sound]
+'CutoffLimit.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutoffLimit.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
