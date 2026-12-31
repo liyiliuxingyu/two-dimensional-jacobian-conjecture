@@ -1,0 +1,8 @@
+'ActivityDescent.movedOfImage' does not depend on any axioms
+'ActivityDescent.moveAlong' does not depend on any axioms
+'ActivityDescent.fullPreimage' does not depend on any axioms
+'ActivityDescent.classes' does not depend on any axioms
+'ActivityDescent.invariant' does not depend on any axioms
+'ActivityDescent.refineAll' does not depend on any axioms
+'ActivityDescent.notOneBlock' does not depend on any axioms
+'ActivityDescent.sameInteger' depends on axioms: [propext, Classical.choice, Quot.sound]
