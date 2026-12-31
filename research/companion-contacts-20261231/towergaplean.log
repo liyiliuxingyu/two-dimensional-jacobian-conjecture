@@ -1,0 +1,6 @@
+'TowerGap.mixedEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TowerGap.onlyOnePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TowerGap.strictGrowth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TowerGap.oddBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TowerGap.eulerOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TowerGap.residualDet' depends on axioms: [propext, Classical.choice, Quot.sound]
