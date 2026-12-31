@@ -1,0 +1,9 @@
+monomial coprime pairs 2743 terms negative, zero, positive [133, 63, 2547]
+quartic c**2*v**2 - c**2 + 2*c*v**3 - 2*c*v - c + v**4 - 2*v**2 - 2*v + 1
+disc/16 c**8 - 9*c**6 + 22*c**4 + 24*c**2 - 91 excluded (c - 2)**2*(c + 2)**2
+critical values polynomial 4*X**4 + 4*X**3 - 8*X**2 - 36*X - 23
+linear subresultant -8*c**5 - 8*c**4 - 32*c**3 + 32*c**2 + 72*c + v*(-16*c**4 - 64*c**2 + 144) - 128
+infinity, finite losses 0 0 weighted pairs 4
+infinity, finite losses 0 1 weighted pairs 3
+infinity, finite losses 1 0 weighted pairs 3
+exact comparisons passed
