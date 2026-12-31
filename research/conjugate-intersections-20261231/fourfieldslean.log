@@ -1,0 +1,7 @@
+'FourFields.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourFields.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourFields.fourBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourFields.crossNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourFields.missingCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourFields.strictCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourFields.numGap' depends on axioms: [propext, Quot.sound]
