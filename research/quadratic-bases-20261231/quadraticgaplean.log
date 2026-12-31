@@ -1,0 +1,8 @@
+'QuadraticGap.fixedDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticGap.vertexJacobian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticGap.integralJacobian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticGap.returnOdd' depends on axioms: [propext]
+'QuadraticGap.evenDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticGap.evenMultiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticGap.tripleGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticGap.noIntermediate' depends on axioms: [propext, Classical.choice, Quot.sound]
