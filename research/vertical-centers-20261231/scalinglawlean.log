@@ -1,0 +1,6 @@
+'ScalingLaw.noResonance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalingLaw.eulerCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalingLaw.homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalingLaw.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalingLaw.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalingLaw.upperThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
