@@ -1,5 +1,19 @@
 # 命题依赖与证据边界
 
+## 第八十二卷的依赖
+
+| 要核对的结论 | 需要的前提 |
+|---|---|
+| [G5182](./quartic-descent-20261231/fourconclude82.md)的三、四次排除 | 第七十九卷 G4956–4966 的次数和第八十一卷 G5150 的归一，[G5173](./quartic-descent-20261231/infinityrows82.md)至[G5175](./quartic-descent-20261231/lowrows82.md)的高低两端，[G5177](./quartic-descent-20261231/cubicnorm82.md)、[G5180](./quartic-descent-20261231/truncatetoep82.md)、[G5181](./quartic-descent-20261231/liftspecialization82.md)的消元和专化次数 |
+| [G5203](./quartic-descent-20261231/seventhexclusion82.md)的四次首系数下界 | 上卷的一次排除与已有次数障碍，[G5184](./quartic-descent-20261231/weightedcenter82.md)、[G5187](./quartic-descent-20261231/homogeneousrank82.md)、[G5188](./quartic-descent-20261231/twosmaller82.md)复算三、四次，[G5192](./quartic-descent-20261231/eightmatrix82.md)或[G5194](./quartic-descent-20261231/joinrank82.md)处理五次，[G5196](./quartic-descent-20261231/seventhstart82.md)至[G5202](./quartic-descent-20261231/finaloverlap82.md)处理七次 |
+| [G5205](./quartic-descent-20261231/input82.md)的一元充分条件 | 直接用[G5206](./quartic-descent-20261231/fivecoeff82.md)至[G5212](./quartic-descent-20261231/pointbarrier82.md)。构造只需特征零和所列条件。反向接回交环用第七十七卷 G4782、G4786、G4787 |
+| [G5218](./quartic-descent-20261231/rankcount82.md)的任意截断秩 | [G5208](./quartic-descent-20261231/sqparam82.md)的通解，[G5216](./quartic-descent-20261231/allrank82.md)的单射与[G5217](./quartic-descent-20261231/hole82.md)缺失的次数，另由[G5220](./quartic-descent-20261231/anyres82.md)校验最后一列 |
+| [G5232](./quartic-descent-20261231/octreturn82.md)的五组首系数 | 第七十七卷 G4792 的缩放，[G5227](./quartic-descent-20261231/octstart82.md)至[G5229](./quartic-descent-20261231/octhigh82.md)的两端关系，[G5230](./quartic-descent-20261231/octmat82.md)、[G5231](./quartic-descent-20261231/octfive82.md)的取值向量和回代检验 |
+| [G5244](./quartic-descent-20261231/sevenend82.md)的八次首系数下界 | 上述分类、[G5221](./quartic-descent-20261231/generalt82.md)和[G5226](./quartic-descent-20261231/anydivision82.md)，[G5233](./quartic-descent-20261231/octrows82.md)至[G5235](./quartic-descent-20261231/rowlift82.md)的原始矩阵，[G5236](./quartic-descent-20261231/octfour82.md)、[G5238](./quartic-descent-20261231/tworootlift82.md)、[G5239](./quartic-descent-20261231/octsix82.md)和[G5242](./quartic-descent-20261231/octprojection82.md)的秩检验与第七十九卷 G4962 |
+| [G5247](./quartic-descent-20261231/resmoments82.md)的三阶留数 | 第七十九卷 G4971、第八十卷 G5063、G5071、G5080、第八十一卷 G5125–5127 的分支与整簇精度，[G5245](./quartic-descent-20261231/consttrace82.md)的常数判据及[G5246](./quartic-descent-20261231/fourorders82.md)的幂级数分离。几何部分待复核 |
+
+[G5213](./quartic-descent-20261231/pairlean82.md)、[G5218](./quartic-descent-20261231/rankcount82.md)、[G5243](./quartic-descent-20261231/powers82.md)分别注明形式化范围。G5205 的蕴含不以有限排除或伴随分量存在为前提。
+
 ## 第八十一卷 · 假设与依赖
 
 | 目标 | 手写证明所用的输入 |

@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第八十二卷 · 一元参数与二次坐标
+
+**二维雅可比猜想仍未解决。** [中文论文](research/quartic-descent-20261231/book.pdf)共 86 页，收录 G5168–5247。继续在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 保存。
+
+- [G5205](research/quartic-descent-20261231/input82.md)给出一个反例的充分条件。[Lean 证明](research/quartic-descent-20261231/PolynomialPair.lean)在归一二次、三次坐标模型内双向恢复一元参数，并证明若输入存在，就有行列式为 32 且不能用输出多项式恢复第一输入的映射。尚未找到这样的输入。
+- [G5218](research/quartic-descent-20261231/rankcount82.md)给出任意允许次数的线性秩。[G5232](research/quartic-descent-20261231/octreturn82.md)把八次首系数归一后精确分成五组。[G5203](research/quartic-descent-20261231/seventhexclusion82.md)、[G5244](research/quartic-descent-20261231/sevenend82.md)用精确消元证明在四次或八次首系数下，中心次数 $z$ 必须至少为八。该下界限于本模型。
+- [G5245](research/quartic-descent-20261231/consttrace82.md)至[G5247](research/quartic-descent-20261231/resmoments82.md)从不含外侧解的分量推导出三阶留数条件。这部分几何前提和推导仍待独立复核。
+
+[整卷验证](research/quartic-descent-20261231/verify.log)与[单卷重放](research/quartic-descent-20261231/replay.log)涵盖七份程序、九份 Lean 源码中的 92 条定理。[下一轮起点](research/NEXT_TASK.md)保留高次情形与一般路线。
+
 ## 第八十一卷 · 临界轴与伴随曲线的分量
 
 **二维雅可比猜想仍未解决。** [中文论文](research/outer-cycles-20261230/book.pdf)共 86 页，收录 G5088–5167。沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。

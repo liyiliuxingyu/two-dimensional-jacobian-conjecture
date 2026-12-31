@@ -1,5 +1,34 @@
 # 验证记录 · 2026-12-14
 
+## 第八十二卷的复算
+
+在仓库根启用断言，使用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 和配套 Mathlib。执行 `python -B research/quartic-descent-20261231/verify.py` 及 `python -B research/quartic-descent-20261231/replay82.py`，均以零退出。七份精确计算程序及九份 Lean 文件共 92 条局部定理的输出匹配，检查占位与公理依赖。整卷的手写推导和从多项式到所有矩阵元的转换仍需复核。
+
+按 UTF-8 和 LF 计，[整卷验证](./quartic-descent-20261231/verify.log)的 SHA-256 为 `dd2949040520ce468e18a3ff81bd7e18d872e7922e560e691047bf064a6434e8`，[单卷重放](./quartic-descent-20261231/replay.log)的 SHA-256 为 `eef8f8bfe70dfaec44400d80e561ea8a38915844a78ca2c7dd5d8e462741f0c6`。
+
+| 源文件 | 输出 | 检查范围 |
+|---|---|---|
+| [rankpoly82.py](./quartic-descent-20261231/rankpoly82.py) | [rankpoly.log](./quartic-descent-20261231/rankpoly.log) | 首行、次数和线性消元 |
+| [resultants82.py](./quartic-descent-20261231/resultants82.py) | [resultants.log](./quartic-descent-20261231/resultants.log) | 中心三、四次的结果式 |
+| [LeadingQuartic.lean](./quartic-descent-20261231/LeadingQuartic.lean) | [leadingquarticlean.log](./quartic-descent-20261231/leadingquarticlean.log) | 四次首系数约束，8 条 |
+| [SpecializeResult.lean](./quartic-descent-20261231/SpecializeResult.lean) | [specializelean.log](./quartic-descent-20261231/specializelean.log) | 专化结果式的次数，4 条 |
+| [DetectedMinor.lean](./quartic-descent-20261231/DetectedMinor.lean) | [detectedminorlean.log](./quartic-descent-20261231/detectedminorlean.log) | 非零子式及特征零提升，8 条 |
+| [products82.py](./quartic-descent-20261231/products82.py) | [products.log](./quartic-descent-20261231/products.log) | 带权乘积矩阵和满列秩 |
+| [seventh82.py](./quartic-descent-20261231/seventh82.py) | [seventh.log](./quartic-descent-20261231/seventh.log) | 中心七次的消元 |
+| [CoupledTop.lean](./quartic-descent-20261231/CoupledTop.lean) | [coupledtopl.log](./quartic-descent-20261231/coupledtopl.log) | 耦合系数与取值，9 条 |
+| [PolynomialPair.lean](./quartic-descent-20261231/PolynomialPair.lean) | [polynomialpairlean.log](./quartic-descent-20261231/polynomialpairlean.log) | 一元参数和二元映射，25 条 |
+| [RankWindow.lean](./quartic-descent-20261231/RankWindow.lean) | [rankwindowlean.log](./quartic-descent-20261231/rankwindowlean.log) | 线性截断的秩和核，17 条 |
+| [octave82.py](./quartic-descent-20261231/octave82.py) | [octave.log](./quartic-descent-20261231/octave.log) | 八次首系数的五组解 |
+| [octsmall82.py](./quartic-descent-20261231/octsmall82.py) | [octsmall.log](./quartic-descent-20261231/octsmall.log) | 八次首系数的小次数矩阵 |
+| [OctaveTop.lean](./quartic-descent-20261231/OctaveTop.lean) | [octavetoplean.log](./quartic-descent-20261231/octavetoplean.log) | 八次首行及标量化，7 条 |
+| [octseven82.py](./quartic-descent-20261231/octseven82.py) | [octseven.log](./quartic-descent-20261231/octseven.log) | 八次首系数与中心七次 |
+| [LinearReduction.lean](./quartic-descent-20261231/LinearReduction.lean) | [linearreductionlean.log](./quartic-descent-20261231/linearreductionlean.log) | 消去投影及还原，5 条 |
+| [FourOrders.lean](./quartic-descent-20261231/FourOrders.lean) | [fourorderslean.log](./quartic-descent-20261231/fourorderslean.log) | 四个阶数余类分离，9 条 |
+
+另实测 `products82.py --full-eight` 和 `products82.py --diagnostics`，见[fulleight.log](./quartic-descent-20261231/fulleight.log)及[rankdiagnostics.log](./quartic-descent-20261231/rankdiagnostics.log)。这两项不计入默认链。[previous.expected](./quartic-descent-20261231/previous.expected)对应第 10–81 卷的默认输出，本卷单卷实测未加 `--previous`，历史分段进度单独记录。
+
+[中文论文](./quartic-descent-20261231/book.pdf)用 XeLaTeX 编译三遍，末两遍页数稳定，终遍无警告、缺字或空页。核对 86 页、80 章、160 节的位置，抽看第 1、2、43、70、84、85、86 页。PDF SHA-256 为 `62e837510fdf09830b5e09c1a0d48ce17333776cf2589c64d48b8cb6982aaca5`。
+
 ## 第 10–77 卷默认历史链 · 实测完成
 
 在仓库根执行 `python -B research/adjacent-coefficients-20261230/replay77.py --previous`，进程以零退出。[实际输出](./sparse-root-scales-20261230/previous.log)与[下一卷所需的预期文本](./sparse-root-scales-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `ba071775353f7158a05c37d9658111fe6d770fccba9d8d62d1e74be71e7cc336`。另核对输出中各文件的摘要。仅默认历史链，未另行运行可选穷举。

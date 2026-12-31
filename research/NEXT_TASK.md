@@ -1,5 +1,13 @@
 # 下一轮起点
 
+## 第八十二卷后从 G5248 接续
+
+只在本项目 G 盘原工作区和指定分支核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、本地与远端提交头，保留暂停文件。先看[默认重放实测](VERIFICATION.md)与[G5244](./quartic-descent-20261231/sevenend82.md)至[G5247](./quartic-descent-20261231/resmoments82.md)，辨明本卷哪些排除依赖精确计算。继续三条路线。
+
+1. 复核第八十一卷 G5125、G5126 的整簇条件和[G5245](./quartic-descent-20261231/consttrace82.md)的常数结论。设 $n=4s-\mu$，对 $1\le k\le\min(3z,s-1)$，把[G5247](./quartic-descent-20261231/resmoments82.md)的四组行写成简单首根代数上的向量。单根用隐函数求导，五重根通过所有根的总和扣除单根。先查秩随 $s,n$ 的变化，再尝试用有理微分的极点与留数给出一般证明。单独研究 $3z<s-1$、多个中心及有外侧循环的情形。
+2. 对[G5205](./quartic-descent-20261231/input82.md)的模型寻找不随 $z$ 增长的障碍。首系数四次和八次的第一个未排除值均为 $z=8$，更高次时先查[G5223](./quartic-descent-20261231/solvers82.md)和[G5226](./quartic-descent-20261231/anydivision82.md)。不能把齐次矩阵的核向量当成实际输入。
+3. 另审查第八十一卷 G5097、G5098 的局部对偶和 G5115 的接触计数。推进不受二次坐标限制的一般性路线，保留多个匹配分量与六项多组支撑问题。
+
 ## 第八十一卷后从 G5168 接续
 
 只在本项目 G 盘工作区原分支核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 和[历史实测](VERIFICATION.md)。保留暂停记录。读[G5167](./outer-cycles-20261230/nextreview81.md)、[G5150](./outer-cycles-20261230/quarticreduce81.md)、[G5154](./outer-cycles-20261230/unshiftlinear81.md)、[G5155](./outer-cycles-20261230/unshiftrem81.md)、[G5165](./outer-cycles-20261230/newthreshold81.md)及[G5097](./outer-cycles-20261230/exactdisc81.md)。

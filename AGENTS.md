@@ -1,5 +1,14 @@
 # 二维雅可比猜想研究
 
+## 第八十二卷后的续研约定
+
+在本项目 G 盘 `work/checkout` 内仅使用 `research/20261229-contracted-lines` 和 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，保留全部既有成果，不重置、清理、擅自合并，不操作旧盘及其他项目。
+
+1. 核对本地和远端的最新提交，读[下一轮起点](research/NEXT_TASK.md)、[验证记录](research/VERIFICATION.md)和[G5247](research/quartic-descent-20261231/resmoments82.md)。从 G5248 或更新的已核实断点接续。历史重放先查现有进程与日志，避免重复启动。
+2. 在仓库根启用断言，运行 `python -B research/quartic-descent-20261231/replay82.py`。带 `--previous` 时会从第 10 卷开始重算默认链。有限域检查要核对约化同态、分母、主元、平方根的全部分支和非零子式。可选测试另记。
+3. [G5205](research/quartic-descent-20261231/input82.md)只给出特殊模型内的等价参数及反例充分条件。[G5244](research/quartic-descent-20261231/sevenend82.md)仅在首系数次数为四、八时给出下界。继续审查各处的隐含假设，另行推进多个匹配分量及一般证明路线。判别分量时分开处理整簇、部分选择和外侧循环。
+4. 每轮保存推导、源码、逐项日志、中文 ctexbook、九个研究入口、失败方案与接续点。任何有限检验、模型排除或局部形式化都不能替代整体证明或真实反例的独立复核。
+
 ## 第八十一卷后的续研约定
 
 仅在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 和其他既有成果。不得重置、清理、擅自合并、触碰旧盘或操作其他项目。

@@ -1,5 +1,13 @@
 # 失败方案与限制
 
+## 第八十二卷的失败与修正
+
+- [G5189](./quartic-descent-20261231/fifthremainder82.md)在只处理两列后试除重建 $k$ 的分子，仍有非零余式。须保留最后的兼容式。[G5224](./quartic-descent-20261231/shiftback82.md)用极点阶数证明全相容时确能除尽。
+- [G5215](./quartic-descent-20261231/gcdcondition82.md)中在公共单根直接约掉 $A$ 会漏掉 $2uW/3$。平方关系还允许另一支，须保留精确整除条件。
+- [G5229](./quartic-descent-20261231/octhigh82.md)中最高权系统允许次数下降，即使提高截断仍会出现额外方向。先用 $C_7 d_4\ne0$ 把最高三项关系降权。[G5230](./quartic-descent-20261231/octmat82.md)的 45 个自由列不代表 45 个候选。
+- 在[G5239](./quartic-descent-20261231/octsix82.md)和[G5244](./quartic-descent-20261231/sevenend82.md)中单份核维数分别为 107 和 970，均不能直接排除解。应比较来自同一组取值的不同倍式。两种平方根只检验一处可能遗漏分裂情形，见[G5238](./quartic-descent-20261231/tworootlift82.md)。
+- 当 $z<j-1$ 时，互补因子的支集可能多出原空缺中的一项。[G5247](./quartic-descent-20261231/resmoments82.md)改查选中部分的附加留数，还没有证明这些条件总是充分。
+
 ## 第八十一卷 · 失败与修正
 
 - 商点处取厚轴的不变部分会给出错误的整数阶。[G5106](./outer-cycles-20261230/differentweights81.md)中该取法给八，实际为十。必须追踪对偶的特征标，按[G5097](./outer-cycles-20261230/exactdisc81.md)扣除 $\lambda_{e-1}$。
