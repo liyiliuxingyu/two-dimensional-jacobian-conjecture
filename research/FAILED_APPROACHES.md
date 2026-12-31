@@ -1,5 +1,12 @@
 # 失败方案与限制
 
+## 第九十四卷的失败方案与适用边界
+
+* [G6129](./residual-sheets-20261231/finitecost94.md) 的有限奇性修正带正号，不能为了取得上界而删掉。[G6142](./residual-sheets-20261231/minimalresolution94.md) 的典范类符号要用相对极小解消。[G6143](./residual-sheets-20261231/allcritical94.md) 逐轴估计也不能随意删除有接触的真轴。
+* 在 [G6166](./residual-sheets-20261231/rotationinside94.md) 中，由共轭相同直接推出置换相同会漏掉中心化子。[G6172](./residual-sheets-20261231/outeronly94.md) 用实际盘边和底圈求幂，绕开这一步。盘外各轨道参数未证明相同时不可混用。
+* [G6179](./residual-sheets-20261231/squaregroup94.md) 必须同时保留多条标记和有重数的纤维。若遗漏原仿射线，或把每盘片数再乘一次分母，主除子计算失效。[G6185](./residual-sheets-20261231/reviewgroup94.md) 的 930 个取等模型说明非严格版本不足以排除整指数情形。
+* [G6199](./residual-sheets-20261231/periodtypes94.md) 的等周期不推出所有经线与返回交换。[G6202](./residual-sheets-20261231/translations94.md) 有多个零中心轨道时只能分别相加。[G6206](./residual-sheets-20261231/arithexample94.md) 是对差值必须超过一个周期这一过强要求的算术反例，不能作为 Keller 映射反例。
+
 ## 第九十三卷的失败方案与补正
 
 * [G6055](./corner-valuations-20261231/nearroot93.md) 的单根取等与整组取等要分开。[G6062](./corner-valuations-20261231/gapratio93.md) 给出次数大时端点取等但零权不取等的来源。[G6066](./corner-valuations-20261231/layerpolar93.md) 必须容许首个负特征数之前有稳定子固定的负次项。

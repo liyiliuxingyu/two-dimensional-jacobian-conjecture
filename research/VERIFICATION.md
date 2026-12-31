@@ -1,5 +1,26 @@
 # 验证记录 · 2026-12-14
 
+## 第九十四卷的复算和验证范围
+
+从根目录执行 `python -B research/residual-sheets-20261231/verify.py` 与 `python -B research/residual-sheets-20261231/replay94.py` 均返回零。Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及配套 Mathlib。4 份 Python 脚本及 6 份 Lean 源码的输出逐字匹配。37 条定理逐条检查名称、证明占位和公理依赖，打印结果中的依赖限于 `propext`、`Classical.choice` 和 `Quot.sound`。按 UTF-8、LF 计算，[验证记录](./residual-sheets-20261231/verify.log)的 SHA-256 为 `dcaaa21ff96952b03d1c0f0aad141b546356a7203053ce805677bbe928bb22cc`，[默认重放记录](./residual-sheets-20261231/replay.log)为 `5a3323fea913bccbfde1abd11e8d53d88fd1a604162c31cbd9cbf26e858d30ef`。
+
+| 源码 | 输出 | 核验范围 |
+|---|---|---|
+| [OuterPhase.lean](./residual-sheets-20261231/OuterPhase.lean) | [outerphaselean.log](./residual-sheets-20261231/outerphaselean.log) | 首相位片数及有限权增长，6 条 |
+| [earlymatrix94.py](./residual-sheets-20261231/earlymatrix94.py) | [earlymatrix.log](./residual-sheets-20261231/earlymatrix.log) | 盘外表及三行矩阵 |
+| [CriticalAdjunction.lean](./residual-sheets-20261231/CriticalAdjunction.lean) | [criticaladjunctionlean.log](./residual-sheets-20261231/criticaladjunctionlean.log) | 伴随次数与交叉项，6 条 |
+| [phasepowers94.py](./residual-sheets-20261231/phasepowers94.py) | [phasepowers.log](./residual-sheets-20261231/phasepowers.log) | 盘外排列、返回幂和逆类 |
+| [DiskReturn.lean](./residual-sheets-20261231/DiskReturn.lean) | [diskreturnlean.log](./residual-sheets-20261231/diskreturnlean.log) | 分块不等式及同余消元，6 条 |
+| [AllGroups.lean](./residual-sheets-20261231/AllGroups.lean) | [allgroupslean.log](./residual-sheets-20261231/allgroupslean.log) | 主除子交数算术与整组求和，7 条 |
+| [wholesums94.py](./residual-sheets-20261231/wholesums94.py) | [wholesums.log](./residual-sheets-20261231/wholesums.log) | 整组等变投影和严格界 |
+| [LastScale.lean](./residual-sheets-20261231/LastScale.lean) | [lastscalelean.log](./residual-sheets-20261231/lastscalelean.log) | 共同链长度、末项界及周期下界，7 条 |
+| [onegrowth94.py](./residual-sheets-20261231/onegrowth94.py) | [onegrowth.log](./residual-sheets-20261231/onegrowth.log) | 直接平移和与单次增长整数筛查 |
+| [ScaleGap.lean](./residual-sheets-20261231/ScaleGap.lean) | [scalegaplean.log](./residual-sheets-20261231/scalegaplean.log) | 严格正差、整除和重叠推论，5 条 |
+
+[ctexbook 源码](./residual-sheets-20261231/book.tex)和[分章程序](./residual-sheets-20261231/make_chapters.py)经 XeLaTeX 编成[中文论文](./residual-sheets-20261231/book.pdf)。86 页，80 章及 160 个小节逐页核验。抽看第 1、4、10、22、38、57、61、77、85、86 页。终版无空页、缺字、溢出或排版警告，PDF SHA-256 为 `fbed89419f33d01e895d8bf2afb7b32dbaeb9f64935e0ba6ae1842a52580d6bc`。
+
+计算包括 2662 组盘外参数、4960 个整组模型及 18480 个直接平移和。[G6206](./residual-sheets-20261231/arithexample94.md) 中仍通过单次增长算术筛查的 5629 项没有几何实现保证。以上未包括整体拓扑和数值交数理论的形式化。第 10 至 91 卷已递归重放通过。第 10 至 94 卷从提交 `83995d4a` 于 2026 年 12 月 31 日 UTC 18 时 19 分 45 秒另行启动，结果须等退出码和完整输出核对，当前不计为通过。
+
 ## 第 10 至 91 卷递归重放完成
 
 2026 年 12 月 31 日 UTC 14:58:20 至 17:25:07，在本项目根目录执行 `python -B research/triangle-families-20261231/replay91.py --previous`。已核对进程退出码为零。[实际输出](./critical-products-20261231/previous.log)与[第 92 卷的预期输出](./critical-products-20261231/previous.expected)逐字一致。另核对第 91 卷的 [previous.expected](./triangle-families-20261231/previous.expected) 及 [verify.log](./triangle-families-20261231/verify.log) 的 SHA-256，均与该次输出吻合。按 UTF-8 和 LF 计算的实际输出摘要为 `2324a52fd64f5cf97c517d9271feced10562a283c667ec5ed120df7f6acf7c19`。

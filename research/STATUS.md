@@ -1,5 +1,15 @@
 # 续研记录
 
+## 第九十四卷状态 · G6207
+
+**开放问题。** 已在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 续写[第九十四卷](./residual-sheets-20261231/book.pdf)，不合并。当前主要成果为假想反例的必要条件。
+
+1. [G6129](./residual-sheets-20261231/finitecost94.md)、[G6130](./residual-sheets-20261231/sharedcubic94.md) 分别限制多共轭和单共轭的同层补充行。[G6137](./residual-sheets-20261231/rultwo94.md) 至 [G6138](./residual-sheets-20261231/rulall94.md) 在 [G6112](./corner-valuations-20261231/matrixbase93.md) 的片对传递等假设下把所选行的下界加强为 $M\ge a+4$。
+2. [G6143](./residual-sheets-20261231/allcritical94.md) 的伴随下界和 [G6154](./residual-sheets-20261231/strictboundary94.md) 的严格交数投影适用于一般中间层。[G6186](./residual-sheets-20261231/zeroalso94.md) 进一步包含自交取零情形，[G6188](./residual-sheets-20261231/suffixtransport94.md) 由此追踪各前缀盘的活动轨道。
+3. [G6183](./residual-sheets-20261231/fractional94.md) 的整指数排除使用全部三类原层局部图。[G6184](./residual-sheets-20261231/fracnormal94.md) 是对高次伴随分量的群论要求，不能由此推出某个指定高次分量单独传递。
+4. [G6190](./residual-sheets-20261231/lastorbit94.md) 的末盘返回是一个整轮换。[G6195](./residual-sheets-20261231/lastbound94.md) 给最后分母与盘外整数之间的严格界。[G6199](./residual-sheets-20261231/periodtypes94.md) 的共同周期只处理单次增长。[G6204](./residual-sheets-20261231/noequal94.md) 的重叠还要求无早层。须另研究多次增长和有零中心真像的情形。
+5. [验证](VERIFICATION.md)列出 4 份精确计算及 37 条局部 Lean 定理。完整的曲面交数、无穷端图和单值论证均未整体形式化。
+
 ## 第九十三卷状态 · G6127
 
 **一般问题开放。** 在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 原分支上续研，未合并。主文为[第九十三卷](./corner-valuations-20261231/book.pdf)。

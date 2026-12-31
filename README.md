@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第九十四卷 · 活动片与分数正幂
+
+**二维雅可比猜想仍未解决。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 在原分支续至 G6207。[中文论文](research/residual-sheets-20261231/book.pdf)及 [ctexbook 源码](research/residual-sheets-20261231/book.tex)给出新的必要条件，整体手证仍须独立复核。
+
+* 取任一复矩形假想反例，令 $p:q$ 为约简次数比、$U=T^p$。[G6183](research/residual-sheets-20261231/fractional94.md) 推得每个非平凡中间层都必须保留一条真分歧像，使 $UV$ 按 $T$ 展开的正幂中有非整数指数。[G6184](research/residual-sheets-20261231/fracnormal94.md) 由此推得这些像的经线在全局单值群中的正规闭包已经传递。
+* 关键比较来自 [G6174](research/residual-sheets-20261231/selectedgroups94.md) 的原层完整组、[G6179](research/residual-sheets-20261231/squaregroup94.md) 的精确平方和 [G6182](research/residual-sheets-20261231/removeaffine94.md) 的边界独立性。若下层只有整指数真像，实际运输与严格交数分别给出 $H\ge k m s$ 和 $H<k m s$。不需要先选单轴提升。
+* [G6187](research/residual-sheets-20261231/suffixnonpos94.md) 至 [G6195](research/residual-sheets-20261231/lastbound94.md) 处理分数正幂情况下的共同前缀盘和活动片数。[G6204](research/residual-sheets-20261231/noequal94.md) 证明只有一次分母增长且没有早层真像时，各共轭盘的活动片集不能两两不交。[G6206](research/residual-sheets-20261231/arithexample94.md) 的整数例只检验条件的强度。
+
+在仓库根目录执行 `python -B research/residual-sheets-20261231/replay94.py`。详见[依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)和[下一步](research/NEXT_TASK.md)。
+
 ## 第九十三卷 · 角点赋值与分歧支撑
 
 **二维雅可比猜想仍未解决。** 在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 续至 G6127。[中文论文](research/corner-valuations-20261231/book.pdf)和[ctexbook 源码](research/corner-valuations-20261231/book.tex)给出以下条件性进展。

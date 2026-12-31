@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第九十四卷后的续研约定
+
+只在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保护原有未跟踪 `research/contracted-lines-20261229/PAUSE.md` 及用户改动，不重置、清理、合并，不操作旧盘、归档和其他项目。
+
+1. 先核对本地与分支头、[状态](research/STATUS.md)、[下一步](research/NEXT_TASK.md)、[验证](research/VERIFICATION.md)。本卷至 [G6207](research/residual-sheets-20261231/endpoints94.md)，从 G6208 或更新已核实处继续。
+2. 根目录执行 `python -B research/residual-sheets-20261231/replay94.py` 可复核当卷输出。`--previous` 另含历史递归重放。第 10 至 91 卷已通过，第 10 至 94 卷于 2026 年 12 月 31 日 UTC 18 时 19 分启动，先查结果及是否仍在运行，避免重复启动。
+3. 独立核实 [G6174](research/residual-sheets-20261231/selectedgroups94.md)、[G6179](research/residual-sheets-20261231/squaregroup94.md)、[G6182](research/residual-sheets-20261231/removeaffine94.md)、[G6199](research/residual-sheets-20261231/periodtypes94.md)。研究下层舍去原层末真像时的上方分裂，并保留末真像仍在的情形。维护手证依赖、中文 ctexbook 源码、可复算程序、日志和失败记录。严格区分必要条件、有限检验、局部形式化与一般结论。禁止用占位或未证公理充当证明。
+
 ## 第九十三卷后的续研约定
 
 只在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。原有未跟踪 `research/contracted-lines-20261229/PAUSE.md` 和其他改动均保留。不得重置、清理、合并或操作旧盘、只读档案及其他项目。

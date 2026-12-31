@@ -1,5 +1,13 @@
 # 研究进展
 
+## 第九十四卷进展 · G6128 至 G6207
+
+* [G6128](./residual-sheets-20261231/oneleft94.md) 至 [G6138](./residual-sheets-20261231/rulall94.md) 复核少量剩余片的估计。固定首相位以后，盘外表扣除的正整数 $F=(p+q)M-pq s$ 给出更强下界。
+* [G6139](./residual-sheets-20261231/generalstop94.md) 至 [G6156](./residual-sheets-20261231/strictselected94.md) 按同一个模型计算两种典范次数、数值拉回、共同中心上的投影及换底后数值关系的下降，得到任意层间的双边约束。
+* [G6157](./residual-sheets-20261231/commonone94.md) 至 [G6172](./residual-sheets-20261231/outeronly94.md) 在单标记提升上用分裂树合并扭转，再用实际边界环带独立读出返回幂。盘外各轨道可直接计算相应整轮换。
+* [G6173](./residual-sheets-20261231/wholephase94.md) 至 [G6185](./residual-sheets-20261231/reviewgroup94.md) 对上方所有组按次数加权，先从有理函数赋值算自交，再投影到下层活动片的逆像。对仿射直线扣除主除子，保留极轴正系数，从而去掉单轴、浸入和片对传递假设。
+* [G6186](./residual-sheets-20261231/zeroalso94.md) 至 [G6196](./residual-sheets-20261231/lastfloor94.md) 处理临界截断、末层的共同返回与逐段正交投影。[G6197](./residual-sheets-20261231/onescale94.md) 至 [G6207](./residual-sheets-20261231/endpoints94.md) 在一次分母增长的假设下比较各盘周期和平移，给出严格正差与活动集重叠的条件。
+
 ## 第九十三卷进展 · G6048 至 G6127
 
 * [G6048](./corner-valuations-20261231/corner93.md) 至 [G6064](./corner-valuations-20261231/cornerexample93.md) 引入角点换元，从全部旋转根读加权次数。末层近似根在一个开权区间有唯一首单项式。用多项式除法得到同时适用的基，端点由连续性确定。

@@ -1,5 +1,12 @@
 # 未决问题
 
+## 第九十四卷尚未解决的情形
+
+1. 下层是否必须保留原覆盖的最后真像？若在 [G6207](./residual-sheets-20261231/endpoints94.md) 的 $\gamma$ 项第一次停止，[G3017](./local-fibres-20261227/nodeorders56.md) 的普通单零和 [G3013](./local-fibres-20261227/fillzero56.md) 的空零方向能否排除某些上方分裂？允许多个节点在同一指数同时出现，切勿把一条后继的条件直接用于全部节点。
+2. 若末真像保留，[G6191](./residual-sheets-20261231/lastgroups94.md) 的 $A-B=kba$ 与 $\omega_\rho=J^{B/b}$ 如何加强 [G6195](./residual-sheets-20261231/lastbound94.md) 的逐段界？在各分母增长处能否同时得到缩放运输的周期和正交投影的严格余量？
+3. [G6199](./residual-sheets-20261231/periodtypes94.md) 只知共同周期，不知每个经线都与缩放返回交换。[G6203](./residual-sheets-20261231/positivejump94.md) 的正整差能否由可实现的曲线参数和盘群取得？保留 [G6206](./residual-sheets-20261231/arithexample94.md) 一例用于排查误用等号。零中心非空时须另加入 [G6202](./residual-sheets-20261231/translations94.md) 的每一行平移。
+4. [G6183](./residual-sheets-20261231/fractional94.md) 已排除纯整指数层，尚未排除任意分数正幂。继续审查 [G6060](./corner-valuations-20261231/cornerbasis93.md) 的目标代数次数基与实际分裂的联系，勿将三次短式、单轴或特定候选曲线当作普遍假设。
+
 ## 第九十三卷尚未闭合的推论
 
 1. [G6126](./corner-valuations-20261231/cubictail93.md) 的三次下界能否与 [G368](./orbits-20261220/crossing21.md) 的 Euler 权、[G384](./ramification-20261220/moment22.md) 的二重轴有限交数及 [G6123](./corner-valuations-20261231/residualpair93.md) 的对角上界直接矛盾？若只剩单共轭伴随分量，核实能否由同一短式排除尖点。推广到剩余片数超过二时，须另算各轨道。

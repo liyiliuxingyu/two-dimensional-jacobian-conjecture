@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 第九十五卷起点 · G6208
+
+核对本地分支 `research/20261229-contracted-lines`、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、[验证](VERIFICATION.md)和未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。仅在本项目 G 盘 `work/checkout` 操作。先检查第 10 至 94 卷递归重放的状态，避免重复启动。从 [G6207](./residual-sheets-20261231/endpoints94.md) 或更晚已复核提交继续。
+
+1. **独立审查。** 由 [G470](./widths-20261220/together25.md)、[G2647](./synchronized-blocks-20261227/return54.md) 重新检查 [G6174](./residual-sheets-20261231/selectedgroups94.md) 的整组计数与 [G6179](./residual-sheets-20261231/squaregroup94.md) 的数值交数。核对 [G6186](./residual-sheets-20261231/zeroalso94.md) 的零平方独立性以及 [G6199](./residual-sheets-20261231/periodtypes94.md) 在接入路下的周期传播。
+2. **分量与分裂。** 假设下层最大真像层严格早于原层。固定第一个省去的 $\gamma$ 项，精确追踪 [G3013](./local-fibres-20261227/fillzero56.md)、[G3017](./local-fibres-20261227/nodeorders56.md) 和 [G3023](./local-fibres-20261227/statebudget56.md) 的所有负后继及普通单零。核实哪一个上方连通部分可投到下层活动片，并研究 [G3035](./local-fibres-20261227/signedode56.md)、[G3041](./local-fibres-20261227/extraroot56.md) 的算术限制。另处理原层最后真像保留的情形。
+3. **一般路线。** 推广 [G6195](./residual-sheets-20261231/lastbound94.md) 及 [G6204](./residual-sheets-20261231/noequal94.md) 到分母多次增长，审查上层实际环带在中间域的投影与各层返回的相容性。同步研究全部目标多项式的次数、对数微分及无穷赋值，避免依赖特定分歧图。
+4. 保存中文论文、手证与复核、精确代码、形式化结果、失败和下一步。推送到本分支及既有 PR，不合并。完整一般证明或真实反例经严格独立复核前保持开放。
+
 ## 第九十四卷起点 · G6128
 
 核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、`research/20261229-contracted-lines`、本地 HEAD 及原有未跟踪 `PAUSE.md`。只用本项目 G 盘 `work/checkout`。从 [G6127](./corner-valuations-20261231/twosigns93.md)、[验证](VERIFICATION.md)和更新的已核实提交接续。先查历史重放进程或退出码，避免重复启动。
