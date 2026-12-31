@@ -1,5 +1,13 @@
 # 续研记录
 
+## G5327 · 第八十三卷的结论范围
+
+**未找到一般证明或真实反例。** [G5248](./branch-moments-20261231/slopes83.md)的假设下，[G5251](./branch-moments-20261231/exact83.md)给出斜率差分子次数，[G5301](./branch-moments-20261231/onecenter83.md)合并宽窄两段，给出不限制 $j$ 上界的单中心不可约性手证。真实模型的存在、一般反例到模型的归约以及多中心问题均未解决。
+
+[G5310](./branch-moments-20261231/crossdisc83.md)由不同于第八十一卷的普通曲线迹对偶复得 G5097。设 $c=e-1$，互逆权 $a,-a$ 的迹行列式阶为 $2k(e-1)\delta+k-\mathbf1_{a=0}-\lambda_{c-a}-\lambda_{c+a}$。[G5312](./branch-moments-20261231/onedirection83.md)的单个权公式用稳定子和轴方程的阶区分 $a$ 和 $-a$。这里的 $j$ 是循环商阶。
+
+[G5323](./branch-moments-20261231/orderedpairs83.md)给出一般有限正规曲面模型中原曲线的分歧加两倍正规化余长。[G5325](./branch-moments-20261231/globaldegree83.md)、[G5326](./branch-moments-20261231/missingpoint83.md)还假设开平面补集为指定的全部轴。若同一全局像在一点至多一支，该条件对每条像都成立时，开平面内至少有一个原像。尚不能排除某一全局像多支相遇，也未推出单射。
+
 ## G5247 · 第八十二卷的结论范围
 
 **没有得到一般证明或已验证的反例。** [G5205](./quartic-descent-20261231/input82.md)至[G5213](./quartic-descent-20261231/pairlean82.md)验证从四个一元多项式满足指定条件到不可逆常行列式对的蕴含，也给出特殊模型内的反向参数化。不能从蕴含本身推出存在性。[G5215](./quartic-descent-20261231/gcdcondition82.md)说明整除条件不能简单地用清分母后的公共根取值代替。

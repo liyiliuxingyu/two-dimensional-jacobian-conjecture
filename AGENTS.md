@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第八十三卷后的续研约定
+
+仅在本项目 G 盘的 `work/checkout` 和 `research/20261229-contracted-lines` 分支使用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不重置、清理、擅自合并或动用其他项目、旧盘与迁移档案。
+
+1. 核对提交头、[验证记录](research/VERIFICATION.md)和[下一轮起点](research/NEXT_TASK.md)，从 G5328 或较新的已核实断点接续。先检查运行中的历史链与上轮日志。仅有摘要匹配时不得记为全链实测。
+2. 在仓库根启用断言，以 `python -B research/branch-moments-20261231/replay83.py` 重放本卷。加 `--previous` 会先从第 10 卷开始。遇到需重算的大范围有限域证书，先核对素数、分母与专化后次数，再区分最后证明需要哪些算例。
+3. [G5301](research/branch-moments-20261231/onecenter83.md)要求真实偶次模型及单中心条件。复核时先查[G5287](research/branch-moments-20261231/tail83.md)至[G5294](research/branch-moments-20261231/cardinal83.md)的截断和重数。[G5310](research/branch-moments-20261231/crossdisc83.md)与[G5323](research/branch-moments-20261231/orderedpairs83.md)的局部及全局证明另用有限曲面模型，[G5325](research/branch-moments-20261231/globaldegree83.md)还要求删轴后是开平面。保持三条路线并行，不从有限计算、模型中的不可约性或仿射满射推出猜想。
+
 ## 第八十二卷后的续研约定
 
 在本项目 G 盘 `work/checkout` 内仅使用 `research/20261229-contracted-lines` 和 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，保留全部既有成果，不重置、清理、擅自合并，不操作旧盘及其他项目。

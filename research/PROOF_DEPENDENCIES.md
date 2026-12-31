@@ -1,5 +1,16 @@
 # 命题依赖与证据边界
 
+## 第八十三卷的依赖
+
+| 结论 | 依赖与边界 |
+|---|---|
+| [G5250](./branch-moments-20261231/upper83.md)斜率界 | 第七十九卷 G4956–4966 和第八十卷 G5061、G5062，[G5249](./branch-moments-20261231/slopeexp83.md)的基点非零性。[G5251](./branch-moments-20261231/exact83.md)另验最高次数。 |
+| [G5301](./branch-moments-20261231/onecenter83.md)单中心不可约性 | 第八十一卷 G5125、G5126、G5165 处理整簇及宽区间。窄区间的无外侧支假设由[G5287](./branch-moments-20261231/tail83.md)至[G5296](./branch-moments-20261231/leftovers83.md)排除。外侧循环的分取用[G5260](./branch-moments-20261231/eight83.md)、[G5297](./branch-moments-20261231/oddcycle83.md)、[G5300](./branch-moments-20261231/oddcompare83.md)。仅三对小参数另用[G5265](./branch-moments-20261231/conclusion83.md)、[G5267](./branch-moments-20261231/degreecheck83.md)、[G5302](./branch-moments-20261231/threesmall83.md)，不以所有首根多项式不可约为假设。 |
+| [G5306](./branch-moments-20261231/axiskernel83.md)普通图增量 | G381 的偏导阶，G1962 的差商完美性，[G5304](./branch-moments-20261231/fourimages83.md)的两次投影与[G5305](./branch-moments-20261231/twoduals83.md)的整值对偶。 |
+| [G5310](./branch-moments-20261231/crossdisc83.md)互逆权的迹配对 | [G5306](./branch-moments-20261231/axiskernel83.md)、[G5308](./branch-moments-20261231/ordinarydual83.md)的普通曲线对偶和[G5309](./branch-moments-20261231/traceindex83.md)的迹塔。与第八十一卷 G5097 互校，未使用该式。[G5312](./branch-moments-20261231/onedirection83.md)另用[G5311](./branch-moments-20261231/diskweight83.md)逐轨道取代表。 |
+| [G5321](./branch-moments-20261231/globalgain83.md)原曲线亏格 | G5035 的模型，[G5320](./branch-moments-20261231/jointlength83.md)的粘合与 G5099。第二条推导见[G5322](./branch-moments-20261231/withoutgraph83.md)、[G5323](./branch-moments-20261231/orderedpairs83.md)，只需[G5309](./branch-moments-20261231/traceindex83.md)第一节及并环交长，不用 G5099。 |
+| [G5326](./branch-moments-20261231/missingpoint83.md)仿射原像数 | [G5314](./branch-moments-20261231/rawdelta83.md)、[G5325](./branch-moments-20261231/globaldegree83.md)，开平面假设与紧支撑欧拉数。原 Keller 边界的性质另依赖 G380。 |
+
 ## 第八十二卷的依赖
 
 | 要核对的结论 | 需要的前提 |

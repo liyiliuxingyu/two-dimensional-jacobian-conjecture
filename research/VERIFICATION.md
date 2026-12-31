@@ -1,5 +1,32 @@
 # 验证记录 · 2026-12-14
 
+## 第八十三卷的复算
+
+在仓库根启用断言，沿用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 与配套 Mathlib。执行 `python -B research/branch-moments-20261231/verify.py` 与 `python -B research/branch-moments-20261231/replay83.py`，均以零退出。七份精确程序和七份 Lean 文件的 81 条局部定理输出匹配。脚本检查占位与公理清单，未机器化整个几何推导。
+
+按 UTF-8、LF 计，[整卷验证](./branch-moments-20261231/verify.log)的 SHA-256 为 `4d8b8bc7ffb14465bc4b405e0a224f5cf518984211c9dc76b6d9577c81376b2c`，[单卷重放](./branch-moments-20261231/replay.log)为 `27d948c08dad796ac12379e7149f392fc65e15127e721861cd61b4bea1b09154`。
+
+| 源文件 | 记录 | 核验范围 |
+|---|---|---|
+| [shapes83.py](./branch-moments-20261231/shapes83.py) | [shapes.log](./branch-moments-20261231/shapes.log) | 701 组首根多项式的有限域因子次数交集 |
+| [SlopeDefect.lean](./branch-moments-20261231/SlopeDefect.lean) | [slopedefectlean.log](./branch-moments-20261231/slopedefectlean.log) | 斜率代数与次数比较，9 条 |
+| [TraceCompose.lean](./branch-moments-20261231/TraceCompose.lean) | [tracecomposelean.log](./branch-moments-20261231/tracecomposelean.log) | 半整数幂与复合多项式，14 条 |
+| [frobenius83.py](./branch-moments-20261231/frobenius83.py) | [frobenius.log](./branch-moments-20261231/frobenius.log) | 603 组 Frobenius 约束 |
+| [jets83.py](./branch-moments-20261231/jets83.py) | [jets.log](./branch-moments-20261231/jets.log) | 首根商环中的导数与秩 |
+| [integrals83.py](./branch-moments-20261231/integrals83.py) | [integrals.log](./branch-moments-20261231/integrals.log) | 另一组有理原函数恒等式 |
+| [TwoGaps.lean](./branch-moments-20261231/TwoGaps.lean) | [twogapslean.log](./branch-moments-20261231/twogapslean.log) | 互补支集和指数空缺，12 条 |
+| [twogap83.py](./branch-moments-20261231/twogap83.py) | [twogap.log](./branch-moments-20261231/twogap.log) | 198 组参数的支集传播 |
+| [SquareTail.lean](./branch-moments-20261231/SquareTail.lean) | [squaretaillean.log](./branch-moments-20261231/squaretaillean.log) | 平方根截断与尾项，13 条 |
+| [BoundedWeights.lean](./branch-moments-20261231/BoundedWeights.lean) | [boundedweightslean.log](./branch-moments-20261231/boundedweightslean.log) | 有界支权重的插值，12 条 |
+| [tiny83.py](./branch-moments-20261231/tiny83.py) | [tiny.log](./branch-moments-20261231/tiny.log) | 三组低次数的独立模幂证书 |
+| [direction83.py](./branch-moments-20261231/direction83.py) | [direction.log](./branch-moments-20261231/direction.log) | 4924 组参数的逐权三套整基 |
+| [OrdinaryIndex.lean](./branch-moments-20261231/OrdinaryIndex.lean) | [ordinaryindexlean.log](./branch-moments-20261231/ordinaryindexlean.log) | 对偶整值测试和逐权长度递推，13 条 |
+| [ResidualCount.lean](./branch-moments-20261231/ResidualCount.lean) | [residualcountlean.log](./branch-moments-20261231/residualcountlean.log) | 多轴求和和逐点原像数，8 条 |
+
+[previous.expected](./branch-moments-20261231/previous.expected)对应第 10–82 卷的默认输出，本次单卷重放未加 `--previous`。第 10–78 卷的历史链已有独立实测，其后分段进度另记。
+
+[中文论文](./branch-moments-20261231/book.pdf)以 XeLaTeX 编译三遍，末两遍页数相同。终遍无警告、缺字和空页，核对了 86 页、80 章、160 节的位置并抽查第 1、4、59、70、79、86 页。PDF SHA-256 为 `2b80a28be0c2242cc21828941e6121a0af33d6e25b1c1229b6768464b0c5b693`。
+
 ## 第 10–78 卷默认历史链 · 实测完成
 
 在仓库根执行 `python -B research/sparse-root-scales-20261230/replay78.py --previous`，进程以零退出。[实际输出](./shift-relations-20261230/previous.log)与[下一卷所需的预期文本](./shift-relations-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `aa32354b47cb3bba2c06db53178236f8fc023eab49b87a0b2c31ca787c9d13d9`。另核对输出中各文件的摘要。仅计默认历史链，未另行运行可选穷举。

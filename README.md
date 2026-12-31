@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第八十三卷 · 单中心分量与循环商曲线
+
+**二维雅可比猜想仍未解决。** [中文论文](research/branch-moments-20261231/book.pdf)共 86 页，收录 G5248–5327，在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 续存。
+
+- [G5250](research/branch-moments-20261231/upper83.md)在指定偶次模型中得到 $5j\le12z+10$。[G5301](research/branch-moments-20261231/onecenter83.md)给出单中心条件 $\gcd(j+z,5j-2)=1$ 下伴随曲线不可约的手证，仍需独立审查。[G5302](research/branch-moments-20261231/threesmall83.md)把最终用到的低次检查缩为三组。
+- [G5306](research/branch-moments-20261231/axiskernel83.md)至[G5310](research/branch-moments-20261231/crossdisc83.md)从普通曲线对偶重算了循环商判别式。[G5312](research/branch-moments-20261231/onedirection83.md)分开计算每个权的正规化余长。[G5317](research/branch-moments-20261231/signtest83.md)以尖点族三套整基检查了 37205 个特征标。
+- [G5321](research/branch-moments-20261231/globalgain83.md)与[G5323](research/branch-moments-20261231/orderedpairs83.md)从两条路径计算多轴下原曲线的分歧和余长。[G5326](research/branch-moments-20261231/missingpoint83.md)在删轴后为开平面的假设下限制了缺失值的位置。
+
+本卷附七份精确程序和七份 Lean 源码。运行方式与验证边界见[核验记录](research/VERIFICATION.md)，待查问题见[续研入口](research/NEXT_TASK.md)。
+
 ## 第八十二卷 · 一元参数与二次坐标
 
 **二维雅可比猜想仍未解决。** [中文论文](research/quartic-descent-20261231/book.pdf)共 86 页，收录 G5168–5247。继续在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 保存。

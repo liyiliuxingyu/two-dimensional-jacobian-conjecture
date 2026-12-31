@@ -1,5 +1,13 @@
 # 下一轮起点
 
+## 第八十三卷后从 G5328 接续
+
+在本项目 G 盘 `work/checkout` 的指定分支核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、最新提交和[重放实测](VERIFICATION.md)，保留未跟踪的暂停文件。不要重复启动已在运行的历史重放。先看[G5326](./branch-moments-20261231/missingpoint83.md)、[G5327](./branch-moments-20261231/consequences83.md)及第八十一卷 G5108–5116，三条路线接续。
+
+1. 从有理函数除子以外的角度审查 G5115。同一第一值的纤维积上比较第一投影与高度差的分歧。保留非恒等对角共轭、无穷非零常数、竖直平移造成的常值分量。检验能否延伸到有多个无穷点的参数曲线。
+2. 将[G5323](./branch-moments-20261231/orderedpairs83.md)、[G5326](./branch-moments-20261231/missingpoint83.md)与同像参数计数对照。研究单支高重、异支强切和多分量交点分别怎样消耗普通次数。对真实 Keller 平面的应用先核查 G380 的几何输入，不要求二次坐标。
+3. 复核[G5301](./branch-moments-20261231/onecenter83.md)中整簇选择、两个展开精度和模四投影。若 $\gcd(j+z,5j-2)>1$，逐个中心计算根的分裂与所需误差。继续第八十二卷 G5205 的一元条件、一次首系数及多组支撑，保留所有未排除的情形。
+
 ## 第八十二卷后从 G5248 接续
 
 只在本项目 G 盘原工作区和指定分支核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、本地与远端提交头，保留暂停文件。先看[默认重放实测](VERIFICATION.md)与[G5244](./quartic-descent-20261231/sevenend82.md)至[G5247](./quartic-descent-20261231/resmoments82.md)，辨明本卷哪些排除依赖精确计算。继续三条路线。

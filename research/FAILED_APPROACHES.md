@@ -1,5 +1,12 @@
 # 失败方案与限制
 
+## 第八十三卷的失败与修正
+
+- [G5268](./branch-moments-20261231/count83.md)的 701 组有理不可约性检查不能外推到任意次数。[G5273](./branch-moments-20261231/jetcount83.md)至[G5276](./branch-moments-20261231/cross83.md)发现部分留数矩阵有额外缺秩，不能以所有列必满秩为前提。最终只在[G5302](./branch-moments-20261231/threesmall83.md)三组小参数中用有限域证书。
+- [G5278](./branch-moments-20261231/boundedterms83.md)说明有界支不能一概从高次迹中略去。[G5291](./branch-moments-20261231/errortrace83.md)、[G5293](./branch-moments-20261231/matching83.md)在整簇上分开偶部与其余扰动，先扣除不随首根改变的高次项。未证整簇性时不得对任取子集使用同一估计。
+- 互逆特征标的配对会掩盖符号错误。[G5317](./branch-moments-20261231/signtest83.md)的三阶商例中权一增量为二，改用 $c+a$ 就只得一。厚轴旧格通常不对 $t$ 稳定，[G5305](./branch-moments-20261231/twoduals83.md)先以 $t^m$ 为底作对偶。
+- [G5320](./branch-moments-20261231/jointlength83.md)在商点没有预设所有剩余曲线都由一个方程定义。同一全局像的不同分析支要另计粘合长度，[G5323](./branch-moments-20261231/orderedpairs83.md)将两个有序分歧项与无序交长逐项相加。
+
 ## 第八十二卷的失败与修正
 
 - [G5189](./quartic-descent-20261231/fifthremainder82.md)在只处理两列后试除重建 $k$ 的分子，仍有非零余式。须保留最后的兼容式。[G5224](./quartic-descent-20261231/shiftback82.md)用极点阶数证明全相容时确能除尽。
