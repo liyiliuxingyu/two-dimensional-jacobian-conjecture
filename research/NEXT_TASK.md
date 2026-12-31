@@ -1,5 +1,13 @@
 # 下一轮起点
 
+## 第八十一卷后从 G5168 接续
+
+只在本项目 G 盘工作区原分支核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 和[历史实测](VERIFICATION.md)。保留暂停记录。读[G5167](./outer-cycles-20261230/nextreview81.md)、[G5150](./outer-cycles-20261230/quarticreduce81.md)、[G5154](./outer-cycles-20261230/unshiftlinear81.md)、[G5155](./outer-cycles-20261230/unshiftrem81.md)、[G5165](./outer-cycles-20261230/newthreshold81.md)及[G5097](./outer-cycles-20261230/exactdisc81.md)。
+
+1. 先从未平移方程推广[G5154](./outer-cycles-20261230/unshiftlinear81.md)，把 $j=2$ 的 $R$ 改成任意次数，求线性系统的秩和兼容条件。$z=2$ 已由第七十九卷 G4963 的 $t_1\ne0$ 排除。先试 $z=3,4$。逐一核对每个最高项非零条件，并用平移方程复核。
+2. 独立审查[G5162](./outer-cycles-20261230/negativealpha81.md)和[G5163](./outer-cycles-20261230/normsparse81.md)的形式开根与范数次数，检查能否处理 $n<L$ 及多个五重中心。保持单轴和多轴、一个像和多个像的区别。
+3. 对[G5094](./outer-cycles-20261230/charlength81.md)、[G5097](./outer-cycles-20261230/exactdisc81.md)、[G5098](./outer-cycles-20261230/globaldisc81.md)的局部对偶与[G5112](./outer-cycles-20261230/logdiff81.md)、[G5115](./outer-cycles-20261230/unionheight81.md)的平移接触寻找独立计算。另推进无二次坐标假设的一般证明路线，并继续保留六项多组问题。
+
 ## 第八十卷后从 G5088 接续
 
 核对当前分支、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 及历史实测。只用 G 盘本项目已有工作区，保留暂停记录。先看[G5087](./ramification-traces-20261230/auditnext80.md)、[G5070](./ramification-traces-20261230/evencensus80.md)、[G5072](./ramification-traces-20261230/fullcount80.md)和[G5085](./ramification-traces-20261230/outerforced80.md)。

@@ -1,5 +1,19 @@
 # 命题依赖与证据边界
 
+## 第八十一卷 · 假设与依赖
+
+| 目标 | 手写证明所用的输入 |
+|---|---|
+| [G5097](./outer-cycles-20261230/exactdisc81.md) | [G5088](./outer-cycles-20261230/exactquestion81.md)的循环商映射芽、[G5089](./outer-cycles-20261230/characterjet81.md)的厚轴空间、[G5091](./outer-cycles-20261230/jetbasis81.md)至[G5094](./outer-cycles-20261230/charlength81.md)的对偶和交长、[G5095](./outer-cycles-20261230/epsorder81.md)与[G5096](./outer-cycles-20261230/jetsquare81.md)的判别式比较 |
+| [G5098](./outer-cycles-20261230/globaldisc81.md) | 第八十卷 G5035–5037 的轴和导子数据、[G5097](./outer-cycles-20261230/exactdisc81.md)自参数项、异芽处的曲面判别式 |
+| [G5115](./outer-cycles-20261230/unionheight81.md) | [G5108](./outer-cycles-20261230/tangentsetup81.md)本原参数与非常数投影、[G5109](./outer-cycles-20261230/localpair81.md)至[G5112](./outer-cycles-20261230/logdiff81.md)的正规化交长及对数导数、[G5113](./outer-cycles-20261230/crossheight81.md)与[G5114](./outer-cycles-20261230/selfheight81.md)的两类配对。须排除不同像间的指定平移 |
+| [G5121](./outer-cycles-20261230/oneimproved81.md)和[G5122](./outer-cycles-20261230/evencoincidences81.md) | [G5114](./outer-cycles-20261230/selfheight81.md)及[G5117](./outer-cycles-20261230/twosizes81.md)至[G5120](./outer-cycles-20261230/capbound81.md)的特殊次数、共轭和片数限制。无须伴随曲线不可约 |
+| [G5146](./outer-cycles-20261230/oneouter81.md) | 第七十九卷 G4956 模型、第八十卷 G5072 三种尺度、[G5124](./outer-cycles-20261230/outergoal81.md)次数条件、[G5125](./outer-cycles-20261230/innerreview81.md)至[G5130](./outer-cycles-20261230/productsupport81.md)整簇取迹与全积、[G5131](./outer-cycles-20261230/cosets81.md)至[G5145](./outer-cycles-20261230/oddeliminate81.md)按周期排除真选择 |
+| [G5153](./outer-cycles-20261230/cellcertificate81.md)和[G5155](./outer-cycles-20261230/unshiftrem81.md) | [G5150](./outer-cycles-20261230/quarticreduce81.md)最高两系数及 G4958 次数。前者用[G5151](./outer-cycles-20261230/centerlow81.md)至[G5152](./outer-cycles-20261230/quarticmatrix81.md)的平移与乘积式，后者用[G5154](./outer-cycles-20261230/unshiftlinear81.md)的原始方程及一次项整除 |
+| [G5165](./outer-cycles-20261230/newthreshold81.md) | [G5146](./outer-cycles-20261230/oneouter81.md)的大次数部分、[G5153](./outer-cycles-20261230/cellcertificate81.md)或[G5155](./outer-cycles-20261230/unshiftrem81.md)的小次数排除、[G5156](./outer-cycles-20261230/shorttraces81.md)至[G5161](./outer-cycles-20261230/edgeequal81.md)的因子比较、[G5162](./outer-cycles-20261230/negativealpha81.md)至[G5164](./outer-cycles-20261230/smallerperiod81.md)的负二项指数、范数与循环 |
+
+程序和 Lean 的边界见[G5107](./outer-cycles-20261230/jetcheck81.md)、[G5123](./outer-cycles-20261230/heightlimits81.md)、[G5147](./outer-cycles-20261230/oddformal81.md)至[G5149](./outer-cycles-20261230/phasejets81.md)、[G5155](./outer-cycles-20261230/unshiftrem81.md)与[G5166](./outer-cycles-20261230/shortverification81.md)。局部形式化不涵盖全部几何和级数步骤。
+
 ## 第八十卷 · 手写推导的依赖
 
 | 目标 | 所用结果和条件 |

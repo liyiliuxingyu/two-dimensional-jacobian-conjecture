@@ -1,5 +1,14 @@
 # 续研记录
 
+## 第八十一卷后 · 至 G5167
+
+**二维雅可比猜想未解决。** 未得到一般证明或满足全部条件的反例。[中文论文](./outer-cycles-20261230/book.pdf)汇集以下工作。
+
+- 在[G5088](./outer-cycles-20261230/exactquestion81.md)的循环商映射芽假设下，[G5097](./outer-cycles-20261230/exactdisc81.md)将自参数分歧的奇偶关系提升到判别式的整数阶。[G5098](./outer-cycles-20261230/globaldisc81.md)给出多轴版。两者仍需复核对偶和普通像环。
+- [G5115](./outer-cycles-20261230/unionheight81.md)对本原多项式参数的并给出重数等式，要求第一投影非常数且两两没有指定的平移关系。[G5121](./outer-cycles-20261230/oneimproved81.md)、[G5122](./outer-cycles-20261230/evencoincidences81.md)在两种特殊模型上给同像无序参数对的条件下界。
+- 二次坐标模型内，[G5153](./outer-cycles-20261230/cellcertificate81.md)与[G5155](./outer-cycles-20261230/unshiftrem81.md)用不同等式排除 $j=2,z=1$。[G5165](./outer-cycles-20261230/newthreshold81.md)在 $z\ge j-1,\ \gcd(j+z,5j-2)=1$ 时给出伴随曲线的条件不可约性手写证明。尚缺对模型本身及更一般坐标的排除。
+- 七份精确计算和 69 条局部 Lean 定理已复跑，几何推导未整体形式化。见[验证记录](VERIFICATION.md)。
+
 ## 第八十卷末的状态
 
 没有得到适用于所有潜在反例的证明，也没有找到常雅可比的真实反例。[G5087](./ramification-traces-20261230/auditnext80.md)汇总条件结论。[G5011](./ramification-traces-20261230/jointbound80.md)改进混合系数界，剩余稀疏配置仍需处理。

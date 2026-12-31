@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第八十一卷 · 临界轴与伴随曲线的分量
+
+**二维雅可比猜想仍未解决。** [中文论文](research/outer-cycles-20261230/book.pdf)共 86 页，收录 G5088–5167。沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。
+
+- 对一条临界像换底，怎样算出普通部分的判别式阶？[G5097](research/outer-cycles-20261230/exactdisc81.md)给出局部等式，[G5098](research/outer-cycles-20261230/globaldisc81.md)推广到多条轴。[G5106](research/outer-cycles-20261230/differentweights81.md)展示取错特征标会漏掉的整数修正。
+- [G5115](research/outer-cycles-20261230/unionheight81.md)给出多条本原参数曲线的同像重数恒等式。[G5121](research/outer-cycles-20261230/oneimproved81.md)、[G5122](research/outer-cycles-20261230/evencoincidences81.md)将它用于两类二次坐标模型。
+- 在偶次首系数模型中，[G5153](research/outer-cycles-20261230/cellcertificate81.md)、[G5155](research/outer-cycles-20261230/unshiftrem81.md)以两种方法排除 $j=2,z=1$。[G5165](research/outer-cycles-20261230/newthreshold81.md)在 $z\ge j-1$ 且 $\gcd(j+z,5j-2)=1$ 时给出伴随曲线不可约性的手写证明，仍待独立复核。
+
+[整卷验证](research/outer-cycles-20261230/verify.log)与[单卷重放](research/outer-cycles-20261230/replay.log)核对七份程序和 69 条 Lean 局部定理。[G5167](research/outer-cycles-20261230/nextreview81.md)列出尚缺的论证与小次数入口。
+
 ## 第八十卷 · 临界像的分歧与同像参数
 
 **一般二维雅可比猜想仍未解决。** [中文论文](research/ramification-traces-20261230/book.pdf)共 86 页，覆盖 G5008–5087。[G5087](research/ramification-traces-20261230/auditnext80.md)给出阅读顺序和复核起点。沿用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。

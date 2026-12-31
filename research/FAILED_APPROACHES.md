@@ -1,5 +1,12 @@
 # 失败方案与限制
 
+## 第八十一卷 · 失败与修正
+
+- 商点处取厚轴的不变部分会给出错误的整数阶。[G5106](./outer-cycles-20261230/differentweights81.md)中该取法给八，实际为十。必须追踪对偶的特征标，按[G5097](./outer-cycles-20261230/exactdisc81.md)扣除 $\lambda_{e-1}$。
+- 直接把同像对的下界转成局部分歧下界会忽略高接触下的退化，见[G5123](./outer-cycles-20261230/heightlimits81.md)。平移产生的额外交长也不能并入真正同像对数。
+- 删掉两份轴后直接把三个近支当作完整五重簇，不能保证所需的取迹精度。[G5125](./outer-cycles-20261230/innerreview81.md)和[G5126](./outer-cycles-20261230/nearagain81.md)先查奇系数再补齐。选择模八的部分余类时 $S_2$ 可为零，[G5148](./outer-cycles-20261230/maskcheck81.md)有 32 个这样的最小选择。
+- 小 $z$ 时照搬前 $N-1$ 个幂和会越出精度范围。[G5156](./outer-cycles-20261230/shorttraces81.md)改取前 $3z$ 个，[G5161](./outer-cycles-20261230/edgeequal81.md)处的两行比较仅到 $2s-2$。[G5162](./outer-cycles-20261230/negativealpha81.md)先去常数避免误用零二项指数。全积要先保留独立目标值，再按[G5163](./outer-cycles-20261230/normsparse81.md)确定次高项。
+
 ## 第八十卷保留的失误与限制
 
 - [G5070](./ramification-traces-20261230/evencensus80.md)起初在 $w/T$ 有非零极限与发散两类中合计，少了 $j$ 个解。[G5071](./ramification-traces-20261230/boundedroots80.md)在 $w$ 趋于非零常数、$X$ 与 $T^s$ 同阶处补足。检验符号时这些点都不分歧，故只查奇偶发现不了漏项。

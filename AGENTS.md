@@ -1,5 +1,14 @@
 # 二维雅可比猜想研究
 
+## 第八十一卷后的续研约定
+
+仅在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 和其他既有成果。不得重置、清理、擅自合并、触碰旧盘或操作其他项目。
+
+1. 先核对本地、远端分支头与[验证记录](research/VERIFICATION.md)，读[G5167](research/outer-cycles-20261230/nextreview81.md)和[下一轮起点](research/NEXT_TASK.md)。从 G5168 或其后最新核实处接续。已运行的默认历史重放先查状态，避免重复启动。
+2. 在仓库根以启用断言的 Python 执行 `python -B research/outer-cycles-20261230/replay81.py`。加 `--previous` 才会先重放第 10–80 卷默认链。检查源码、逐项输出、摘要和 Lean 依赖。可选穷举另列。
+3. 局部换底先固定群作用、特征标与长度。分量问题先核对中心个数、五重簇是否完整及外侧根的选择。小次数消元须追踪缩放和每一次除法的非零前提。不要把代数样本当作实际坐标。
+4. 持续并行审查、研究多条匹配分量并探索无模型限制的一般路线。每轮保留九个入口、中文 ctexbook、推导、代码、验证日志和失败记录。不得把条件结果、有限检验或局部形式化作为一般证明。
+
 ## 第八十卷后的工作约定
 
 在 G 盘本项目 `work/checkout` 和 `research/20261229-contracted-lines` 分支接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 和全部既有成果。不得擅自合并、重置、清理，勿触碰旧盘、其他项目与迁移核验目录。

@@ -1,5 +1,31 @@
 # 验证记录 · 2026-12-14
 
+## 第八十一卷的复算
+
+在仓库根用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 和配套 Mathlib，启用断言执行 `python -B research/outer-cycles-20261230/verify.py` 和 `python -B research/outer-cycles-20261230/replay81.py`。两次均以零退出。七份精确计算程序、六份 Lean 文件合计 69 条局部定理的输出逐项匹配，检查证明占位和公理依赖。几何与形式级数证明仍须复核。
+
+按 UTF-8 和 LF 计，[整卷验证](./outer-cycles-20261230/verify.log)的 SHA-256 为 `83ce09d0d2cbfa0d5520f5c2095d4d612e9ca1851bfb042e86fcfe66624be6b3`，[单卷重放](./outer-cycles-20261230/replay.log)的 SHA-256 为 `af0bb87a5da3f2c3da226d912b9f7a1fd5817d15f2059c1e614a8df381e2ec4a`。
+
+| 源文件 | 输出 | 检查范围 |
+|---|---|---|
+| [JetLength.lean](./outer-cycles-20261230/JetLength.lean) | [jetlengthlean.log](./outer-cycles-20261230/jetlengthlean.log) | 判别式的整数修正，14 条 |
+| [jetfamily81.py](./outer-cycles-20261230/jetfamily81.py) | [jetfamily.log](./outer-cycles-20261230/jetfamily.log) | 尖点厚轴与普通像环 |
+| [height81.py](./outer-cycles-20261230/height81.py) | [height.log](./outer-cycles-20261230/height.log) | 投影交长及额外接触 |
+| [HeightCount.lean](./outer-cycles-20261230/HeightCount.lean) | [heightcountlean.log](./outer-cycles-20261230/heightcountlean.log) | 计数与局部不等式，17 条 |
+| [OddObstruction.lean](./outer-cycles-20261230/OddObstruction.lean) | [oddobstructionlean.log](./outer-cycles-20261230/oddobstructionlean.log) | 反射式的多项式下降，6 条 |
+| [CycleRange.lean](./outer-cycles-20261230/CycleRange.lean) | [cyclerangelean.log](./outer-cycles-20261230/cyclerangelean.log) | 外侧迹的次数及误差，14 条 |
+| [cyclemask81.py](./outer-cycles-20261230/cyclemask81.py) | [cyclemask.log](./outer-cycles-20261230/cyclemask.log) | 最小周期和幂和 |
+| [phasejet81.py](./outer-cycles-20261230/phasejet81.py) | [phasejet.log](./outer-cycles-20261230/phasejet.log) | 逐根提升与参数导数 |
+| [quarticcell81.py](./outer-cycles-20261230/quarticcell81.py) | [quarticcell.log](./outer-cycles-20261230/quarticcell.log) | 平移与整数恒等式 |
+| [QuarticCell.lean](./outer-cycles-20261230/QuarticCell.lean) | [quarticcelllean.log](./outer-cycles-20261230/quarticcelllean.log) | 缩放和两种矛盾，5 条 |
+| [unshift81.py](./outer-cycles-20261230/unshift81.py) | [unshift.log](./outer-cycles-20261230/unshift.log) | 原始行列式与一次项整除 |
+| [ShortGap.lean](./outer-cycles-20261230/ShortGap.lean) | [shortgaplean.log](./outer-cycles-20261230/shortgaplean.log) | 较小次数区间及两行消元，13 条 |
+| [shortgap81.py](./outer-cycles-20261230/shortgap81.py) | [shortgap.log](./outer-cycles-20261230/shortgap.log) | 支集与边界比较 |
+
+[中文论文](./outer-cycles-20261230/book.pdf)用 XeLaTeX 编译。将[G5115](./outer-cycles-20261230/unionheight81.md)的一行过宽公式分成两行后再编译三遍。终遍无警告、缺字或空页。核对 86 页、80 章、160 节的位置，抽看十二页。PDF SHA-256 为 `4f0e39427157c331c1f7c32b68008929a025028d95ba30bf245e5804e741175f`。
+
+[previous.expected](./outer-cycles-20261230/previous.expected)对应第 10–80 卷默认链。本卷单独重放未加 `--previous`，各段历史实测独立记录。
+
 ## 第 10–76 卷默认历史链 · 实测完成
 
 在仓库根执行 `python -B research/odd-obstructions-20261230/replay76.py --previous`，进程以零退出。[实际输出](./adjacent-coefficients-20261230/previous.log)与[下一卷所需的预期文本](./adjacent-coefficients-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `ff3613a9f3aad5772a07d5768ef662d85e4ac97bc7bfa0402575e1f0f2b0c199`。另核对输出中各文件的摘要。仅默认历史链，未另行运行可选穷举。

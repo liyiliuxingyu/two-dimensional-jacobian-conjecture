@@ -1,5 +1,13 @@
 # 研究进展
 
+## 第八十一卷 · G5088–5167
+
+- G5088–5107 从固定第一坐标的格、完全交对偶和整基迹配对推导[G5097](./outer-cycles-20261230/exactdisc81.md)，按有限点求和得到[G5098](./outer-cycles-20261230/globaldisc81.md)。[G5106](./outer-cycles-20261230/differentweights81.md)给出误用不变空间会差二的商点。
+- G5108–5123 用[G5112](./outer-cycles-20261230/logdiff81.md)的高度差对数导数复查两投影同时分歧时的交长，区分平移接触与真正同像。[G5115](./outer-cycles-20261230/unionheight81.md)合并多个像，[G5121](./outer-cycles-20261230/oneimproved81.md)和[G5122](./outer-cycles-20261230/evencoincidences81.md)估计两种模型的同像对数。
+- G5124–5149 保留整簇取迹，先排除无外侧解的分量，再按最小余类模数处理二、四、八。[G5146](./outer-cycles-20261230/oneouter81.md)去掉对外侧循环个数的附加限制。
+- G5150–5155 固定四次和六次最高系数，[G5153](./outer-cycles-20261230/cellcertificate81.md)用三个四次式的整数恒等式，[G5155](./outer-cycles-20261230/unshiftrem81.md)用一次项的整除条件排除同一小次数。
+- G5156–5167 在精度较低时改读乘积的两行系数，[G5160](./outer-cycles-20261230/edgeunequal81.md)和[G5161](./outer-cycles-20261230/edgeequal81.md)单列边界，[G5163](./outer-cycles-20261230/normsparse81.md)重算全体外侧解的范数，[G5165](./outer-cycles-20261230/newthreshold81.md)将单中心的下界降到 $z\ge j-1$。
+
 ## 第八十卷 · G5008–5087
 
 - G5008–5018 逐行重算标号系数、有限长度、导数总驻点阶和一次模型的远支。[G5011](./ramification-traces-20261230/jointbound80.md)给 $7L/256$ 的下界，去掉单个权重的上限。
