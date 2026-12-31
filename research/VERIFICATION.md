@@ -1,5 +1,11 @@
 # 验证记录 · 2026-12-14
 
+## 第 10 至 91 卷递归重放完成
+
+2026 年 12 月 31 日 UTC 14:58:20 至 17:25:07，在本项目根目录执行 `python -B research/triangle-families-20261231/replay91.py --previous`。已核对进程退出码为零。[实际输出](./critical-products-20261231/previous.log)与[第 92 卷的预期输出](./critical-products-20261231/previous.expected)逐字一致。另核对第 91 卷的 [previous.expected](./triangle-families-20261231/previous.expected) 及 [verify.log](./triangle-families-20261231/verify.log) 的 SHA-256，均与该次输出吻合。按 UTF-8 和 LF 计算的实际输出摘要为 `2324a52fd64f5cf97c517d9271feced10562a283c667ec5ed120df7f6acf7c19`。
+
+这一记录更新此前的在途状态。覆盖各卷默认路径纳入的历史计算，不包括另选的长算例和未形式化的手证。第 92、93 卷的当卷默认重放另见下文。
+
 ## 第九十三卷的重放与核验边界
 
 从仓库根目录执行 `python -B research/corner-valuations-20261231/verify.py` 和 `python -B research/corner-valuations-20261231/replay93.py`，均返回零。环境为 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 与配套 Mathlib。七份精确脚本与七份 Lean 源码逐份匹配记录。49 条局部定理核对名称、占位检查和打印的公理依赖。按 UTF-8 和 LF，[验证记录](./corner-valuations-20261231/verify.log)的 SHA-256 为 `8e48fbefee0a0c62d56f4b7d3367453b203b47239e59d57032ed43590d030a54`，[默认重放记录](./corner-valuations-20261231/replay.log)为 `f144818c59ba048b1ce2adcc6fbb5c7a1e793581a0c42b8e4eaafd0e2cd7303c`。
