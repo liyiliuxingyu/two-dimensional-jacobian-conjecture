@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第八十八卷 · 外侧奇偶性与三次投影
+
+**二维雅可比猜想仍未解决。** [中文论文](research/outer-parity-20261231/book.pdf) · [ctexbook 源码](research/outer-parity-20261231/book.tex) · [证明依赖](research/PROOF_DEPENDENCIES.md) · [验证记录](research/VERIFICATION.md) · [接续入口](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+- **普通分量。** 在 [G5248](research/branch-moments-20261231/slopes83.md) 指定的真实偶次模型中，[G5662](research/outer-parity-20261231/alllargea88.md) 和 [G5679](research/outer-parity-20261231/ninecontradiction88.md) 分别处理前卷遗留的两种情形。[G5680](research/outer-parity-20261231/evenresult88.md) 给出普通部分不可约的手写证明候选，尚须独立检查两条迹的截断和模型输入。
+- **一般约束。** 对本原参数次数 $(pd,qd)$，其中 $p>q>1$ 互素，[G5714](research/outer-parity-20261231/monoidinclusion88.md) 得到坐标环的次数半群包含在 $\langle p,q\rangle$ 内。[G5715](research/outer-parity-20261231/secondprimitive88.md) 处理较大生成元 $p$ 取到时的环结构。
+- **指定方程的锐界。** 对 [G5426](research/extra-meridians-20261231/fourmodel85.md) 的 $F_6$、[G5431](research/extra-meridians-20261231/fivemodel85.md) 的 $F_8$，当多项式参数的 $x$ 与方程值都非常数时，[G5716](research/outer-parity-20261231/positivebound88.md) 分别得到次数至少四和五。[G5719](research/outer-parity-20261231/fivecurves88.md)、[G5721](research/outer-parity-20261231/minimalfive88.md) 给出取等例。两张完整表只涵盖 [G5718](research/outer-parity-20261231/smallthreshold88.md) 的互素次数和交数阈值，不能涵盖 [G5725](research/outer-parity-20261231/layercost88.md) 指出的高倍数分量。
+
 ## 第八十七卷 · 多中心分取与外侧循环
 
 **二维雅可比猜想仍未解决。** [中文论文](research/split-centers-20261231/book.pdf) · [ctexbook 源码](research/split-centers-20261231/book.tex) · [证明依赖](research/PROOF_DEPENDENCIES.md) · [验证](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)

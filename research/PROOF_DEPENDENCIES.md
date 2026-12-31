@@ -1,5 +1,21 @@
 # 命题依赖与证据边界
 
+## 第八十八卷依赖关系
+
+| 结论 | 直接输入 | 核查范围 |
+|---|---|---|
+| [G5662](./outer-parity-20261231/alllargea88.md) 仅余 $a=1$ | [G5598](./split-centers-20261231/everyouter87.md)、[G5626](./split-centers-20261231/invariant87.md)、[G5639](./split-centers-20261231/smallall87.md)、[G5647](./split-centers-20261231/endquarter87.md)、[G5651](./outer-parity-20261231/firstodd88.md) 至 [G5661](./outer-parity-20261231/closedeviation88.md) | 需复核递推起点、标号选择与误差，不假定 $K$ 非零 |
+| [G5680](./outer-parity-20261231/evenresult88.md) 模型内普通部分不可约 | [G5662](./outer-parity-20261231/alllargea88.md)、[G5665](./outer-parity-20261231/missinghalf88.md) 至 [G5679](./outer-parity-20261231/ninecontradiction88.md)、[G5072](./ramification-traces-20261230/fullcount80.md) | [G5681](./outer-parity-20261231/highchecks88.md) 的有限算例不参与最后排除 |
+| [G5691](./outer-parity-20261231/lowdistance88.md) 交数间隙 | [G5682](./outer-parity-20261231/rootscheck88.md) 至 [G5684](./outer-parity-20261231/shortestfunction88.md)、[G5529](./separated-heights-20261231/smallroot86.md)、[G5689](./outer-parity-20261231/outerroot88.md)、[G5690](./outer-parity-20261231/weightmetric88.md) | 固定坐标和半群条件 |
+| [G5696](./outer-parity-20261231/branchlength88.md) 至多两个奇重根 | [G5693](./outer-parity-20261231/cubicgraph88.md) 至 [G5695](./outer-parity-20261231/cubicdisc88.md) | 含 $P=0$ 的点，临界曲线光滑 |
+| [G5702](./outer-parity-20261231/conicresultant88.md) 六结点模型 | [G5696](./outer-parity-20261231/branchlength88.md)、[G5697](./outer-parity-20261231/degreeonegraphs88.md)、[G5699](./outer-parity-20261231/conicgraph88.md) 至 [G5701](./outer-parity-20261231/fourthchange88.md) | 截断至七次用 $d\ge2$ |
+| [G5711](./outer-parity-20261231/eightexclude88.md) 八结点模型 | [G5696](./outer-parity-20261231/branchlength88.md)、[G5698](./outer-parity-20261231/fivelow88.md)、[G5703](./outer-parity-20261231/eightelliptic88.md) 至 [G5710](./outer-parity-20261231/tracereproduction88.md) | 迹矩阵和行列式两路复算 |
+| [G5716](./outer-parity-20261231/positivebound88.md) 正次数锐界 | [G5683](./outer-parity-20261231/basischeck88.md)、[G5702](./outer-parity-20261231/conicresultant88.md)、[G5711](./outer-parity-20261231/eightexclude88.md)、[G5714](./outer-parity-20261231/monoidinclusion88.md) | [G5719](./outer-parity-20261231/fivecurves88.md)、[G5721](./outer-parity-20261231/minimalfive88.md) 给取等例 |
+| [G5723](./outer-parity-20261231/transversefive88.md)、[G5724](./outer-parity-20261231/goodprime88.md) 相交表 | [G5718](./outer-parity-20261231/smallthreshold88.md) 至 [G5722](./outer-parity-20261231/nodetest88.md) | 非固有值集应用另用 [G5440](./extra-meridians-20261231/commonprincipal85.md)、[G5467](./extra-meridians-20261231/integercap85.md)、[G5475](./extra-meridians-20261231/sizedichotomy85.md) |
+| [G5726](./outer-parity-20261231/generaltrace88.md) 一般充分判据 | [G5704](./outer-parity-20261231/tracethree88.md)、[G5705](./outer-parity-20261231/squareloss88.md) 的局部及无穷处计算 | 两点插值为额外假设 |
+
+模型内不可约与三次方程值两条论证相互独立。无一步证明所有潜在 Keller 反例都落入上述模型。
+
 ## 第八十七卷的条件依赖
 
 | 手写结论 | 输入与尚须复查的接口 |

@@ -1,5 +1,30 @@
 # 验证记录 · 2026-12-14
 
+## 第八十八卷的实跑与独立复核
+
+在仓库根运行 `python -B research/outer-parity-20261231/verify.py` 和 `python -B research/outer-parity-20261231/replay88.py`，均退出零。使用 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及对应 Mathlib。八份精确脚本和六份 Lean 源码共 44 条局部定理，与各自记录逐字一致。检查了占位、命名、公理依赖和输出行数，覆盖边界见 [G5713](./outer-parity-20261231/traceformal88.md)。按 UTF-8、LF 计，[整卷日志](./outer-parity-20261231/verify.log) SHA-256 为 `effdc572fc5bfae1eef3e67e1cac50bde8c219e3f70779f57e9201c2f1fdaaec`，[重放日志](./outer-parity-20261231/replay.log) 为 `a38282544ef425ac0644f124def082852aa0dfe0a12fc892b283ad8da48c5f69`。
+
+| 源码 | 输出 | 内容 |
+|---|---|---|
+| [FirstDeviation.lean](./outer-parity-20261231/FirstDeviation.lean) | [firstdeviationlean.log](./outer-parity-20261231/firstdeviationlean.log) | 首次偏离的整数和系数条件，6 条 |
+| [firstdeviation88.py](./outer-parity-20261231/firstdeviation88.py) | [firstdeviation.log](./outer-parity-20261231/firstdeviation.log) | 归一化递推及首项变化 |
+| [HighMarker.lean](./outer-parity-20261231/HighMarker.lean) | [highmarkerlean.log](./outer-parity-20261231/highmarkerlean.log) | 高标号和相邻格点，8 条 |
+| [highmarker88.py](./outer-parity-20261231/highmarker88.py) | [highmarker.log](./outer-parity-20261231/highmarker.log) | 算术条件与低四次展开 |
+| [BackCheck.lean](./outer-parity-20261231/BackCheck.lean) | [backchecklean.log](./outer-parity-20261231/backchecklean.log) | 局部审查及反代，6 条 |
+| [quartictrace88.py](./outer-parity-20261231/quartictrace88.py) | [quartictrace.log](./outer-parity-20261231/quartictrace.log) | 四次内层的七阶展开和结果式 |
+| [lineargraph88.py](./outer-parity-20261231/lineargraph88.py) | [lineargraph.log](./outer-parity-20261231/lineargraph.log) | 一次图的消元与缩放 |
+| [elliptictrace88.py](./outer-parity-20261231/elliptictrace88.py) | [elliptictrace.log](./outer-parity-20261231/elliptictrace.log) | 椭圆曲线的乘法和约化 |
+| [CubicGraph.lean](./outer-parity-20261231/CubicGraph.lean) | [cubicgraphlean.log](./outer-parity-20261231/cubicgraphlean.log) | 三次判别式与低次消元，8 条 |
+| [residuecheck88.py](./outer-parity-20261231/residuecheck88.py) | [residuecheck.log](./outer-parity-20261231/residuecheck.log) | 留数矩阵及独立行列式 |
+| [EllipticTrace.lean](./outer-parity-20261231/EllipticTrace.lean) | [elliptictracelean.log](./outer-parity-20261231/elliptictracelean.log) | 迹余项与两点插值，8 条 |
+| [smallmodels88.py](./outer-parity-20261231/smallmodels88.py) | [smallmodels.log](./outer-parity-20261231/smallmodels.log) | 特殊水平、显式等号与横截性 |
+| [DegreeMonoid.lean](./outer-parity-20261231/DegreeMonoid.lean) | [degreemonoidlean.log](./outer-parity-20261231/degreemonoidlean.log) | 半群封闭性和不可分解性，8 条 |
+| [sevennodes88.py](./outer-parity-20261231/sevennodes88.py) | [sevennodes.log](./outer-parity-20261231/sevennodes.log) | 七条曲线的消元和良约化 |
+
+[G5706](./outer-parity-20261231/matrixeight88.md)、[G5709](./outer-parity-20261231/residuecheck88.md) 的两种算法得到的 120 个数逐一相等，矩阵摘要均为 `ded8870af1e2452e1a73768bfd9f4e2a8ada83b34ea24756ac5c5edafdc28d85`。[make_chapters.py](./outer-parity-20261231/make_chapters.py) 和 [book.tex](./outer-parity-20261231/book.tex) 生成[中文论文](./outer-parity-20261231/book.pdf)。XeLaTeX 最终 86 页，80 章、160 小节，无空页、缺字或最终警告。抽样渲染第 1、5、12、66、78、86 页。PDF SHA-256 为 `fac8476e5a09dc515c1f0e1b6d1cc663f2a6368e2806b64cc3764e974ed89dba`。
+
+第 10 至 80 卷历史链已有实跑。第 81 卷链在此次记账时仍在运行，已观察到第 69 卷。[previous.expected](./outer-parity-20261231/previous.expected) 是从第 87 卷两份文件预先计算的摘要，不计为本卷递归历史已完成。
+
 ## 第八十七卷的实际复算
 
 在仓库根先运行 `python -B research/split-centers-20261231/verify.py`，再运行 `python -B research/split-centers-20261231/replay87.py`。两次退出码均为零。Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及配套 Mathlib。六份脚本逐字比对。八份 Lean 源码共 60 条局部定理，检查命名、数量、依赖列表和禁用占位。几何与级数论证仅部分覆盖。

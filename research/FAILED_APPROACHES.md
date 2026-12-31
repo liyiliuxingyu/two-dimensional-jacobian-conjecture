@@ -1,5 +1,14 @@
 # 失败方案与限制
 
+## 第八十八卷排除或修正的做法
+
+- [G5651](./outer-parity-20261231/firstodd88.md) 到 [G5659](./outer-parity-20261231/oddvanish88.md)。仅追踪 $K$ 的非零性不足以处理退化。改为找平移函数的第一次偏离，并选其导数不消失的行。
+- [G5681](./outer-parity-20261231/highchecks88.md)。$E=9$ 的算术条件保留 11 组数据。不能靠次数筛选结束论证，另用 [G5678](./outer-parity-20261231/responsefour88.md) 与 [G5679](./outer-parity-20261231/ninecontradiction88.md) 的真实参数差异。
+- [G5688](./outer-parity-20261231/reviewresult88.md)。二次表的三次图改参时曾把 $-32/9$ 写成 $-64/27$。重新分解后修正，原曲线方程不变。
+- [G5696](./outer-parity-20261231/branchlength88.md)。在 $P=0$ 处不能直接除以 $P$，用乘法矩阵和局部长度。[G5700](./outer-parity-20261231/conicderive88.md) 的七次截断不能用于 $d=1$。
+- [G5710](./outer-parity-20261231/tracereproduction88.md)。整系数的常数公因子不构成重根。递推中空和产生的零也要用分数除法。高次乘积的符号秩计算已停止，二重乘积的精确子式已足够。
+- [G5724](./outer-parity-20261231/goodprime88.md)。模后等式不自动上推到特征零，须先证明次数上界并检查良约化。[G5725](./outer-parity-20261231/layercost88.md) 的额外高倍数分量不能从补群中省略。
+
 ## 第八十七卷的失败与修正
 
 1. 以描述标号的最小模数直接断言首个幂和非零，遇到 [G5600](./split-centers-20261231/largestsupport87.md) 的模十二例子就失败。改取不消失频率的最大阶，并逐行保留可能的其他阶。

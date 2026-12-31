@@ -1,5 +1,20 @@
 # 续研记录
 
+## 第八十八卷状态 · G5648–G5727
+
+截至本卷，没有二维雅可比猜想的一般证明或反例。沿 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 继续，见 [论文](./outer-parity-20261231/book.pdf) 和 [下一步](NEXT_TASK.md)。
+
+| 状态 | 结果 | 适用范围 |
+|---|---|---|
+| 手证候选，待独立复审 | [G5680](./outer-parity-20261231/evenresult88.md) 普通部分不可约 | 仅限 [G5248](./branch-moments-20261231/slopes83.md) 的真实偶次模型 |
+| 已推导 | [G5690](./outer-parity-20261231/weightmetric88.md) 与 [G5691](./outer-parity-20261231/lowdistance88.md) 的归一交数间隙 | 双方半群含 $q$，同一约简次数比 |
+| 已推导 | [G5714](./outer-parity-20261231/monoidinclusion88.md) 和 [G5715](./outer-parity-20261231/secondprimitive88.md) 的次数限制 | 任意给定次数比的本原多项式参数 |
+| 手证和精确代数核验 | [G5702](./outer-parity-20261231/conicresultant88.md)、[G5711](./outer-parity-20261231/eightexclude88.md)、[G5716](./outer-parity-20261231/positivebound88.md) 排除低次方程值 | 两个明确给定的三次模型，正次数且 $x$ 非常数 |
+| 已分类并验算 | [G5723](./outer-parity-20261231/transversefive88.md) 的五条和 [G5724](./outer-parity-20261231/goodprime88.md) 的七条曲线 | 互素次数，严格满足 [G5718](./outer-parity-20261231/smallthreshold88.md) 的阈值，含两个原水平 |
+| 未决 | [G5717](./outer-parity-20261231/highercompanion88.md) 高倍数等号、[G5725](./outer-parity-20261231/layercost88.md) 额外分量、[G5726](./outer-parity-20261231/generaltrace88.md) 一般三迹条件 | 仍需独立的几何和拓扑论证 |
+
+八份 Python 脚本和 44 条局部 Lean 定理的实跑见 [验证](VERIFICATION.md)。不将局部形式化范围扩大到整条证明。
+
 ## 至第八十七卷 G5647
 
 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 保持开放。研究结论按适用范围区分。

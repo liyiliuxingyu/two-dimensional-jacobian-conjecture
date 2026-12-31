@@ -1,5 +1,13 @@
 # 研究进展
 
+## 2026 年 12 月 31 日 · 第八十八卷
+
+- [G5648](./outer-parity-20261231/revisit88.md) 至 [G5663](./outer-parity-20261231/deviationcheck88.md)。从行列式重建四条系数递推，定位第一次偏离，绕过导数判据 $K=0$ 的退化。模型内可约性只余 $a=1$。
+- [G5664](./outer-parity-20261231/lowsetup88.md) 至 [G5681](./outer-parity-20261231/highchecks88.md)。用同阶标号和两种精度检查 $E=9$ 的最后重合。有限检查留下 11 组次数数据，手写排除另用参数低四次与 $3/5$ 的不相容。
+- [G5682](./outer-parity-20261231/rootscheck88.md) 至 [G5692](./outer-parity-20261231/cubiccommon88.md)。复核负特征指数、五进单位、插值和二次表反代。得到两个低次坐标环结论及交数间隙。
+- [G5693](./outer-parity-20261231/cubicgraph88.md) 至 [G5713](./outer-parity-20261231/traceformal88.md)。三次值迫使临界曲线上的奇重零点至多两个。对 $F_6$ 作二次曲线消元，对 $F_8$ 用椭圆曲线三迹和两点插值。两种算法重建了同一个八行十五列矩阵。
+- [G5714](./outer-parity-20261231/monoidinclusion88.md) 至 [G5727](./outer-parity-20261231/scope88.md)。由近似根推出一般半群包含，得到两个指定模型的最小正交数和取等例。在互素次数和相交阈值下，两个并分别有 50、146 个仿射普通结点。列出高倍数取等方程和一般三迹判据。
+
 ## 第八十七卷 · G5568 至 G5647
 
 1. [G5573](./split-centers-20261231/fifthlocal87.md) 至 [G5579](./split-centers-20261231/latesummary87.md) 在共同的五进域上用根间距离恢复中心的立方，逐域平均。[G5582](./split-centers-20261231/fifthresponse87.md) 至 [G5590](./split-centers-20261231/allexact87.md) 以最大分取响应和模二十五的计算约束第一类中心。

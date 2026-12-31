@@ -1,5 +1,13 @@
 # 未决问题
 
+## 第八十八卷后未决的问题
+
+1. [G5680](./outer-parity-20261231/evenresult88.md) 的普通部分不可约论证是否保留了所有同阶修正？优先从未归一化的两条迹和轴参数重求 [G5657](./outer-parity-20261231/nonzerochange88.md)、[G5674](./outer-parity-20261231/presenthead88.md)、[G5678](./outer-parity-20261231/responsefour88.md) 的系数及余项。
+2. 对 [G5717](./outer-parity-20261231/highercompanion88.md) 的两个模型，是否存在 $d>1$ 使 $F$ 的参数次数恰为 $m$？从 $m=4,\ d=3$ 和 $m=5,\ d=2$ 起步，允许 $C=0$。有限无解不能推出全部倍数无解。
+3. 在 [G5725](./outer-parity-20261231/layercost88.md) 的前提下，额外分量穿过五条或七条曲线的结点时，怎样改变覆盖的局部置换和一般纤维上的经线关系？尚未证明这些表能在非固有值集中一起出现。
+4. [G5726](./outer-parity-20261231/generaltrace88.md) 的三迹条件何时能同时插值两个点？若核有固定零点、不能分离一对点，或者无穷处有两个极点，是否有更弱的充分条件？
+5. [G5714](./outer-parity-20261231/monoidinclusion88.md) 所得半群限制怎样与 [G5509](./separated-heights-20261231/ordinarycontact86.md) 的交数公式及多重匹配相结合？是否能脱离预设分歧像得到统一排除？
+
 ## 第八十七卷后保留的问题
 
 * [G5644](./split-centers-20261231/determinant87.md) 的两个傅里叶系数乘积能否相等？取 $8g$ 次单位根的指示子集，同时要求 [G5640](./split-centers-20261231/ordercheck87.md) 的全部低偶标号消失。单点集会给 $K=0$，却有非零二次幂和。

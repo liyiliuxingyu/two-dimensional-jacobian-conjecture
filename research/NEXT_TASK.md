@@ -1,5 +1,15 @@
 # 下一轮起点
 
+## 第八十九卷起点 · G5728
+
+只在 G 盘本项目 `work/checkout` 的 `research/20261229-contracted-lines` 继续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。先核对分支头、[验证](VERIFICATION.md)、[G5727](./outer-parity-20261231/scope88.md) 及后续提交。保留未跟踪暂停文件和其他改动。第 81 卷历史重放先核进程、输出和退出码，已有成功实跑则对照预期逐项验证后保存，不重复启动。
+
+1. **独立审查。** 回到 [G5066](./ramification-traces-20261230/centeredH80.md)、[G5134](./outer-cycles-20261230/outererrors81.md)、[G5642](./split-centers-20261231/invertgrid87.md) 的原始两迹，重算 [G5652](./outer-parity-20261231/newcoordinates88.md) 至 [G5659](./outer-parity-20261231/oddvanish88.md) 的归一化和标号奇偶性。检查 [G5674](./outer-parity-20261231/presenthead88.md) 至 [G5679](./outer-parity-20261231/ninecontradiction88.md) 在 $E=9$ 时，所有正负幂、单位因子和非外侧支是否均低于所取精度。
+2. **高倍数伴随分量。** 从 [G5717](./outer-parity-20261231/highercompanion88.md) 的 $y=B(T)+xC(T)$ 出发，$T$ 取首一且次首系数零。先研究 $(m,d)=(4,3),(5,2)$。利用 $T-F(X,B+XC)$ 的系数与 $x(u)$ 在 $T$ 上的共轭迹比较，保留 $C=0$。按 [G5725](./outer-parity-20261231/layercost88.md) 把额外穿孔计入低层单值群。
+3. **一般路线。** 对 [G5726](./outer-parity-20261231/generaltrace88.md) 先构造不同奇次数和偶次数的临界曲线，证明或否定三迹核的插值条件。检验 [G5714](./outer-parity-20261231/monoidinclusion88.md) 与 [G5509](./separated-heights-20261231/ordinarycontact86.md) 联立后给出的缺数限制。复审 [G5696](./outer-parity-20261231/branchlength88.md) 的局部重数及 [G5705](./outer-parity-20261231/squareloss88.md) 的唯一无穷点假设。
+
+手证、有限代数计算、局部形式验证和一般猜想分别标记。未经全证独立复核，不宣布解决。
+
 ## 第八十八卷起点 · G5648
 
 仅在本项目 G 盘的 `work/checkout` 和 `research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留未跟踪的暂停记录和所有现有改动。先核对本地与远端提交、[验证](VERIFICATION.md)和最新章节。若已有后续提交，按实际断点继续。第 81 卷历史链先查进程、退出码与逐项输出，不重复启动。

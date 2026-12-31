@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第八十八卷后的续研约定
+
+只在本项目 G 盘的 `work/checkout`、`research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留历史、用户未提交改动及未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不重置、不清理、不合并，不操作旧盘、迁移档案或其他项目。
+
+1. 接续前核对本地与远端、[状态](research/STATUS.md)、[验证](research/VERIFICATION.md)、[下一步](research/NEXT_TASK.md)。本卷止于 [G5727](research/outer-parity-20261231/scope88.md)，下一编号 G5728。若已有后续成果，从更新且可核实的断点继续。
+2. 在仓库根运行 `python -B research/outer-parity-20261231/replay88.py`。加 `--previous` 先重放第 10 至 87 卷。先查历史任务的进程、退出码和逐项比对，不重复启动。预期摘要与实跑日志分列。
+3. 独立重建 [G5652](research/outer-parity-20261231/newcoordinates88.md) 至 [G5680](research/outer-parity-20261231/evenresult88.md) 的误差界。三次投影审查 [G5696](research/outer-parity-20261231/branchlength88.md) 的局部长度与 [G5705](research/outer-parity-20261231/squareloss88.md) 的迹余项，沿 [G5717](research/outer-parity-20261231/highercompanion88.md) 研究高倍数取等，按 [G5725](research/outer-parity-20261231/layercost88.md) 保留其他穿孔，并测试 [G5726](research/outer-parity-20261231/generaltrace88.md) 的一般判据。保存全部推导、失败记录、ctexbook、复算源码和输出。不得以模型内手证、有限检验或局部 Lean 定理代替猜想的完整证明。
+
 ## 第八十七卷后的续研约定
 
 仅在本项目 G 盘已核验的 `work/checkout`、`research/20261229-contracted-lines` 和 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 接续。保留原有本地历史、未提交内容和未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不重置、不清理、不合并，不操作旧盘、迁移档案或其他项目。
