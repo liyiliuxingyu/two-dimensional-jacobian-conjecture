@@ -1,0 +1,3 @@
+all m=s-1, odd s from 3 through 39 [(False, 158), (True, 474)]
+model j through 60 [('full', 63), ('short', 41), ('total free', 114)]
+short samples j z nullity [(4, 1, 4), (8, 3, 4), (12, 5, 4), (14, 5, 12), (16, 7, 4), (18, 7, 12), (20, 9, 4), (22, 9, 12), (24, 11, 4), (26, 11, 12), (28, 13, 4), (30, 13, 12)]

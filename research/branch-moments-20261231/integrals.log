@@ -1,0 +1,8 @@
+odd s through 23, gap and excess nullity [((1, 0), 58), ((1, 1), 174), ((2, 0), 232)]
+sample 4 1 5 2 3 0
+sample 6 3 9 8 8 0
+sample 8 3 11 6 9 0
+sample 8 5 13 14 12 1
+sample 14 5 19 8 15 0
+sample 22 9 31 16 27 0
+sample 38 15 53 24 45 0
