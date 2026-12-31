@@ -1,0 +1,8 @@
+axis term -9*(d + h)**4/(8*d*(d - 3*h)*(d - h)*(3*d - h))
+response after reversion -36*h*(d + h)**3/((4*d + n)*(d - 3*h + n)*(2*d - 2*h + n)*(3*d - h + n))
+when h=8d 59049/6440
+d h n 2 16 1 constant 59049/6440 increment 184547/4830
+d h n 5 48 3 constant 23671443/2629880 increment 777224139783/21336873910
+d h n 12 96 1 constant 59049/6440 increment 225152505117/6107382050
+d h n 172 1376 1 constant 59049/6440 increment 1358400466016379/37024973428430
+d h n 12 96 31 constant 59049/6440 increment 214678944621/3537281090
