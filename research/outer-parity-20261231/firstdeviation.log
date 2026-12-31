@@ -1,0 +1,9 @@
+shifted determinant and five coefficient identities matched
+two implicit derivatives matched
+r = None first nonmultiples: [None, None, None, None]
+r = 1 first nonmultiples: [43, 85, 127, 169]
+r = 43 first nonmultiples: [85, 127, 169, None]
+r = 85 first nonmultiples: [127, 169, None, None]
+r = 127 first nonmultiples: [169, None, None, None]
+r = 145 first nonmultiples: [187, None, None, None]
+synthetic series only, no existence claim

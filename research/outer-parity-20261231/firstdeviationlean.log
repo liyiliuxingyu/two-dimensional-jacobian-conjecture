@@ -1,0 +1,6 @@
+'FirstDeviation.spacedProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstDeviation.spacedInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstDeviation.lowerShifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstDeviation.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstDeviation.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstDeviation.rowPrecision' depends on axioms: [propext, Classical.choice, Quot.sound]
