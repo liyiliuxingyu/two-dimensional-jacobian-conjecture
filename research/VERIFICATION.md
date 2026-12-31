@@ -1,5 +1,9 @@
 # 验证记录 · 2026-12-14
 
+## 第 10 至 94 卷递归重放完成
+
+从提交 `83995d4afc4078dca20db62359a91f8596673edc` 启动 `python -B research/residual-sheets-20261231/replay94.py --previous`。UTC 从 2026 年 12 月 31 日 18 时 19 分 45 秒 至 同日 20 时 56 分 18 秒，实际退出码为零。按 UTF-8 与 LF 对照，[完整输出](./omitted-exponents-20261231/previous.log)与[预期输出](./omitted-exponents-20261231/previous.expected)逐字一致，SHA-256 为 `5aa934e44d9ba65e95ff2231cb40be00de22a3496062dfdd1b9aed2c9bb23b5b`。各级默认脚本自行核对前卷输出。此结果只覆盖脚本列出的检验，未将手写数学证明整体形式化。
+
 ## 第九十七卷的重放和核验边界
 
 在仓库根执行 `python -B research/companion-contacts-20261231/verify.py` 和 `python -B research/companion-contacts-20261231/replay97.py`，均返回零。Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及配套 Mathlib。三份脚本及三份 Lean 源码的输出与所存日志逐字相符。20 条局部定理逐条检查名称和公理清单，源码通过证明占位筛查。按 UTF-8、LF 计，[验证日志](./companion-contacts-20261231/verify.log) SHA-256 为 `a8062486af617fb2124f532c36bb2e37d4ad0046d261cf758e13bf2f77c2aade`，[重放日志](./companion-contacts-20261231/replay.log)为 `eb8611a12f2e28bc2aaf43651264de4abb9692e0d4065a1f4cb1c9a1fe72de56`。
