@@ -1,0 +1,14 @@
+F6 degrees 38 6 20 possible slopes [(1, 12, 't')]
+quotient f5e5dce097b5c2d9868ae698fc84eeb81e84eaa5ac6b48aa17b3564f6c788f63
+zero-slope check (1, [(Poly(b**2 - 27/65536, b, domain='QQ'), 3)])
+F8 degrees 69 9 42 possible slopes [(1, 24, 't')]
+quotient 4ff1326a2d233ae6933b5b368bb1ee6c26d16a60e691a9e93f8044fc764e7d1a
+zero-slope check (1, [(Poly(b**2 - 1660753125/4, b, domain='QQ'), 4)])
+constant degrees 32 4 20 possible slopes []
+quotient 7e0b6e78e3ffea1d4972aaba05f3ee3dc0d95dd729867e2038d42e296d8f5eb6
+repeated degrees 38 6 20 possible slopes [(1, 8, 't + 1')]
+quotient feed84a2b116fe7346b614d130f7f815953dc137a9646e46f18505fb86a41411
+triple degrees 69 9 42 possible slopes []
+quotient 586b80e40f8ea930d6d9b4c5056cf8c42cd37b4ef9b86d98160a4958c1355ea6
+two double degrees 152 14 110 possible slopes []
+quotient 71f1ad7c2b011f1fc16e38d597bb65895b68d235657d53929f99bee48cfb59c7
