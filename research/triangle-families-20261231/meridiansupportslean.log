@@ -1,0 +1,8 @@
+'MeridianSupports.motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeridianSupports.twoDirections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeridianSupports.respectBlocks' does not depend on any axioms
+'MeridianSupports.compareImag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeridianSupports.positiveDisc' depends on axioms: [propext, Quot.sound]
+'MeridianSupports.zeroDisc' depends on axioms: [propext, Quot.sound]
+'MeridianSupports.minusDisc' depends on axioms: [propext, Quot.sound]
+'MeridianSupports.otherAxis' depends on axioms: [propext, Quot.sound]
