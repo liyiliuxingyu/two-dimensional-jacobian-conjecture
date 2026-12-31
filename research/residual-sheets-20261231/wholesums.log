@@ -1,0 +1,3 @@
+model families 62 tests 4960
+equality before strictness 930 reversed bound 4030
+equivariance, fiber sizes, powers and projection: PASS
