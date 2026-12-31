@@ -1,0 +1,5 @@
+Orbit and inertia checks: 28440; two-stage comparisons: 227520
+s=12 e=5 g=6 r= 4  => s' e' g' j l (3, 5, 3, 2, 2)
+s=12 e=5 g=6 r= 6  => s' e' g' j l (2, 5, 2, 3, 2)
+s=12 e=5 g=6 r= 12  => s' e' g' j l (1, 5, 1, 6, 2)
+Principal parts from direct substitution and primitives: 40
