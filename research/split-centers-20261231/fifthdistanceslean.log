@@ -1,0 +1,8 @@
+'FifthDistances.twoResidues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FifthDistances.distinctLabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FifthDistances.changeUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FifthDistances.onePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FifthDistances.complementaryPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FifthDistances.twoColumns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FifthDistances.threeColumns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FifthDistances.smallCase' depends on axioms: [propext, Classical.choice, Quot.sound]
