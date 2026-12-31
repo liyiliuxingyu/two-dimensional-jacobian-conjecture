@@ -20,7 +20,7 @@
 | [jetmotion91.py](./triangle-families-20261231/jetmotion91.py) | [jetmotion.log](./triangle-families-20261231/jetmotion.log) | 法向行列式与十二参数 |
 | [tilted91.py](./triangle-families-20261231/tilted91.py) | [tilted.log](./triangle-families-20261231/tilted.log) | 324 个临界环中的七个主元 |
 
-[章节生成](./triangle-families-20261231/make_chapters.py) 和 [ctexbook](./triangle-families-20261231/book.tex) 经 XeLaTeX 编成[中文论文](./triangle-families-20261231/book.pdf)。86 页、80 章、160 小节，无缺字、空白页、排版溢出或末版警告。抽查第 1、4、10、25、35、65、85、86 页。PDF SHA-256 为 `80b0d032ca33b25a79e8b2853ef7d6c83e7850ab21668519fca28acf6defcf4c`。
+[章节生成](./triangle-families-20261231/make_chapters.py) 和 [ctexbook](./triangle-families-20261231/book.tex) 经 XeLaTeX 编成[中文论文](./triangle-families-20261231/book.pdf)。86 页、80 章、160 小节，无缺字、空白页、排版溢出或末版警告。抽查第 1、4、10、17、22、25、35、65、85、86 页。PDF SHA-256 为 `f98dc3257718bab1b93baaed6710de951ab4a672e1e2c45765c649c91ea01b04`。
 
 以上结果不含联合补群、射影正规化、Hodge 指标和整体代数分类的形式证明。第 10 至 88 卷历史递归已有实跑记录。[上一卷摘要](./triangle-families-20261231/previous.expected) 用于加 `--previous` 后的另行比对，不代表已运行第 10 至 90 卷的完整递归。
 
