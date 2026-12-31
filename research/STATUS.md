@@ -1,5 +1,16 @@
 # 续研记录
 
+## 第九十九卷状态 · G6607
+
+**仍无一般证明或实际反例。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 保持开放。[本卷论文](./double-origin-20261231/book.pdf)共 86 页。以下是条件手证，关键几何论证未全部形式化。
+
+* [G6533](./double-origin-20261231/residuezero99.md) 用正合性排除简单极项。[G6542](./double-origin-20261231/excludedouble99.md) 证明重根模型的辅助多项式 $R$ 一次。[G6546](./double-origin-20261231/conicsecond99.md) 的二次曲线模型中非零平移给 $\deg R>1$，[G6548](./double-origin-20261231/onenode99.md)–[G6553](./double-origin-20261231/polebranch99.md) 求出一个横截二重点及任意亏格伴随方程的原函数。
+* [G6567](./double-origin-20261231/poleequiv99.md)、[G6569](./double-origin-20261231/ratioboundary99.md) 双向核实二阶补轴的存在性及次数比。[G6570](./double-origin-20261231/literature99.md) 标明已有三次映射的文献出处。
+* [G6571](./double-origin-20261231/higher99.md)–[G6585](./double-origin-20261231/highrectangle99.md) 在额外的纵向二次、两种符号条件下确定域嵌入标准式和反向平面映射。[G6591](./double-origin-20261231/starcoeff99.md)–[G6593](./double-origin-20261231/primitiveclass99.md) 得 $c_F=2m$ 与 $\sigma_F=r_F=2m-2$。
+* [G6597](./double-origin-20261231/evenonly99.md)–[G6600](./double-origin-20261231/evenrealize99.md) 的严格有限下降只能为偶 $m$ 的对合商。[G6604](./double-origin-20261231/rotations99.md)、[G6606](./double-origin-20261231/blocklattice99.md) 的单值群与域列表不涵盖任意中间域塔。
+
+本卷五份精确脚本、五份 Lean 文件共 42 条局部定理复算一致。历史重放另见[验证](VERIFICATION.md)。
+
 ## 第九十八卷状态 · G6527
 
 **暂无一般证明或真实反例。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 保持开放，[中文论文](./conjugate-intersections-20261231/book.pdf)共 86 页。以下均为条件手证，整体尚待独立审查。

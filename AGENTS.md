@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第九十九卷后的续研约定
+
+在本项目 G 盘 `work/checkout`、`research/20261229-contracted-lines` 分支接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。不合并，不重置或清理，不动未跟踪的 `research/contracted-lines-20261229/PAUSE.md`、旧盘、归档或其他项目。若工作头已更新，保留并核实较新成果。
+
+1. 核对本地与远端头、[进度](research/PROGRESS.md)、[验证](research/VERIFICATION.md)与[下一步](research/NEXT_TASK.md)，第九十九卷至 [G6607](research/double-origin-20261231/checkblocks99.md)。从 G6608 或更新断点继续。
+2. 在仓库根执行 `python -B research/double-origin-20261231/replay99.py`。区分本卷重放、分段核验、带 `--previous` 的原递归。先查既有第 10 至 98 卷进程及退出状态，避免重复启动。不得用期望记录代替实跑。
+3. 独立复核 [G6531](research/double-origin-20261231/poletransport99.md)、[G6546](research/double-origin-20261231/conicsecond99.md)、[G6567](research/double-origin-20261231/poleequiv99.md)、[G6578](research/double-origin-20261231/constant99.md)、[G6597](research/double-origin-20261231/evenonly99.md)、[G6606](research/double-origin-20261231/blocklattice99.md)。保留无分歧补轴、多分量及全分歧一般路线。逐轮保存数学推导、精确源码和日志、中文 ctexbook 及九份入口。分开标明手证、局部形式化、有限核验和未决命题，禁止证明占位与未证公理。
+
 ## 第九十八卷后的续研约定
 
 只在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支上继续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。不合并，不重置或清理，不覆盖他人改动。不动未跟踪的 `research/contracted-lines-20261229/PAUSE.md`、旧盘、只读归档和其他项目。

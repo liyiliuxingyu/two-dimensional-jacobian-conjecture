@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第九十九卷 · 双重原点与系数曲面
+
+**二维雅可比猜想仍未解决。** [G6567](research/double-origin-20261231/poleequiv99.md) 将存在极阶二无分歧补轴的问题，联系到两种纵次数二的系数曲面及曲面 $Z^2=1-z^2u$ 上的函数对。这是允许更换多项式映射的存在性等价。
+
+当双图开集的底函数 $z$ 有二阶边界极点时，[G6578](research/double-origin-20261231/constant99.md) 将过渡主部化为单项，[G6581](research/double-origin-20261231/cone99.md) 和 [G6592](research/double-origin-20261231/hyperplane99.md) 分别给出纵次数 $2m-2$。[G6597](research/double-origin-20261231/evenonly99.md)、[G6600](research/double-origin-20261231/evenrealize99.md) 研究偶数极阶的有限下降。[G6606](research/double-origin-20261231/blocklattice99.md) 列出该插值模型上方的全部中间域。几何推导待独立复核。
+
+[中文论文](research/double-origin-20261231/book.pdf) · [排版源文件](research/double-origin-20261231/book.tex) · [验证](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
 ## 第九十八卷 · 共轭交数与无分歧补轴
 
 **猜想仍未解决。** 本卷把中间域的纵次数写为共轭横坐标的交数行和。在 [G6462](research/conjugate-intersections-20261231/fourfields98.md) 的完整方格条件下得到四域不等式。[G6472](research/conjugate-intersections-20261231/cyclic98.md) 讨论域塔中正规扩张的循环性。[G6486](research/conjugate-intersections-20261231/finiteiff98.md)、[G6489](research/conjugate-intersections-20261231/normclass98.md) 分别刻画边界增长取等和纵次数取等。

@@ -1,5 +1,13 @@
 # 下一轮起点
 
+## 第一百卷起点 · G6608
+
+仅在本项目 G 盘 `work/checkout`，分支 `research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。核对最新头、[状态](STATUS.md)、[验证](VERIFICATION.md)与未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不要修改该文件。[第九十九卷默认重放](./double-origin-20261231/replay99.py)已核实。另查第 10 至 98 卷原递归的进程和实际结果，避免重复启动。
+
+1. **独立审查。** 从 [G6579](./double-origin-20261231/eliminated99.md) 的 $A=cX^a$ 和 $b=\beta+C X^{(m-1)a+1}y$ 出发。先处理 $z,Z,u$ 都正则的情况，再分开 $\beta$ 有极点、常值取普通根或临界根。用面积及竖线像检查各个必要条件。
+2. **分量与单值。** 检查 [G6604](./double-origin-20261231/rotations99.md)、[G6606](./double-origin-20261231/blocklattice99.md) 的每个分块在有限图和补轴上的中心。研究 [G6597](./double-origin-20261231/evenonly99.md) 未涵盖的非有限下降，以及高底极阶下特殊直线的根分割。
+3. **一般路线。** 回到 [G6451](./conjugate-intersections-20261231/sumrow98.md) 的全部共轭交数，讨论无真中间域、全补轴分歧及多条匹配分量。无分歧输入与 Keller 对存在性都不得视为已证。继续保留失败记录、中文论文、可复算源码、局部形式证明与九份入口。
+
 ## 第九十九卷起点 · G6528
 
 沿用 G 盘本项目 `work/checkout` 和 `research/20261229-contracted-lines` 分支、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。先对照最新头、[状态](STATUS.md)、[验证](VERIFICATION.md)和未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，从 [G6527](./conjugate-intersections-20261231/openend98.md) 或其后最新可核处继续。第 10 至 94 卷整链及第 95 至 97 卷分段可核，另有一次中断重跑，避免重复启动同一工作。

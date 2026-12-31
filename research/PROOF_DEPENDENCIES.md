@@ -1,5 +1,13 @@
 # 命题依赖与证据边界
 
+## 第九十九卷的证明依赖与边界
+
+1. [G6519](./conjugate-intersections-20261231/generators98.md)、[G6521](./conjugate-intersections-20261231/leadingprice98.md) 与 [G247](./rulings-20261219/rectangle18.md)、[G248](./rulings-20261219/orders18.md) 给 [G6530](./double-origin-20261231/fixedrectangle99.md)、[G6531](./double-origin-20261231/poletransport99.md)。[G6533](./double-origin-20261231/residuezero99.md) 的简单极项矛盾使用全局正合性。[G6534](./double-origin-20261231/conicnormal99.md)–[G6546](./double-origin-20261231/conicsecond99.md) 还用 [G6496](./conjugate-intersections-20261231/lineargraph98.md) 的模型、[G6280](./omitted-exponents-20261231/generates95.md) 的生成性与纵向剩余。
+2. [G6547](./double-origin-20261231/endaxis99.md)–[G6554](./double-origin-20261231/zeroaxis99.md) 依赖非零平移、中心截断、二次式判别式和精确原函数。[G6556](./double-origin-20261231/embedding99.md)–[G6569](./double-origin-20261231/ratioboundary99.md) 给逆构造，次数比借同一不固有值分量转移。[G6570](./double-origin-20261231/literature99.md) 单列已有构造。
+3. [G6383](./companion-contacts-20261231/openinclusion97.md)、[G6398](./companion-contacts-20261231/ordinaryimage97.md)、[G6299](./conjugate-traces-20261231/verticalfield96.md) 给 [G6572](./double-origin-20261231/twicevisible99.md) 的两种符号及极阶。[G6573](./double-origin-20261231/orient99.md)–[G6579](./double-origin-20261231/eliminated99.md) 依赖二次参数、面积及 $z$ 在整个上层正则。[G6581](./double-origin-20261231/cone99.md) 的最小式次数由 [G6580](./double-origin-20261231/normpoly99.md) 独立给出。
+4. [G6586](./double-origin-20261231/ruled99.md)–[G6593](./double-origin-20261231/primitiveclass99.md) 从基理想得到最小解消、数值边界、极化和原始正交类。[G6486](./conjugate-intersections-20261231/finiteiff98.md)、[G6488](./conjugate-intersections-20261231/equalityorders98.md) 用于 [G6597](./double-origin-20261231/evenonly99.md)。[G6598](./double-origin-20261231/quotientcone99.md) 的反向由整个齐次式乘积给有限态射。
+5. [G6602](./double-origin-20261231/branchcycles99.md)–[G6606](./double-origin-20261231/blocklattice99.md) 仅从插值多项式的两条有限分支、单位根旋转与块对应求上层分类。传递性来自连通覆盖。[G6607](./double-origin-20261231/checkblocks99.md) 的有限计算不作为一般证明的前提。
+
 ## 第九十八卷的证明依赖与边界
 
 1. [G6448](./conjugate-intersections-20261231/fields98.md)–[G6454](./conjugate-intersections-20261231/centers98.md) 依赖一般根分离、射影齐次式的乘积无公共零点和 Hodge 指数定理。[G6456](./conjugate-intersections-20261231/residualtest98.md) 另取纵向无穷赋值。[G6462](./conjugate-intersections-20261231/fourfields98.md) 需要 [G6461](./conjugate-intersections-20261231/permute98.md) 的完整方格，[G6465](./conjugate-intersections-20261231/pairtypes98.md) 需另核有限同像参数的交数解释。

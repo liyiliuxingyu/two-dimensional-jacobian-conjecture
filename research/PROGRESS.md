@@ -1,5 +1,13 @@
 # 研究进展
 
+## 第九十九卷研究进度 · 2026 年 12 月 31 日 UTC
+
+* **独立审查。** [G6528](./double-origin-20261231/twoends99.md)–[G6531](./double-origin-20261231/poletransport99.md) 从 [G6521](./conjugate-intersections-20261231/leadingprice98.md) 的整除式证明矩形化可保留指定底。[G6568](./double-origin-20261231/ratioaudit99.md)–[G6569](./double-origin-20261231/ratioboundary99.md) 核实逆向的次数比。[G6586](./double-origin-20261231/ruled99.md)–[G6593](./double-origin-20261231/primitiveclass99.md) 以显式基点、收缩树和整格独立复算 [G6581](./double-origin-20261231/cone99.md)。
+* **无穷远与伴随分量。** [G6540](./double-origin-20261231/firstchange99.md) 对比首一式和纵向剩余开始变化的位置。[G6547](./double-origin-20261231/endaxis99.md)–[G6554](./double-origin-20261231/zeroaxis99.md) 在二次曲线模型中区分节点、伴随曲线和高重方向。[G6562](./double-origin-20261231/pointcount99.md)、[G6565](./double-origin-20261231/cubicfibres99.md)、[G6584](./double-origin-20261231/highfibre99.md) 核对反向平面映射在特殊纤维的点数和缺片。
+* **一般方法。** [G6574](./double-origin-20261231/hermite99.md)–[G6579](./double-origin-20261231/eliminated99.md) 以异号插值、微分方程及有限处整性排除高次修正。[G6596](./double-origin-20261231/autstar99.md)–[G6598](./double-origin-20261231/quotientcone99.md) 比较边界自同构与极化。[G6602](./double-origin-20261231/branchcycles99.md)–[G6606](./double-origin-20261231/blocklattice99.md) 用两个分支循环与独立旋转求该模型完整的上层分块。
+
+推导分批保存在 `1ce09a0`、`68491aa`、`c85c23b`、`6d07208`、`9a36498`。[G6607](./double-origin-20261231/checkblocks99.md) 记录核验与剩余范围。
+
 ## 第九十八卷研究进度 · 2026 年 12 月 31 日 UTC
 
 * **独立审查。** [G6449](./conjugate-intersections-20261231/pairdegree98.md) 至 [G6456](./conjugate-intersections-20261231/residualtest98.md) 以统一解消上的纤维重建纵次数和取等检验。[G6468](./conjugate-intersections-20261231/opens98.md) 至 [G6479](./conjugate-intersections-20261231/disk98.md) 区分两个开集，检查支配柱面、基本群、横截小环与正规覆盖。[G6480](./conjugate-intersections-20261231/torsion98.md) 至 [G6498](./conjugate-intersections-20261231/descenttwo98.md) 用整数格和奇点图复核次数二情形。

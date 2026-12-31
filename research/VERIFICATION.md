@@ -1,5 +1,26 @@
 # 验证记录 · 2026-12-14
 
+## 第九十九卷的重放与核验范围
+
+在仓库根执行 `python -B research/double-origin-20261231/verify.py` 与 `python -B research/double-origin-20261231/replay99.py`，均退出零。使用 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 与配套 Mathlib。[核验脚本](./double-origin-20261231/verify.py)逐项核对五个精确脚本和五份 Lean 输出，42 条局部定理依赖限于 `propext`、`Classical.choice`、`Quot.sound`，未引入证明占位。几何论证和一般猜想不在形式核验范围内。
+
+| 源码 | 输出 | 核验内容 |
+| --- | --- | --- |
+| [DoubleOrigin.lean](./double-origin-20261231/DoubleOrigin.lean) | [doubleoriginlean.log](./double-origin-20261231/doubleoriginlean.log) | 二次模型与图变换，11 条 |
+| [ConicCompanion.lean](./double-origin-20261231/ConicCompanion.lean) | [coniccompanionlean.log](./double-origin-20261231/coniccompanionlean.log) | 伴随方程及两个投影，9 条 |
+| [conic99.py](./double-origin-20261231/conic99.py) | [conic.log](./double-origin-20261231/conic.log) | 二次模型的判别式和约分 |
+| [PlaneLifts.lean](./double-origin-20261231/PlaneLifts.lean) | [planeliftslean.log](./double-origin-20261231/planeliftslean.log) | 反向平面映射，10 条 |
+| [lifts99.py](./double-origin-20261231/lifts99.py) | [lifts.log](./double-origin-20261231/lifts.log) | 两种中心和切比雪夫恒等式 |
+| [SingleRoot.lean](./double-origin-20261231/SingleRoot.lean) | [singlerootlean.log](./double-origin-20261231/singlerootlean.log) | 单根分解及导数，4 条 |
+| [hermite99.py](./double-origin-20261231/hermite99.py) | [hermite.log](./double-origin-20261231/hermite.log) | 异号插值和奇次修正 |
+| [BoundaryStar.lean](./double-origin-20261231/BoundaryStar.lean) | [boundarystarlean.log](./double-origin-20261231/boundarystarlean.log) | 链递推与若干行方程，8 条 |
+| [atlas99.py](./double-origin-20261231/atlas99.py) | [atlas.log](./double-origin-20261231/atlas.log) | 35 个交格和 32 组偶极阶 |
+| [orbits99.py](./double-origin-20261231/orbits99.py) | [orbits.log](./double-origin-20261231/orbits.log) | 40 个置换群和完整分块 |
+
+按 UTF-8 与 LF 计，[验证日志](./double-origin-20261231/verify.log) SHA-256 为 `fa4203b5ee11b5f6061d52795445a7e0f011b9085ff2fa3e3ae5b357786766bc`，[重放日志](./double-origin-20261231/replay.log)为 `7f8130ca2d9a453d88411add6ee3179a74c5d76c51a2e203232ad39e65b67de5`。由 [分章脚本](./double-origin-20261231/make_chapters.py)生成正文，XeLaTeX 三遍编译 [ctexbook 源码](./double-origin-20261231/book.tex)。[成稿](./double-origin-20261231/book.pdf) 86 页，SHA-256 为 `0dace28cadcdf3e7f59b1009b0d8e0479cbd520bb46367f83052f553f1a09965`。全部 160 个小节编号可检出，抽查第 1、4、9、25、38、61、80、85、86 页。最后一遍未报缺字或溢出。
+
+本卷默认重放只执行本卷。[前卷期望记录](./double-origin-20261231/previous.expected)由第 98 卷既存文件生成。第 10 至 98 卷的独立原递归已于 2026 年 12 月 31 日 21 时 57 分 UTC 从 `b63a875` 启动，本条写入时尚未取得退出结果。此前第 10 至 94 卷整链和 95 至 97 卷分段记录保留如下。
+
 ## 第九十八卷的重放与核验范围
 
 在仓库根执行 `python -B research/conjugate-intersections-20261231/verify.py` 及 `python -B research/conjugate-intersections-20261231/replay98.py`。两者均退出零。Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及配套 Mathlib。5 份精确脚本与 4 份 Lean 文件的输出逐字核对。30 条局部声明逐条核验名称与公理清单，仅允许标准基础依赖，源码另查证明占位。几何推导未整体形式化。

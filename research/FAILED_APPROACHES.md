@@ -1,5 +1,13 @@
 # 失败方案与限制
 
+## 第九十九卷的失败尝试和限制
+
+* [G6533](./double-origin-20261231/residuezero99.md) 的留数只排除简单极项。对更高主部，[G6520](./conjugate-intersections-20261231/bracket98.md) 已给全局原函数，仅靠正合性不会产生矛盾。
+* [G6552](./double-origin-20261231/exactprimitive99.md) 直接给出高亏格伴随曲线上的有理原函数，故不能只由亏格为正及某个微分正合断言不存在。
+* [G6569](./double-origin-20261231/ratioboundary99.md) 转移次数比要用共同的不固有值曲线。孤立漏点和任意开集内曲线都不足以替代。[G6570](./double-origin-20261231/literature99.md) 所核对的已知无分歧平面映射方向相反。
+* [G6581](./double-origin-20261231/cone99.md) 中的底极阶二与系数纵次数 $2m-2$ 一般不同。[G6600](./double-origin-20261231/evenrealize99.md) 和 [G6561](./double-origin-20261231/reconstruct99.md) 在相同商开集上给不同极化。[G6598](./double-origin-20261231/quotientcone99.md) 的取积论证只能直接用于整个线丛，不能任选一个非首项把积当成下层系数。
+* [G6606](./double-origin-20261231/blocklattice99.md) 的上层列表依赖两个分支循环支集仅交一个字母。它没有分类 $I$ 以下的域，不能当成一般原始扩张的分类。
+
 ## 第九十八卷的失败尝试和限制
 
 * [G6462](./conjugate-intersections-20261231/fourfields98.md) 的交叉式由可交换的平均投影得到。不能把任意两个子域当成完整方格。[G6467](./conjugate-intersections-20261231/gridcheck98.md) 中的数值可行例不保证几何实现。
