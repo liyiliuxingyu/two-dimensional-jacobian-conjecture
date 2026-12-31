@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第九十一卷 · 浸入曲线与局部单值群
+
+**二维雅可比猜想仍未解决。** [中文论文](research/triangle-families-20261231/book.pdf) · [ctexbook 源码](research/triangle-families-20261231/book.tex) · [证明依赖](research/PROOF_DEPENDENCIES.md) · [验证记录](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+- **逐条分歧轴的检验。** 在 [G5938](research/triangle-families-20261231/markedcycle91.md) 的有限层，指定真分歧像具有浸入的本原参数，横坐标次数 $n$，有有限自交。若单值群本原，[G5952](research/triangle-families-20261231/fineblock91.md) 的手证要求每个指定轮换都与高度差 $o(|x|^{1/n-1})$ 内某条完整经线像不交换。[G5955](research/triangle-families-20261231/realdouble91.md) 把最后实际层的要求送回原覆盖的每个相关部分。一般传递层见 [G5958](research/triangle-families-20261231/largesplit91.md) 的较大圆盘。
+- **多分量。** [G5893](research/triangle-families-20261231/repeated91.md) 分类次数比 $3:4$ 的三斜率模型，[G5917](research/triangle-families-20261231/nobranch91.md) 以单值排除只在该三角形上分歧。另有真分歧像时用 [G5918](research/triangle-families-20261231/normal91.md)。[G5906](research/triangle-families-20261231/twomembers91.md) 在次数比 $3:5$ 下得到每个顶点至多一个交数三的邻居。
+- **更高投影次数。** [G5967](research/triangle-families-20261231/scope91.md) 在 $e>1,\ d-e>h-2$ 等条件下排除近似根中依赖低坐标的混合系数。其余情况未排除。
+
+八份脚本、五份 Lean 源码共 41 条局部定理已按输出逐项重放。整体拓扑及代数推导有待继续独立审查。
+
 ## 第九十卷 · 三次环元与曲线交数
 
 **二维雅可比猜想仍未解决。** [中文论文](research/cubic-minors-20261231/book.pdf) · [ctexbook 源码](research/cubic-minors-20261231/book.tex) · [证明依赖](research/PROOF_DEPENDENCIES.md) · [验证记录](research/VERIFICATION.md) · [续研入口](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)

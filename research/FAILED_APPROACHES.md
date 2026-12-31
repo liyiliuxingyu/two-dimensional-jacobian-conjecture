@@ -1,5 +1,13 @@
 # 失败方案与限制
 
+## 第九十一卷记录的失效步骤
+
+- 四次模型的存在不能推出它能独自承载 Keller 分歧。[G5917](./triangle-families-20261231/nobranch91.md) 排除这种表示。另有分量时，[G5918](./triangle-families-20261231/normal91.md) 只能推出相应正规子群传递。
+- 仅在固定紧区域跟随旧结点会遗漏从无穷远来的交点。[G5960](./triangle-families-20261231/lostnode91.md) 有一组倒数参数比给出明确例子。要另外处理 [G5927](./triangle-families-20261231/exterior91.md) 或 [G5946](./triangle-families-20261231/windextend91.md) 的外部环路。
+- 从经线置换取单个轮换不一定仍在原群，也不必保持原分块。[G5944](./triangle-families-20261231/windcorrection91.md) 用盘内绕数差定义新的同态，[G5956](./triangle-families-20261231/passblocks91.md) 单独论证其支撑如何投影。
+- [G5953](./triangle-families-20261231/lastreal91.md) 在真像末层才可把小盘缩到实际覆盖盘。更晚层附加的正指数可能严格低于 $1/d$。[G5940](./triangle-families-20261231/jetmap91.md) 的局部坐标在非浸入处也会有核。
+- 高次时原权的首混合系数可能是常数。[有限复算](./triangle-families-20261231/tilted.log) 实际遇到 130 例。[G5964](./triangle-families-20261231/tiltweight91.md) 改变权以后再取主元。若所有混合系数都是常数，这个办法没有适用的主元。
+
 ## 第九十卷修正和否定结果
 
 - [G5811](./cubic-minors-20261231/lengthcheck90.md) 的例子表明临界商中的平方整除会丢信息，不能倒推出归一化环上完整的整除。

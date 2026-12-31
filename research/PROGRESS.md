@@ -1,5 +1,13 @@
 # 研究进展
 
+## 第九十一卷进展 · 2026 年 12 月 31 日（UTC）
+
+1. [G5888](./triangle-families-20261231/triple91.md) 至 [G5896](./triangle-families-20261231/checkfour91.md) 复核 [G5884](./cubic-minors-20261231/smallcliques90.md) 的全部交点及四次分类。[G5897](./triangle-families-20261231/heightfive91.md) 至 [G5906](./triangle-families-20261231/twomembers91.md) 解五次问题，给出可重新生成的五乘数整数证书。[G5907](./triangle-families-20261231/meridian91.md) 至 [G5918](./triangle-families-20261231/normal91.md) 从实轴和虚轴运输经线。
+2. [G5919](./triangle-families-20261231/central91.md) 至 [G5937](./triangle-families-20261231/obstruction91.md) 以有限投影和辫运动，比对小变形、远处平移和图的补群。由 [G5940](./triangle-families-20261231/jetmap91.md) 的 Laurent 局部坐标把移动量降至 $|x|^{1/n-1}$。[G5943](./triangle-families-20261231/twopunctures91.md) 至 [G5947](./triangle-families-20261231/windlocal91.md) 同时保留新旧曲线，用各对穿孔的绕数差转移单个轮换。
+3. [G5948](./triangle-families-20261231/oneend91.md) 至 [G5952](./triangle-families-20261231/fineblock91.md) 重新计算正规覆盖的交数。[G5953](./triangle-families-20261231/lastreal91.md) 至 [G5958](./triangle-families-20261231/largesplit91.md) 检查末层实际圆盘、片投影和本原商。[G5960](./triangle-families-20261231/lostnode91.md) 给出相遇对从无穷远进入的反向算例。
+4. [G5961](./triangle-families-20261231/previousbasis91.md) 至 [G5963](./triangle-families-20261231/recheckfive91.md) 独立复算 [G5877](./cubic-minors-20261231/baseverify90.md)、[G5880](./cubic-minors-20261231/localpairs90.md) 和 [G5852](./cubic-minors-20261231/fivevectors90.md) 至 [G5859](./cubic-minors-20261231/sixindependent90.md) 的输入。[G5964](./triangle-families-20261231/tiltweight91.md) 至 [G5967](./triangle-families-20261231/scope91.md) 选择新权并多读一层，得到一般投影次数的条件性限制。
+5. [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 接续保存[论文](./triangle-families-20261231/book.pdf)、[整卷验证](./triangle-families-20261231/verify.log)和[重放](./triangle-families-20261231/replay.log)。第 10 至 88 卷的递归已另有[实跑记录](VERIFICATION.md)。
+
 ## 第九十卷进展 · 2026 年 12 月 31 日（UTC）
 
 1. [G5808](./cubic-minors-20261231/tracedual90.md) 至 [G5813](./cubic-minors-20261231/adicbound90.md) 用迹对偶和有限余项复核上一卷的整除与投影。[G5814](./cubic-minors-20261231/weightedsections90.md) 逐点保留原边界给各截面的重量。

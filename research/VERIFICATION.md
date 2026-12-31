@@ -1,5 +1,29 @@
 # 验证记录 · 2026-12-14
 
+## 第九十一卷实跑与复核范围
+
+仓库根目录 `python -B research/triangle-families-20261231/verify.py` 与 `python -B research/triangle-families-20261231/replay91.py` 均返回零。Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 和对应 Mathlib。八份 Python 脚本和五份 Lean 源码共 41 条局部定理。逐份核对输出、定理名、证明占位和依赖。按 UTF-8 与 LF 计算，[验证](./triangle-families-20261231/verify.log) 的 SHA-256 为 `6a7ba67f0ad48c457bb472453d01bfd949485c382cc31c472779c12daf180207`，[重放](./triangle-families-20261231/replay.log) 为 `2f84c615e699f66fef9b98ff559e8b481d5efe29a63c8c78bd34da9f5dbb99e1`。
+
+| 源码 | 输出 | 核验内容 |
+|---|---|---|
+| [triangle91.py](./triangle-families-20261231/triangle91.py) | [triangle.log](./triangle-families-20261231/triangle.log) | 四次三角形及交点 |
+| [quartictri91.py](./triangle-families-20261231/quartictri91.py) | [quartictri.log](./triangle-families-20261231/quartictri.log) | 四次参数和重根排除 |
+| [TriangleTest.lean](./triangle-families-20261231/TriangleTest.lean) | [triangletestlean.log](./triangle-families-20261231/triangletestlean.log) | 三角形与消元恒等式，9 条 |
+| [quintictri91.py](./triangle-families-20261231/quintictri91.py) | [quintictri.log](./triangle-families-20261231/quintictri.log) | 五次参数及线性插值 |
+| [parabolaint91.py](./triangle-families-20261231/parabolaint91.py) | [parabolaint.log](./triangle-families-20261231/parabolaint.log) | 五项整数证书 |
+| [ParabolaIdentity.lean](./triangle-families-20261231/ParabolaIdentity.lean) | [parabolaidentitylean.log](./triangle-families-20261231/parabolaidentitylean.log) | 二次插值、除法和完整整数恒等式，11 条 |
+| [findidentity91.py](./triangle-families-20261231/findidentity91.py) | [findidentity.log](./triangle-families-20261231/findidentity.log) | 从有理线性方程重建证书 |
+| [realbands91.py](./triangle-families-20261231/realbands91.py) | [realbands.log](./triangle-families-20261231/realbands.log) | 实根排序及符号区间 |
+| [MeridianSupports.lean](./triangle-families-20261231/MeridianSupports.lean) | [meridiansupportslean.log](./triangle-families-20261231/meridiansupportslean.log) | 支撑、块和判别式，8 条 |
+| [CycleSplit.lean](./triangle-families-20261231/CycleSplit.lean) | [cyclesplitlean.log](./triangle-families-20261231/cyclesplitlean.log) | 轮换的交换与绕数修正，7 条 |
+| [DescendOrbit.lean](./triangle-families-20261231/DescendOrbit.lean) | [descendorbitlean.log](./triangle-families-20261231/descendorbitlean.log) | 片投影、提升和筛选，6 条 |
+| [jetmotion91.py](./triangle-families-20261231/jetmotion91.py) | [jetmotion.log](./triangle-families-20261231/jetmotion.log) | 法向行列式与十二参数 |
+| [tilted91.py](./triangle-families-20261231/tilted91.py) | [tilted.log](./triangle-families-20261231/tilted.log) | 324 个临界环中的七个主元 |
+
+[章节生成](./triangle-families-20261231/make_chapters.py) 和 [ctexbook](./triangle-families-20261231/book.tex) 经 XeLaTeX 编成[中文论文](./triangle-families-20261231/book.pdf)。86 页、80 章、160 小节，无缺字、空白页、排版溢出或末版警告。抽查第 1、4、10、25、35、65、85、86 页。PDF SHA-256 为 `80b0d032ca33b25a79e8b2853ef7d6c83e7850ab21668519fca28acf6defcf4c`。
+
+以上结果不含联合补群、射影正规化、Hodge 指标和整体代数分类的形式证明。第 10 至 88 卷历史递归已有实跑记录。[上一卷摘要](./triangle-families-20261231/previous.expected) 用于加 `--previous` 后的另行比对，不代表已运行第 10 至 90 卷的完整递归。
+
 ## 第 10 至 88 卷递归重放完成
 
 2026 年 12 月 31 日 UTC 11:14:44 至 14:29:42，在本项目根目录运行 `python -B research/outer-parity-20261231/replay88.py --previous`。进程退出码为零。按第 88 卷入口默认递归路径重做历史链及当卷验证。[实际输出](./trace-interpolation-20261231/previous.log)与[第 89 卷保存的预期输出](./trace-interpolation-20261231/previous.expected)逐字一致，另对第 88 卷的 [previous.expected](./outer-parity-20261231/previous.expected) 和 [verify.log](./outer-parity-20261231/verify.log) 重新计算 SHA-256，均吻合。实际输出的 UTF-8、LF 摘要为 `7c5f5f73745e2cb7c3a8dcf0937d975135c1c04f2c7f8d00bf89613a02366221`。

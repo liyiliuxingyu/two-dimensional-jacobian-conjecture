@@ -1,5 +1,20 @@
 # 续研记录
 
+## 第九十一卷 · G5888–5967
+
+**尚无一般证明或反例。** [中文论文](./triangle-families-20261231/book.pdf) · [结论范围](./triangle-families-20261231/scope91.md) · [依赖](PROOF_DEPENDENCIES.md) · [下一步](NEXT_TASK.md)
+
+| 手证结论 | 必须保留的假设 |
+|---|---|
+| [G5893](./triangle-families-20261231/repeated91.md) 的三斜率模型唯一，[G5917](./triangle-families-20261231/nobranch91.md) 的表示平凡 | 三次投影与四次高度，后者要求结点处两支经线支撑不交，且只删去三角形。 |
+| [G5906](./triangle-families-20261231/twomembers91.md) 的五次族至多两成员 | 改变 $y^3-3P(x)y-Q(x)$ 的斜率和截距，$\deg Q=5,\ \deg P\le3$。含相同斜率。 |
+| [G5952](./triangle-families-20261231/fineblock91.md) 在 $o(|x|^{1/n-1})$ 内有不交换经线 | [G5938](./triangle-families-20261231/markedcycle91.md) 指定浸入分量、有自交、单值群本原。一般传递层通过检验时得到块系。 |
+| [G5955](./triangle-families-20261231/realdouble91.md) 原层每个相关覆盖部分至少有两个临界值 | 指定浸入像在本原商所有真像中层号最大。[G5957](./triangle-families-20261231/primitivefilter91.md) 要求第二轴点本身也投到分歧点。 |
+| [G5958](./triangle-families-20261231/largesplit91.md) 在 $o(|x|^{1/n})$ 内逐轴有不交换经线 | 同样的浸入和相遇条件，允许单值群非本原。 |
+| [G5966](./triangle-families-20261231/seventhvector91.md) 七个向量不可能都在六维空间内 | [G5961](./triangle-families-20261231/previousbasis91.md) 至 [G5967](./triangle-families-20261231/scope91.md) 的次数、非常混合项及环生成条件。 |
+
+整卷重放通过。Lean 核验局部恒等式、置换与有限集推理，未形式化联合补群、指标定理或全部近似根论证。
+
 ## 第九十卷 · G5808–5887
 
 **尚无一般证明或反例。** [中文论文](./cubic-minors-20261231/book.pdf) · [范围](./cubic-minors-20261231/scope90.md) · [依赖](PROOF_DEPENDENCIES.md) · [下一步](NEXT_TASK.md)

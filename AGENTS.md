@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第九十一卷后的续研约定
+
+仅在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 和所有已有改动。禁止重置、清理、合并或访问旧盘、迁移档案及其他项目。
+
+1. 先核对分支头、[状态](research/STATUS.md)、[验证](research/VERIFICATION.md)和[下一步](research/NEXT_TASK.md)。本卷至 [G5967](research/triangle-families-20261231/scope91.md)。第九十二卷从 G5968 起，若有更新则以最新可复核成果为准。
+2. 根目录运行 `python -B research/triangle-families-20261231/replay91.py`。需要 Python、SymPy、python-flint、Lean 和 Mathlib。加 `--previous` 才递归运行从前的卷。第 10 至 88 卷历史递归已有实跑记录。先核对已有进程和退出码，避免重复。
+3. 复核 [G5944](research/triangle-families-20261231/windcorrection91.md) 的共轭运输、[G5951](research/triangle-families-20261231/mixedself91.md) 的标记交数及 [G5954](research/triangle-families-20261231/liftneighbors91.md) 的片投影。按 [G5964](research/triangle-families-20261231/tiltweight91.md) 的两个首项，从商环本身研究非常系数及退化情形。保存 ctexbook、推导、源码、验证输出和失败记录，逐项标清手证与形式验证边界。禁止占位、未证公理和无条件宣称获证。
+
 ## 第九十卷后的续研约定
 
 仅在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 及用户全部改动。不重置、不清理、不合并，不操作旧盘、迁移档案或其他项目。

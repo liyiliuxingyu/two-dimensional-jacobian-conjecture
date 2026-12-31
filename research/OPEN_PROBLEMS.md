@@ -1,5 +1,12 @@
 # 未决问题
 
+## 逐轴检验以后仍然开放的问题
+
+- **多高度与非浸入。** [G5955](./triangle-families-20261231/realdouble91.md) 要求同一原覆盖部分内有第二个投影后仍分歧的临界值。能否由实际分裂树和支撑预算排除这些配置？[G5940](./triangle-families-20261231/jetmap91.md) 的微分在有限非浸入点有核，[G5951](./triangle-families-20261231/mixedself91.md) 也需新的单支交数修正。较早层不能直接缩盘。
+- **模型推广。** 四次分类和五次二成员界见 [G5893](./triangle-families-20261231/repeated91.md)、[G5906](./triangle-families-20261231/twomembers91.md)。有额外分量时，[G5918](./triangle-families-20261231/normal91.md) 只给正规子群传递。更大 $m$ 下能否有三成员，是否存在独立于固定模型的交数下界？
+- **高次环元。** [G5967](./triangle-families-20261231/scope91.md) 的条件 $e>1,\ d-e>h-2$ 用于让消去行的结果趋零。若保留低次多项式向量，能否从更多 $x^iW$ 系数的独立性恢复矛盾？全常数混合系数时需要另处理两个单变量复合。未证明每个潜在反例都含有最小次数的环元。
+- **总目标。** 仍无覆盖所有分歧类型、所有匹配方式和全部次数的排除，也未构造满足常非零雅可比的非可逆多项式对。
+
 ## 从三次环元到一般情形
 
 - **已有手证。** [G5867](./cubic-minors-20261231/semigroupthree90.md) 回答低次数约简为三时的环元问题。[G5868](./cubic-minors-20261231/threeedge90.md) 处理交数三的图，[G5882](./cubic-minors-20261231/threecurves90.md)、[G5883](./cubic-minors-20261231/zeropencil90.md) 给出三顶点界。[G5884](./cubic-minors-20261231/smallcliques90.md) 有实际取等的曲线。仍需独立复核导子、近似根和线性投影等输入。

@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 第九十二卷起点 · G5968
+
+先核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、`research/20261229-contracted-lines`、本地 HEAD 及未跟踪的 `PAUSE.md`。阅读 [G5967](./triangle-families-20261231/scope91.md)、[验证](VERIFICATION.md) 和更新的提交说明。只在本项目 G 盘 `work/checkout` 接续。
+
+1. **独立审查。** 从 [G5943](./triangle-families-20261231/twopunctures91.md) 的自由群赋值复算 [G5945](./triangle-families-20261231/windtransport91.md) 的接入道路共轭。检查 [G5950](./triangle-families-20261231/locallabel91.md) 的局部标号、[G5951](./triangle-families-20261231/mixedself91.md) 对有序支对的计数和 [G5954](./triangle-families-20261231/liftneighbors91.md) 的逐点提升。对 [G5966](./triangle-families-20261231/seventhvector91.md) 从乘法表独立确认权的选择、七行主元及全部次数条件。
+2. **实际多高度。** 由 [G5957](./triangle-families-20261231/primitivefilter91.md) 对 $\Gamma$ 的同一实际前缀上其他高度逐个检查。取 [G2294](./mixed-traces-20261227/oneaxis51.md) 至 [G2299](./mixed-traces-20261227/assemble51.md) 的单轴分裂树作为有多高度的首例，区分真正不同的临界值及来自同一曲线的共轭。寻找对非浸入支和较早层有效的条件。
+3. **一般投影次数。** 将 [G5965](./triangle-families-20261231/threecomparisons91.md) 的次数上界改成低次向量多项式，研究 $x^iW$ 约化后的首系数及非整倍数项。另处理 $e=1$ 和全常数混合项，不能预设临界商约化或真分歧集含低交数对。
+4. 核对已有历史运行状态后再启动需要的重放。同步九个入口、中文论文、推导、源码、失败记录和验证输出，沿用现有分支及 PR。一般猜想仍未解决。
+
 ## 第九十一卷起点 · G5888
 
 先核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 的 `research/20261229-contracted-lines`、本地 HEAD 和保留的 `PAUSE.md`。读取 [G5887](./cubic-minors-20261231/scope90.md) 及 [验证](VERIFICATION.md)。若后续已有可复核成果，从较新处接续。没有一般证明或反例。
