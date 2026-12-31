@@ -1,0 +1,5 @@
+Mixed markers, quadratic minimum and equality test: rational identities
+Block averages checked: 560
+Numerical paths by number of nodes (including three sheet tests each): [(0, 747), (1, 12576), (2, 1068), (3, 6)]
+Necessary lower bounds at a=3,5: [19, 77]
+No geometric realizability assumed for the numerical paths.
