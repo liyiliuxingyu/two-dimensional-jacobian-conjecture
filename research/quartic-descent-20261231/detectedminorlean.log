@@ -1,0 +1,8 @@
+'DetectedMinor.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetectedMinor.noKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetectedMinor.forceTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetectedMinor.divideRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetectedMinor.thirdRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetectedMinor.joinKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetectedMinor.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetectedMinor.topNine' depends on axioms: [propext, Classical.choice, Quot.sound]
