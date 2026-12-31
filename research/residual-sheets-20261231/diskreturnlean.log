@@ -1,0 +1,6 @@
+'DiskReturn.impossibleBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskReturn.rotationDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskReturn.minimumLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskReturn.rotationClash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskReturn.exponentReturn' depends on axioms: [propext, Quot.sound]
+'DiskReturn.strictAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
