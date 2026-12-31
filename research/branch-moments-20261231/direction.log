@@ -1,0 +1,11 @@
+p,s,j = 3 2 3 c,d,b = 1 4 2
+lambda [10, 9, 9] nu [5, 4, 5] graph [4, 2, 4] gain [1, 2, 1]
+p,s,j = 5 3 5 c,d,b = 2 12 12
+lambda [40, 39, 40, 40, 39] nu [44, 37, 42, 35, 40] graph [28, 22, 26, 20, 24] gain [16, 15, 16, 15, 16]
+p,s,j = 6 5 6 c,d,b = 4 25 5
+lambda [95, 96, 96, 95, 94, 94] nu [110, 106, 107, 108, 109, 110] graph [66, 61, 61, 62, 64, 66] gain [44, 45, 46, 46, 45, 44]
+p,s,j = 8 9 4 c,d,b = 0 126 21
+lambda [603, 603, 603, 603] nu [816, 811, 806, 801] graph [465, 460, 455, 450] gain [351, 351, 351, 351]
+triples 4924 characters 37205
+wrong sign changes gain 24082 graph asymmetry 30350
+all integer comparisons passed
