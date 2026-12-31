@@ -1,0 +1,7 @@
+'NextPower.omittedTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextPower.quotientDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextPower.smallNu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextPower.derivativeChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextPower.smallFifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextPower.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextPower.recovered' depends on axioms: [propext, Classical.choice, Quot.sound]
