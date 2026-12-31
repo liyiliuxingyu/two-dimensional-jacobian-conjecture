@@ -1,0 +1,8 @@
+'CuspTransfer.lineCubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CuspTransfer.tangentNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CuspTransfer.partialCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CuspTransfer.linearCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CuspTransfer.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CuspTransfer.twoPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CuspTransfer.reducePole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CuspTransfer.alternateRoot' depends on axioms: [propext, Classical.choice, Quot.sound]

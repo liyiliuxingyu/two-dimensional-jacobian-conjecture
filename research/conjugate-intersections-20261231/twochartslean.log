@@ -1,0 +1,8 @@
+'TwoCharts.chartChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCharts.relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCharts.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCharts.preservesRelation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCharts.oppositeCenters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCharts.evenLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCharts.oddLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCharts.swapped' depends on axioms: [propext, Classical.choice, Quot.sound]
