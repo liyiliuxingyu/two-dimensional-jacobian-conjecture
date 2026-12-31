@@ -2,7 +2,12 @@
 
 ## G5477a　从任意矩形出发
 
-改从 [G247](../rulings-20261219/rectangle18.md) 的任意矩形反例出发，仍按 $U,V$ 和源 $X,Y$ 排列，顶点为 $(pA,pB),(qA,qB)$。$p>q>1$ 互素。各非固有值分量的本原参数次数为 $pd,qd$，称 $d$ 为倍数。令 $U=T^p=Z^{pB}$，$\Omega=UV$。用 G5472 的 $D_\zeta$，不再假定 $\Lambda$ 的大指数为整数。
+改从 [G247](../rulings-20261219/rectangle18.md) 的任意矩形反例出发。用 $X,Y$ 记源坐标，两目标 $U,V$ 的矩形顶点分别为
+$$
+                (pA,pB),\quad(qA,qB),\qquad
+                        p>q>1,\quad(p,q)=1 .
+$$
+各非固有值分量的本原参数次数为 $pd,qd$，称 $d$ 为倍数。令 $U=T^p=Z^{pB}$，$\Omega=UV$。用 G5472 的 $D_\zeta$，不再假定 $\Lambda$ 的大指数为整数。
 
 对 $X$ 极轴的像，由 [G248](../rulings-20261219/orders18.md) 有 $d\le B$。低重根处有 $d<B$。高重根处甚至有 $d<B/l_c$。故任何本原像的 $\Omega$ 正幂最小可能为 $1/d\ge1/B$。所有常数项都由留数消失。
 
