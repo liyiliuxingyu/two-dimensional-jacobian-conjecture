@@ -1,0 +1,7 @@
+row 4 5 degree triples [(1, 1, 0), (5, 5, 0), (9, 9, 0), (13, 13, 1), (17, 17, 1), (21, 21, 1), (25, 25, 2), (29, 29, 2)]
+row 5 4 degree triples [(2, 1, 0), (3, 3, 0), (6, 6, 0), (8, 8, 1), (11, 11, 1), (13, 13, 1), (16, 16, 2), (18, 18, 2), (21, 21, 2), (23, 23, 3), (26, 26, 3)]
+row 5 3 degree triples [(2, 1, 0), (3, 3, 0), (6, 6, 0), (8, 8, 1), (11, 11, 1), (13, 13, 1), (16, 16, 2), (18, 18, 2), (21, 21, 2), (23, 23, 3), (26, 26, 3)]
+d=3, affine leading coefficient -18225/28*C^2 + C
+cleared expression terms 25 36 49
+FLINT degrees 40 48 gcd 1
+dual and cleared-polynomial checks passed
