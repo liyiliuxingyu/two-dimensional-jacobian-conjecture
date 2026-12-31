@@ -1,5 +1,12 @@
 # 研究进展
 
+## 第九十二卷进展 · G5968 至 G6047
+
+* [G5968](./critical-products-20261231/constantcase92.md) 至 [G5975](./critical-products-20261231/shortagain92.md) 以局部分歧计数和短导数余项排除纯复合。[G5976](./critical-products-20261231/criticalfraction92.md) 至 [G5982](./critical-products-20261231/smallpoles92.md) 以导数商和有限极点插值得到至多两个实际极点。保留二倍数的例外处理，[G5985](./critical-products-20261231/squareend92.md) 至 [G5993](./critical-products-20261231/pairminimum92.md) 得到高次数分类、投影检验和交数图。
+* [G5994](./critical-products-20261231/qtworeduction92.md) 至 [G6007](./critical-products-20261231/cubicchecked92.md) 对约简低次数二，用抛物不动点分支、五维约束和三次外层的两个连续缺口，另从三个系数直接复算唯一高倍数模型。[G6008](./critical-products-20261231/errorlength92.md) 至 [G6014](./critical-products-20261231/actualm92.md) 推出余长缺口和另一生成元的可逆递推。
+* [G6015](./critical-products-20261231/alldouble92.md) 至 [G6027](./critical-products-20261231/operatorcheck92.md) 对二倍数由反向权的顶行取出整个导数商的幂基。准确消去平方首项后得到常数商，再从最高层导出二阶方程。[G6028](./critical-products-20261231/shortlayers92.md) 至 [G6030](./critical-products-20261231/fortycases92.md) 对低层逐次保留 $z$ 的高次项并做有理最大公因式计算。
+* [G6031](./critical-products-20261231/insideoutside92.md) 至 [G6037](./critical-products-20261231/overlapquotient92.md) 复核变形联合经线，在正规覆盖中分开两类支对。[G6038](./critical-products-20261231/singletoquot92.md) 至 [G6047](./critical-products-20261231/scope92.md) 在原层单轴分裂树中用子方向支撑的交集再证纤维整除，得到按下层轴逐项计数的上界。新增推导已写入[第九十二卷](./critical-products-20261231/book.pdf)。
+
 ## 第九十一卷进展 · 2026 年 12 月 31 日（UTC）
 
 1. [G5888](./triangle-families-20261231/triple91.md) 至 [G5896](./triangle-families-20261231/checkfour91.md) 复核 [G5884](./cubic-minors-20261231/smallcliques90.md) 的全部交点及四次分类。[G5897](./triangle-families-20261231/heightfive91.md) 至 [G5906](./triangle-families-20261231/twomembers91.md) 解五次问题，给出可重新生成的五乘数整数证书。[G5907](./triangle-families-20261231/meridian91.md) 至 [G5918](./triangle-families-20261231/normal91.md) 从实轴和虚轴运输经线。

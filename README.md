@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第九十二卷 · 最小环元与分歧盘投影
+
+**二维雅可比猜想仍未解决。** 本卷在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 续至 G6047。[中文论文](research/critical-products-20261231/book.pdf)及[ctexbook 源文件](research/critical-products-20261231/book.tex)记录以下结果。
+
+* [G6006](research/critical-products-20261231/quadraticresult92.md) 给出本原参数次数 $(qd,md)$、$1<q<m$ 互素时的曲线手证。坐标环有 $q$ 次元，恰在 $d=1$ 或一个归一后的 $(2,3,3)$ 例外。例外取 $z=u^2$，$X=z^3-6z$，$Y=u(z^4-9z^2+27/2)$。[G6008](research/critical-products-20261231/errorlength92.md) 与 [G6009](research/critical-products-20261231/firstgap92.md) 把这一结论换成余长和交数下界。
+* 对二倍数且有 $m$ 次元的情形，[G6021](research/critical-products-20261231/quarticfamily92.md) 分类四次六次参数，[G6026](research/critical-products-20261231/nearupper92.md) 给出整数窗口。[G6030](research/critical-products-20261231/fortycases92.md) 对 $3\le q\le32,\ q<m<2q$ 的四十组剩余次数精确消元。
+* [G6035](research/critical-products-20261231/exactpairs92.md) 分清同标记与异标记的局部交数。[G6041](research/critical-products-20261231/childmeet92.md) 至 [G6046](research/critical-products-20261231/allfirstnegative92.md) 从原覆盖的单标记组向中间层投影，得陪集计数和双重轴的首负幂条件。
+
+从根目录运行 `python -B research/critical-products-20261231/replay92.py`。[依赖](research/PROOF_DEPENDENCIES.md)和[验证](research/VERIFICATION.md)标明手证范围。没有证据表明每个假想反例都必有这些取等情形或单标记组。
+
 ## 第九十一卷 · 浸入曲线与局部单值群
 
 **二维雅可比猜想仍未解决。** [中文论文](research/triangle-families-20261231/book.pdf) · [ctexbook 源码](research/triangle-families-20261231/book.tex) · [证明依赖](research/PROOF_DEPENDENCIES.md) · [验证记录](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)

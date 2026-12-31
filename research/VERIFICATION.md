@@ -1,5 +1,25 @@
 # 验证记录 · 2026-12-14
 
+## 第九十二卷实跑与复核范围
+
+从仓库根目录运行 `python -B research/critical-products-20261231/verify.py` 与 `python -B research/critical-products-20261231/replay92.py`，均返回零。使用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 和对应 Mathlib。四份精确脚本和五份 Lean 源码，44 条局部定理。逐份检查输出、定理名、占位及公理依赖。按 UTF-8 和 LF，[验证记录](./critical-products-20261231/verify.log)的 SHA-256 为 `167c2bc39cdc735f63091f53695a4c17f24c5e38e0c1b42ed82ae74cb865efab`，[重放记录](./critical-products-20261231/replay.log)为 `f311d2da37478445e460e9d053aa318edbe431b6a842a4572c5520c75dc0b119`。
+
+| 源码 | 输出 | 核验内容 |
+|---|---|---|
+| [TwoLevels.lean](./critical-products-20261231/TwoLevels.lean) | [twolevelslean.log](./critical-products-20261231/twolevelslean.log) | 临界值个数、分歧代价和复合，9 条 |
+| [ResidueRank.lean](./critical-products-20261231/ResidueRank.lean) | [residueranklean.log](./critical-products-20261231/residueranklean.log) | 低权矩的秩矛盾及三点插值，9 条 |
+| [moments92.py](./critical-products-20261231/moments92.py) | [moments.log](./critical-products-20261231/moments.log) | 120 组临界环和 6168 个低权分量 |
+| [CubicGap.lean](./critical-products-20261231/CubicGap.lean) | [cubicgaplean.log](./critical-products-20261231/cubicgaplean.log) | 三次外层、连续缺口和直接消元，9 条 |
+| [cubiccheck92.py](./critical-products-20261231/cubiccheck92.py) | [cubiccheck.log](./critical-products-20261231/cubiccheck.log) | 三次模型恒等式及 24 组截断 |
+| [higherid92.py](./critical-products-20261231/higherid92.py) | [higherid.log](./critical-products-20261231/higherid.log) | 四次六次全族及二阶微分算子 |
+| [HigherMoment.lean](./critical-products-20261231/HigherMoment.lean) | [highermomentlean.log](./critical-products-20261231/highermomentlean.log) | 反向权、递推对角和次数窗口，9 条 |
+| [layers92.py](./critical-products-20261231/layers92.py) | [layers.log](./critical-products-20261231/layers.log) | 40 组相邻次数的精确多项式计算 |
+| [WholeFibres.lean](./critical-products-20261231/WholeFibres.lean) | [wholefibreslean.log](./critical-products-20261231/wholefibreslean.log) | 完整纤维及分裂树的交集和整除，8 条 |
+
+[章节生成](./critical-products-20261231/make_chapters.py) 与 [ctexbook](./critical-products-20261231/book.tex) 经 XeLaTeX 编成[中文论文](./critical-products-20261231/book.pdf)。86 页，80 章及 160 小节逐页核对，无空白页、缺字、末版排版溢出或警告。抽查第 1、4、10、25、30、35、44、62、65、73、85、86 页，缩短了封面副标题。PDF SHA-256 为 `57bc2078f0080fee4bd0f932607ea665f8fcb3eef71c312e7924900f68ba6396`。
+
+近似根、曲线导子、逆分支和整体拓扑均未全篇形式化。本卷执行的是默认重放。第 10 至 88 卷历史递归已有存档。第 10 至 91 卷另行运行，以其退出码和[预期输出](./critical-products-20261231/previous.expected)比对为准。
+
 ## 第九十一卷实跑与复核范围
 
 仓库根目录 `python -B research/triangle-families-20261231/verify.py` 与 `python -B research/triangle-families-20261231/replay91.py` 均返回零。Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 和对应 Mathlib。八份 Python 脚本和五份 Lean 源码共 41 条局部定理。逐份核对输出、定理名、证明占位和依赖。按 UTF-8 与 LF 计算，[验证](./triangle-families-20261231/verify.log) 的 SHA-256 为 `6a7ba67f0ad48c457bb472453d01bfd949485c382cc31c472779c12daf180207`，[重放](./triangle-families-20261231/replay.log) 为 `2f84c615e699f66fef9b98ff559e8b481d5efe29a63c8c78bd34da9f5dbb99e1`。

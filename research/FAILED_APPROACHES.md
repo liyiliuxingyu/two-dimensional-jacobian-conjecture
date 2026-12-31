@@ -1,5 +1,12 @@
 # 失败方案与限制
 
+## 第九十二卷的失败方案与修正
+
+* [G5981](./critical-products-20261231/vandermonde92.md) 只看低权空间可能漏一维，直接按秩上界相加会留下三个极点。必须在漏维时先证明横坐标为常数，再把矩阵秩降一。[G5991](./critical-products-20261231/topresidue92.md) 显示临界权本身有非零矩。
+* 一次底参数没有 [G5965](./triangle-families-20261231/threecomparisons91.md) 所需的非整倍数扰动。[G5986](./critical-products-20261231/largedend92.md) 改为只补一个方向。$q=2$ 时三次外层的五向量不独立，[G6001](./critical-products-20261231/cubicgaps92.md) 另取两行。$S$ 非线性时，不能把 $Q(R)-S$ 直接当作不动点方程。
+* [G6014](./critical-products-20261231/actualm92.md) 表明最低元排除不会自动排除另一不可分解次数。[G6021](./critical-products-20261231/quarticfamily92.md) 恢复该例以外的自由参数。[G6026](./critical-products-20261231/nearupper92.md) 说明只多一个系数不足以用算子次数闭合。[G6028](./critical-products-20261231/shortlayers92.md) 必须计入已约化过的高次项。
+* [G6032](./critical-products-20261231/windagain92.md) 不得在闭路回到终点前合并新旧点绕数。[G6035](./critical-products-20261231/exactpairs92.md) 不能将同支撑的支对加入非对角交数。[G6042](./critical-products-20261231/otherlifts92.md) 的其他上层部分还可有下层看不到的分歧。[G6044](./critical-products-20261231/prefixcost92.md) 的片数只在同一目标盘内相加。
+
 ## 第九十一卷记录的失效步骤
 
 - 四次模型的存在不能推出它能独自承载 Keller 分歧。[G5917](./triangle-families-20261231/nobranch91.md) 排除这种表示。另有分量时，[G5918](./triangle-families-20261231/normal91.md) 只能推出相应正规子群传递。

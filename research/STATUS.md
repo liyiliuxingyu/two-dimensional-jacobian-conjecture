@@ -1,5 +1,14 @@
 # 续研记录
 
+## 第九十二卷状态 · G6047
+
+**一般问题开放。** 当前分支延续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，未合并。主文为 [第九十二卷](./critical-products-20261231/book.pdf)。
+
+1. **手证完成，待继续独立核对。** [G5988](./critical-products-20261231/minimalring92.md) 在 $q\ge3$ 排除高倍数上的 $q$ 次元。[G5997](./critical-products-20261231/linearq292.md) 和 [G6004](./critical-products-20261231/firstwrongclass92.md) 处理 $q=2$。[G6006](./critical-products-20261231/quadraticresult92.md) 合并并给出唯一高倍数模型。该命题针对复数域、本原参数及约简次数两端大于一。
+2. **一般必要条件和有限排除。** [G6018](./critical-products-20261231/criticalid92.md) 的恒等式要求坐标环含 $m$ 次元且 $d=2$。[G6026](./critical-products-20261231/nearupper92.md) 的 $qh<m\le(q+2)h+1$ 来自最高层的微分算子，另有 $(2,3)$ 情形。有限计算到 [G6030](./critical-products-20261231/fortycases92.md)，不能外推至任意 $q$。
+3. **复查及条件性提升。** [G6031](./critical-products-20261231/insideoutside92.md) 至 [G6037](./critical-products-20261231/overlapquotient92.md) 重建上卷绕数和标记。[G6039](./critical-products-20261231/entirequot92.md) 保留单轴盘全部临界值。[G6043](./critical-products-20261231/cosetbalance92.md) 约束同一轴的其他上层原像。[G6046](./critical-products-20261231/allfirstnegative92.md) 使一个盘的指数二条件延伸到同截断共轭。
+4. 四份精确计算和 44 条 Lean 局部定理的边界见[验证](VERIFICATION.md)。历史递归和本卷默认重放分别记录。
+
 ## 第九十一卷 · G5888–5967
 
 **尚无一般证明或反例。** [中文论文](./triangle-families-20261231/book.pdf) · [结论范围](./triangle-families-20261231/scope91.md) · [依赖](PROOF_DEPENDENCIES.md) · [下一步](NEXT_TASK.md)

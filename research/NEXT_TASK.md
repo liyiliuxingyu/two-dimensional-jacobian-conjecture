@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 第九十三卷起点 · G6048
+
+先核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、`research/20261229-contracted-lines`、本地 HEAD 和未跟踪的 `PAUSE.md`，从 [G6047](./critical-products-20261231/scope92.md)、[验证记录](VERIFICATION.md)及新提交说明接续。只在本项目 G 盘 `work/checkout` 分支工作。核对历史递归进程或已有退出码，避免重复运行。
+
+1. **独立审查。** 从 [G5810](./cubic-minors-20261231/conductor90.md) 和 [G5875](./cubic-minors-20261231/residueclasses90.md) 复查 [G5978](./critical-products-20261231/finitetraces92.md)、[G6015](./critical-products-20261231/alldouble92.md) 的输入，核实 [G5987](./critical-products-20261231/sevenagain92.md) 的首项损失和 [G5999](./critical-products-20261231/allpowers92.md) 的非整倍数比较。直接对 [G6024](./critical-products-20261231/rationaloperator92.md) 的微分算子做另一种系数检验。
+2. **多分量。** 从 [G6041](./critical-products-20261231/childmeet92.md) 的完整纤维交集和 [G6046](./critical-products-20261231/allfirstnegative92.md) 的首负次出发，把 [G2296](./mixed-traces-20261227/recover51.md) 的逐层深度读入下层。对同一截断比较多个轴的实际高度，结合 [G385](./ramification-20261220/joint22.md) 的指标约束。未有原层单轴组时，分别检验真实临界值碰撞和只在上层可见的分歧点。
+3. **一般路线。** 研究 [G6025](./critical-products-20261231/noformalpoly92.md) 只剩一个额外系数和 [G6029](./critical-products-20261231/layercalc92.md) 首个低层方程，争取处理任意 $q$。另从 [G6008](./critical-products-20261231/errorlength92.md) 的误差和与 [G6011](./critical-products-20261231/basesparse92.md) 的列缺失研究没有最低元的情形，寻找覆盖非取等反例的限制。
+4. 同步中文论文、源码、精确记录、未解决问题和失败方案。沿用现有分支和 PR，不合并。一般二维雅可比猜想仍未解决。
+
 ## 第九十二卷起点 · G5968
 
 先核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、`research/20261229-contracted-lines`、本地 HEAD 及未跟踪的 `PAUSE.md`。阅读 [G5967](./triangle-families-20261231/scope91.md)、[验证](VERIFICATION.md) 和更新的提交说明。只在本项目 G 盘 `work/checkout` 接续。

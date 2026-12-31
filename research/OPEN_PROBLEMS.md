@@ -1,5 +1,12 @@
 # 未决问题
 
+## 第九十二卷未决问题与已缩小的范围
+
+1. [G6006](./critical-products-20261231/quadraticresult92.md) 给出最低环元分类的手证，待独立抽查近似根、实际极点与抛物不动点的依赖。能否对任意非最低元，利用 [G6008](./critical-products-20261231/errorlength92.md) 的误差和、[G6011](./critical-products-20261231/basesparse92.md) 的次首列缺失和导子条件给出同样有效的限制？
+2. [G6025](./critical-products-20261231/noformalpoly92.md) 中只多出一个系数时，二阶算子还允许一个最高单项式。研究对数导数的递推、系数消失及相邻次数的剩余条件。[G6030](./critical-products-20261231/fortycases92.md) 尚未覆盖 $q>32$。另处理 $m>2q$ 的多项式 $P$ 与倍数大于二的可逆递推。
+3. [G6046](./critical-products-20261231/allfirstnegative92.md) 确定了条件下全部同截断共轭的首个负幂。把这一步和 [G5482](./extra-meridians-20261231/selflevels85.md)、[G6009](./critical-products-20261231/firstgap92.md) 及 [G385](./ramification-20261220/joint22.md) 的指标约束相接。核对下层横截指数大于二时的全树恢复公式和有限处单支奇性。[G6043](./critical-products-20261231/cosetbalance92.md) 尚依赖至少一条原层单标记组提升。
+4. 对假想反例的整体限制，仍需连接未取等、多轴同时出现且无浸入保证的情形。继续寻找不经给定局部组的全局途径。
+
 ## 逐轴检验以后仍然开放的问题
 
 - **多高度与非浸入。** [G5955](./triangle-families-20261231/realdouble91.md) 要求同一原覆盖部分内有第二个投影后仍分歧的临界值。能否由实际分裂树和支撑预算排除这些配置？[G5940](./triangle-families-20261231/jetmap91.md) 的微分在有限非浸入点有核，[G5951](./triangle-families-20261231/mixedself91.md) 也需新的单支交数修正。较早层不能直接缩盘。

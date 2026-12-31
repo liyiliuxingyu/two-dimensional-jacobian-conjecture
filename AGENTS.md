@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第九十二卷后的续研约定
+
+仅在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 及用户改动，全程不重置、不清理、不合并，不碰旧盘、归档或其他项目。
+
+1. 核对分支头、[状态](research/STATUS.md)、[验证](research/VERIFICATION.md)及[下一步](research/NEXT_TASK.md)。本卷至 [G6047](research/critical-products-20261231/scope92.md)。从 G6048 或更新的已核实位置开始。
+2. 本卷从根目录重放 `python -B research/critical-products-20261231/replay92.py`。只有加 `--previous` 才启动历史递归。先检查第 10 至 91 卷的在途运行、退出码或新存档，勿重复启动。
+3. 复核 [G6006](research/critical-products-20261231/quadraticresult92.md) 的近似根输入及临界理想、[G6025](research/critical-products-20261231/noformalpoly92.md) 的次数门槛与 [G6043](research/critical-products-20261231/cosetbalance92.md) 的陪集计数。继续研究 [G6046](research/critical-products-20261231/allfirstnegative92.md) 的负次系数和多轴组，探究不取等时的一般限制。保存 ctexbook、精确源码、验证与失败记录，区分手证、局部形式核验和开放问题。不得以占位或未经证明的公理代替证明。
+
 ## 第九十一卷后的续研约定
 
 仅在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 和所有已有改动。禁止重置、清理、合并或访问旧盘、迁移档案及其他项目。
