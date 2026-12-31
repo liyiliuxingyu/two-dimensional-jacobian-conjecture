@@ -1,0 +1,8 @@
+'ExcessNode.degreeSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExcessNode.otherSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExcessNode.incoming' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExcessNode.outgoing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExcessNode.needExtra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExcessNode.denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExcessNode.terminalIncrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExcessNode.uniqueAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
