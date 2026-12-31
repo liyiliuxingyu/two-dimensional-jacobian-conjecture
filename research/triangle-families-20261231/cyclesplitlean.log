@@ -1,0 +1,7 @@
+'CycleSplit.keepSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleSplit.keepOwn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleSplit.supports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleSplit.markedCommute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleSplit.correction' does not depend on any axioms
+'CycleSplit.packet' depends on axioms: [propext]
+'CycleSplit.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
