@@ -1,0 +1,7 @@
+mask size 2 {'minimal': 2}
+mask size 4 {'minimal': 12}
+mask size 8 {'minimal': 240, 'zero second': 32}
+admissible arithmetic pairs 89159 [(1, 44565), (2, 22418), (4, 11088), (8, 11088)]
+borderlines [(0, 10), (2, 13)]
+three independent binomial series checked
+four mixed leading terms and normalized derivative checked

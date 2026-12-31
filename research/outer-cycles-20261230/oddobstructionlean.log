@@ -1,0 +1,6 @@
+'OddObstruction.stepRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddObstruction.stepLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddObstruction.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddObstruction.noTwoLinearFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddObstruction.reflectedSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddObstruction.distinctJets' depends on axioms: [propext, Classical.choice, Quot.sound]
