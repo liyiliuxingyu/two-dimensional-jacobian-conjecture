@@ -1,5 +1,9 @@
 # 验证记录 · 2026-12-14
 
+## 第 10–78 卷默认历史链 · 实测完成
+
+在仓库根执行 `python -B research/sparse-root-scales-20261230/replay78.py --previous`，进程以零退出。[实际输出](./shift-relations-20261230/previous.log)与[下一卷所需的预期文本](./shift-relations-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `aa32354b47cb3bba2c06db53178236f8fc023eab49b87a0b2c31ca787c9d13d9`。另核对输出中各文件的摘要。仅计默认历史链，未另行运行可选穷举。
+
 ## 第八十二卷的复算
 
 在仓库根启用断言，使用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 和配套 Mathlib。执行 `python -B research/quartic-descent-20261231/verify.py` 及 `python -B research/quartic-descent-20261231/replay82.py`，均以零退出。七份精确计算程序及九份 Lean 文件共 92 条局部定理的输出匹配，检查占位与公理依赖。整卷的手写推导和从多项式到所有矩阵元的转换仍需复核。
