@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第八十七卷 · 多中心分取与外侧循环
+
+**二维雅可比猜想仍未解决。** [中文论文](research/split-centers-20261231/book.pdf) · [ctexbook 源码](research/split-centers-20261231/book.tex) · [证明依赖](research/PROOF_DEPENDENCIES.md) · [验证](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+在 [G5248](research/branch-moments-20261231/slopes83.md) 的偶次坐标模型内，本卷的手写候选证明用五进距离和五次根特征标分开不同中心。[G5598](research/split-centers-20261231/everyouter87.md) 得到每条普通分量都含外侧支。[G5626](research/split-centers-20261231/invariant87.md) 说明任何非空真分量并的外侧标号不在加 $2N$ 下封闭。
+
+由 [G5639](research/split-centers-20261231/smallall87.md) 的旋转插值和 [G5647](research/split-centers-20261231/endquarter87.md) 的倒数对称，若仍可约，必须 $\nu_2(t)\ge\nu_2(s)+3$，且在 [G5627](research/split-centers-20261231/quartergrid87.md) 的记号下仍有 $a=1$，或 $a\ge3,\ E>8a,\ ga/v$ 为偶整数并满足 [G5644](research/split-centers-20261231/determinant87.md) 的 $K=0$。这些条件尚未排尽。全卷有六份精确脚本和六十条 Lean 局部定理，未形式化整体几何推导。
+
 ## 第八十六卷 · 分离高度与交数下界
 
 **二维雅可比猜想仍未解决。** 本卷 G5488–G5567 的[中文论文](research/separated-heights-20261231/book.pdf)、[主文件](research/separated-heights-20261231/book.tex)和[重放脚本](research/separated-heights-20261231/replay86.py)均已入库。见[状态](research/STATUS.md)、[任务](research/NEXT_TASK.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)及 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。

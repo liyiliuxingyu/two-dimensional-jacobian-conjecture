@@ -1,5 +1,18 @@
 # 命题依赖与证据边界
 
+## 第八十七卷的条件依赖
+
+| 手写结论 | 输入与尚须复查的接口 |
+|---|---|
+| [G5579](./split-centers-20261231/latesummary87.md) 第二类整取 | [G5068](./ramification-traces-20261230/lategaps80.md)、[G5069](./ramification-traces-20261230/thirdcenter80.md) 和 [G5571](./split-centers-20261231/laterows87.md) 的两项比较，[G5575](./split-centers-20261231/wildlabel87.md) 的剩余值，[G5576](./split-centers-20261231/averaging87.md) 的 Galois 平均 |
+| [G5590](./split-centers-20261231/allexact87.md) 第一类整取 | [G5067](./ramification-traces-20261230/earlygaps80.md) 的首差、[G5584](./split-centers-20261231/etaodd87.md) 的三次响应、[G5587](./split-centers-20261231/modtwentyfive87.md) 的范数与模二十五、[G5589](./split-centers-20261231/thirdorder87.md) 的额外行。这里只对无外侧支的选择使用 |
+| [G5598](./split-centers-20261231/everyouter87.md) 各分量取外侧支 | [G5566](./separated-heights-20261231/narrowresult86.md)、[G5592](./split-centers-20261231/nextboundary87.md) 至 [G5597](./split-centers-20261231/lastcell87.md)。含第二坐标的加权迹要保留有界支 |
+| [G5626](./split-centers-20261231/invariant87.md) 排除平移不变 | [G5600](./split-centers-20261231/largestsupport87.md) 至 [G5609](./split-centers-20261231/lowersupport87.md) 分开阶与周期，[G5614](./split-centers-20261231/necessarylate87.md) 的组界，[G5620](./split-centers-20261231/shiftthree87.md) 的缺行平移及 [G5625](./split-centers-20261231/twoerrors87.md) 的两处投影 |
+| [G5639](./split-centers-20261231/smallall87.md) 小区间 | [G5134](./outer-cycles-20261230/outererrors81.md)、[G5632](./split-centers-20261231/quarterhalf87.md) 与 [G5635](./split-centers-20261231/lastdrop87.md) 至 [G5638](./split-centers-20261231/orderdigits87.md)。按模四分组后，只有负奇幂才可直接比较 |
+| [G5647](./split-centers-20261231/endquarter87.md) 大区间 | [G5641](./split-centers-20261231/symmetricbase87.md) 倒数对称，[G5642](./split-centers-20261231/invertgrid87.md) 反解首根，[G5643](./split-centers-20261231/firstchange87.md) 至 [G5646](./split-centers-20261231/paramgrid87.md) 的系数变化与第二次反解。需 $a\ge3,\ K\ne0$ |
+
+适用模型及归一化见 [G5248](./branch-moments-20261231/slopes83.md)，附加次数界来自 [G5250](./branch-moments-20261231/upper83.md)。上述结论尚无一般平面归约。
+
 ## 第八十六卷 · 五组依赖
 
 | 结论 | 采用的输入 | 尚需保留的限制 |

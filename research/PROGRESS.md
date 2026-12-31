@@ -1,5 +1,13 @@
 # 研究进展
 
+## 第八十七卷 · G5568 至 G5647
+
+1. [G5573](./split-centers-20261231/fifthlocal87.md) 至 [G5579](./split-centers-20261231/latesummary87.md) 在共同的五进域上用根间距离恢复中心的立方，逐域平均。[G5582](./split-centers-20261231/fifthresponse87.md) 至 [G5590](./split-centers-20261231/allexact87.md) 以最大分取响应和模二十五的计算约束第一类中心。
+2. [G5592](./split-centers-20261231/nextboundary87.md) 补 $j=2$ 与 $z=j-1$ 的平方根尾项。[G5595](./split-centers-20261231/longshort87.md) 至 [G5598](./split-centers-20261231/everyouter87.md) 在两因子上比较正次幂和与高项，去掉无外侧选择的单中心限制。
+3. [G5600](./split-centers-20261231/largestsupport87.md) 改用非零幂和的最大阶。[G5619](./split-centers-20261231/upperthree87.md)、[G5623](./split-centers-20261231/halfbelow87.md) 分别用缺行平移和负半整数消去，完成 [G5626](./split-centers-20261231/invariant87.md)。
+4. [G5634](./split-centers-20261231/quartertest87.md) 记录首次数重合的次数数据。[G5637](./split-centers-20261231/rotinterpolation87.md) 以旋转插值处理同类内部相消，[G5638](./split-centers-20261231/orderdigits87.md) 比较最后一次公因数下降后的两个余数。
+5. [G5641](./split-centers-20261231/symmetricbase87.md) 至 [G5647](./split-centers-20261231/endquarter87.md) 用 $y+y^{-1}$ 的倒数对称进行两次形式反解，保留导数判据的两项。已保存[中文论文](./split-centers-20261231/book.pdf)、计算、局部形式化和重放入口。
+
 ## 2026-12-31 · 第八十六卷 G5488–G5567
 
 1. [G5488](./separated-heights-20261231/selection86.md)–[G5496](./separated-heights-20261231/blocktest86.md) 逐一计算分离高度，分开原漏轴与中间真轴的独立性。对正幂已能区分且位于末层的像，若单值本原则须有非光滑有限支。

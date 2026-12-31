@@ -1,5 +1,15 @@
 # 续研记录
 
+## 至第八十七卷 G5647
+
+[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 保持开放。研究结论按适用范围区分。
+
+* **手写候选。** [G5590](./split-centers-20261231/allexact87.md) 排除无外侧支分量并在中心处部分取舍。[G5598](./split-centers-20261231/everyouter87.md) 再由互补因子排除这样的分量。[G5626](./split-centers-20261231/invariant87.md) 在 $\nu_2(t)<\nu_2(s)+3$ 时给出普通部分不可约。
+* **条件缩小。** 在另一二进范围，[G5639](./split-centers-20261231/smallall87.md) 处理 $a\ge3,\ s<2\mu$，[G5647](./split-centers-20261231/endquarter87.md) 再处理 $a\ge3,\ s>2\mu,\ K\ne0$。$K$ 是首个参数变化的两个贡献之差。$a=1$ 及真正退化的 $K=0$ 待查。
+* **实算。** [整卷核验](./split-centers-20261231/verify.log)和[单卷重放](./split-centers-20261231/replay.log)均通过。[论文](./split-centers-20261231/book.pdf)共 86 页。历史进度另见[验证记录](VERIFICATION.md)。
+
+尚无普遍归约将全部潜在反例化成此模型。即使普通部分不可约，也仍要另找矛盾。
+
 ## 当前断点 · G5567
 
 **未解决。** 第八十六卷[分离高度与交数下界](./separated-heights-20261231/book.pdf)在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 的同一独立分支上。以下几何和无界分类均按手写证明候选保存，精确脚本、Lean 核验的具体范围见[验证记录](VERIFICATION.md)。

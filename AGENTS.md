@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第八十七卷后的续研约定
+
+仅在本项目 G 盘已核验的 `work/checkout`、`research/20261229-contracted-lines` 和 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 接续。保留原有本地历史、未提交内容和未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不重置、不清理、不合并，不操作旧盘、迁移档案或其他项目。
+
+1. 先核对分支头、[状态](research/STATUS.md)、[验证](research/VERIFICATION.md)和[下一步](research/NEXT_TASK.md)。本卷至 G5647，下一编号 G5648。若已有更新，先核实实际断点。
+2. 在仓库根运行 `python -B research/split-centers-20261231/replay87.py`。加 `--previous` 会运行第 10 至 86 卷的历史链。先查已有进程与输出，核实退出码及逐项比对，不把预期文件计作实跑。
+3. 独立核验 [G5575](research/split-centers-20261231/wildlabel87.md)、[G5637](research/split-centers-20261231/rotinterpolation87.md)、[G5644](research/split-centers-20261231/determinant87.md) 的单位、插值及反解。沿 [G5647](research/split-centers-20261231/endquarter87.md) 保留 $a=1$ 和 $K=0$ 的例外。继续 [G5525](research/separated-heights-20261231/equalitybound86.md)、[G5546](research/separated-heights-20261231/allquadratics86.md) 的审查及三次投影、多个分歧值和高次普通分量的一般路线。逐轮保存中文论文、源码、日志和失败记录。不得把局部形式化、有限筛选或特定模型的手证当成猜想获证。
+
 ## 第八十六卷后的续研约定
 
 项目只在 G 盘当前 `work/checkout`、分支 `research/20261229-contracted-lines` 和 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 续研。不要重置、清理或合并。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 和全部历史。勿操作迁移参照、旧盘或其他项目。

@@ -1,5 +1,32 @@
 # 验证记录 · 2026-12-14
 
+## 第八十七卷的实际复算
+
+在仓库根先运行 `python -B research/split-centers-20261231/verify.py`，再运行 `python -B research/split-centers-20261231/replay87.py`。两次退出码均为零。Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及配套 Mathlib。六份脚本逐字比对。八份 Lean 源码共 60 条局部定理，检查命名、数量、依赖列表和禁用占位。几何与级数论证仅部分覆盖。
+
+按 UTF-8、LF 计，[整卷日志](./split-centers-20261231/verify.log) SHA-256 为 `53cb69af2c44f6ce95cca33804a0188de990044302061ad8cd8feb01d3bcb966`，[单卷日志](./split-centers-20261231/replay.log)为 `9b6126c68c58b308b22f4019f97ec556fe4a4824e95051fc25da62f740fe6a24`。
+
+| 源码 | 输出 | 复核范围 |
+|---|---|---|
+| [latecenters87.py](./split-centers-20261231/latecenters87.py) | [latecenters.log](./split-centers-20261231/latecenters.log) | 第二类单根、三次迹、五元循环子集 |
+| [FifthDistances.lean](./split-centers-20261231/FifthDistances.lean) | [fifthdistanceslean.log](./split-centers-20261231/fifthdistanceslean.log) | 五进距离与三列分离，8 条 |
+| [FirstCharacters.lean](./split-centers-20261231/FirstCharacters.lean) | [firstcharacterslean.log](./split-centers-20261231/firstcharacterslean.log) | 第一类响应、模二十五及行数，9 条 |
+| [earlycenters87.py](./split-centers-20261231/earlycenters87.py) | [earlycenters.log](./split-centers-20261231/earlycenters.log) | 第一类的初式和剩余类 |
+| [WideDegrees.lean](./split-centers-20261231/WideDegrees.lean) | [widedegreeslean.log](./split-centers-20261231/widedegreeslean.log) | 最小次数、次数比较、边界消元，7 条 |
+| [OuterRows.lean](./split-centers-20261231/OuterRows.lean) | [outerrowslean.log](./split-centers-20261231/outerrowslean.log) | 整数首项及干扰范围，9 条 |
+| [outercells87.py](./split-centers-20261231/outercells87.py) | [outercells.log](./split-centers-20261231/outercells.log) | 小参数列表及有限行数检查 |
+| [TailRows.lean](./split-centers-20261231/TailRows.lean) | [tailrowslean.log](./split-centers-20261231/tailrowslean.log) | 高区间、负半整数和投影，9 条 |
+| [QuarterPair.lean](./split-centers-20261231/QuarterPair.lean) | [quarterpairlean.log](./split-centers-20261231/quarterpairlean.log) | 两行首次数同余，7 条 |
+| [quartergrid87.py](./split-centers-20261231/quartergrid87.py) | [quartergrid.log](./split-centers-20261231/quartergrid.log) | 至 z=500 的必要条件及重合例 |
+| [OrderDigits.lean](./split-centers-20261231/OrderDigits.lean) | [orderdigitslean.log](./split-centers-20261231/orderdigitslean.log) | 插值阶、短余数与同余，5 条 |
+| [orderdigits87.py](./split-centers-20261231/orderdigits87.py) | [orderdigits.log](./split-centers-20261231/orderdigits.log) | 四个旋转结果式与相消样本 |
+| [MirrorWindow.lean](./split-centers-20261231/MirrorWindow.lean) | [mirrorwindowlean.log](./split-centers-20261231/mirrorwindowlean.log) | 倒数对称、误差区间及格点，6 条 |
+| [mirrorcoeff87.py](./split-centers-20261231/mirrorcoeff87.py) | [mirrorcoeff.log](./split-centers-20261231/mirrorcoeff.log) | 换元、首项导数及分圆示例 |
+
+以 [make_chapters.py](./split-centers-20261231/make_chapters.py) 生成 80 章，[book.tex](./split-centers-20261231/book.tex) 经 XeLaTeX 编译。[论文](./split-centers-20261231/book.pdf)共 86 页，160 个小节逐一核对，没有空页或最终日志警告。封面、目录、相邻公式及末章抽样渲染。PDF 的 SHA-256 为 `08f571b5741bac152dfae59c65f717aba4d56f117f5c8132f480361045fea5fb`。
+
+历史链已实跑至第 80 卷。第 81 卷早先一次进程句柄失效，空文件不计入。重新执行时第 18 卷缺少 python-flint，补入项目已有的 0.9.0 搜索目录后从根重跑，记账时仍在运行。[previous.expected](./split-centers-20261231/previous.expected) 是据第 86 卷既有两份日志重建的预期摘要。与本卷单独实跑分列。
+
 ## 第八十六卷的复算
 
 仓库根运行 `python -B research/separated-heights-20261231/verify.py` 与 `python -B research/separated-heights-20261231/replay86.py`。Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 和配套 Mathlib。两次退出码为零，五个精确脚本和五份 Lean 源码中的 34 条局部定理逐项吻合。依赖输出未使用证明占位。几何和一般分类尚未整体形式化。

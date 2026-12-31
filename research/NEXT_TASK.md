@@ -1,5 +1,15 @@
 # 下一轮起点
 
+## 第八十八卷起点 · G5648
+
+仅在本项目 G 盘的 `work/checkout` 和 `research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留未跟踪的暂停记录和所有现有改动。先核对本地与远端提交、[验证](VERIFICATION.md)和最新章节。若已有后续提交，按实际断点继续。第 81 卷历史链先查进程、退出码与逐项输出，不重复启动。
+
+1. **独立审查。** 对 [G5643](./split-centers-20261231/firstchange87.md) 至 [G5646](./split-centers-20261231/paramgrid87.md) 从两条原始迹重算直接变化和归一化导数。特别检查 $o-u<0$ 时多项式部分的负幂及 $U_*$ 造成的精度损失。复核 [G5575](./split-centers-20261231/wildlabel87.md) 的五进单位论证、[G5637](./split-centers-20261231/rotinterpolation87.md) 的插值分母和 [G5546](./separated-heights-20261231/allquadratics86.md) 的反向代入。
+2. **多中心。** 从 [G5647](./split-centers-20261231/endquarter87.md) 分开 $K=0$ 和 $a=1$。前者要求 $u=ga/v$ 为偶整数且 $\sigma_{o+u}\sigma_{o-u+4g}\ne0$。先将奇标号按模四分开反解，检验 $u\equiv2\bmod4$ 能否让归一化减项消失。再查同一标号在参数倒数下的反向条件。后者先取 $m=2$、$o=1$，保留重合阶，检验 [G5638](./split-centers-20261231/orderdigits87.md) 中的 $h,2h$ 两种倍数。
+3. **一般路线。** 回查 [G5525](./separated-heights-20261231/equalitybound86.md) 的特征指数条件，续做 [G5526](./separated-heights-20261231/lowfunction86.md) 的三次投影。用 $T=t^3-3bt+d$ 和迹零基 $t,t^2-2b$ 分解一般参数式，区分有理与亏格一判别曲线。继续检查额外穿孔对多条伴随分量的影响。
+
+所有分量结论均受坐标模型约束。严禁据本卷的验证结果宣布二维雅可比猜想获证。
+
 ## 第八十七卷起点 · G5568
 
 在 G 盘既有 `work/checkout` 的 `research/20261229-contracted-lines` 上接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。先核实 `git status`、本地和远端提交、[已实跑的验证](VERIFICATION.md)与 `AGENTS.md`。保留未跟踪 `PAUSE.md` 和全部既有改动。历史链第 10 至 80 卷已实跑，后续先查运行中的第 81 卷及其后继。未实跑的 `previous.expected` 不可算作完成。
