@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 第九十四卷起点 · G6128
+
+核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、`research/20261229-contracted-lines`、本地 HEAD 及原有未跟踪 `PAUSE.md`。只用本项目 G 盘 `work/checkout`。从 [G6127](./corner-valuations-20261231/twosigns93.md)、[验证](VERIFICATION.md)和更新的已核实提交接续。先查历史重放进程或退出码，避免重复启动。
+
+1. **审查与片数。** 独立推导 [G6124](./corner-valuations-20261231/vertexproof93.md) 单标号式及 [G6125](./corner-valuations-20261231/saturatedcost93.md) 的消元。结合 [G368](./orbits-20261220/crossing21.md)、[G369](./orbits-20261220/primitive21.md)、[G384](./ramification-20261220/moment22.md) 给 [G6126](./corner-valuations-20261231/cubictail93.md) 中高次二重轴的上界。处理单共轭曲线是否必为同一短式水平集。再放宽到任意盘轨道、多个补充行。
+2. **多分量。** 同时保留 [G6081](./corner-valuations-20261231/fivegraphs93.md) 的图线，列出正负方向全部临界值，在同一标号上重建 [G6088](./corner-valuations-20261231/firstdisjoint93.md)、[G6092](./corner-valuations-20261231/acrosssecond93.md) 的非实接入路和 [G6098](./corner-valuations-20261231/movingunion93.md) 的支撑关系。另追踪 [G6079](./corner-valuations-20261231/separatec93.md) 等号后的余式。
+3. **一般路线。** 把 [G6060](./corner-valuations-20261231/cornerbasis93.md) 的角点次数基连到真实源曲线及微分。用 [G6106](./corner-valuations-20261231/rationalize93.md) 的有理参数和 [G6029](./critical-products-20261231/layercalc92.md) 的低层消元继续研究相邻次数，避免限制到固定反例曲线。
+4. 保存数学论证、中文论文、可复算源码与进度，按既有分支及 PR 提交，不合并。未取得严格独立复核的一般结论前，保持猜想开放。
+
 ## 第九十三卷起点 · G6048
 
 先核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、`research/20261229-contracted-lines`、本地 HEAD 和未跟踪的 `PAUSE.md`，从 [G6047](./critical-products-20261231/scope92.md)、[验证记录](VERIFICATION.md)及新提交说明接续。只在本项目 G 盘 `work/checkout` 分支工作。核对历史递归进程或已有退出码，避免重复运行。

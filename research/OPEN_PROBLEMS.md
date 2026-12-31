@@ -1,5 +1,12 @@
 # 未决问题
 
+## 第九十三卷尚未闭合的推论
+
+1. [G6126](./corner-valuations-20261231/cubictail93.md) 的三次下界能否与 [G368](./orbits-20261220/crossing21.md) 的 Euler 权、[G384](./ramification-20261220/moment22.md) 的二重轴有限交数及 [G6123](./corner-valuations-20261231/residualpair93.md) 的对角上界直接矛盾？若只剩单共轭伴随分量，核实能否由同一短式排除尖点。推广到剩余片数超过二时，须另算各轨道。
+2. [G6100](./corner-valuations-20261231/applylayers93.md) 只涉及一个指定图线。若三倍数及两种五倍数同时出现，需要重排实根相切和图根穿越，沿共同接入路再算经线。较大次数满足 [G6079](./corner-valuations-20261231/separatec93.md) 的闭区间时，如何处理系数的进位？
+3. [G6109](./corner-valuations-20261231/lastwindow93.md) 把 $q<m<2q$ 收至 $m=q+1,q+2$。寻求任意 $q$ 的低层消元，另处理 $q=2,m=5,\deg P=2$ 以及非常数高次 $P$。
+4. [G6060](./corner-valuations-20261231/cornerbasis93.md) 控制目标代数的加权基，但尚未排除角点以外的所有延拓。研究如何从这个基、[G6063](./corner-valuations-20261231/brackets93.md) 的微分与真实仿射纤维得到对全部潜在反例都有效的条件。
+
 ## 第九十二卷未决问题与已缩小的范围
 
 1. [G6006](./critical-products-20261231/quadraticresult92.md) 给出最低环元分类的手证，待独立抽查近似根、实际极点与抛物不动点的依赖。能否对任意非最低元，利用 [G6008](./critical-products-20261231/errorlength92.md) 的误差和、[G6011](./critical-products-20261231/basesparse92.md) 的次首列缺失和导子条件给出同样有效的限制？

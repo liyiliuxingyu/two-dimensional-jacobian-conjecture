@@ -1,5 +1,16 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第九十三卷 · 角点赋值与分歧支撑
+
+**二维雅可比猜想仍未解决。** 在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 续至 G6127。[中文论文](research/corner-valuations-20261231/book.pdf)和[ctexbook 源码](research/corner-valuations-20261231/book.tex)给出以下条件性进展。
+
+* [G6051](research/corner-valuations-20261231/twoweights93.md)、[G6060](research/corner-valuations-20261231/cornerbasis93.md) 用同一组基计算假想矩形反例上任意目标多项式的两个源次数，[G6069](research/corner-valuations-20261231/recoverdown93.md) 用下层整数重建单轴提升的分裂树。
+* [G6079](research/corner-valuations-20261231/separatec93.md) 至 [G6082](research/corner-valuations-20261231/fivenodes93.md) 研究次数 $2a,3a$ 的本原参数。若 $m=\deg(Y^2-X^3-A X)$ 介于零与 $a$ 之间，则 $m/a$ 属于 $\{2/3,4/5\}\cup[14/17,1)$。两个孤立值都得到明确模型。[G6100](research/corner-valuations-20261231/applylayers93.md) 排除两个结点水平集与其中单个模型构成的真分歧配置。
+* [G6109](research/corner-valuations-20261231/lastwindow93.md) 缩小另一类二倍参数的次数范围，[G6111](research/corner-valuations-20261231/quarticresult93.md) 给出次数四、十的本原参数和一个五次环元。
+* [G6121](research/corner-valuations-20261231/minimalsheets93.md) 至 [G6127](research/corner-valuations-20261231/twosigns93.md) 用片及片对的两组交数矩阵。在无序片对传递和单轴提升等条件下，所选浸入轴的同相位共轭数 $a$ 满足 $M\ge a+3$。下层指数二、仅一部分且取此下限时，剩余两片给同层多共轭伴随分量一个三次量级的下界。
+
+从根目录运行 `python -B research/corner-valuations-20261231/replay93.py`，参见[依赖](research/PROOF_DEPENDENCIES.md)和[验证](research/VERIFICATION.md)。局部排除和复算不能代替全部反例的排除。
+
 ## 第九十二卷 · 最小环元与分歧盘投影
 
 **二维雅可比猜想仍未解决。** 本卷在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 续至 G6047。[中文论文](research/critical-products-20261231/book.pdf)及[ctexbook 源文件](research/critical-products-20261231/book.tex)记录以下结果。

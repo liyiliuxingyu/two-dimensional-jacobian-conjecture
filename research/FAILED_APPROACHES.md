@@ -1,5 +1,12 @@
 # 失败方案与限制
 
+## 第九十三卷的失败方案与补正
+
+* [G6055](./corner-valuations-20261231/nearroot93.md) 的单根取等与整组取等要分开。[G6062](./corner-valuations-20261231/gapratio93.md) 给出次数大时端点取等但零权不取等的来源。[G6066](./corner-valuations-20261231/layerpolar93.md) 必须容许首个负特征数之前有稳定子固定的负次项。
+* [G6079](./corner-valuations-20261231/separatec93.md) 的逐系数消去止于严格次数界，边界上可有非零倍数。[G6101](./corner-valuations-20261231/normalclosure93.md) 的传递性仅对全部群共轭成立。不能把 [G6094](./corner-valuations-20261231/noright93.md) 的接入路直接搬到多图线补集。
+* [G6104](./corner-valuations-20261231/tailcompare93.md) 指出直接用尾项绝对次数舍弃全部高层缺乏依据。须将每个尾项也作替换，先估计两套级数之差。[G6109](./corner-valuations-20261231/lastwindow93.md) 的临界商相容本身不足以构造参数，因此 [G6110](./corner-valuations-20261231/quarticparam93.md) 另作反解。
+* [G6114](./corner-valuations-20261231/activelevels93.md) 只在相同几何中心比较局部标记。不同子方向在一个外基点上仍可能有交集。[G6119](./corner-valuations-20261231/sumbound93.md) 的逐项大小只能用非负向量测试。[G6123](./corner-valuations-20261231/residualpair93.md) 的剩余片系数可为负，[G6127](./corner-valuations-20261231/twosigns93.md) 的跨层核本身也非正半定。
+
 ## 第九十二卷的失败方案与修正
 
 * [G5981](./critical-products-20261231/vandermonde92.md) 只看低权空间可能漏一维，直接按秩上界相加会留下三个极点。必须在漏维时先证明横坐标为常数，再把矩阵秩降一。[G5991](./critical-products-20261231/topresidue92.md) 显示临界权本身有非零矩。

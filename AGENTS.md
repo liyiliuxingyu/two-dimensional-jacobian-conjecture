@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第九十三卷后的续研约定
+
+只在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。原有未跟踪 `research/contracted-lines-20261229/PAUSE.md` 和其他改动均保留。不得重置、清理、合并或操作旧盘、只读档案及其他项目。
+
+1. 核对分支头、[状态](research/STATUS.md)、[验证](research/VERIFICATION.md)与[下一步](research/NEXT_TASK.md)。本卷至 [G6127](research/corner-valuations-20261231/twosigns93.md)，从 G6128 或更新的已核实位置继续。
+2. 从根目录运行 `python -B research/corner-valuations-20261231/replay93.py`。加 `--previous` 会递归重跑。先检查第 10 至 91 卷的在途进程或退出记录，避免启动重复任务。
+3. 独立查验 [G6094](research/corner-valuations-20261231/noright93.md) 的非实道路、[G6108](research/corner-valuations-20261231/positiveproof93.md) 的符号及 [G6124](research/corner-valuations-20261231/vertexproof93.md) 的逐段交数。继续追踪 [G6126](research/corner-valuations-20261231/cubictail93.md) 的高次伴随分量，并从 [G6060](research/corner-valuations-20261231/cornerbasis93.md) 的全体目标多项式研究一般限制。同步中文 ctexbook、证明依赖、可复算代码和失败记录。区分手证、局部形式核验与猜想，禁止占位证明和未经证明的公理。
+
 ## 第九十二卷后的续研约定
 
 仅在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 及用户改动，全程不重置、不清理、不合并，不碰旧盘、归档或其他项目。

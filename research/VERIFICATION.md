@@ -1,5 +1,30 @@
 # 验证记录 · 2026-12-14
 
+## 第九十三卷的重放与核验边界
+
+从仓库根目录执行 `python -B research/corner-valuations-20261231/verify.py` 和 `python -B research/corner-valuations-20261231/replay93.py`，均返回零。环境为 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 与配套 Mathlib。七份精确脚本与七份 Lean 源码逐份匹配记录。49 条局部定理核对名称、占位检查和打印的公理依赖。按 UTF-8 和 LF，[验证记录](./corner-valuations-20261231/verify.log)的 SHA-256 为 `8e48fbefee0a0c62d56f4b7d3367453b203b47239e59d57032ed43590d030a54`，[默认重放记录](./corner-valuations-20261231/replay.log)为 `f144818c59ba048b1ce2adcc6fbb5c7a1e793581a0c42b8e4eaafd0e2cd7303c`。
+
+| 源码 | 记录 | 核验内容 |
+|---|---|---|
+| [CornerWeights.lean](./corner-valuations-20261231/CornerWeights.lean) | [cornerweightslean.log](./corner-valuations-20261231/cornerweightslean.log) | 角点两端的最高次与根比较，8 条 |
+| [cornercheck93.py](./corner-valuations-20261231/cornercheck93.py) | [cornercheck.log](./corner-valuations-20261231/cornercheck.log) | 旋转、角点基及同权项 |
+| [ShortCubic.lean](./corner-valuations-20261231/ShortCubic.lean) | [shortcubiclean.log](./corner-valuations-20261231/shortcubiclean.log) | 短三次式、导数及取余，8 条 |
+| [FifthResidual.lean](./corner-valuations-20261231/FifthResidual.lean) | [fifthresiduallean.log](./corner-valuations-20261231/fifthresiduallean.log) | 五倍数模型的余项恒等式，7 条 |
+| [fifthcheck93.py](./corner-valuations-20261231/fifthcheck93.py) | [fifthcheck.log](./corner-valuations-20261231/fifthcheck.log) | 模型结点和交点 |
+| [fifthbands93.py](./corner-valuations-20261231/fifthbands93.py) | [fifthbands.log](./corner-valuations-20261231/fifthbands.log) | 实根与非实结点的次序 |
+| [TwoTangencies.lean](./corner-valuations-20261231/TwoTangencies.lean) | [twotangencieslean.log](./corner-valuations-20261231/twotangencieslean.log) | 相切和两个接入次序的集合推断，5 条 |
+| [thirdwall93.py](./corner-valuations-20261231/thirdwall93.py) | [thirdwall.log](./corner-valuations-20261231/thirdwall.log) | 三倍数的实根位置和小片数算术 |
+| [MiddleRoot.lean](./corner-valuations-20261231/MiddleRoot.lean) | [middlerootlean.log](./corner-valuations-20261231/middlerootlean.log) | 三倍数的覆盖、两点轨道和片数，5 条 |
+| [rationalpower93.py](./corner-valuations-20261231/rationalpower93.py) | [rationalpower.log](./corner-valuations-20261231/rationalpower.log) | 二项式符号及正系数证书 |
+| [fifthpower93.py](./corner-valuations-20261231/fifthpower93.py) | [fifthpower.log](./corner-valuations-20261231/fifthpower.log) | 四次十次参数、五次元及临界商 |
+| [NextPower.lean](./corner-valuations-20261231/NextPower.lean) | [nextpowerlean.log](./corner-valuations-20261231/nextpowerlean.log) | 尾项符号和五次代回，7 条 |
+| [SheetBounds.lean](./corner-valuations-20261231/SheetBounds.lean) | [sheetboundslean.log](./corner-valuations-20261231/sheetboundslean.log) | 片数下界及剩余片推论，9 条 |
+| [sheetcost93.py](./corner-valuations-20261231/sheetcost93.py) | [sheetcost.log](./corner-valuations-20261231/sheetcost.log) | 分块内积、两种相消及三层整数测试 |
+
+[分章程序](./corner-valuations-20261231/make_chapters.py)与 [ctexbook 源码](./corner-valuations-20261231/book.tex)经 XeLaTeX 编成[中文论文](./corner-valuations-20261231/book.pdf)。86 页，核对 80 章及 160 个小节的页位。调整第 22 章一处字距过松的段落，终版无空白页、缺字、排版警告或溢出。抽看第 1、4、10、27、38、49、72、84、85、86 页。PDF SHA-256 为 `48e23e87623b28897f967a6e73d8da35a5391d945342ae2becdf5e52ab6118a3`。
+
+片对分块的 560 组平均与 14397 组片数检验不代表实际几何实现。拓扑道路、近似根、共同解消及整体论证尚未全篇形式化。本卷默认重放不递归。第 10 至 88 卷已有历史重放存档，第 10 至 91 卷另行运行，以其退出码和[G6047](./critical-products-20261231/scope92.md) 所在卷的预期输出为准。
+
 ## 第九十二卷实跑与复核范围
 
 从仓库根目录运行 `python -B research/critical-products-20261231/verify.py` 与 `python -B research/critical-products-20261231/replay92.py`，均返回零。使用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 和对应 Mathlib。四份精确脚本和五份 Lean 源码，44 条局部定理。逐份检查输出、定理名、占位及公理依赖。按 UTF-8 和 LF，[验证记录](./critical-products-20261231/verify.log)的 SHA-256 为 `167c2bc39cdc735f63091f53695a4c17f24c5e38e0c1b42ed82ae74cb865efab`，[重放记录](./critical-products-20261231/replay.log)为 `f311d2da37478445e460e9d053aa318edbe431b6a842a4572c5520c75dc0b119`。

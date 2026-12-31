@@ -1,5 +1,15 @@
 # 续研记录
 
+## 第九十三卷状态 · G6127
+
+**一般问题开放。** 在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 原分支上续研，未合并。主文为[第九十三卷](./corner-valuations-20261231/book.pdf)。
+
+1. **一般代数手证。** [G6060](./corner-valuations-20261231/cornerbasis93.md) 在角点权 $0\le\rho\le1$ 计算所有目标多项式的次数。[G6066](./corner-valuations-20261231/layerpolar93.md) 至 [G6071](./corner-valuations-20261231/once93.md) 读出正幂部分、负次首差和提升盘。进入三次短式需要最小层整数或另行给定该短式。
+2. **局部曲线及拓扑。** [G6080](./corner-valuations-20261231/fifthmodel93.md) 的本原模型有次数十、十五及四次余式。[G6094](./corner-valuations-20261231/noright93.md)、[G6099](./corner-valuations-20261231/outside93.md) 和 [G6100](./corner-valuations-20261231/applylayers93.md) 排除两种分别固定图线的真分歧集合。[G6101](./corner-valuations-20261231/normalclosure93.md) 约束额外经线的正规闭包，多个图线同时出现尚未排除。
+3. **复核与新范围。** [G6104](./corner-valuations-20261231/tailcompare93.md) 补足非整倍数比较中的尾项。[G6108](./corner-valuations-20261231/positiveproof93.md) 给出覆盖连续参数区间的正系数证书。[G6111](./corner-valuations-20261231/quarticresult93.md) 直接恢复一个低次例外。
+4. **两组交数。** [G6117](./corner-valuations-20261231/diagonal93.md) 和 [G6124](./corner-valuations-20261231/vertexproof93.md) 分别用片对和单片。[G6125](./corner-valuations-20261231/saturatedcost93.md) 处理用尽剩余片的补充行。[G6126](./corner-valuations-20261231/cubictail93.md) 当 $a=3,5$ 时，分别给多共轭伴随分量至少十九和七十七的共轭数下界。仍缺少普遍上界。
+5. [核验记录](VERIFICATION.md)区分七份精确脚本、49 条 Lean 局部定理与待独立复核的整体手证。
+
 ## 第九十二卷状态 · G6047
 
 **一般问题开放。** 当前分支延续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，未合并。主文为 [第九十二卷](./critical-products-20261231/book.pdf)。

@@ -1,5 +1,13 @@
 # 研究进展
 
+## 第九十三卷进展 · G6048 至 G6127
+
+* [G6048](./corner-valuations-20261231/corner93.md) 至 [G6064](./corner-valuations-20261231/cornerexample93.md) 引入角点换元，从全部旋转根读加权次数。末层近似根在一个开权区间有唯一首单项式。用多项式除法得到同时适用的基，端点由连续性确定。
+* [G6065](./corner-valuations-20261231/layerbase93.md) 至 [G6071](./corner-valuations-20261231/once93.md) 按实际层重新定义正幂部分的费用，恢复下层整数，分开盘内和盘外的共轭首差。
+* [G6072](./corner-valuations-20261231/ellipticstart93.md) 至 [G6082](./corner-valuations-20261231/fivenodes93.md) 由导数关系连续取余，排除两个开区间并在取等时恢复三倍数和五倍数。[G6083](./corner-valuations-20261231/twosheets93.md) 至 [G6101](./corner-valuations-20261231/normalclosure93.md) 通过二重投影、相切与实轴外的成对穿孔移动，分别得到支撑为空或覆盖全部标号的矛盾。
+* [G6102](./corner-valuations-20261231/recheckpole93.md) 至 [G6104](./corner-valuations-20261231/tailcompare93.md) 复查上一卷的临界商、七列权及非整倍数比较。[G6105](./corner-valuations-20261231/oneextra93.md) 至 [G6111](./corner-valuations-20261231/quarticresult93.md) 有理化二阶方程的形式解，证明新的次数窗口并直接求出一个真实曲线例外。
+* [G6112](./corner-valuations-20261231/matrixbase93.md) 至 [G6122](./corner-valuations-20261231/doubleedge93.md) 从同一个终层逐段扣除平均向量的负平方。[G6123](./corner-valuations-20261231/residualpair93.md) 至 [G6127](./corner-valuations-20261231/twosigns93.md) 同时保留剩余片、有限处修正和片标号矩阵。新增数学推导汇入[第九十三卷](./corner-valuations-20261231/book.pdf)。
+
 ## 第九十二卷进展 · G5968 至 G6047
 
 * [G5968](./critical-products-20261231/constantcase92.md) 至 [G5975](./critical-products-20261231/shortagain92.md) 以局部分歧计数和短导数余项排除纯复合。[G5976](./critical-products-20261231/criticalfraction92.md) 至 [G5982](./critical-products-20261231/smallpoles92.md) 以导数商和有限极点插值得到至多两个实际极点。保留二倍数的例外处理，[G5985](./critical-products-20261231/squareend92.md) 至 [G5993](./critical-products-20261231/pairminimum92.md) 得到高次数分类、投影检验和交数图。
