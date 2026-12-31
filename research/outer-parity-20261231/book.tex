@@ -1,0 +1,185 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\pdfstringdefDisableCommands{\def\mu{μ}\def\le{≤}\def\ge{≥}}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 外侧奇偶性与三次投影},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}外侧奇偶性与三次投影}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第八十八卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}外侧奇偶性与三次投影\par}
+\vspace{4mm}
+{\Large 从普通分量的分取到两条临界曲线\hfill\small G5648--G5727\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 本卷分两部分。第一部分继续检验真实偶次模型中的普通分量是否可能分开。第二部分从任意本原多项式参数出发，研究曲线在指定平面方程上能取得的最低正次数。
+
+\medskip
+\noindent\textbf{普通分量。}
+外侧支的一个首项判据可能为零。改为逐阶比较三个系数函数与一个中心函数，追踪第一个偏离指定次数的位置。对最低降次，再利用同阶标号和低四次系数。由此得到本模型内普通部分不可约的手写证明候选，仍需独立复核误差与几何输入。
+
+\medskip
+\noindent\textbf{三次投影。}
+对第八十五卷的六结点与八结点方程，若 $x$ 非常数且 $F(x(u),y(u))$ 非常数，本卷给出
+\[
+           \deg_u F_6(x,y)\ge4,\qquad \deg_u F_8(x,y)\ge5 .
+\]
+两个下界各有显式的取等例。前一个排除用二次曲线上的微分恒等式，后一个用椭圆曲线上的三个迹。对互素参数次数和给定的交数阈值，分别得到五条与七条曲线。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 31 日（UTC）}\par
+\smallskip
+\noindent 八份精确计算脚本、六份 Lean 文件与四十四条局部定理供复算。各个模型仍有独立的适用条件。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　直接变化与退化条件}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\JCvolumeSection{二　第一次偏离的来源}
+\input{part4}
+\input{part5}
+\begingroup
+\setlength{\rightskip}{0pt plus 1em}
+\input{part6}\par
+\endgroup
+\input{part7}
+\input{part8}
+\input{part9}
+\JCvolumeSection{三　选取一条可用的迹}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\JCvolumeSection{四　当降次数为一}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{五　正负标号的组合}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\JCvolumeSection{六　同时出现的两个低次项}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\JCvolumeSection{七　模型内结论与复核}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{八　近似根和归一交数}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\JCvolumeSection{九　三次图与重数}
+\input{part45}
+\input{part46}
+\input{part47}
+\input{part48}
+\input{part49}
+\input{part50}
+\JCvolumeSection{十　临界二次曲线上的消元}
+\input{part51}
+\input{part52}
+\input{part53}
+\input{part54}
+\JCvolumeSection{十一　椭圆曲线上的迹}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十二　两点分离与复算}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\input{part64}
+\input{part65}
+\JCvolumeSection{十三　二生成元半群与交数下界}
+\input{part66}
+\input{part67}
+\input{part68}
+\input{part69}
+\JCvolumeSection{十四　互素次数的两张表}
+\input{part70}
+\input{part71}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\input{part76}
+\JCvolumeSection{十五　分层与推广条件}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{按结论回读}
+G5648 至 G5681 研究第八十三卷指定的偶次模型。G5652 至 G5659 用第一次偏离替代可能消失的导数判据。G5676 至 G5679 的最后矛盾要同时使用参数展开和行号整除。G5680 只涉及模型内的普通部分。
+
+G5682 至 G5692 复核近似根与旋转论证，读出低交数下的公共多项式。G5693 至 G5696 把三次值变成临界曲线上至多两个奇重零点的必要条件。六结点模型见 G5697、G5699 至 G5702。八结点模型见 G5698、G5703 至 G5711。
+
+\section*{次数限制和复核入口}
+G5714 证明任意本原参数的次数半群包含于约简的二生成元半群。G5716 与 G5717 给出下界和取等时的坐标环。G5719 至 G5724 列出的曲线满足互素次数及特定阈值。更高倍数的分量仍需单独研究。
+
+\section*{验证范围}
+矩阵计算可分别从 G5706 的自由模与 G5709 的局部留数复现。G5713 区分手写的函数域论证与 Lean 直接核验的局部恒等式。两张表的相交数据尚不能推出完整的单值群。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行 \texttt{research/outer-parity-20261231/replay88.py}。加 \texttt{--previous} 可先运行第 10 至 87 卷默认链。实际进度见 \texttt{research/VERIFICATION.md}。生成分章后用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}
