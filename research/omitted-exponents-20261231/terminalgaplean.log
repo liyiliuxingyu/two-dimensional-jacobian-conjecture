@@ -1,0 +1,7 @@
+'TerminalGap.bothReturns' depends on axioms: [propext]
+'TerminalGap.localQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalGap.oneStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalGap.endBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalGap.equalExponents' depends on axioms: [propext]
+'TerminalGap.noDirect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalGap.perNode' depends on axioms: [propext, Classical.choice, Quot.sound]
