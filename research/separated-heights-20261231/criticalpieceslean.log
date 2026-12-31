@@ -1,0 +1,7 @@
+'CriticalPieces.regularCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalPieces.uniqueWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalPieces.oneCenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalPieces.mixedOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalPieces.gcdEquality' depends on axioms: [propext]
+'CriticalPieces.allMaximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalPieces.mixedParameters' depends on axioms: [propext, Classical.choice, Quot.sound]
