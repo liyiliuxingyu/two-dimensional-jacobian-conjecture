@@ -1,5 +1,11 @@
 # 验证记录 · 2026-12-14
 
+## 第 10 至 88 卷递归重放完成
+
+2026 年 12 月 31 日 UTC 11:14:44 至 14:29:42，在本项目根目录运行 `python -B research/outer-parity-20261231/replay88.py --previous`。进程退出码为零。按第 88 卷入口默认递归路径重做历史链及当卷验证。[实际输出](./trace-interpolation-20261231/previous.log)与[第 89 卷保存的预期输出](./trace-interpolation-20261231/previous.expected)逐字一致，另对第 88 卷的 [previous.expected](./outer-parity-20261231/previous.expected) 和 [verify.log](./outer-parity-20261231/verify.log) 重新计算 SHA-256，均吻合。实际输出的 UTF-8、LF 摘要为 `7c5f5f73745e2cb7c3a8dcf0937d975135c1c04f2c7f8d00bf89613a02366221`。
+
+这一记录更新此前“运行中”的状态。它确认默认入口实际运行及输出一致性，不覆盖没有纳入各卷默认入口的附加实验，也不代替手写证明的审查。
+
 ## 第九十卷实跑与复核范围
 
 仓库根目录运行 `python -B research/cubic-minors-20261231/verify.py` 及 `python -B research/cubic-minors-20261231/replay90.py` 均退出零。Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 和对应 Mathlib。五份 Python 和五份 Lean，52 条局部定理，逐份比较输出并检查占位和所用公理。按 UTF-8 和 LF 计算，[整卷验证](./cubic-minors-20261231/verify.log) 的 SHA-256 为 `9f5b5a381d6c2be4e4473352c9dad5a3d66f9973a33af7eea169827f5a6340cc`，[重放](./cubic-minors-20261231/replay.log) 为 `81b82b7dc5b10c4e7e1033bd3c071c176021c825841d09deaf000d8da26d313c`。
