@@ -1,0 +1,8 @@
+'HighMarker.fifthStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighMarker.evenQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighMarker.shortInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighMarker.smallGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighMarker.above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighMarker.equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighMarker.nextTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighMarker.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
