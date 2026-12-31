@@ -1,0 +1,7 @@
+'ExactOrders.orderRegular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOrders.orderPole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOrders.ordinaryPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOrders.longPole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOrders.highPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactOrders.countHigh' depends on axioms: [propext]
+'ExactOrders.rankBound' depends on axioms: [propext, Classical.choice, Quot.sound]

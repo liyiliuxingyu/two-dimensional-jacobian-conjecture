@@ -1,0 +1,5 @@
+zero cases (n,q,d,u,mode) [(1, 1, 1, 2, 'two-marks'), (1, 1, 3, 0, 'filled'), (1, 2, 1, 1, 'four-cycle'), (1, 3, 1, 0, 'filled'), (2, 1, 1, 1, 'one'), (2, 1, 3, 0, 'filled'), (2, 3, 1, 0, 'filled')]
+two distinct marks, positive contact 15399
+1<q<p<=80, endpoint rows 374
+first two (p,q,n,r,h,M,ell) [(3, 2, 1, 1, 3, 17, 14), (3, 2, 2, 1, 3, 8, 13)]
+These integer rows do not construct any covering.
