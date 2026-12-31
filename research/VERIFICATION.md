@@ -1,5 +1,9 @@
 # 验证记录 · 2026-12-14
 
+## 第 10–80 卷默认历史链 · 实测完成
+
+在仓库根执行 `python -B research/ramification-traces-20261230/replay80.py --previous`，进程以零退出。[实际输出](./outer-cycles-20261230/previous.log)与[下一卷所需的预期文本](./outer-cycles-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `5f88dba0190765224efadd508085a98b59424f9d1c41f83afd3805710e280fce`。另核对输出中各文件的摘要。仅计默认历史链，未另行运行可选穷举。
+
 ## 第八十五卷的复算
 
 在仓库根用 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 与配套 Mathlib，执行 `python -B research/extra-meridians-20261231/verify.py` 和 `python -B research/extra-meridians-20261231/replay85.py`。两次退出码均为零。六个精确脚本和三份 Lean 源码的十九条局部定理逐项输出吻合。另查证明占位和公理清单，几何证明尚未整体形式化。
