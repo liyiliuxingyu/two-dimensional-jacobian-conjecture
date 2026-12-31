@@ -1,0 +1,8 @@
+'PrefixDifference.unchanged' depends on axioms: [propext, Quot.sound]
+'PrefixDifference.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixDifference.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixDifference.noLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixDifference.allZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixDifference.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixDifference.rootDifference' depends on axioms: [propext, Quot.sound]
+'PrefixDifference.oneSignEach' depends on axioms: [propext, Classical.choice, Quot.sound]
