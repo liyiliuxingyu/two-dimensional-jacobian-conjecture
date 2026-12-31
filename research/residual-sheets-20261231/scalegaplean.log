@@ -1,0 +1,5 @@
+'ScaleGap.positiveDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScaleGap.multipleBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScaleGap.strictOverlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScaleGap.smallerCongruent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScaleGap.properFactor' depends on axioms: [propext, Classical.choice, Quot.sound]

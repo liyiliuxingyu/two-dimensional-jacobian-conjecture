@@ -1,0 +1,7 @@
+'LastScale.twoNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LastScale.chainCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LastScale.wholeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LastScale.residualFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LastScale.discardHistory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LastScale.periodCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LastScale.commonOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
