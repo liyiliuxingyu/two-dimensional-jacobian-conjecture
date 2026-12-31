@@ -1,0 +1,8 @@
+q 3 models 16 matched coefficients 96
+q 4 models 16 matched coefficients 264
+q 5 models 24 matched coefficients 720
+q 6 models 8 matched coefficients 336
+q 7 models 24 matched coefficients 1584
+q 8 models 16 matched coefficients 1416
+q 9 models 16 matched coefficients 1752
+cases by (d,e), including exact formal tests outside coprimality of d {(2, 1): 30, (3, 1): 30, (4, 2): 30, (6, 3): 30, 'rows': 6168}
