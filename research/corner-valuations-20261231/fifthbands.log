@@ -1,0 +1,10 @@
+7 degree; real roots [('-93621/1000', '-4681/50'), ('-41', '-40'), ('18', '19')]
+2 degree; real roots [('55', '56'), ('93', '937/10')]
+r 0 order TTHTH
+r 20 order TTHHT
+common root from the linear remainder
+inner with 2 in (-4908397767/52428800, -12270994417/131072000)
+inner with 3 in (-10567597/262144, -2641899/65536)
+inner with 2 in (2447915/131072, 4895831/262144)
+the first nonreal collision lies strictly left of T1
+the second node lies strictly between T2 and T3 in (93679/1000, 2342/25)
