@@ -1,0 +1,8 @@
+m=2 det=8 r=2 q^2=-4
+m=3 det=24 r=4 q^2=-6
+m=4 det=48 r=6 q^2=-8
+m=10 det=360 r=18 q^2=-20
+m=20 det=1520 r=38 q^2=-40
+m=36 det=5040 r=70 q^2=-72
+35 total transform lattices checked
+32 even degrees: involution, surface relation and volume checked
