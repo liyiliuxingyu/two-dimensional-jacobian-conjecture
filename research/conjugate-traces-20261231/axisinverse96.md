@@ -2,7 +2,7 @@
 
 ## G6336a　一个形式反演引理
 
-设 $U(X,Y),V(X,Y)$ 为常行列式一的多项式对，$\deg_Y U=N>0$。另有 $A(s,v),B(s,v)\in\mathbb C[v][[s]]$，满足
+设多项式对 $U(X,Y),V(X,Y)$ 的雅可比行列式恒为一，且 $\deg_Y U=N>0$。取形式级数 $A(s,v),B(s,v)\in\mathbb C[v][[s]]$，假定
 $$
       A_s B_v-A_v B_s=J(s)\in\mathbb C[[s]],\qquad
         \deg_v [s^i]A\le N\quad(i\ge0).
