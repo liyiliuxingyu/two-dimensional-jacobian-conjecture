@@ -1,0 +1,7 @@
+trace matrix (8, 15) pivots (0, 1, 2, 3, 4, 6, 7, 8)
+kernel orders [6, 10, 11, 12, 13, 14, 15]
+orders after dividing by x^2-85x+1755+2z [2, 6, 7, 8, 9, 10, 11]
+product matrix (20, 21) omitted column 18
+exact determinant 1348962471869869299159848701556809931250000
+determinant modulo 1009 592
+trace matrix SHA256 ded8870af1e2452e1a73768bfd9f4e2a8ada83b34ea24756ac5c5edafdc28d85
