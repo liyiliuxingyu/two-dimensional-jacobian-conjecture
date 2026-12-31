@@ -1,0 +1,8 @@
+'RotatedSquares.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RotatedSquares.sameCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RotatedSquares.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RotatedSquares.cubicPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RotatedSquares.positiveInteger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RotatedSquares.cubicResult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RotatedSquares.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RotatedSquares.thirdDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
