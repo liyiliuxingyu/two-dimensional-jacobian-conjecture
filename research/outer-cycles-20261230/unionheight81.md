@@ -4,8 +4,10 @@
 
 设有 $r$ 条互异的 G5108 曲线，两两不由第二坐标平移得到。各自用相同的仿射坐标。置
 $$
-  N=\sum_i n_i,\quad K=\sum_i K_i,\quad P=\sum_i P_i=N-r-K,
-  \quad M_y=\sum_i M_{i,y},\quad A(x)=\sum_i A_i(x).
+  \begin{gathered}
+  N=\sum_i n_i,\quad K=\sum_i K_i,\quad P=\sum_i P_i=N-r-K,\\
+  M_y=\sum_i M_{i,y},\quad A(x)=\sum_i A_i(x).
+  \end{gathered}
 $$
 将 G5114 与 G5113 相加。记 $E_{\rm all}$ 为各条自身及两两之间的所有平移额外接触，$\eta=\sum_{i<j}\eta_{ij}$。得
 $$
