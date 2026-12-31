@@ -1,0 +1,185 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\pdfstringdefDisableCommands{\def\mu{μ}\def\le{≤}\def\ge{≥}}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 共轭插值与中间覆盖},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}共轭插值与中间覆盖}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第八十九卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}共轭插值与中间覆盖\par}
+\vspace{4mm}
+{\Large 从高倍数取等到整条参数线的截面\hfill\small G5728--G5807\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 在平面多项式上代入一条本原曲线，所得一元多项式的次数可以远低于两个主项各自的次数。对有六个或八个结点的两组特殊水平，上一卷确定了最小正次数。本卷研究哪些参数能达到它，并追踪这些交数在有限覆盖上的贡献。
+
+\medskip
+\noindent\textbf{固定方程上的取等。}
+对本书约定的 $F_6,F_8$ 分别取 $m=4,5$。在 $x(u)$ 非常数且 $T=F(x(u),y(u))$ 非常数时，
+\[
+            \deg T=m\quad\Longrightarrow\quad
+                    (\deg x,\deg y)=(3,m).
+\]
+在固定的目标坐标中，模参数的可逆仿射变换，分别有三组和一组。证明将参数线上各个共轭值的插值送入相切方程的商环，以次数界处理无限多个倍数，再以精确消元检验余下的斜率。
+
+\medskip
+\noindent\textbf{分歧与截面。}
+在中间正规化中，一条非固有值曲线可能已无分歧。沿其正规化，原边界给出作用在同一批片上的固定条件。若仍有分歧，就要把相应的穿孔与接触计入一般纤维和特殊纤维的亏格。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 31 日（UTC）}\par
+\smallskip
+\noindent 八份精确计算脚本和五份 Lean 文件核对其中的代数步骤与四十三条局部定理。几何论证和分类仍需独立复核。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　多中心与原始微分式}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\JCvolumeSection{二　偏离与标号}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\JCvolumeSection{三　两个区间的余数条件}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\JCvolumeSection{四　倒数对称与行号选择}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{五　轴上的首次变化}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\JCvolumeSection{六　四次修正和审查结论}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\JCvolumeSection{七　分歧点与共轭插值}
+\input{part29}
+\input{part30}
+\input{part31}
+\JCvolumeSection{八　有理余项及无穷处的矩}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\JCvolumeSection{九　常斜率与有限化}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\input{part40}
+\input{part41}
+\JCvolumeSection{十　六倍数消元}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\JCvolumeSection{十一　常斜率的秩检验}
+\input{part46}
+\input{part47}
+\input{part48}
+\JCvolumeSection{十二　两个特殊斜率}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\input{part53}
+\JCvolumeSection{十三　一次斜率的消元}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\JCvolumeSection{十四　任意次数的投影}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\input{part64}
+\JCvolumeSection{十五　取等及其依赖}
+\input{part65}
+\input{part66}
+\JCvolumeSection{十六　中间层的局部结构}
+\input{part67}
+\input{part68}
+\input{part69}
+\JCvolumeSection{十七　穿孔和无穷端}
+\input{part70}
+\input{part71}
+\input{part72}
+\JCvolumeSection{十八　交数与亏格}
+\input{part73}
+\input{part74}
+\input{part75}
+\JCvolumeSection{十九　共同幂和混合中心}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{按结论回读}
+G5728 至 G5756 复核偶次模型中普通部分不可约的证明。G5728 至 G5730 处理多个中心同时分裂的误差，G5750 至 G5752 在第一坐标固定后重新计算实际变化。这个结论保留第八十三卷的模型输入。
+
+\section*{最小正次数的分类}
+G5758 的插值给出临界因子的整除，G5759 把它转到固定秩的代数中。G5760 至 G5773 使用有理余项。另一条排除大倍数的路径从 G5787 开始，在两个变量独立时作投影。先读 G5793 和 G5794 可看到两条路径共同依赖的环节和有限检验的范围。
+
+\section*{单值群与待证方向}
+G5795 至 G5797 使用全层边界分离性。G5798 至 G5803 对结点水平比较亏格。G5804 至 G5805 给出的共同幂条件只涉及无穷圈，尚未确定所有有限交点经线能否具有共同固定片。G5806 研究混合中心给出的低次交数。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行 \texttt{research/trace-interpolation-20261231/replay89.py}。加 \texttt{--previous} 可先运行第 10 至 88 卷默认链。实际进度见 \texttt{research/VERIFICATION.md}。生成分章后用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}
