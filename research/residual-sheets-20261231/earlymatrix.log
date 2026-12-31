@@ -1,0 +1,5 @@
+Single-sheet projection and residual minimum verified by polynomial identities.
+Numerical outer-orbit rows: 9555
+One orbit, p=3 q=2, up to two fixed sheets: [(3, 2, 2, 1, 1), (4, 3, 3, 2, 1), (6, 4, 1, 1, 1), (8, 6, 3, 2, 2), (9, 7, 2, 3, 1), (10, 8, 3, 5, 1)]
+Checks with exactly two fixed sheets: 4
+Three-row adjunction identities over the rationals: 1029

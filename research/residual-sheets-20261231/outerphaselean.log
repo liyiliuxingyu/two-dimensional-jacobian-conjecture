@@ -1,0 +1,6 @@
+'OuterPhase.residualGrowth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuterPhase.noHigh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuterPhase.phaseIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuterPhase.firstGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuterPhase.atLeastTwoFixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OuterPhase.exactThree' depends on axioms: [propext, Classical.choice, Quot.sound]
