@@ -1,0 +1,5 @@
+'OrderDigits.truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderDigits.shortDigit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderDigits.digitsDifferent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderDigits.twoResidues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderDigits.interpolationGap' depends on axioms: [propext, Classical.choice, Quot.sound]

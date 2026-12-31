@@ -1,0 +1,6 @@
+'MirrorWindow.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MirrorWindow.changeBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MirrorWindow.twoCases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MirrorWindow.implicitError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MirrorWindow.mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MirrorWindow.offGrid' depends on axioms: [propext, Classical.choice, Quot.sound]

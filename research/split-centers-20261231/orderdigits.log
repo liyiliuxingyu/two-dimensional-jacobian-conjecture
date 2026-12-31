@@ -1,0 +1,5 @@
+E h d L ord(H) = 19 19 1 23 23 residues = [0]
+E h d L ord(H) = 27 3 9 22 106 residues = [0, 9, 18, 6, 15, 24, 12, 21, 3]
+E h d L ord(H) = 45 3 15 29 263 residues = [0, 15, 30, 6, 21, 36, 12, 27, 42, 18, 33, 3, 24, 39, 9]
+E h d L ord(H) = 63 3 21 40 514 residues = [0, 21, 42, 9, 30, 51, 18, 39, 60, 27, 48, 6, 36, 57, 15, 45, 3, 24, 54, 12, 33]
+All rotation and cancellation tests passed.
