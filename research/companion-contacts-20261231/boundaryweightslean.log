@@ -1,0 +1,7 @@
+'BoundaryWeights.unramified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryWeights.totalAtMost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryWeights.totalExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryWeights.squareBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryWeights.isolatedVertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryWeights.oneVertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryWeights.threeShapes' depends on axioms: [propext, Classical.choice, Quot.sound]
