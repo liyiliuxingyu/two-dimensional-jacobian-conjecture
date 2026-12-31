@@ -1,5 +1,11 @@
 # 验证记录 · 2026-12-14
 
+## 2026 年 12 月 31 日 · 第 10 至 81 卷默认链实跑完成
+
+在项目 G 盘的仓库根运行 `python -B research/outer-cycles-20261230/replay81.py --previous`，于 11:14 UTC 退出零。启用断言，保留项目已有 python-flint 0.9.0 的导入路径，SymPy 按原脚本使用 Python 整数实现。第 80 卷输出与第 81 卷预期相符，随后本卷验证输出也逐字匹配。已对外层输出的两个 SHA-256 分别以实际文件重算。
+
+保存的[实际日志](./quartic-descent-20261231/previous.log)与第 82 卷[预期](./quartic-descent-20261231/previous.expected)按 UTF-8、LF 比较完全相同，摘要为 `3ba3fba0d96890eebb3d67483087575265d25d9dcfd00acc0401c4bf95fe9730`。先前的句柄失效、缺少依赖两次尝试均未计为成功。该链只涵盖默认验证。第 88 卷的递归链已接续启动，不提前计入实跑。
+
 ## 第八十八卷的实跑与独立复核
 
 在仓库根运行 `python -B research/outer-parity-20261231/verify.py` 和 `python -B research/outer-parity-20261231/replay88.py`，均退出零。使用 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及对应 Mathlib。八份精确脚本和六份 Lean 源码共 44 条局部定理，与各自记录逐字一致。检查了占位、命名、公理依赖和输出行数，覆盖边界见 [G5713](./outer-parity-20261231/traceformal88.md)。按 UTF-8、LF 计，[整卷日志](./outer-parity-20261231/verify.log) SHA-256 为 `effdc572fc5bfae1eef3e67e1cac50bde8c219e3f70779f57e9201c2f1fdaaec`，[重放日志](./outer-parity-20261231/replay.log) 为 `a38282544ef425ac0644f124def082852aa0dfe0a12fc892b283ad8da48c5f69`。
