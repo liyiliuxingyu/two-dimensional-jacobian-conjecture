@@ -1,0 +1,7 @@
+'ConjugateBound.bracketIterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConjugateBound.subtractConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConjugateBound.forceHigh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConjugateBound.weightBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConjugateBound.secondWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConjugateBound.sameCorner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConjugateBound.rootCost' depends on axioms: [propext, Classical.choice, Quot.sound]
