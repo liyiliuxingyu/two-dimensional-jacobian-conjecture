@@ -1,0 +1,8 @@
+'CornerWeights.highRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CornerWeights.recover' depends on axioms: [propext, Quot.sound]
+'CornerWeights.cornerInj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CornerWeights.cornerDet' depends on axioms: [propext, Quot.sound]
+'CornerWeights.differenceBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CornerWeights.extremeSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CornerWeights.dropPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CornerWeights.topLast' depends on axioms: [propext, Classical.choice, Quot.sound]
