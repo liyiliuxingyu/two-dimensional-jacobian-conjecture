@@ -1,0 +1,5 @@
+'MixedPoles.vanishLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedPoles.oneRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedPoles.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedPoles.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedPoles.valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
