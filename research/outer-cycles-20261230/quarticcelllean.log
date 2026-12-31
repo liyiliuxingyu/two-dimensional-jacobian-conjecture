@@ -1,0 +1,5 @@
+'QuarticCell.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticCell.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticCell.quadraticRelation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticCell.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticCell.unshift' depends on axioms: [propext, Classical.choice, Quot.sound]
