@@ -1,0 +1,4 @@
+grid 1 tested 1 local 1 transitive 1
+grid 2 tested 32 local 2 transitive 1
+grid 3 tested 7776 local 6 transitive 2
+cyclic models 1..64 checked including support transport

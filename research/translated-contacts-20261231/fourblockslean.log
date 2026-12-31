@@ -1,0 +1,10 @@
+'FourBlocks.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBlocks.gridOne' does not depend on any axioms
+'FourBlocks.gridTwo' does not depend on any axioms
+'FourBlocks.doubleA' does not depend on any axioms
+'FourBlocks.doubleB' does not depend on any axioms
+'FourBlocks.inverseSquare' does not depend on any axioms
+'FourBlocks.otherSquare' does not depend on any axioms
+'FourBlocks.lastRow' does not depend on any axioms
+'FourBlocks.invariant' depends on axioms: [propext, Quot.sound]
+'FourBlocks.fullOrbit' depends on axioms: [propext, Quot.sound]
