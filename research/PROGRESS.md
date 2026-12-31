@@ -1,5 +1,14 @@
 # 研究进展
 
+## 第八十四卷 · 2026-12-31 UTC
+
+1. [G5328](./translated-contacts-20261231/setup84.md)至[G5340](./translated-contacts-20261231/shiftchecks84.md)以第一坐标纤维积和高度差的分歧重做同像参数求和。保留平移引起的常值分量、同投影值上的非对角共轭和有限非零的无穷极限。核对 2743 对互素指数和一个三次投影例。
+2. [G5341](./translated-contacts-20261231/twovalues84.md)至[G5352](./translated-contacts-20261231/twopullbacks84.md)从不可约性及极曲线微分比较临界长度与正规化余长。得到结点等号、第三分量交数及两种相交图的区别。[G5353](./translated-contacts-20261231/targetend84.md)至[G5359](./translated-contacts-20261231/freehorizontal84.md)核对无穷截面与特殊的上层轴数。
+3. [G5360](./translated-contacts-20261231/noisolatedpair84.md)至[G5383](./translated-contacts-20261231/secondend84.md)由两次外部截取及逐次绕缆重做消失圈交图的树形证明。用邻块中心元控制共轭字长，横向矩形中的几何交数排除大谱半径。[G5384](./translated-contacts-20261231/opensupport84.md)至[G5391](./translated-contacts-20261231/connectedbranch84.md)逐张核算余片，将支撑预算直接沿分块下降，覆盖中间正规化。
+4. [G5392](./translated-contacts-20261231/saturation84.md)至[G5405](./translated-contacts-20261231/unitobstruction84.md)用两侧经线和四组片确定等号条件。由单结点族的判别式和唯一分解排除高阶抵消。构造[G5399](./translated-contacts-20261231/quarticsurface84.md)的四倍次数曲面，核对横截指数、一般纤维和经线置换。保留[G5406](./translated-contacts-20261231/withdrawal84.md)的错误拼接及[G5407](./translated-contacts-20261231/continue84.md)的额外穿孔问题。
+
+[单卷验证](./translated-contacts-20261231/verify.log)与[单卷重放](./translated-contacts-20261231/replay.log)均匹配。第 10–79 卷默认链本次另已实跑，原始输出和摘要见[验证记录](VERIFICATION.md)。
+
 ## 第八十三卷 · G5248–5327
 
 - G5248–5252 从临界像切线缩紧次数界。G5253–5276 检查首根有理判据、有限域分解和留数秩。[G5268](./branch-moments-20261231/count83.md)中的 701 对只是有限范围复算。

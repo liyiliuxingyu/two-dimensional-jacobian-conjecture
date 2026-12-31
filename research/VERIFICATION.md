@@ -1,5 +1,29 @@
 # 验证记录 · 2026-12-14
 
+## 第八十四卷的复算
+
+在仓库根启用断言，沿用 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及配套 Mathlib，执行 `python -B research/translated-contacts-20261231/verify.py` 和 `python -B research/translated-contacts-20261231/replay84.py`。两进程均以零退出，四个精确脚本和七份 Lean 文件的 68 条局部定理逐项输出匹配，另核对证明占位和打印的公理清单。几何与全覆盖推导未整体形式化。
+
+按 UTF-8、LF 计，[整卷输出](./translated-contacts-20261231/verify.log)的 SHA-256 为 `444834806d2029704c68abda3db6e10ee03264acd4a1d903427c2d26614c6769`，[单卷重放](./translated-contacts-20261231/replay.log)为 `ed8d1b354c9c41337b970f2a3c788fbbf1e5a910adf155bf2c79cf6f14ad8907`。
+
+| 源文件 | 输出 | 核对项目 |
+|---|---|---|
+| [shifts84.py](./translated-contacts-20261231/shifts84.py) | [shifts.log](./translated-contacts-20261231/shifts.log) | 互素指数、判别式与常值分量 |
+| [FibreContact.lean](./translated-contacts-20261231/FibreContact.lean) | [fibrecontactlean.log](./translated-contacts-20261231/fibrecontactlean.log) | 分歧求和及损失下界，10 条 |
+| [polar84.py](./translated-contacts-20261231/polar84.py) | [polar.log](./translated-contacts-20261231/polar.log) | 40 个奇次数、重极曲线和有限极限 |
+| [PolarPairs.lean](./translated-contacts-20261231/PolarPairs.lean) | [polarpairslean.log](./translated-contacts-20261231/polarpairslean.log) | 极阶、局部长度及结点等号，11 条 |
+| [SheetCuts.lean](./translated-contacts-20261231/SheetCuts.lean) | [sheetcutslean.log](./translated-contacts-20261231/sheetcutslean.log) | 闭路奇偶式、森林和割集，10 条 |
+| [IntersectionTree.lean](./translated-contacts-20261231/IntersectionTree.lean) | [intersectiontreelean.log](./translated-contacts-20261231/intersectiontreelean.log) | 剪切递推与二次型，9 条 |
+| [ResidualSheets.lean](./translated-contacts-20261231/ResidualSheets.lean) | [residualsheetslean.log](./translated-contacts-20261231/residualsheetslean.log) | 余片集与按树归纳，7 条 |
+| [CubicCover.lean](./translated-contacts-20261231/CubicCover.lean) | [cubiccoverlean.log](./translated-contacts-20261231/cubiccoverlean.log) | 四次式、判别式及块数预算，11 条 |
+| [FourBlocks.lean](./translated-contacts-20261231/FourBlocks.lean) | [fourblockslean.log](./translated-contacts-20261231/fourblockslean.log) | 共轭搬运、局部换序与轨道，10 条 |
+| [grids84.py](./translated-contacts-20261231/grids84.py) | [grids.log](./translated-contacts-20261231/grids.log) | 四组片的有限枚举和 64 个循环模型 |
+| [cubic84.py](./translated-contacts-20261231/cubic84.py) | [cubic.log](./translated-contacts-20261231/cubic.log) | 代数消元、参数、行列式和次数抵消 |
+
+[previous.expected](./translated-contacts-20261231/previous.expected)为第 10–83 卷预期输出。此次单卷重放未加 `--previous`，分段实测记录另列。第 10–79 卷默认链本次已实际完成。
+
+[中文论文](./translated-contacts-20261231/book.pdf)按原稿生成后用 XeLaTeX 编译。修订一处段落断行后重编两遍，终遍无警告、缺字、空页或溢出。共 86 页、80 章，逐页核对 160 节，抽查第 1、5、6、58、69、73、78、86 页。PDF 的 SHA-256 为 `e808e8c71b20fffe5578072ab7c5b996fdf3597149809663e18ae16fff29c756`。
+
 ## 第 10–79 卷默认历史链 · 实测完成
 
 在仓库根执行 `python -B research/shift-relations-20261230/replay79.py --previous`，进程以零退出。[实际输出](./ramification-traces-20261230/previous.log)与[下一卷所需的预期文本](./ramification-traces-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `9cdcf51890347bbdcc2d8e5871043cc806bc271826b8ba8a8de4052eeee7df31`。另核对输出中各文件的摘要。本次只计默认历史链，未另行运行可选穷举。

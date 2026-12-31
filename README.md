@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第八十四卷 · 不交曲线与覆盖的连通性
+
+**二维雅可比猜想仍未解决。** [中文论文](research/translated-contacts-20261231/book.pdf) · [ctexbook 源码](research/translated-contacts-20261231/book.tex) · [复算入口](research/translated-contacts-20261231/replay84.py) · [研究状态](research/STATUS.md) · [验证范围](research/VERIFICATION.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+本卷 G5328–G5407 的主要手写证明候选是[G5391](research/translated-contacts-20261231/connectedbranch84.md)。在复平面 Keller 映射的任一次数大于一的中间正规化上，真正分歧像应当连通。论证从[G5345](research/translated-contacts-20261231/onlynodes84.md)的两条不交曲线的结点条件，经过[G5380](research/translated-contacts-20261231/tree84.md)的消失圈交图和[G5386](research/translated-contacts-20261231/globalset84.md)的余片集，到[G5389](research/translated-contacts-20261231/lowerblocks84.md)的块数上界。这个结论仍待独立复审。
+
+[G5401](research/translated-contacts-20261231/equalthm84.md)研究放弃上述片数上界时的等号情形。在一般水平集的覆盖连通、结点两支经线支撑不交的条件下，[G5399](research/translated-contacts-20261231/quarticsurface84.md)给出次数 $4k$ 的有限曲面模型。它们删去分歧轴后有非恒定可逆函数，[G5405](research/translated-contacts-20261231/unitobstruction84.md)说明其与开平面来源相冲突。[G5406](research/translated-contacts-20261231/withdrawal84.md)核对了不能从连通性直接推出矛盾的原因。
+
+本卷四份精确脚本和七份 Lean 源文件中的 68 个局部定理已逐项复算。尚未形式化消失圈的拓扑、正规化和全覆盖分类。
+
 ## 第八十三卷 · 单中心分量与循环商曲线
 
 **二维雅可比猜想仍未解决。** [中文论文](research/branch-moments-20261231/book.pdf)共 86 页，收录 G5248–5327，在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 续存。

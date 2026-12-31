@@ -1,5 +1,13 @@
 # 失败方案与限制
 
+## 第八十四卷的失败与限制
+
+1. [G5333](./translated-contacts-20261231/shiftinteger84.md)至[G5340](./translated-contacts-20261231/shiftchecks84.md)记录竖直平移引起的常值差分量。把它当作有限映射用分歧公式会漏掉修正项。无穷有界非零极限也会改变总交数。
+2. [G5368](./translated-contacts-20261231/outeraction84.md)仅有同调迹不能代替几何交图。多重相交可能方向相反。[G5380](./translated-contacts-20261231/tree84.md)先用字长与几何交数排除回路，再计算连通分量。[G5385](./translated-contacts-20261231/individual84.md)必须逐片计，单纯比较对称差大小不足。
+3. [G5398](./translated-contacts-20261231/twodiscriminant84.md)中判别式次数二仍允许二次和三次系数抵消。排除须用平面唯一分解性。[G5399](./translated-contacts-20261231/quarticsurface84.md)和[G5400](./translated-contacts-20261231/exactaxes84.md)给出每个 $4k$ 次数的等号曲面，说明两支支撑不交和一般纤维传递本身不会导致矛盾。
+4. [G5406](./translated-contacts-20261231/withdrawal84.md)核对 Jelonek 预印本的版本和前提。误把光滑假设下的正欧拉数移到一般奇异连通曲线上，将产生不成立的解答。不能直接用撤回版本的摘要。
+5. [G5407](./translated-contacts-20261231/continue84.md)保留第三曲线引入的额外穿孔。未挖孔曲面的几何最小交数不保证在挖孔曲面上可实现，原先的基本群满射也不足以生成新增经线。
+
 ## 第八十三卷的失败与修正
 
 - [G5268](./branch-moments-20261231/count83.md)的 701 组有理不可约性检查不能外推到任意次数。[G5273](./branch-moments-20261231/jetcount83.md)至[G5276](./branch-moments-20261231/cross83.md)发现部分留数矩阵有额外缺秩，不能以所有列必满秩为前提。最终只在[G5302](./branch-moments-20261231/threesmall83.md)三组小参数中用有限域证书。

@@ -1,5 +1,20 @@
 # 命题依赖与证据边界
 
+## 第八十四卷的依赖
+
+| 结论 | 主要依赖与尚需复核的步骤 |
+|---|---|
+| [G5334](./translated-contacts-20261231/jointidentity84.md)、[G5337](./translated-contacts-20261231/uniformlower84.md) | [G5328](./translated-contacts-20261231/setup84.md)至[G5333](./translated-contacts-20261231/shiftinteger84.md)的两种分歧和，去掉常值分量，保留无穷处差值 |
+| [G5345](./translated-contacts-20261231/onlynodes84.md)、[G5349](./translated-contacts-20261231/matchinggraph84.md) | [G5341](./translated-contacts-20261231/twovalues84.md)的单位，[G5342](./translated-contacts-20261231/polarfinite84.md)至[G5344](./translated-contacts-20261231/polarlength84.md)的极曲线重数及无穷修正，G381，Keller 应用另用 Chau 定理 3、4 |
+| [G5365](./translated-contacts-20261231/matrixunit84.md) | [G5353](./translated-contacts-20261231/targetend84.md)的无穷截面，[G5361](./translated-contacts-20261231/neck84.md)、[G5364](./translated-contacts-20261231/integralbasis84.md)的结点盒和相对同伦 |
+| [G5380](./translated-contacts-20261231/tree84.md) | [G5368](./translated-contacts-20261231/outeraction84.md)至[G5375](./translated-contacts-20261231/linearwords84.md)的迹和字长，[G5376](./translated-contacts-20261231/shortletters84.md)至[G5379](./translated-contacts-20261231/flatgrowth84.md)的几何交数，[G5365](./translated-contacts-20261231/matrixunit84.md)的模二可逆 |
+| [G5386](./translated-contacts-20261231/globalset84.md) | [G5384](./translated-contacts-20261231/opensupport84.md)的树、逐张固定与基本群满射，[G5385](./translated-contacts-20261231/individual84.md)的两色叶顶点 |
+| [G5391](./translated-contacts-20261231/connectedbranch84.md) | G92、G333 的原边界，[G5388](./translated-contacts-20261231/fromblocks84.md)、[G5389](./translated-contacts-20261231/lowerblocks84.md)的预算与支撑，[G5390](./translated-contacts-20261231/midneck84.md)的切口标记，[G5355](./translated-contacts-20261231/primfibre84.md)的非复合论证及[G5380](./translated-contacts-20261231/tree84.md)、[G5386](./translated-contacts-20261231/globalset84.md) |
+| [G5401](./translated-contacts-20261231/equalthm84.md) | [G5392](./translated-contacts-20261231/saturation84.md)的两项附加条件，[G5393](./translated-contacts-20261231/alldegodd84.md)至[G5396](./translated-contacts-20261231/wholemonodromy84.md)的单值表，[G5397](./translated-contacts-20261231/weierstrass84.md)、[G5398](./translated-contacts-20261231/twodiscriminant84.md)的平面坐标，[G5399](./translated-contacts-20261231/quarticsurface84.md)、[G5400](./translated-contacts-20261231/exactaxes84.md)的存在性 |
+| [G5405](./translated-contacts-20261231/unitobstruction84.md) | [G5401](./translated-contacts-20261231/equalthm84.md)、两支支撑不交与一般纤维的传递性。不用[G5388](./translated-contacts-20261231/fromblocks84.md)的欧拉积分，仍用树和余片集 |
+
+[G5354](./translated-contacts-20261231/sourceends84.md)、[G5356](./translated-contacts-20261231/twoloops84.md)至[G5359](./translated-contacts-20261231/freehorizontal84.md)的上层轴推导不作为[G5391](./translated-contacts-20261231/connectedbranch84.md)的输入。[G5404](./translated-contacts-20261231/comparison84.md)列明与旧稿相同和不同的步骤。
+
 ## 第八十三卷的依赖
 
 | 结论 | 依赖与边界 |

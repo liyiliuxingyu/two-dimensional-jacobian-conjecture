@@ -1,5 +1,13 @@
 # 下一轮起点
 
+## 第八十四卷后从 G5408 接续
+
+仅在本项目 G 盘 `work/checkout` 中核对 `research/20261229-contracted-lines`、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、最新提交和[验证记录](VERIFICATION.md)，保留暂停文件。历史重放按已有进程及日志分段接续，不重复启动。
+
+1. 复审[G5391](./translated-contacts-20261231/connectedbranch84.md)和[G5401](./translated-contacts-20261231/equalthm84.md)。先从[G5353](./translated-contacts-20261231/targetend84.md)、[G5372](./translated-contacts-20261231/covertrace84.md)、[G5379](./translated-contacts-20261231/flatgrowth84.md)和[G5396](./translated-contacts-20261231/wholemonodromy84.md)入手，另算链接同态与两个底圈的提升。对照第四卷 [G20](./seven-20261214/twists4.md) 的树形证明，确认新推导哪些步骤独立。检查判别式抵消给出的二重零及四组标号的定向。
+2. 从[G5407](./translated-contacts-20261231/continue84.md)构造所有额外真分歧经线的正规闭包，在一般纤维与总补空间分别求轨道。先证分块能否下降至有限中间域，再用[G5391](./translated-contacts-20261231/connectedbranch84.md)。继续检查多分量、高次数伴随分量和额外穿孔内的支撑。避免将有限单值例子推广成一般结论。
+3. 独立回查第八十三卷 [G5301](./branch-moments-20261231/onecenter83.md) 与 [G5294](./branch-moments-20261231/cardinal83.md) 中压低平方根误差、模四投影及选择整簇的条件。将 $s=j+z$ 与 $\mu=5j-2$ 的公因数保留在首根递推中，先处理多个中心而没有外侧支的分量。继续第八十二卷 G5205 的一元条件和多组支撑问题。
+
 ## 第八十三卷后从 G5328 接续
 
 在本项目 G 盘 `work/checkout` 的指定分支核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、最新提交和[重放实测](VERIFICATION.md)，保留未跟踪的暂停文件。不要重复启动已在运行的历史重放。先看[G5326](./branch-moments-20261231/missingpoint83.md)、[G5327](./branch-moments-20261231/consequences83.md)及第八十一卷 G5108–5116，三条路线接续。

@@ -1,5 +1,16 @@
 # 续研记录
 
+## 第八十四卷后 · 结论与边界
+
+**总问题仍开放。** 当前检查点为[G5407](./translated-contacts-20261231/continue84.md)。[本卷论文](./translated-contacts-20261231/book.pdf)中的几何论证是待独立复核的手证。局部形式定理及精确计算见[验证记录](VERIFICATION.md)。
+
+* [G5334](./translated-contacts-20261231/jointidentity84.md)复核 G5115，并允许多个无穷点和非零竖直平移。[G5337](./translated-contacts-20261231/uniformlower84.md)给非零平移的加权相交下界。
+* [G5345](./translated-contacts-20261231/onlynodes84.md)得到两个不交的多项式参数分量只能有同样数目的普通结点。结合 Keller 像不能同构于仿射直线的输入，[G5349](./translated-contacts-20261231/matchinggraph84.md)得到非相交对没有公共端点。
+* [G5391](./translated-contacts-20261231/connectedbranch84.md)由有限正规化的原边界、消失圈及片集推导各非平凡中间层真分歧像连通，且非空非固有值集连通。[G5404](./translated-contacts-20261231/comparison84.md)区分了第四卷已处理的奇数次数情形与此处的扩展。
+* [G5401](./translated-contacts-20261231/equalthm84.md)给出无欧拉上界时一类覆盖的条件分类，[G5405](./translated-contacts-20261231/unitobstruction84.md)另用单位排除其开平面来源。[G5406](./translated-contacts-20261231/withdrawal84.md)记录一处不能使用的文献推论。
+
+尚未排除有相交分量或只有一个分量的一般情形。若真分歧像有三条或更多曲线，取其中两条做不交对时，其余曲线不能略去。第八十三卷的多中心问题仍未解决。
+
 ## G5327 · 第八十三卷的结论范围
 
 **未找到一般证明或真实反例。** [G5248](./branch-moments-20261231/slopes83.md)的假设下，[G5251](./branch-moments-20261231/exact83.md)给出斜率差分子次数，[G5301](./branch-moments-20261231/onecenter83.md)合并宽窄两段，给出不限制 $j$ 上界的单中心不可约性手证。真实模型的存在、一般反例到模型的归约以及多中心问题均未解决。

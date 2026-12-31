@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第八十四卷后的续研约定
+
+仅在本项目 G 盘的 `work/checkout` 和 `research/20261229-contracted-lines` 分支接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留现有历史、未提交改动及未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不要重置、清理、合并、访问旧盘或动用其他项目及归档。
+
+1. 先查提交头、[验证记录](research/VERIFICATION.md)和[下一轮任务](research/NEXT_TASK.md)。从 G5408 或更新的已核实位置开始。历史重放先核对运行进程、输出和 SHA-256，避免重复启动。预期文本只能证明预期，实跑要有退出码和逐项比对。
+2. 在仓库根用 `python -B research/translated-contacts-20261231/replay84.py` 复算本卷。加 `--previous` 会先跑第 10 至 83 卷默认链。[G5387](research/translated-contacts-20261231/residualcheck84.md)、[G5402](research/translated-contacts-20261231/checkgrid84.md)及[G5403](research/translated-contacts-20261231/checkcubic84.md)区分 Lean 检验与几何手证，严禁把程序通过当作猜想获证。
+3. 审查[G5391](research/translated-contacts-20261231/connectedbranch84.md)之前先核对[G5353](research/translated-contacts-20261231/targetend84.md)、[G5372](research/translated-contacts-20261231/covertrace84.md)、[G5379](research/translated-contacts-20261231/flatgrowth84.md)与[G5386](research/translated-contacts-20261231/globalset84.md)。[G5401](research/translated-contacts-20261231/equalthm84.md)还要求一般水平集上传递、每个结点两支移动支撑互不相交。额外真分歧分量会在水平集上造成穿孔。继续第八十三卷 [G5301](research/branch-moments-20261231/onecenter83.md) 的多中心与一般路线，保留失败记录和各结论的依赖。
+
 ## 第八十三卷后的续研约定
 
 仅在本项目 G 盘的 `work/checkout` 和 `research/20261229-contracted-lines` 分支使用 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不重置、清理、擅自合并或动用其他项目、旧盘与迁移档案。
