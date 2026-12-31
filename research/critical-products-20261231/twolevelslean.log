@@ -1,0 +1,9 @@
+'TwoLevels.fewValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoLevels.twoCosts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoLevels.lastCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoLevels.twoRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoLevels.oddCase' does not depend on any axioms
+'TwoLevels.evenCase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoLevels.onePower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoLevels.laurentPell' depends on axioms: [propext, Quot.sound]
+'TwoLevels.shortStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
