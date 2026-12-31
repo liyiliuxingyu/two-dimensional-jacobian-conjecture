@@ -1,0 +1,6 @@
+'RotationSums.oddSum' depends on axioms: [propext]
+'RotationSums.oddModulus' depends on axioms: [propext]
+'RotationSums.degreeCoprime' depends on axioms: [propext]
+'RotationSums.chartDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RotationSums.noMultiplePoles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RotationSums.ordinaryRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
