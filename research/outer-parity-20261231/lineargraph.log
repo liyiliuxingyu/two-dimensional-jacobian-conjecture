@@ -1,0 +1,5 @@
+F6: b=0 gives zero slope; a=1/2 demands both 1/64 and 1/48
+F8: resultant degrees [11, 7] monic gcd a**2 - 5*a - 5
+F8: g=-3a-15, slope reduces to zero
+F8: independent Groebner basis [3*a + g + 15, a**2 - 5*a - 5]
+F6: W=Z^4-30Z^2-16Z=-4096*tau-81
