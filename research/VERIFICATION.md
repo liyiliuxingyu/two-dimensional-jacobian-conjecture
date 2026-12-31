@@ -1,5 +1,28 @@
 # 验证记录 · 2026-12-14
 
+## 第八十六卷的复算
+
+仓库根运行 `python -B research/separated-heights-20261231/verify.py` 与 `python -B research/separated-heights-20261231/replay86.py`。Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 和配套 Mathlib。两次退出码为零，五个精确脚本和五份 Lean 源码中的 34 条局部定理逐项吻合。依赖输出未使用证明占位。几何和一般分类尚未整体形式化。
+
+按 UTF-8、LF 计算，[整卷记录](./separated-heights-20261231/verify.log)的 SHA-256 为 `ec10952d78f1b9840c661da35f9ebdc57e8d550851c4d19c3dff5525acb96fd8`，[单卷重放](./separated-heights-20261231/replay.log)为 `570e23f1bafcdf2c5e11be3d652f2dea227802571157d7522e572923b1b4a5d4`。
+
+| 源码 | 输出 | 核对内容 |
+|---|---|---|
+| [CriticalPieces.lean](./separated-heights-20261231/CriticalPieces.lean) | [criticalpieceslean.log](./separated-heights-20261231/criticalpieceslean.log) | 分组次数与旋转稳定子，7 条 |
+| [rotations86.py](./separated-heights-20261231/rotations86.py) | [rotations.log](./separated-heights-20261231/rotations.log) | 旋转相位与低阶式 |
+| [endcoeff86.py](./separated-heights-20261231/endcoeff86.py) | [endcoeff.log](./separated-heights-20261231/endcoeff.log) | 差式的末端系数 |
+| [SmallIntersections.lean](./separated-heights-20261231/SmallIntersections.lean) | [smallintersectionslean.log](./separated-heights-20261231/smallintersectionslean.log) | 余长界与极小交数，8 条 |
+| [cubicfamilies86.py](./separated-heights-20261231/cubicfamilies86.py) | [cubicfamilies.log](./separated-heights-20261231/cubicfamilies.log) | 三次外层的系数消去和回代 |
+| [squaretrace86.py](./separated-heights-20261231/squaretrace86.py) | [squaretrace.log](./separated-heights-20261231/squaretrace.log) | 平方分解和参数恒等式 |
+| [RotatedSquares.lean](./separated-heights-20261231/RotatedSquares.lean) | [rotatedsquareslean.log](./separated-heights-20261231/rotatedsquareslean.log) | 相位比较和排除条件，8 条 |
+| [directfive86.py](./separated-heights-20261231/directfive86.py) | [directfive.log](./separated-heights-20261231/directfive.log) | 五次外层倍数三的独立消去 |
+| [EarlyTail.lean](./separated-heights-20261231/EarlyTail.lean) | [earlytaillean.log](./separated-heights-20261231/earlytaillean.log) | 平方根尾项与误差界，6 条 |
+| [ShortComplement.lean](./separated-heights-20261231/ShortComplement.lean) | [shortcomplementlean.log](./separated-heights-20261231/shortcomplementlean.log) | 互补因子与两幂检测，5 条 |
+
+[previous.expected](./separated-heights-20261231/previous.expected)是第 10 至 85 卷默认重放的预期摘要。本次单卷重放未加 `--previous`。分段实跑已核至第 80 卷，其后须以单独的退出码和输出为准。
+
+[中文论文](./separated-heights-20261231/book.pdf)由 [make_chapters.py](./separated-heights-20261231/make_chapters.py) 生成分章后以 XeLaTeX 编译。统一标题后再编译两遍，终遍无警告、缺字、空页或溢出。共 86 页、80 章，逐页核对 160 节。排版中抽查第 1、4、43、64、76、83、86 页，统一标题后再查第 1、5 页。PDF 的 SHA-256 为 `323a5f2289e1206beccd388f61977dc9ba1e8db43fa03b3f161fac9b6f609bb5`。
+
 ## 第 10–80 卷默认历史链 · 实测完成
 
 在仓库根执行 `python -B research/ramification-traces-20261230/replay80.py --previous`，进程以零退出。[实际输出](./outer-cycles-20261230/previous.log)与[下一卷所需的预期文本](./outer-cycles-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `5f88dba0190765224efadd508085a98b59424f9d1c41f83afd3805710e280fce`。另核对输出中各文件的摘要。仅计默认历史链，未另行运行可选穷举。

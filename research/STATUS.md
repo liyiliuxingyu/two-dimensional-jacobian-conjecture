@@ -1,5 +1,15 @@
 # 续研记录
 
+## 当前断点 · G5567
+
+**未解决。** 第八十六卷[分离高度与交数下界](./separated-heights-20261231/book.pdf)在 [PR #57]([PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)) 的同一独立分支上。以下几何和无界分类均按手写证明候选保存，精确脚本、Lean 核验的具体范围见[验证记录](VERIFICATION.md)。
+
+* 路线 A 复核了 [G5552](./separated-heights-20261231/onecone86.md)–[G5555](./separated-heights-20261231/exceptionals86.md) 的锥点等距、接面中心斜率和负定例外交矩阵。未发现这几处需要更改结论。相交树的来源、纽结分解和覆盖假设仍须保留。
+* 路线 B 对正幂已分开的临界像，[G5509](./separated-heights-20261231/ordinarycontact86.md) 得普通像的交数 $tf(2\delta-1)-(n-1)$。[G5566](./separated-heights-20261231/narrowresult86.md) 另证真实偶次模型 $j\ge z+2$ 时，无外侧支的非空普通分量并必须拆开非单位中心。分取的完整排除和多循环分量的不可约性仍未知。
+* 路线 C 由 [G5524](./separated-heights-20261231/leastintersection86.md)–[G5535](./separated-heights-20261231/integrallayer86.md) 得同约简比曲线相交时的交数下界及极小交数的共同子环。[G5546](./separated-heights-20261231/allquadratics86.md) 的二次差方程分类不要求预先指定图形或参数倍数。应用于不交的非固有值对时，[G5547](./separated-heights-20261231/samekeller86.md) 还需要第八十五卷的上界和额外极轴结论。
+
+下一轮优先复核 [G5546](./separated-heights-20261231/allquadratics86.md) 和 [G5566](./separated-heights-20261231/narrowresult86.md)，研究可分中心的扰动及三次投影。详见[下一轮任务](NEXT_TASK.md)。
+
 ## 第八十五卷后 · 结论和适用范围
 
 **总问题仍开放。** [G5487](./extra-meridians-20261231/nextdirection85.md)为本卷断点。[论文](./extra-meridians-20261231/book.pdf)的几何部分是手写证明候选。程序输出和局部形式化的边界见[验证记录](VERIFICATION.md)。

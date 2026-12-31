@@ -1,5 +1,17 @@
 # 命题依赖与证据边界
 
+## 第八十六卷 · 五组依赖
+
+| 结论 | 采用的输入 | 尚需保留的限制 |
+|---|---|---|
+| [G5491](./separated-heights-20261231/trichotomy86.md) 及 [G5496](./separated-heights-20261231/blocktest86.md) | G382 的闭包、G5477–G5483 的截断分层和 G5389 的标记，[G5492](./separated-heights-20261231/boundarybasis86.md) 的边界基 | 中间层只对真轴应用，片集的不连通要结合本原性 |
+| [G5502](./separated-heights-20261231/mixedrigidity86.md)、[G5509](./separated-heights-20261231/ordinarycontact86.md)、[G5511](./separated-heights-20261231/zerointersection86.md) | G468–G469 的组与部分，[G5497](./separated-heights-20261231/pieces86.md)–[G5501](./separated-heights-20261231/mixedorder86.md) 的计数，G5480 的相位乘积 | 单一临界值，有普通标记时另需 $d=b_j$ 才作交数比较。互素化还用 G5418 |
+| [G5525](./separated-heights-20261231/equalitybound86.md)、[G5528](./separated-heights-20261231/nested86.md)、[G5534](./separated-heights-20261231/commonjacobian86.md) | G1344–G1347 的全部特征指数，G5344 的余长，[G5529](./separated-heights-20261231/smallroot86.md)–[G5533](./separated-heights-20261231/commonfamily86.md) 的近似根及投影 | 两个参数本原、相同约简比、交数正。二次反射只在给定子环上 |
+| [G5546](./separated-heights-20261231/allquadratics86.md) | [G5526](./separated-heights-20261231/lowfunction86.md) 的最低次数函数，[G5536](./separated-heights-20261231/degree2test86.md)–[G5540](./separated-heights-20261231/precision86.md) 的平方分解和旋转，[G5541](./separated-heights-20261231/manyphases86.md)–[G5545](./separated-heights-20261231/modelthree86.md) 的低次消元与回代 | $m$ 奇且至少三，$X$ 非常数，差恰二次。非固有值应用另用 G5433、G5467、G5475 |
+| [G5566](./separated-heights-20261231/narrowresult86.md) | G5061–G5078 的三种尺度，G5125、G5277–G5294 的迹，[G5557](./separated-heights-20261231/earlier86.md)–[G5559](./separated-heights-20261231/firstpart86.md) 的新误差，[G5563](./separated-heights-20261231/onlypositive86.md)–[G5565](./separated-heights-20261231/threevalues86.md) 的短因子 | 真实偶次模型，$j\ge z+2$，非单位中心完整取舍时才能反证无外侧支 |
+
+[G5552](./separated-heights-20261231/onecone86.md)–[G5555](./separated-heights-20261231/exceptionals86.md) 回查 G5414–G5418、G5466 的局部推断。表中几何依赖均保留，不以 Lean 的局部检查替代。
+
 ## 第八十五卷的依赖
 
 | 结论 | 必须复核的输入 |

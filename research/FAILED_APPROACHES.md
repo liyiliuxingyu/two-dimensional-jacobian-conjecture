@@ -1,5 +1,13 @@
 # 失败方案与限制
 
+## 第八十六卷 · 需避免的推断
+
+* 只从某个固定参数倍数等于一就认定 $h_\Gamma\le0$ 会漏掉更晚分层。[G5491](./separated-heights-20261231/trichotomy86.md) 还要检查本层唯一性及最后分离的位置。
+* 不能在中间正规化表面将所有横向一次曲线都作为原平面的漏轴。[G5494](./separated-heights-20261231/unbranchedaxis86.md) 检查了使用原平面边界基的条件。
+* [G5543](./separated-heights-20261231/cubiccase86.md) 的三次外层、三倍参数初次编写回代脚本时把三次项的因子误用为 8。精确断言失败，重算改用因子 64，归一化后三次系数为 $-64/81$。只保留通过原方程回代的版本，参见 [cubicfamilies86.py](./separated-heights-20261231/cubicfamilies86.py)。
+* 保持曲线集合的二次对合未必提升到上层。[G5551](./separated-heights-20261231/limits86.md) 分别给出不能提升及提升阶数加倍的例子，不能据此直接排除 Keller 映射。
+* 用 $A$ 单独估算平方根尾项只能得到原界。[G5557](./separated-heights-20261231/earlier86.md) 需同时使用 $h$，再由 [G5558](./separated-heights-20261231/projectiontail86.md)–[G5559](./separated-heights-20261231/firstpart86.md) 分开奇偶误差。即使可以逐条写出某个中心的 Laurent 根，部分簇的扰动也不能套用整簇上界，见 [G5567](./separated-heights-20261231/opensplit86.md)。
+
 ## 第八十五卷的失败与限制
 
 * [G5448](./extra-meridians-20261231/wronggrid85.md)用有理数和代数数比较否定固定余弦网格在整个参数区间交替符号的判据。该例不是极小内根，不能据此否定实根性。[G5449](./extra-meridians-20261231/oscillator85.md)至[G5451](./extra-meridians-20261231/allnodes85.md)改用随分支点移动的网格，仅覆盖极小内根。

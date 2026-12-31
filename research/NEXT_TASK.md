@@ -1,5 +1,15 @@
 # 下一轮起点
 
+## 第八十七卷起点 · G5568
+
+在 G 盘既有 `work/checkout` 的 `research/20261229-contracted-lines` 上接续 [PR #57]([PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57))。先核实 `git status`、本地和远端提交、[已实跑的验证](VERIFICATION.md)与 `AGENTS.md`。保留未跟踪 `PAUSE.md` 和全部既有改动。历史链第 10 至 80 卷已实跑，后续先查运行中的第 81 卷及其后继。未实跑的 `previous.expected` 不可算作完成。
+
+1. **独立复核。** 检查 [G5546](./separated-heights-20261231/allquadratics86.md) 前的反向代入在 $C_m'$ 零点处如何传递重数，以及 [G5565](./separated-heights-20261231/threevalues86.md) 的约去公因数和三次式重数。再回查 [G5525](./separated-heights-20261231/equalitybound86.md) 所需的全部特征指数假设。
+2. **多中心。** 从 [G5567](./separated-heights-20261231/opensplit86.md) 取最大的 $d=\ell_\omega/5$，对 $w^k$ 逐个比较以 $w_0$ 为底的第一、第三部分。先假定所有非单位中心均属第一类，检测非空真子集的五次首根和。然后单独考察第二类五次式及三次单位根的两条普通支。
+3. **一般路线。** 从 [G5526](./separated-heights-20261231/lowfunction86.md) 与第八十五卷 G5424–G5433 研究三次投影极小交数。将 $T$ 写为 $t^3-3at+b$，分析 $X=R(T)$ 和 $Y$ 在迹零基 $t,t^2-2a$ 上的表达。区分临界曲线是有理曲线和亏格一曲线的情形。回查不使用不交对时的覆盖限制。
+
+每一步分别记清真实模型、独立多项式问题、形式验证和有限测试的边界。
+
 ## 第八十五卷后从 G5488 接续
 
 先在本项目 G 盘 `work/checkout` 核实 `research/20261229-contracted-lines`、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、最新提交及[验证记录](VERIFICATION.md)。保留暂停文件及未提交内容。历史重放依据现有进程与日志接续，不重复启动。

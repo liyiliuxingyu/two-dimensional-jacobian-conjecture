@@ -1,5 +1,15 @@
 # 研究进展
 
+## 2026-12-31 · 第八十六卷 G5488–G5567
+
+1. [G5488](./separated-heights-20261231/selection86.md)–[G5496](./separated-heights-20261231/blocktest86.md) 逐一计算分离高度，分开原漏轴与中间真轴的独立性。对正幂已能区分且位于末层的像，若单值本原则须有非光滑有限支。
+2. [G5497](./separated-heights-20261231/pieces86.md)–[G5519](./separated-heights-20261231/samplecubic86.md) 用一次临界值的局部次数等式排除组内多条真轴，列出混合组的稳定子、接触阶与交数。组内不交时导出 $R=E=2\delta$，并比较局部雅可比方程中两个法向首项。
+3. [G5520](./separated-heights-20261231/ringdegrees86.md)–[G5535](./separated-heights-20261231/integrallayer86.md) 对一般参数曲线交数下界给出半群和本原元两种论证。极小边两端的较小倍数整除较大倍数。对含次数 $q$ 的曲线，通过近似根比较公共投影。
+4. [G5536](./separated-heights-20261231/degree2test86.md)–[G5551](./separated-heights-20261231/limits86.md) 由二次差到反向平方分解，比较旋转相位的对数导数和低阶系数，得到奇次切比雪夫分类。用系数消元、因式分解和直接代回复核。记录对合提升的障碍。
+5. [G5552](./separated-heights-20261231/onecone86.md)–[G5555](./separated-heights-20261231/exceptionals86.md) 回查第八十五卷四处推断。[G5556](./separated-heights-20261231/manycenters86.md)–[G5567](./separated-heights-20261231/opensplit86.md) 改进尾项上界，去除整簇证明的互素假设和小参数列表，指出部分取簇时出现的精度损失。
+
+整卷复算通过。未更改之前各卷的证明地位，未合并 PR。
+
 ## 第八十五卷 · G5408–G5487
 
 由第八十四卷 [G5407](./translated-contacts-20261231/continue84.md) 接续，记录于[不交对与分量交数](./extra-meridians-20261231/book.pdf)。

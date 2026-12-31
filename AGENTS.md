@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第八十六卷后的续研约定
+
+项目只在 G 盘当前 `work/checkout`、分支 `research/20261229-contracted-lines` 和 [PR #57]([PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)) 续研。不要重置、清理或合并。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 和全部历史。勿操作迁移参照、旧盘或其他项目。
+
+1. 先读[状态](research/STATUS.md)、[任务](research/NEXT_TASK.md)、[验证](research/VERIFICATION.md)，核对本地提交、远端分支及未提交内容。第八十六卷至 G5567。下一编号 G5568，若有后续工作先核实再接续。
+2. 本卷根目录命令为 `python -B research/separated-heights-20261231/replay86.py`。`--previous` 会串行执行第 10 至 85 卷默认链，先查有无运行中的实例。核实真实退出码与输出再记进度。
+3. 并行保持独立复核、特殊模型和一般证明。回查 [G5546](research/separated-heights-20261231/allquadratics86.md) 的反向复合与参数本原性，沿 [G5567](research/separated-heights-20261231/opensplit86.md) 分开第一类和第二类中心，尝试三次投影下推。保留 LaTeX 中文论文、精确源码、依赖与失败记录。严禁由有限算例、局部形式化或未经独立复核的手证宣布猜想获解。
+
 ## 第八十五卷后的续研约定
 
 本项目只在 G 盘原工作区 `work/checkout`、分支 `research/20261229-contracted-lines` 和 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 续研。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`、其余改动及全部历史。避免触碰旧盘、迁移归档和其他项目，不合并。
