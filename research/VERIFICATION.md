@@ -1,5 +1,9 @@
 # 验证记录 · 2026-12-14
 
+## 第 10–77 卷默认历史链 · 实测完成
+
+在仓库根执行 `python -B research/adjacent-coefficients-20261230/replay77.py --previous`，进程以零退出。[实际输出](./sparse-root-scales-20261230/previous.log)与[下一卷所需的预期文本](./sparse-root-scales-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `ba071775353f7158a05c37d9658111fe6d770fccba9d8d62d1e74be71e7cc336`。另核对输出中各文件的摘要。仅默认历史链，未另行运行可选穷举。
+
 ## 第八十一卷的复算
 
 在仓库根用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 和配套 Mathlib，启用断言执行 `python -B research/outer-cycles-20261230/verify.py` 和 `python -B research/outer-cycles-20261230/replay81.py`。两次均以零退出。七份精确计算程序、六份 Lean 文件合计 69 条局部定理的输出逐项匹配，检查证明占位和公理依赖。几何与形式级数证明仍须复核。
