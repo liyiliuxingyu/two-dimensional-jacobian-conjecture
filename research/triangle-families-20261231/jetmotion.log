@@ -1,0 +1,15 @@
+degrees 6 4 nullity 0 det 36864
+degrees 6 4 nullity 3 det 0
+degrees 6 4 nullity 1 det 0
+degrees 6 4 nullity 0 det 7792128
+degrees 7 3 nullity 0 det 142884
+jet 1 9*u**2 6
+jet 2 -81*u**3 -54*u
+jet 3 1458*u**4 972*u**2
+jet 4 10935/2 0
+jet 5 -39366*u 0
+jet 6 118098*u**2 -157464
+normal determinant = 6 mod h^6
+h=1/10: 12 simple ratios, 12 different parameters, 6 unordered pairs
+h=0: H = (z + 1)**2*(z**2 + 1)**5
+all exact checks passed

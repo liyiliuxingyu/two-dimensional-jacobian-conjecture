@@ -1,0 +1,6 @@
+'DescendOrbit.projectIter' depends on axioms: [propext, Quot.sound]
+'DescendOrbit.commuteIter' depends on axioms: [propext, Quot.sound]
+'DescendOrbit.projectionPower' depends on axioms: [propext, Quot.sound]
+'DescendOrbit.downstairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DescendOrbit.liftMotion' does not depend on any axioms
+'DescendOrbit.noEmpty' does not depend on any axioms
