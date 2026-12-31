@@ -2,7 +2,7 @@
 
 ## 第八十六卷 · 分离高度与交数下界
 
-**二维雅可比猜想仍未解决。** 本卷 G5488–G5567 的[中文论文](research/separated-heights-20261231/book.pdf)、[主文件](research/separated-heights-20261231/book.tex)和[重放脚本](research/separated-heights-20261231/replay86.py)均已入库。见[状态](research/STATUS.md)、[任务](research/NEXT_TASK.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)及 [PR #57]([PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57))。
+**二维雅可比猜想仍未解决。** 本卷 G5488–G5567 的[中文论文](research/separated-heights-20261231/book.pdf)、[主文件](research/separated-heights-20261231/book.tex)和[重放脚本](research/separated-heights-20261231/replay86.py)均已入库。见[状态](research/STATUS.md)、[任务](research/NEXT_TASK.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)及 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。
 
 * [G5496](research/separated-heights-20261231/blocktest86.md) 从标记的交叠关系得到本原单值群对有限奇支的要求。[G5509](research/separated-heights-20261231/ordinarycontact86.md) 给出同组临界像与普通像的仿射交数，[G5511](research/separated-heights-20261231/zerointersection86.md) 推出不交时的指数限制。
 * [G5525](research/separated-heights-20261231/equalitybound86.md)–[G5534](research/separated-heights-20261231/commonjacobian86.md) 研究相同约简次数比 $p/q$ 的两条本原多项式参数曲线。若有有限交点，总交数至少为 $q$。取等限制两侧半群和公共子环。

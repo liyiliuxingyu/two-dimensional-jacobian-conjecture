@@ -2,7 +2,7 @@
 
 ## 第八十七卷起点 · G5568
 
-在 G 盘既有 `work/checkout` 的 `research/20261229-contracted-lines` 上接续 [PR #57]([PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57))。先核实 `git status`、本地和远端提交、[已实跑的验证](VERIFICATION.md)与 `AGENTS.md`。保留未跟踪 `PAUSE.md` 和全部既有改动。历史链第 10 至 80 卷已实跑，后续先查运行中的第 81 卷及其后继。未实跑的 `previous.expected` 不可算作完成。
+在 G 盘既有 `work/checkout` 的 `research/20261229-contracted-lines` 上接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。先核实 `git status`、本地和远端提交、[已实跑的验证](VERIFICATION.md)与 `AGENTS.md`。保留未跟踪 `PAUSE.md` 和全部既有改动。历史链第 10 至 80 卷已实跑，后续先查运行中的第 81 卷及其后继。未实跑的 `previous.expected` 不可算作完成。
 
 1. **独立复核。** 检查 [G5546](./separated-heights-20261231/allquadratics86.md) 前的反向代入在 $C_m'$ 零点处如何传递重数，以及 [G5565](./separated-heights-20261231/threevalues86.md) 的约去公因数和三次式重数。再回查 [G5525](./separated-heights-20261231/equalitybound86.md) 所需的全部特征指数假设。
 2. **多中心。** 从 [G5567](./separated-heights-20261231/opensplit86.md) 取最大的 $d=\ell_\omega/5$，对 $w^k$ 逐个比较以 $w_0$ 为底的第一、第三部分。先假定所有非单位中心均属第一类，检测非空真子集的五次首根和。然后单独考察第二类五次式及三次单位根的两条普通支。
