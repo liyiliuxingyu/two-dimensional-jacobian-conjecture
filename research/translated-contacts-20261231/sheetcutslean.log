@@ -1,0 +1,10 @@
+'SheetCuts.oddRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheetCuts.singleStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheetCuts.completeFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheetCuts.partialFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheetCuts.closedWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheetCuts.oddWalkImpossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheetCuts.testPotential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheetCuts.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheetCuts.forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SheetCuts.fixedSheet' does not depend on any axioms
