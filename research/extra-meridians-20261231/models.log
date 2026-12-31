@@ -1,0 +1,6 @@
+m 4 simple critical points 6 basis [1, x, x**2, y, x*y, x**2*y]
+Hessian norm -387420489/131072 critical values squared 27/65536 each 3
+both parametrizations exact and immersive
+m 5 simple critical points 8 basis [1, x, x**2, y, x*y, x**2*y, y**2, y**3]
+Hessian norm 24674901666129126396434400929720140993595123291015625 critical values squared 1660753125/4 each 4
+both parametrizations exact and immersive
