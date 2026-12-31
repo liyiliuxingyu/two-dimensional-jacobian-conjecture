@@ -1,0 +1,185 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\pdfstringdefDisableCommands{\def\mu{μ}\def\le{≤}\def\ge{≥}}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 三次环元与曲线交数},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}三次环元与曲线交数}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第九十卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}三次环元与曲线交数\par}
+\vspace{4mm}
+{\Large 从导子和相切方程到临界值判别式\hfill\small G5808--G5887\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 取复多项式本原参数 $X(u),Y(u)$，设 $m>3$，且 $3$ 不整除 $m$。在参数次数同为 $3:m$ 的比例时，若坐标环中已经有三次多项式，能否同时把两坐标的次数放大？
+
+\medskip
+\noindent\textbf{关于全部倍数的结论。}
+在 $\deg X=3d,\ \deg Y=md$ 下，本卷给出手写证明
+\[
+   \bigl(\exists\, t\in\mathbb C[X,Y],\ \deg_u t=3\bigr)
+                             \quad\Longleftrightarrow\quad d=1 .
+\]
+先研究一个降次三次式的三次取值。再从任意三次元恢复两个较低次数的参数，沿非线性参数拉回相切方程。在最接近的两个次数中，只有第二次比较余项，才能检出六个独立向量与至多五维空间之间的矛盾。
+
+\medskip
+\noindent\textbf{关于多条曲线的结论。}
+两条同次数比的曲线若仿射交数为三，则两条的倍数都是一。对同一三次式，只改变第一坐标的一次项和常数项，用临界值判别式的次数计入有限处的全部重合，得到至多三个有多项式参数的成员。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 31 日（UTC）}\par
+\smallskip
+\noindent 五份精确脚本和五份 Lean 源码核对计算与五十二条局部定理。整体几何和代数推导仍需独立复核。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　迹对偶与导子}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\JCvolumeSection{二　投影及截面复核}
+\input{part4}
+\input{part5}
+\input{part6}
+\JCvolumeSection{三　临界曲线的自由基}
+\input{part7}
+\input{part8}
+\input{part9}
+\JCvolumeSection{四　四列与一项严格余式}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\JCvolumeSection{五　三次参数的乘数}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{六　两组三次方程的差}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\JCvolumeSection{七　混合系数和退化临界线}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\JCvolumeSection{八　三次取值与三次交数}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\JCvolumeSection{九　嵌入直线及次数的比}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十　比值四及常数分量}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\JCvolumeSection{十一　五个常向量与两次比较}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\input{part48}
+\input{part49}
+\JCvolumeSection{十二　六行独立与大比值}
+\input{part50}
+\input{part51}
+\input{part52}
+\input{part53}
+\JCvolumeSection{十三　常数系数和重根下界}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\JCvolumeSection{十四　坐标环定理}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十五　三次交数与秩核验}
+\input{part60}
+\input{part61}
+\input{part62}
+\JCvolumeSection{十六　近似根的形式复核}
+\input{part63}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\input{part68}
+\input{part69}
+\JCvolumeSection{十七　斜率判别式的有限与无穷贡献}
+\input{part70}
+\input{part71}
+\input{part72}
+\input{part73}
+\JCvolumeSection{十八　成员数与相交图}
+\input{part74}
+\input{part75}
+\input{part76}
+\JCvolumeSection{十九　范数和固定模型复算}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{按结论回读}
+G5808 至 G5811 从迹配对重建导子。G5815 至 G5822 在临界曲线上计算四行子式，G5823 至 G5827 利用三次参数本身的分歧。G5830 的对称差商带来两条排除二倍数的证明，合并结论在 G5839。
+
+\section*{从一个三次元到全部参数}
+G5843 的嵌入和 G5844 的非整倍数余项是这一段的输入。G5852 至 G5859 使用同一五列空间的全部消去行。G5860 还给出大比值的另一条路径。常数系数由 G5862 至 G5866 分开处理。坐标环结论见 G5867，近似根和嵌入输入另在 G5871 至 G5877 复核。
+
+\section*{三次交数图}
+G5880 把截距差的阶数换为横坐标差的阶数。G5881 的总量计入了临界曲线的奇异点。成员数上界与斜率筛选分别在 G5882 至 G5883 和 G5885 至 G5886。G5884 排除一条三顶点路径还需不交对的分类输入。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行 \texttt{research/cubic-minors-20261231/replay90.py}。加 \texttt{--previous} 可先运行第 10 至 89 卷默认链。实际进度见 \texttt{research/VERIFICATION.md}。生成分章后用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}
