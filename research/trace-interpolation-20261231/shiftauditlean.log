@@ -1,0 +1,8 @@
+'ShiftAudit.earlyRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftAudit.errorCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftAudit.fourthPolynomial' depends on axioms: [propext, Quot.sound]
+'ShiftAudit.normalizedExponent' depends on axioms: [propext, Quot.sound]
+'ShiftAudit.earlyRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftAudit.lowCases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftAudit.wideStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftAudit.shortComplement' depends on axioms: [propext, Classical.choice, Quot.sound]
