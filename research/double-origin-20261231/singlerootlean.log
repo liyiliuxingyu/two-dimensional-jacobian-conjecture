@@ -1,0 +1,4 @@
+'SingleRoot.onlyRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleRoot.uniqueNonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleRoot.noLinearTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleRoot.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
