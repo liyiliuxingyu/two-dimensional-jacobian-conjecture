@@ -1,0 +1,180 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 不交曲线与覆盖的连通性},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}不交曲线与覆盖的连通性}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第八十四卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}不交曲线与覆盖的连通性\par}
+\vspace{4mm}
+{\Large 从极曲线的长度到消失圈上的余片\hfill\small G5328--G5407\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 平面上两条有多项式参数的曲线若不相交，它们的奇点和围绕它们的有限覆盖会受到哪些限制？本卷从一般曲线的投影与平移开始，接着研究两条曲线没有公共点时的几何，最后将它用于原平面和任意中间层。
+
+\medskip
+\noindent\textbf{为什么要数每一张余片。}
+两条不交的曲线同属一个多项式的不同水平集。极曲线上的两次计数迫使它们只含普通结点，且结点数相等。两组消失圈在一般纤维上的几何相交图为树。当一般纤维上的覆盖连通、结点两支的经线支撑互不相交时，沿每个圈追踪余片，得到次数 $M$ 与两色移动片数 $s_0,s_1$ 的必要条件
+\[
+                    s_0=s_1=M/2
+\]
+（至少一色有分歧）。Keller 映射的中间层却有 $s_0+s_1\le M-1$。这给出真分歧像连通性的手证。
+
+\medskip
+\noindent\textbf{等号会出现在哪里。}
+放弃开平面来源，等号迫使每条曲线恰有一个结点。本卷给出一族次数 $4k$ 的显式有限覆盖，并通过四组片的单值表讨论唯一性。删去分歧轴后出现非恒定可逆函数，不能由开平面支配并使复合处处局部可逆。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 31 日（UTC）}\par
+\smallskip
+\noindent 四个精确脚本和七份 Lean 源码中的 68 条局部定理供复算。覆盖分类和几何推导仍须独立审查。本卷没有解决二维雅可比猜想。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　同像参数和第一投影}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\JCvolumeSection{二　竖直平移的共同分歧}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\JCvolumeSection{三　极曲线上的临界长度}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\input{part20}
+\JCvolumeSection{四　像分量的相交与次数}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\JCvolumeSection{五　有限底值的无穷截面}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\JCvolumeSection{六　消失圈两侧的标记}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{七　无穷绕缆与链接数}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\JCvolumeSection{八　字长和几何交数}
+\input{part46}
+\input{part47}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\JCvolumeSection{九　从单片到余片集}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十　中间覆盖及真分歧像}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\JCvolumeSection{十一　半数支撑的四组片}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\input{part68}
+\JCvolumeSection{十二　三次曲线和有限覆盖分类}
+\input{part69}
+\input{part70}
+\input{part71}
+\input{part72}
+\input{part73}
+\JCvolumeSection{十三　交叉检验与适用范围}
+\input{part74}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{按结论回读}
+G5328 至 G5340 讨论第一投影、同像参数和平移。G5341 至 G5349 从极曲线推出两条不交曲线的结点条件。G5353、G5361、G5364、G5365 给出带截面的紧化和两组消失圈。G5368 至 G5380 用纽结补空间的两种不变量限制几何交图。G5384 至 G5391 专门比较每一张余片并应用于中间覆盖。
+
+G5392 至 G5396 在两边刚好覆盖全部片时确定四组片的表，G5397 至 G5401 核对唯一的底曲线对及相应的有限曲面。G5405 给出不经欧拉积分的排除。G5406 说明连通性与正欧拉数之间缺少的假设。
+
+\section*{依赖与复核}
+原边界见 G92、G333 和 G380。树形步骤还可与第四卷 G19、G20 及其独立复核对照。该步骤不要求上层有多少轴。G5354 至 G5359 的上层无穷端计数使用更强假设，在 G5391 中不必采用。
+
+\section*{形式化边界}
+\raggedright
+\texttt{SheetCuts.lean} 和 \texttt{ResidualSheets.lean} 检验有限片集。\texttt{IntersectionTree.lean} 检验交图二次型和递推。\texttt{FourBlocks.lean} 与 \texttt{CubicCover.lean} 检验局部换序及代数恒等式。复曲面的紧化、消失圈的几何位置及覆盖分类仍是手证。
+
+\section*{独立复算}
+\raggedright
+在仓库根用 \texttt{python -B} 运行 \texttt{research/translated-contacts-20261231/replay84.py}，加 \texttt{--previous} 可先实跑第 10 至 83 卷默认链。验证范围以 \texttt{research/VERIFICATION.md} 为准。运行本卷 \texttt{make\_chapters.py} 后在卷内用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

@@ -22,4 +22,4 @@ $$
  M_p&=\sum_{p_u=p}m_u,\qquad A(x)=\sum_{f_i(u)=x} A_u .
  \end{aligned}
 $$
-最后一行遍历所有曲线。第一行用曲线分歧公式，扣去无穷贡献 $n_i-h_i$。取 $N=\sum_i n_i,\ P=\sum_i P_i$。单条多项式参数时 $g_i=0,h_i=1$，与 [G5108](../outer-cycles-20261230/tangentsetup81.md) 相同。目标是从两次分歧计数独立检验 [G5115](../outer-cycles-20261230/unionheight81.md)，再解除单个无穷点和无平移关系的限制。
+最后一行遍历所有曲线。第一行用曲线分歧公式，扣去无穷贡献 $n_i-h_i$。把第一坐标的总次数记作 $N=\sum_i n_i$，另记 $P=\sum_i P_i$。单条多项式参数时 $g_i=0,h_i=1$，与 [G5108](../outer-cycles-20261230/tangentsetup81.md) 相同。目标是从两次分歧计数独立检验 [G5115](../outer-cycles-20261230/unionheight81.md)，再解除单个无穷点和无平移关系的限制。
