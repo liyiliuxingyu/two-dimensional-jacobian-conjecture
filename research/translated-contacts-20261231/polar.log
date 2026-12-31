@@ -1,0 +1,10 @@
+degree 3 half factors x + 1 x - 1
+degree 5 half factors x**2 + x - 1 x**2 - x - 1
+degree 9 half factors x**4 + x**3 - 3*x**2 - 2*x + 1 x**4 - x**3 - 3*x**2 + 2*x + 1
+odd degrees 3..81, pairs 40, total simple critical points 1640
+cusp 3 5 polar multiplicity 2 global 8
+cusp 4 7 polar multiplicity 3 global 18
+cusp 5 8 polar multiplicity 4 global 28
+cusp 7 11 polar multiplicity 6 global 60
+several ends, resultant 27*c**2 - 4*c*x**3 - 18*c*x - x**2 - 4 lengths 2 3 critical 0
+polar comparisons passed
