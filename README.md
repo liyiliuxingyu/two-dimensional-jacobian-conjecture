@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第九十卷 · 三次环元与曲线交数
+
+**二维雅可比猜想仍未解决。** [中文论文](research/cubic-minors-20261231/book.pdf) · [ctexbook 源码](research/cubic-minors-20261231/book.tex) · [证明依赖](research/PROOF_DEPENDENCIES.md) · [验证记录](research/VERIFICATION.md) · [续研入口](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+- **坐标环中的三次多项式。** 对复本原多项式参数 $X(u),Y(u)$，设 $\deg X=3d,\ \deg Y=md$，$m>3,\ 3\nmid m$。[G5867](research/cubic-minors-20261231/semigroupthree90.md) 给出手写证明，$\mathbb C[X,Y]$ 中有关于 $u$ 的三次多项式当且仅当 $d=1$。[G5871](research/cubic-minors-20261231/formalcenters90.md) 至 [G5877](research/cubic-minors-20261231/baseverify90.md) 重新核对近似根和嵌入条件。
+- **任意降次三次式。** [G5839](research/cubic-minors-20261231/generaldegree90.md) 对 $\deg Q=m,\ 3\deg P<2m$ 的 $Y^3-3P(X)Y-Q(X)$ 证明，若参数上恰为三次且 $X$ 非常数，则它是 $X$ 的一次式。允许 $P$ 退化。
+- **多条曲线。** [G5868](research/cubic-minors-20261231/threeedge90.md) 处理交数恰为三的全部倍数。[G5882](research/cubic-minors-20261231/threecurves90.md) 和 [G5883](research/cubic-minors-20261231/zeropencil90.md) 给出一个二参数族内至多三条有多项式参数的曲线。[G5884](research/cubic-minors-20261231/smallcliques90.md) 的 $(3,4)$ 三角形达到这个上界。尚无证据表明它能来自一个 Keller 映射。
+
+五份脚本和五份 Lean 源码共 52 条局部定理有独立重放记录。[G5887](research/cubic-minors-20261231/scope90.md) 说明适用范围。
+
 ## 第八十九卷 · 共轭插值与中间覆盖
 
 **二维雅可比猜想仍未解决。** [中文论文](research/trace-interpolation-20261231/book.pdf) · [ctexbook 源码](research/trace-interpolation-20261231/book.tex) · [依赖](research/PROOF_DEPENDENCIES.md) · [验证](research/VERIFICATION.md) · [接续入口](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)

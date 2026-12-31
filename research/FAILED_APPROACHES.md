@@ -1,5 +1,13 @@
 # 失败方案与限制
 
+## 第九十卷修正和否定结果
+
+- [G5811](./cubic-minors-20261231/lengthcheck90.md) 的例子表明临界商中的平方整除会丢信息，不能倒推出归一化环上完整的整除。
+- [G5852](./cubic-minors-20261231/fivevectors90.md) 至 [G5854](./cubic-minors-20261231/constantrow90.md) 不能预设某个消去五列的行在常数列非零。[特化记录](./cubic-minors-20261231/sixrows.log) 有三个例外。改为假定存在这样的行并推导矛盾，再让所有消去行作用于同一向量。
+- [G5856](./cubic-minors-20261231/firstloss90.md) 和 [G5857](./cubic-minors-20261231/secondloss90.md) 中的系数还依赖参数，不能逐项当作常数。两次比较由严格有序的次数及余项界保证。
+- [G5870](./cubic-minors-20261231/derivativechecks90.md) 区分临界截面与两偏导商的长度。混用会错误减少可用行或条件数。
+- [G5884](./cubic-minors-20261231/smallcliques90.md) 否定仅凭次数比和交数就排除三角形的想法。任何更强排除需要引入其他假设。
+
 ## 第八十九卷排除的捷径
 
 - **忽略拆开中心。** [G5729](./trace-interpolation-20261231/allnoise89.md) 中五个根分开后可逐个选，不能一概当作五个一起的迹。[G5730](./trace-interpolation-20261231/latemark89.md) 的较迟扰动还需单列一次偶部。

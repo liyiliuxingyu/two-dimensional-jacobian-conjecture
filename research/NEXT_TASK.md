@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 第九十一卷起点 · G5888
+
+先核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 的 `research/20261229-contracted-lines`、本地 HEAD 和保留的 `PAUSE.md`。读取 [G5887](./cubic-minors-20261231/scope90.md) 及 [验证](VERIFICATION.md)。若后续已有可复核成果，从较新处接续。没有一般证明或反例。
+
+1. 独立重算 [G5884](./cubic-minors-20261231/smallcliques90.md) 的三个参数，核对曲线方程、奇点和交点。由 [G5697](./outer-parity-20261231/degreeonegraphs88.md) 的参数或重新推导的中心式，分类 $m=4$ 的全部取等解，注意不能无条件除以系数。向 $m=5$ 及更大次数推进。
+2. 用自由基直接重算 [G5852](./cubic-minors-20261231/fivevectors90.md) 至 [G5859](./cubic-minors-20261231/sixindependent90.md)，复核 [G5877](./cubic-minors-20261231/baseverify90.md) 的环生成和 [G5880](./cubic-minors-20261231/localpairs90.md) 的局部长度。检查三分量的分歧、无穷远及单值条件。
+3. 从 [G5845](./cubic-minors-20261231/pullbackpolar90.md)、[G5870](./cubic-minors-20261231/derivativechecks90.md) 推出高次适用的整除和原始权界。寻找对所有次数统一的限制。低次结论不得代替 Keller 条件。
+4. 避免重复启动历史重放。保存推导、反向检验、源码、输出和中文论文。同步九个入口，沿用现有分支及 PR，保留历史。
+
 ## 第九十卷起点 · G5808
 
 只在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 续做 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。先核对 HEAD、[验证](VERIFICATION.md)、[G5807](./trace-interpolation-20261231/scope89.md) 以及后续提交。保留未跟踪暂停文件和已有改动。先查第 10 至 88 卷递归进程和输出，已成功时对照 [previous.expected](./trace-interpolation-20261231/previous.expected) 再记实跑，不重复启动。

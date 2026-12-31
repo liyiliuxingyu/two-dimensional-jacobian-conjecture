@@ -1,5 +1,12 @@
 # 未决问题
 
+## 从三次环元到一般情形
+
+- **已有手证。** [G5867](./cubic-minors-20261231/semigroupthree90.md) 回答低次数约简为三时的环元问题。[G5868](./cubic-minors-20261231/threeedge90.md) 处理交数三的图，[G5882](./cubic-minors-20261231/threecurves90.md)、[G5883](./cubic-minors-20261231/zeropencil90.md) 给出三顶点界。[G5884](./cubic-minors-20261231/smallcliques90.md) 有实际取等的曲线。仍需独立复核导子、近似根和线性投影等输入。
+- **取等和几何限制。** 对 $m=4,5$ 分类三角形的全部解。平移 $X$ 使 $Q$ 的次高项消失，保持三个成员处于同一坐标系，处理降次及恒等消失的情形。研究归一化、交点切型和局部单值能否与非固有值集的分歧数据相容。
+- **更高约简次数。** 对 $q>3$，[G5877](./cubic-minors-20261231/baseverify90.md) 后能否仍从临界代数上的整除得到矛盾？先算高次的分歧乘数、自由基和常数投影，分开 $e=1$ 与 $e>1$。[G5870](./cubic-minors-20261231/derivativechecks90.md) 提醒两个商环不同。
+- **一般情形。** 未证明每个潜在反例都含有低交数对，未排除单分量、其他次数比及高次数伴随情形。需要只依赖 Keller 条件的全局输入。
+
 ## 第八十九卷后的问题
 
 **当前范围内已处理。** [G5793](./trace-interpolation-20261231/sharpclassification89.md) 分类 [G5716](./outer-parity-20261231/positivebound88.md) 两个固定方程的最小正值参数，[G5756](./trace-interpolation-20261231/auditresult89.md) 在模型输入下复核 [G5680](./outer-parity-20261231/evenresult88.md)。后续更新须保留 [G5794](./trace-interpolation-20261231/polarreview89.md) 的共同依赖。

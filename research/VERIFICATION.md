@@ -1,5 +1,26 @@
 # 验证记录 · 2026-12-14
 
+## 第九十卷实跑与复核范围
+
+仓库根目录运行 `python -B research/cubic-minors-20261231/verify.py` 及 `python -B research/cubic-minors-20261231/replay90.py` 均退出零。Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 和对应 Mathlib。五份 Python 和五份 Lean，52 条局部定理，逐份比较输出并检查占位和所用公理。按 UTF-8 和 LF 计算，[整卷验证](./cubic-minors-20261231/verify.log) 的 SHA-256 为 `9f5b5a381d6c2be4e4473352c9dad5a3d66f9973a33af7eea169827f5a6340cc`，[重放](./cubic-minors-20261231/replay.log) 为 `81b82b7dc5b10c4e7e1033bd3c071c176021c825841d09deaf000d8da26d313c`。
+
+| 源码 | 输出 | 核验内容 |
+|---|---|---|
+| [fourdet90.py](./cubic-minors-20261231/fourdet90.py) | [fourdet.log](./cubic-minors-20261231/fourdet.log) | 自由模及四行子式 |
+| [CriticalMinors.lean](./cubic-minors-20261231/CriticalMinors.lean) | [criticalminorslean.log](./cubic-minors-20261231/criticalminorslean.log) | 幂次、子式和区间，10 条 |
+| [opposite90.py](./cubic-minors-20261231/opposite90.py) | [opposite.log](./cubic-minors-20261231/opposite.log) | 异纤维混合系数与矩 |
+| [OppositeFibers.lean](./cubic-minors-20261231/OppositeFibers.lean) | [oppositefiberslean.log](./cubic-minors-20261231/oppositefiberslean.log) | 极化和相位整除，11 条 |
+| [sixrows90.py](./cubic-minors-20261231/sixrows90.py) | [sixrows.log](./cubic-minors-20261231/sixrows.log) | 175 组标准基及秩，含三个常数列例外 |
+| [VectorSeparation.lean](./cubic-minors-20261231/VectorSeparation.lean) | [vectorseparationlean.log](./cubic-minors-20261231/vectorseparationlean.log) | 次数次序与线性消去，13 条 |
+| [shortgcd90.py](./cubic-minors-20261231/shortgcd90.py) | [shortgcd.log](./cubic-minors-20261231/shortgcd.log) | 导数与公因式界 |
+| [ShortDerivative.lean](./cubic-minors-20261231/ShortDerivative.lean) | [shortderivativelean.log](./cubic-minors-20261231/shortderivativelean.log) | 短乘子的次数和整除，9 条 |
+| [dualcurve90.py](./cubic-minors-20261231/dualcurve90.py) | [dualcurve.log](./cubic-minors-20261231/dualcurve.log) | 两个特殊族的临界值及退化筛选 |
+| [DualBudget.lean](./cubic-minors-20261231/DualBudget.lean) | [dualbudgetlean.log](./cubic-minors-20261231/dualbudgetlean.log) | 判别式、亏格与总额，9 条 |
+
+[章节生成](./cubic-minors-20261231/make_chapters.py) 和 [ctexbook](./cubic-minors-20261231/book.tex) 经 XeLaTeX 编成[中文论文](./cubic-minors-20261231/book.pdf)，最终 86 页，80 章、160 小节，无缺字、空白页、溢出或最终警告。抽查第 1、4、41、44、82、86 页。PDF SHA-256 为 `50505d61034a035c93d315b29fe68a440bfd9d69527acee0331d5d89224c47da`。
+
+[G5884](./cubic-minors-20261231/smallcliques90.md) 的取等参数已写入论文，尚需另以专门脚本核对全部交点。局部 Lean 结果未覆盖几何分类。第 10 至 81 卷的历史递归通过，第 10 至 88 卷的实跑继续单列。[上一卷摘要](./cubic-minors-20261231/previous.expected) 是预期值。含第 89 卷的重放需要 python-flint。
+
 ## 第八十九卷实跑与复核范围
 
 根目录运行 `python -B research/trace-interpolation-20261231/verify.py` 和 `python -B research/trace-interpolation-20261231/replay89.py` 均退出零。环境为 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 和对应 Mathlib。八份精确脚本、五个 Lean 文件共 43 条局部定理，输出逐字一致。核对占位、定理名及每条公理依赖。按 UTF-8 和 LF 计算，[整卷验证](./trace-interpolation-20261231/verify.log) SHA-256 为 `b8beaf81b828738bf77462807677e4fedb2f94444e74aab0185af36c8079453d`，[重放](./trace-interpolation-20261231/replay.log) 为 `7d67d70da4babb34b426847b4b07dd3d476b49dc67fa4988fe8c4d6c0bc55c33`。

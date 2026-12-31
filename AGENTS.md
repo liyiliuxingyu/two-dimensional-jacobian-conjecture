@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第九十卷后的续研约定
+
+仅在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 及用户全部改动。不重置、不清理、不合并，不操作旧盘、迁移档案或其他项目。
+
+1. 先核对 HEAD、[状态](research/STATUS.md)、[验证](research/VERIFICATION.md)、[下一步](research/NEXT_TASK.md)。已至 [G5887](research/cubic-minors-20261231/scope90.md)。第九十一卷起号 G5888，若已有更新则从较新可复核提交继续。
+2. 根目录运行 `python -B research/cubic-minors-20261231/replay90.py`，加 `--previous` 才运行之前的递归链。先查历史任务的退出码、进程和日志，避免重复启动。第八十九卷及含它的递归需要 python-flint。
+3. 回到 [G5843](research/cubic-minors-20261231/embeddedbase90.md) 的非线性底参数，独立检查 [G5852](research/cubic-minors-20261231/fivevectors90.md) 至 [G5859](research/cubic-minors-20261231/sixindependent90.md) 的同一五列空间及两次变化。复算 [G5884](research/cubic-minors-20261231/smallcliques90.md) 的三角形，研究多分量的拓扑限制和更高约简次数。保存中文 ctexbook、源文件、核验输出、失败路线和后续断点。区别手证、精确计算和 Lean 的覆盖面。严禁占位、未证公理或以局部结论代替一般证明。
+
 ## 第八十九卷后的续研约定
 
 仅在本项目 G 盘 `work/checkout`、`research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留用户未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 和全部已有改动。不清理、不重置、不合并，不操作旧盘或其他项目。

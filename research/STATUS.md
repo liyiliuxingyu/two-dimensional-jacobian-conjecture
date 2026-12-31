@@ -1,5 +1,20 @@
 # 续研记录
 
+## 第九十卷 · G5808–5887
+
+**尚无一般证明或反例。** [中文论文](./cubic-minors-20261231/book.pdf) · [范围](./cubic-minors-20261231/scope90.md) · [依赖](PROOF_DEPENDENCIES.md) · [下一步](NEXT_TASK.md)
+
+| 结论 | 适用条件和状态 |
+|---|---|
+| 迹对偶精确给出导子 | [G5810](./cubic-minors-20261231/conductor90.md) 从两组幂基直接证明，[G5811](./cubic-minors-20261231/lengthcheck90.md) 给出整除逆命题的反例。 |
+| 临界曲线上 $R(T)-x$ 至多两个简单零点迫使 $\deg R\le6$ | [G5822](./cubic-minors-20261231/sixbound90.md) 要求 $P$ 非常数、无重根，且 $3\deg P<2m$。不要求次数为奇数。 |
+| 三次取值时只可能有一次图 | [G5839](./cubic-minors-20261231/generaldegree90.md) 保留 $m>3,\ 3\nmid m$，允许 $P$ 有重根或退化成常数。 |
+| 约简低次数为三时的坐标环定理 | [G5867](./cubic-minors-20261231/semigroupthree90.md) 的手证适用于任意倍数，使用 [G5876](./cubic-minors-20261231/leastdegree90.md)、[G5877](./cubic-minors-20261231/baseverify90.md) 的本原性和近似根输入。 |
+| 交数三图的非孤立顶点均为倍数一，每个连通分支至多三个顶点 | [G5868](./cubic-minors-20261231/threeedge90.md)、[G5882](./cubic-minors-20261231/threecurves90.md)、[G5883](./cubic-minors-20261231/zeropencil90.md)。[G5884](./cubic-minors-20261231/smallcliques90.md) 进一步排除三顶点路径时用到 [G5433](./extra-meridians-20261231/classification85.md) 的不交对分类。 |
+| 三角形的实现 | [G5884](./cubic-minors-20261231/smallcliques90.md) 给出实际参数，只实现平面曲线的相交关系。 |
+
+本卷手证与精确复算分别记录。形式化限于局部代数和次数检查，未形式化整套分类。
+
 ## 第八十九卷 · G5728–5807
 
 **未获一般证明或反例。** [中文论文](./trace-interpolation-20261231/book.pdf) · [范围说明](./trace-interpolation-20261231/scope89.md) · [验证](VERIFICATION.md) · [待办](NEXT_TASK.md)

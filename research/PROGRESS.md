@@ -1,5 +1,13 @@
 # 研究进展
 
+## 第九十卷进展 · 2026 年 12 月 31 日（UTC）
+
+1. [G5808](./cubic-minors-20261231/tracedual90.md) 至 [G5813](./cubic-minors-20261231/adicbound90.md) 用迹对偶和有限余项复核上一卷的整除与投影。[G5814](./cubic-minors-20261231/weightedsections90.md) 逐点保留原边界给各截面的重量。
+2. [G5815](./cubic-minors-20261231/cubicsetting90.md) 至 [G5822](./cubic-minors-20261231/sixbound90.md) 将一点、两点的无穷展开统一到自由基。[G5823](./cubic-minors-20261231/parameterentry90.md) 至 [G5827](./cubic-minors-20261231/twomultiples90.md) 在真实三次参数下缩小乘数。[G5830](./cubic-minors-20261231/symmetricdifference90.md) 将对称差商限制为单项式。[G5832](./cubic-minors-20261231/offdiagonal90.md) 和 [G5834](./cubic-minors-20261231/residuesum90.md) 分别以两个相位、三次代数混合系数排除二倍数。退化系数一并处理到 [G5839](./cubic-minors-20261231/generaldegree90.md)。
+3. [G5843](./cubic-minors-20261231/embeddedbase90.md) 引入生成整条参数线的两个坐标。四行子式处理比值四，更大的比值也可用 [G5860](./cubic-minors-20261231/directlarger90.md)。比值二时，[G5854](./cubic-minors-20261231/constantrow90.md) 至 [G5859](./cubic-minors-20261231/sixindependent90.md) 迫使六个独立向量都在至多五维空间。常数系数用精确复合或 [G5866](./cubic-minors-20261231/cubicgap90.md) 的重根上界。合并见 [G5867](./cubic-minors-20261231/semigroupthree90.md)。
+4. [G5871](./cubic-minors-20261231/formalcenters90.md) 至 [G5877](./cubic-minors-20261231/baseverify90.md) 用部分分式直接检查负特征指数。[G5878](./cubic-minors-20261231/pencil90.md) 至 [G5886](./cubic-minors-20261231/exactslopes90.md) 以判别式和临界曲线范数计数，给出三角形实例，并对两个特殊模型重新筛选斜率和截距。
+5. 在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 保存 [论文](./cubic-minors-20261231/book.pdf)、[整体验证](./cubic-minors-20261231/verify.log) 与 [整卷重放](./cubic-minors-20261231/replay.log)。历史链按 [实跑记录](VERIFICATION.md) 单列。
+
 ## 第八十九卷进展 · 2026 年 12 月 31 日（UTC）
 
 1. **审查。** [G5728](./trace-interpolation-20261231/auditentry89.md) 至 [G5730](./trace-interpolation-20261231/latemark89.md) 将迟出现的中心与早出现且可拆开的中心分别计阶。[G5752](./trace-interpolation-20261231/invertresponse89.md) 固定第一坐标后得到非零恢复系数，[G5756](./trace-interpolation-20261231/auditresult89.md) 汇总对 [G5680](./outer-parity-20261231/evenresult88.md) 的复核。
