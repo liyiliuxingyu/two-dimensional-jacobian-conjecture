@@ -4,9 +4,11 @@
 
 取本原多项式曲线，次数 $(3d,md)$，$m>3,\ 3\nmid m,\ d>1$。只假设其坐标环中有次数三的 $t=t(u)$，不要求已有一条互素次数的伴随曲线。由 [G5684](../outer-parity-20261231/shortestfunction88.md)、[G5529](../separated-heights-20261231/smallroot86.md) 和 [G5530](../separated-heights-20261231/baseplane86.md)，$3\nmid d$，且有
 $$
-        X=R(t),\quad K(X,Y)=S(t),\qquad
-        \mathbb C[R,S]=\mathbb C[t],\qquad
+   \begin{gathered}
+       X=R(t),\quad K(X,Y)=S(t),\qquad
+        \mathbb C[R,S]=\mathbb C[t],\\
         \deg R=d,\quad \deg S=e,\quad e\mid d,\quad e<d .
+   \end{gathered}
 $$
 这里 $K$ 的最高权部同 G5841。对 $Y$ 作同一平移并调常数因子，取
 $$
