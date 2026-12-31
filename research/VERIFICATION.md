@@ -1,5 +1,9 @@
 # 验证记录 · 2026-12-14
 
+## 第 10–79 卷默认历史链 · 实测完成
+
+在仓库根执行 `python -B research/shift-relations-20261230/replay79.py --previous`，进程以零退出。[实际输出](./ramification-traces-20261230/previous.log)与[下一卷所需的预期文本](./ramification-traces-20261230/previous.expected)按 UTF-8 和 LF 完全一致，SHA-256 为 `9cdcf51890347bbdcc2d8e5871043cc806bc271826b8ba8a8de4052eeee7df31`。另核对输出中各文件的摘要。本次只计默认历史链，未另行运行可选穷举。
+
 ## 第八十三卷的复算
 
 在仓库根启用断言，沿用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 与配套 Mathlib。执行 `python -B research/branch-moments-20261231/verify.py` 与 `python -B research/branch-moments-20261231/replay83.py`，均以零退出。七份精确程序和七份 Lean 文件的 81 条局部定理输出匹配。脚本检查占位与公理清单，未机器化整个几何推导。
