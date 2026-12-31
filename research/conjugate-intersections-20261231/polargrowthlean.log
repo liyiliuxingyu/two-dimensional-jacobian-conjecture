@@ -1,0 +1,7 @@
+'PolarGrowth.twoFibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarGrowth.degreeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarGrowth.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarGrowth.negativeSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarGrowth.rankOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarGrowth.squareLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarGrowth.equalOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
