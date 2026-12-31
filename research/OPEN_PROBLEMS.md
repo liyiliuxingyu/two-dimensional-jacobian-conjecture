@@ -1,5 +1,11 @@
 # 未决问题
 
+## 第一百卷之后的未解问题
+
+1. 对 [G6686](./vertical-centers-20261231/intrinsicproblem100.md) 的二次式 $z=A(T)+C(T)(w-\beta)^2$，若 $A$ 非常数，能否只由面积、最高系数整性和极点限制推出 [G6571](./double-origin-20261231/higher99.md) 的双图结构？若 $A$ 常数，重数二的纤维可能没有平面图。
+2. [G6658](./vertical-centers-20261231/nobad100.md) 的可行次数判据给定旧纤维表。哪些表能与非固有值集、所有真分歧曲线和全部匹配分量相容？
+3. 如何在 $L/K$ 本原时继续提高全轴真分歧的限制？[G6685](./vertical-centers-20261231/nofields100.md) 不能向下代入 $I=K$。尝试 [G6451](./conjugate-intersections-20261231/sumrow98.md) 的共轭交数及 [G365](./orbits-20261220/separate21.md) 的边界数据。
+
 ## 第九十九卷之后的未解问题
 
 1. [G6579](./double-origin-20261231/eliminated99.md) 的 $\beta(X)$ 只知可能在 $X=0$ 有极点。若 $z,Z,u$ 都是原平面多项式，哪些 $a,\beta$ 能出现？若只有 $z$ 保证正则，是否可由 $X=0$ 的限制得到新的无分歧补轴和更小极阶？

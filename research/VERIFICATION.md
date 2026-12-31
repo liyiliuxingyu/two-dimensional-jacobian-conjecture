@@ -1,5 +1,24 @@
 # 验证记录 · 2026-12-14
 
+## 第一百卷的重放与核验范围
+
+仓库根执行 `python -B research/vertical-centers-20261231/verify.py` 与 `python -B research/vertical-centers-20261231/replay100.py` 都退出零。环境为 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及配套 Mathlib。[验证脚本](./vertical-centers-20261231/verify.py)逐份核对输出，四份 Lean 文件共 25 条局部定理，未覆盖全部几何推导。
+
+| 源文件 | 记录 | 核对范围 |
+| --- | --- | --- |
+| [VerticalCenter.lean](./vertical-centers-20261231/VerticalCenter.lean) | [verticalcenterlean.log](./vertical-centers-20261231/verticalcenterlean.log) | 中心参数、重数与旋转，9 条 |
+| [centers100.py](./vertical-centers-20261231/centers100.py) | [centers.log](./vertical-centers-20261231/centers.log) | 30 个多项式和 7140 组旋转 |
+| [AxisSplitting.lean](./vertical-centers-20261231/AxisSplitting.lean) | [axissplittinglean.log](./vertical-centers-20261231/axissplittinglean.log) | 分裂与商点算术，4 条 |
+| [splitting100.py](./vertical-centers-20261231/splitting100.py) | [splitting.log](./vertical-centers-20261231/splitting.log) | 28440 组轨道与 227520 次复合 |
+| [degrees100.py](./vertical-centers-20261231/degrees100.py) | [degrees.log](./vertical-centers-20261231/degrees.log) | 分拆表交叉核对至次数 72 |
+| [Passports.lean](./vertical-centers-20261231/Passports.lean) | [passportslean.log](./vertical-centers-20261231/passportslean.log) | 次数表的局部算术，6 条 |
+| [shear100.py](./vertical-centers-20261231/shear100.py) | [shear.log](./vertical-centers-20261231/shear.log) | 672 组 Laurent 计算 |
+| [ScalingLaw.lean](./vertical-centers-20261231/ScalingLaw.lean) | [scalinglawlean.log](./vertical-centers-20261231/scalinglawlean.log) | 缩放方程的代数步骤，6 条 |
+
+以 UTF-8、LF 计，[验证日志](./vertical-centers-20261231/verify.log) SHA-256 为 `ad16d7b330f9927f78d60988f81e6ab19a86fa5d5c859bf01ce37c267bdf0495`，[重放日志](./vertical-centers-20261231/replay.log)为 `a5506959512ca476c1f20bc904f54c956045e4254d6783dafb436dfc220fc662`。[分章脚本](./vertical-centers-20261231/make_chapters.py)和 [ctexbook 源](./vertical-centers-20261231/book.tex)经 XeLaTeX 三遍生成 [86 页论文](./vertical-centers-20261231/book.pdf)，SHA-256 为 `bb955ea98b84a75efa70fbee6fd0b021326597be2545cc1fddf68812c000e7c2`。检出 160 个小节编号，末遍未报溢出或缺字，抽查第 1、4、10、25、35、65、85、86 页。
+
+[本卷重放](./vertical-centers-20261231/replay100.py)默认只复算本卷。[前卷期望记录](./vertical-centers-20261231/previous.expected)来自第 99 卷已有文件。第 10 至 98 卷整段重放在本条写入时尚未取得退出码。第 10 至 94 卷的成功记录及 95 至 97 卷的分段结果仍分别保留。
+
 ## 第九十九卷的重放与核验范围
 
 在仓库根执行 `python -B research/double-origin-20261231/verify.py` 与 `python -B research/double-origin-20261231/replay99.py`，均退出零。使用 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 与配套 Mathlib。[核验脚本](./double-origin-20261231/verify.py)逐项核对五个精确脚本和五份 Lean 输出，42 条局部定理依赖限于 `propext`、`Classical.choice`、`Quot.sound`，未引入证明占位。几何论证和一般猜想不在形式核验范围内。

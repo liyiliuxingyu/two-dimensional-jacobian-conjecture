@@ -1,5 +1,13 @@
 # 下一轮起点
 
+## 第一百零一卷起点 · G6688
+
+只在本项目 G 盘 `work/checkout`、分支 `research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。核实最新提交、[状态](STATUS.md)、[验证](VERIFICATION.md)和未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。保留所有已有改动和归档。先核对正在运行的历史递归是否结束。
+
+1. 独立复核 [G6663](./vertical-centers-20261231/etaleopen100.md) 至 [G6667](./vertical-centers-20261231/gapbetween100.md) 的仿射性、底坐标选择和首项导数，特别检查各层没有平面图时的依赖。
+2. 在 [G6686](./vertical-centers-20261231/intrinsicproblem100.md) 取 $a=2$，分离 $v$ 对两个根的迹与反迹。以面积限制极点，分别处理顶点值非常数和常数的情形。回查 [G6577](./double-origin-20261231/oddterm99.md) 的一元整性论证能否推广。
+3. 对本原且全轴真分歧的情形，回到 [G6451](./conjugate-intersections-20261231/sumrow98.md) 的共轭交数与 [G365](./orbits-20261220/separate21.md) 的长短边数据。保存精确核对、局部 Lean 定理与中文论文，独立标明尚未验证的推广。
+
 ## 第一百卷起点 · G6608
 
 仅在本项目 G 盘 `work/checkout`，分支 `research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。核对最新头、[状态](STATUS.md)、[验证](VERIFICATION.md)与未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不要修改该文件。[第九十九卷默认重放](./double-origin-20261231/replay99.py)已核实。另查第 10 至 98 卷原递归的进程和实际结果，避免重复启动。

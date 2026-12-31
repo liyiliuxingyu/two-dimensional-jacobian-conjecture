@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第一百卷 · 补轴与中间域的底函数
+
+**二维雅可比猜想仍未解决。** 在假想反例的多项式换底问题里，[G6632](research/vertical-centers-20261231/choicecount100.md) 数出可行的主部，[G6638](research/vertical-centers-20261231/ramtable100.md) 计算每条旧轴的分裂，[G6655](research/vertical-centers-20261231/passport100.md) 把恢复平面图的可能次数联系到多项式的临界分拆。
+
+对 $K\subsetneq I\subsetneq J\subseteq L$，若下层底函数限制到上层一般纤维的次数为 $a>0$，[G6667](research/vertical-centers-20261231/gapbetween100.md) 给出 $B_J\ge B_I+a(A_I-B_I)$。一次情形由 [G6670](research/vertical-centers-20261231/reciprocalpower100.md) 归结为倒数幂扩张。若原平面全部补轴均有真分歧，[G6685](research/vertical-centers-20261231/nofields100.md) 的下界只约束真中间域。
+
+[中文论文](research/vertical-centers-20261231/book.pdf) · [ctexbook 源码](research/vertical-centers-20261231/book.tex) · [依赖](research/PROOF_DEPENDENCIES.md) · [核验](research/VERIFICATION.md) · [续研](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
 ## 第九十九卷 · 双重原点与系数曲面
 
 **二维雅可比猜想仍未解决。** [G6567](research/double-origin-20261231/poleequiv99.md) 将存在极阶二无分歧补轴的问题，联系到两种纵次数二的系数曲面及曲面 $Z^2=1-z^2u$ 上的函数对。这是允许更换多项式映射的存在性等价。

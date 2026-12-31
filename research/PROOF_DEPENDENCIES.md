@@ -1,5 +1,13 @@
 # 命题依赖与证据边界
 
+## 第一百卷的证明依赖与适用条件
+
+1. [G6579](./double-origin-20261231/eliminated99.md) 与 [G6583](./double-origin-20261231/reversehigher99.md) → [G6608](./vertical-centers-20261231/central100.md) 至 [G6618](./vertical-centers-20261231/signedcenter100.md)。只对给定双图模型判别中心竖线。[G6619](./vertical-centers-20261231/axislift100.md) 至 [G6626](./vertical-centers-20261231/limits100.md) 换回一般无分歧补轴。
+2. [G6629](./vertical-centers-20261231/necessary100.md) 至 [G6632](./vertical-centers-20261231/choicecount100.md) 给有限主部拼接。[G364](./orbits-20261220/uniform21.md) 的商模型 → [G6636](./vertical-centers-20261231/localproduct100.md) 至 [G6640](./vertical-centers-20261231/eulerlift100.md) 的分裂表。[G6643](./vertical-centers-20261231/anyplane100.md) 至 [G6645](./vertical-centers-20261231/intrinsic100.md) 补任意平面图的必要性。
+3. [G6650](./vertical-centers-20261231/decompose100.md)、[G6651](./vertical-centers-20261231/middledefect100.md) 与 [G6655](./vertical-centers-20261231/passport100.md) 的多项式存在定理 → [G6656](./vertical-centers-20261231/badsemigroup100.md) 至 [G6662](./vertical-centers-20261231/degreeformal100.md)。有限分拆计算只交叉检验整数部分。
+4. [G6663](./vertical-centers-20261231/etaleopen100.md)、[G6664](./vertical-centers-20261231/descentaffine100.md) 的仿射性与 [G241](./rulings-20261219/ruling18.md)、[G243](./rulings-20261219/hamilton18.md)、[G344](./contact-20261220/shrink20.md) → [G6665](./vertical-centers-20261231/intrinsicbase100.md) 至 [G6668](./vertical-centers-20261231/chainheight100.md) 的内在次数。[G6669](./vertical-centers-20261231/linearslope100.md) 至 [G6673](./vertical-centers-20261231/charttest100.md) 再加一次条件，[G6674](./vertical-centers-20261231/converseaxis100.md) 反向构造。
+5. [G6678](./vertical-centers-20261231/linearres100.md) 至 [G6682](./vertical-centers-20261231/linearverify100.md) 仅计算剪切后的辅助多项式。[G6683](./vertical-centers-20261231/chooseany100.md)、[G6313](./conjugate-traces-20261231/criticalorbit96.md)、[G6672](./vertical-centers-20261231/shortpull100.md) → [G6685](./vertical-centers-20261231/nofields100.md) 的条件间隔。这里没有假定中间域总是存在。
+
 ## 第九十九卷的证明依赖与边界
 
 1. [G6519](./conjugate-intersections-20261231/generators98.md)、[G6521](./conjugate-intersections-20261231/leadingprice98.md) 与 [G247](./rulings-20261219/rectangle18.md)、[G248](./rulings-20261219/orders18.md) 给 [G6530](./double-origin-20261231/fixedrectangle99.md)、[G6531](./double-origin-20261231/poletransport99.md)。[G6533](./double-origin-20261231/residuezero99.md) 的简单极项矛盾使用全局正合性。[G6534](./double-origin-20261231/conicnormal99.md)–[G6546](./double-origin-20261231/conicsecond99.md) 还用 [G6496](./conjugate-intersections-20261231/lineargraph98.md) 的模型、[G6280](./omitted-exponents-20261231/generates95.md) 的生成性与纵向剩余。

@@ -1,5 +1,11 @@
 # 研究进展
 
+## 第一百卷研究进度 · 2026 年 12 月 31 日 UTC
+
+* **独立审查。** 在 [G6579](./double-origin-20261231/eliminated99.md) 的表达式中保留中心参数，[G6609](./vertical-centers-20261231/regularcenter100.md) 证明正则时必须为一次幂并满足高阶同余。[G6616](./vertical-centers-20261231/betaresidue100.md) 从留数排除一个系数。[G6685](./vertical-centers-20261231/nofields100.md) 用目标素曲线的提升代替未经证明的满射性。
+* **多分量。** [G6619](./vertical-centers-20261231/axislift100.md) 沿底开根，[G6630](./vertical-centers-20261231/principal100.md) 拼接有限主部。[G6637](./vertical-centers-20261231/changestabilizer100.md) 保留稳定子，[G6648](./vertical-centers-20261231/composelocal100.md) 核对两次换底。[G6650](./vertical-centers-20261231/decompose100.md) 至 [G6662](./vertical-centers-20261231/degreeformal100.md) 处理分解后缺少平面图的中间层。
+* **一般路线。** [G6663](./vertical-centers-20261231/etaleopen100.md) 至 [G6668](./vertical-centers-20261231/chainheight100.md) 在各层建立内在次数比较。[G6669](./vertical-centers-20261231/linearslope100.md) 至 [G6677](./vertical-centers-20261231/shortequiv100.md) 双向处理一次底函数。[G6680](./vertical-centers-20261231/shearjet100.md) 通过最高短边系数识别高次剪切中的例外平移。
+
 ## 第九十九卷研究进度 · 2026 年 12 月 31 日 UTC
 
 * **独立审查。** [G6528](./double-origin-20261231/twoends99.md)–[G6531](./double-origin-20261231/poletransport99.md) 从 [G6521](./conjugate-intersections-20261231/leadingprice98.md) 的整除式证明矩形化可保留指定底。[G6568](./double-origin-20261231/ratioaudit99.md)–[G6569](./double-origin-20261231/ratioboundary99.md) 核实逆向的次数比。[G6586](./double-origin-20261231/ruled99.md)–[G6593](./double-origin-20261231/primitiveclass99.md) 以显式基点、收缩树和整格独立复算 [G6581](./double-origin-20261231/cone99.md)。

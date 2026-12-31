@@ -1,5 +1,14 @@
 # 续研记录
 
+## 第一百卷状态 · G6687
+
+**没有一般证明或真实反例。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 保持开放。[论文](./vertical-centers-20261231/book.pdf)共 86 页。本卷主要结论均为有明确假设的手证，尚未完整形式化。
+
+* [G6609](./vertical-centers-20261231/regularcenter100.md) 判定双图模型中心线的正则性。[G6611](./vertical-centers-20261231/addedline100.md) 至 [G6618](./vertical-centers-20261231/signedcenter100.md) 在不能正则延拓时追踪新增直线。
+* [G6645](./vertical-centers-20261231/intrinsic100.md) 给定纯换底扩张的平面图分类，[G6656](./vertical-centers-20261231/badsemigroup100.md) 与 [G6658](./vertical-centers-20261231/nobad100.md) 给可能次数的两类判据。
+* [G6664](./vertical-centers-20261231/descentaffine100.md) 在任意非平凡层得到仿射无分歧开集。底相关时短边相等，独立时短边至少达到下层长边。[G6677](./vertical-centers-20261231/shortequiv100.md) 的一次情形等价允许更换反例。
+* [G6683](./vertical-centers-20261231/chooseany100.md) 把各层短边与平面反例的最小短边比较。全部补轴均真分歧时有 $B_L\ge2A_I-B_I$，须有 $K\subsetneq I\subsetneq L$。本原情形未排除。
+
 ## 第九十九卷状态 · G6607
 
 **仍无一般证明或实际反例。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 保持开放。[本卷论文](./double-origin-20261231/book.pdf)共 86 页。以下是条件手证，关键几何论证未全部形式化。

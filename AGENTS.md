@@ -1,5 +1,11 @@
 # 二维雅可比猜想研究
 
+## 第一百卷后的续研约定
+
+只在 G 盘本项目 `work/checkout` 和 `research/20261229-contracted-lines` 分支继续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 和其他改动。禁止重置、清理、触碰旧盘或其他项目，不合并。先核对远端最新头和研究入口，若发现更新，保留各方成果。
+
+从 [G6686](research/vertical-centers-20261231/intrinsicproblem100.md) 进入二次底函数问题。区分非平面无分歧开集、其中的一张平面图以及整个有限正规化。每次使用短边下界都写出中间域存在性。先独立回查 [G6663](research/vertical-centers-20261231/etaleopen100.md) 至 [G6667](research/vertical-centers-20261231/gapbetween100.md)。继续中文 ctexbook、逐步推导、复算和局部形式化，保存失败记录。历史递归按实际退出码登记，已有活动进程时不要重复启动。
+
 ## 第九十九卷后的续研约定
 
 在本项目 G 盘 `work/checkout`、`research/20261229-contracted-lines` 分支接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。不合并，不重置或清理，不动未跟踪的 `research/contracted-lines-20261229/PAUSE.md`、旧盘、归档或其他项目。若工作头已更新，保留并核实较新成果。

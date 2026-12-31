@@ -1,5 +1,12 @@
 # 失败方案与限制
 
+## 第一百卷的失败尝试与限制
+
+* [G6639](./vertical-centers-20261231/singularpoints100.md) 表明单用两种重数的最大公因数会高估商点上方的分裂数。还需除去稳定子引起的剩余次数。
+* [G6661](./vertical-centers-20261231/degreesample100.md) 的整数表区分局部允许、单个坏值造成的同余和全局总分歧预算。这些表未经几何实现。
+* [G6673](./vertical-centers-20261231/charttest100.md) 的整除性保证上层出现一些直线。平面图还要恰有重数一的选择。[G6681](./vertical-centers-20261231/sheartranslation100.md) 的例外平移也没有被形式缩放方程排除。
+* [G6685](./vertical-centers-20261231/nofields100.md) 无法直接用于本原情形，[G6686](./vertical-centers-20261231/intrinsicproblem100.md) 也不能在二次式上先假定中心多项式或下层有两张平面图。
+
 ## 第九十九卷的失败尝试和限制
 
 * [G6533](./double-origin-20261231/residuezero99.md) 的留数只排除简单极项。对更高主部，[G6520](./conjugate-intersections-20261231/bracket98.md) 已给全局原函数，仅靠正合性不会产生矛盾。
