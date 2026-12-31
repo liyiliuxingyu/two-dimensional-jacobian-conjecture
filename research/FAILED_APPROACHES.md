@@ -1,5 +1,12 @@
 # 失败方案与限制
 
+## 第九十六卷的失败尝试和限制
+
+* [G6307](./conjugate-traces-20261231/rationaltest96.md) 中有一元不变量能推出 $m=k$，反推缺少依据。[G6318](./conjugate-traces-20261231/residuetest96.md) 的例子说明剩余有理函数允许低重分歧，不能省掉 [G6309](./conjugate-traces-20261231/lowcritical96.md) 的实际共轭分析。形式角点变换也未必保持原函数域。
+* [G6330](./conjugate-traces-20261231/ordinaryend96.md) 先在下层小盘固定一张解析片。不能把指定片上的普通根计算移到所有片。[G6366](./conjugate-traces-20261231/rankordinary96.md) 特别要求较低层满足 $m=k$。
+* [G6355](./conjugate-traces-20261231/twocharges96.md) 中两片盘边恒等仍可能有两个交换，须用真实标记预算及正的差阶。[G6361](./conjugate-traces-20261231/arithmeticlimit96.md) 在 $3:2$ 仍有两组局部整数解，不能只靠终式整除推出不存在。
+* [G6364](./conjugate-traces-20261231/highcharge96.md) 只迫使至少一处高重根。它可以出现在有限参数的另一补轴，不能都算成参数无穷。[G6367](./conjugate-traces-20261231/differentialmodel96.md) 的二次横坐标模型满足原函数和若干极阶条件，尚不构成 Keller 映射。
+
 ## 第九十五卷的失败方案和边界
 
 * [G6216](./omitted-exponents-20261231/twoblocks95.md) 给出缺少上层轨道传递或商层非平凡性的失败模型。商已不保留所选真像时不能直接套 [G6209](./omitted-exponents-20261231/exactpreimage95.md)。

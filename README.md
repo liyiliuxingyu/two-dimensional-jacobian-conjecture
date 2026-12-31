@@ -1,5 +1,16 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第九十六卷 · 共轭横坐标与伴随曲线
+
+**二维雅可比猜想未解决。** 本卷在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 上接续至 G6367。见[中文论文](research/conjugate-traces-20261231/book.pdf)和 [ctexbook 源码](research/conjugate-traces-20261231/book.tex)。以下结果均以复矩形型假想反例为前提，手证还须独立复核。
+
+* [G6292](research/conjugate-traces-20261231/jacorder96.md) 至 [G6305](research/conjugate-traces-20261231/rootformula96.md) 在任意除子赋值和一般竖线的剩余域上比较共轭。[G6310](research/conjugate-traces-20261231/norational96.md) 得任一中间域含横坐标的非常数有理函数，当且仅当它含横坐标的非常数多项式。
+* 辅助多项式非一次时，[G6315](research/conjugate-traces-20261231/fixcorner96.md) 得到两相邻或相等的中间域。[G6335](research/conjugate-traces-20261231/evenconductor96.md)、[G6338](research/conjugate-traces-20261231/noverticalline96.md)、[G6343](research/conjugate-traces-20261231/incidentorder96.md) 用长边有限参数中哪些仍被识别来判定一段中间域偏序。[G6347](research/conjugate-traces-20261231/orienteddegree96.md) 在参数线上分方向计交数。
+* [G6357](research/conjugate-traces-20261231/threezerotable96.md) 至 [G6361](research/conjugate-traces-20261231/arithmeticlimit96.md) 分类一类三倍分母增长的零点，接终式时 $3\nmid (p-q)$，仍有整数候选。
+* [G6362](research/conjugate-traces-20261231/exactdx96.md) 至 [G6366](research/conjugate-traces-20261231/rankordinary96.md) 从有理原函数推出每条长边伴随分量都须遇到高重根。这里用到非一次辅助多项式和长边唯一极轴。
+
+在仓库根执行 `python -B research/conjugate-traces-20261231/replay96.py`。另见[证明依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)和[下一步](research/NEXT_TASK.md)。
+
 ## 第九十五卷 · 省项与中间域
 
 **二维雅可比猜想仍未解决。** 本卷 G6208–G6287 在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 上续写，见[中文论文](research/omitted-exponents-20261231/book.pdf)和 [ctexbook 源码](research/omitted-exponents-20261231/book.tex)。结论是复矩形假想反例的必要条件，整体手证仍须独立复核。

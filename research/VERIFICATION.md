@@ -1,5 +1,27 @@
 # 验证记录 · 2026-12-14
 
+## 第九十六卷的重放和核验边界
+
+仓库根执行 `python -B research/conjugate-traces-20261231/verify.py`、`python -B research/conjugate-traces-20261231/replay96.py` 均返回零。Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及配套 Mathlib。4 个 Python 脚本和 5 份 Lean 源码的输出与日志逐字一致，30 条局部定理的名称、证明占位筛查及公理清单检查通过。按 UTF-8、LF 计，[验证日志](./conjugate-traces-20261231/verify.log) SHA-256 为 `de9c15bf0b3e0ab08d9971497f7de09ae62533700df85f012948e20eaaf33f72`，[重放日志](./conjugate-traces-20261231/replay.log)为 `9589caaa58dc6cdf0350a722ba42ce930661d3e06ae04d5d73d5d60ea1896644`。
+
+| 源码 | 输出 | 核验范围 |
+|---|---|---|
+| [ConjugateBound.lean](./conjugate-traces-20261231/ConjugateBound.lean) | [conjugateboundlean.log](./conjugate-traces-20261231/conjugateboundlean.log) | 除子括号与矩形估计，7 条 |
+| [FirstVariation.lean](./conjugate-traces-20261231/FirstVariation.lean) | [firstvariationlean.log](./conjugate-traces-20261231/firstvariationlean.log) | 首个变化系数及局部次数，6 条 |
+| [residual96.py](./conjugate-traces-20261231/residual96.py) | [residual.log](./conjugate-traces-20261231/residual.log) | 剩余有理函数与低重分歧 |
+| [FormalStep.lean](./conjugate-traces-20261231/FormalStep.lean) | [formalsteplean.log](./conjugate-traces-20261231/formalsteplean.log) | 直线提升的归纳步骤，6 条 |
+| [conductor96.py](./conjugate-traces-20261231/conductor96.py) | [conductor.log](./conjugate-traces-20261231/conductor.log) | 极轴导子、两尖点一双点与形式反演 |
+| [ThreeZeros.lean](./conjugate-traces-20261231/ThreeZeros.lean) | [threezeroslean.log](./conjugate-traces-20261231/threezeroslean.log) | 三倍增长的整数及差阶，4 条 |
+| [ExactOrders.lean](./conjugate-traces-20261231/ExactOrders.lean) | [exactorderslean.log](./conjugate-traces-20261231/exactorderslean.log) | 微分阶数和秩的不等式，7 条 |
+| [orbitchecks96.py](./conjugate-traces-20261231/orbitchecks96.py) | [orbitchecks.log](./conjugate-traces-20261231/orbitchecks.log) | 七种零端输入与终式配平 |
+| [exactdx96.py](./conjugate-traces-20261231/exactdx96.py) | [exactdx.log](./conjugate-traces-20261231/exactdx.log) | 微分模型及单项式留数 |
+
+由[中文源码](./conjugate-traces-20261231/book.tex)和[分章程序](./conjugate-traces-20261231/make_chapters.py)经三遍 XeLaTeX 编成[论文](./conjugate-traces-20261231/book.pdf)。86 页，目录 80 章及 160 个小节逐页匹配，另抽看第 1、4、10、25、35、65、85、86 页。终版未检出空页、缺字、溢出或排版警告。PDF SHA-256 为 `a1a930d387e37f6b45b72dc8665c896b311e752f551244fa64ae0607548d8943`。
+
+脚本复核 45 组剩余有理函数、三组十二阶形式反演、15399 组双标记严格号、$p\le80$ 时通过整除的 374 行局部整数以及 49 组单项式留数等。未以这些有限计算验证一般几何结论。整体手证尚未形式化。
+
+历史递归已通过第 10 至 91 卷。第 10 至 94 卷从 `83995d4a` 于 2026 年 12 月 31 日 UTC 18 时 19 分 45 秒另行启动，须以实际退出码和完整日志为准。
+
 ## 第九十五卷的重放与核验边界
 
 从仓库根执行 `python -B research/omitted-exponents-20261231/verify.py` 和 `python -B research/omitted-exponents-20261231/replay95.py` 均返回零。Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及配套 Mathlib。4 份 Python 计算和 5 份 Lean 源码重放，与日志逐字相符。39 条定理按名称、证明占位和所列公理依赖逐条检查，未检出规定范围外依赖。按 UTF-8、LF 计算，[验证日志](./omitted-exponents-20261231/verify.log) SHA-256 为 `5f1653ca27f2865fc7cf684dc7029552c5e52c6c889f4673874fefeca1e4e264`，[当卷重放](./omitted-exponents-20261231/replay.log)为 `c0c1076114442254e571cdc7f226b866597163d6544c4d8e5580a0d7b7e08e5d`。

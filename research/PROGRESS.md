@@ -1,5 +1,12 @@
 # 研究进展
 
+## 第九十六卷研究进度 · 2026 年 12 月 31 日 UTC
+
+* **独立审查。** [G6288](./conjugate-traces-20261231/reviewmotion96.md) 至 [G6291](./conjugate-traces-20261231/returntransport96.md) 重算积分符号、相位剩余类与最短返回。[G6303](./conjugate-traces-20261231/firstnonconstant96.md) 从剩余域回验 [G6298](./conjugate-traces-20261231/firstcorner96.md) 的局部次数。[G6318](./conjugate-traces-20261231/residuetest96.md)、[G6367](./conjugate-traces-20261231/differentialmodel96.md) 给出局部限制仍能成立的试验模型。
+* **分量与分裂。** [G6319](./conjugate-traces-20261231/finestdisk96.md) 至 [G6326](./conjugate-traces-20261231/limitedzeros96.md) 对照细盘与普通片。[G6327](./conjugate-traces-20261231/axisaffine96.md) 至 [G6350](./conjugate-traces-20261231/generatedsubgroup96.md) 沿指定长边像求导子、分量次数和双陪集。[G6351](./conjugate-traces-20261231/nodeturn96.md) 至 [G6361](./conjugate-traces-20261231/arithmeticlimit96.md) 逐个检验真实负后继与零端盘群，细分 [G6276](./omitted-exponents-20261231/growththree95.md) 的三倍情形。
+* **一般路线。** [G6292](./conjugate-traces-20261231/jacorder96.md) 将括号估计用于任意除子。[G6307](./conjugate-traces-20261231/rationaltest96.md) 至 [G6317](./conjugate-traces-20261231/linearinvariant96.md) 用局部对称、全部代数依赖片和角点旋转比较域。[G6362](./conjugate-traces-20261231/exactdx96.md) 对任意有多项式像参数的源曲线建立 $d\mathcal H=y\,dx$，再回到唯一长边极轴给出 [G6365](./conjugate-traces-20261231/componentcost96.md) 的因子次数下界。
+* 本卷的分章推导、[论文源码](./conjugate-traces-20261231/book.tex)、精确脚本及复核记录同目录保存，保留既有成果和 Git 历史。
+
 ## 第九十五卷研究进度 · 2026 年 12 月 31 日 UTC
 
 * **审查。** [G6216](./omitted-exponents-20261231/twoblocks95.md) 对照子群生成与固定域交，给出两个抽掉假设后的失败模型。[G6224](./omitted-exponents-20261231/keptcore95.md) 至 [G6226](./omitted-exponents-20261231/insideone95.md) 分别查极点、长边分歧和剩余一次盘。[G6267](./omitted-exponents-20261231/phasecheck95.md) 补入单独使用相位整数时遗漏的整除，保留七元组反向测试。

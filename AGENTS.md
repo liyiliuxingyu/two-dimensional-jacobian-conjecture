@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第九十六卷后的续研约定
+
+在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支继续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 和用户改动。不重置、不清理、不合并，不操作旧盘、只读归档或其他项目。
+
+1. 对照分支头、[状态](research/STATUS.md)、[验证](research/VERIFICATION.md)、[下一步](research/NEXT_TASK.md)。本卷至 [G6367](research/conjugate-traces-20261231/differentialmodel96.md)，从 G6368 或更新已复核处接续。
+2. 在仓库根执行 `python -B research/conjugate-traces-20261231/replay96.py` 重放本卷。`--previous` 另行递归。第 10 至 91 卷已通过。第 10 至 94 卷在 2026 年 12 月 31 日 UTC 18 时 19 分启动，先核对状态，避免重复运行。
+3. 重查 [G6302](research/conjugate-traces-20261231/residuefactor96.md)、[G6330](research/conjugate-traces-20261231/ordinaryend96.md)、[G6338](research/conjugate-traces-20261231/noverticalline96.md)、[G6353](research/conjugate-traces-20261231/actualzeros96.md)、[G6364](research/conjugate-traces-20261231/highcharge96.md)，同时研究多条匹配分量和不依赖中间域存在的一般理论。维护中文 ctexbook、全部推导、计算源码和日志、失败记录与待查问题。有限检验和局部形式化按实际范围记载，禁止以证明占位、未证公理代替证明。
+
 ## 第九十五卷后的续研约定
 
 只在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留原有未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 和用户改动。不重置、不清理、不合并，不接触旧盘、只读归档和其他项目。

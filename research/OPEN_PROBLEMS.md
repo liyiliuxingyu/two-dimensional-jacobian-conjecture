@@ -1,5 +1,12 @@
 # 未决问题
 
+## 第九十六卷之后的未解问题
+
+1. [G6364](./conjugate-traces-20261231/highcharge96.md) 使长边像的每个仿射伴随因子都遇高重根。若交点在有限参数，以另一补轴上的横纵坐标阶和两像的局部交数，可以求出因子占用的次数吗？[G6366](./conjugate-traces-20261231/rankordinary96.md) 只有一对横截参数时，纵次数恰二能否实现？
+2. [G6347](./conjugate-traces-20261231/orienteddegree96.md) 只按交数和计有向对。须分开光滑与奇异的着落支，计算完备化上 $x,t$ 的局部次数，检查二重传递、紧致亏格和 $y\,dx$ 同时给出的约束。还要研究 [G6365](./conjugate-traces-20261231/componentcost96.md) 中参数无穷处有高重常数极限的因子。
+3. [G6359](./conjugate-traces-20261231/terminalthree96.md) 至 [G6361](./conjugate-traces-20261231/arithmeticlimit96.md) 的终式整数能否在同一首面上同时实现？三倍以外的增长、允许多条长边轴的 $R$ 一次情形、重合高度与分裂树是否给出不同的活动片限制？
+4. [G6314](./conjugate-traces-20261231/depblock96.md) 至 [G6317](./conjugate-traces-20261231/linearinvariant96.md) 的依赖类何时只是自同构轨道？本原扩张或两相邻域之间尚无排除。须独立研究一般共轭、原函数与导子，不以存在真中间域为前提。
+
 ## 第九十五卷之后仍需解决的问题
 
 1. [G6274](./omitted-exponents-20261231/largeroot95.md) 中存在 $2\le n\bar z<e$ 的真节点。对于相应的零点，$d_X>n\bar z$ 要求的分歧能与所有负后继的末组检验同时成立吗？[G6276](./omitted-exponents-20261231/growththree95.md) 的增长三只余三次有限分歧，仍不能把盘边平凡当作盘内群平凡。

@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 第九十七卷起点 · G6368
+
+在本项目 G 盘 `work/checkout` 和 `research/20261229-contracted-lines` 接续。核实 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、最新提交、[验证](VERIFICATION.md)和未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。先查第 10 至 94 卷递归重放的实际状态，避免重复运行。从 [G6367](./conjugate-traces-20261231/differentialmodel96.md) 或更新已核实处继续。
+
+1. **独立审查。** 逐步核对 [G6302](./conjugate-traces-20261231/residuefactor96.md) 的固定根、[G6330](./conjugate-traces-20261231/ordinaryend96.md) 的小盘专门化、[G6338](./conjugate-traces-20261231/noverticalline96.md) 的直线提升与 [G6353](./conjugate-traces-20261231/actualzeros96.md) 的实际零端组。检查 [G6364](./conjugate-traces-20261231/highcharge96.md) 在有限补轴的特殊点如何取开根图。
+2. **伴随分量。** 在 [G6347](./conjugate-traces-20261231/orienteddegree96.md) 按有向对拆分横极点的局部次数。在 [G6364](./conjugate-traces-20261231/highcharge96.md) 用另一条补轴在有限参数的交数，计入每个因子的横向次数和原函数极阶。比较 [G6366](./conjugate-traces-20261231/rankordinary96.md) 的二次分量和有高重常数片的情形。继续核对多条匹配轴和 [G6361](./conjugate-traces-20261231/arithmeticlimit96.md) 的终式整数。
+3. **一般理论。** 研究 [G6315](./conjugate-traces-20261231/fixcorner96.md) 的相邻域、全体共轭以及 [G6362](./conjugate-traces-20261231/exactdx96.md) 的原函数在各方向的约束。保留本原扩张、辅助多项式一次与多个分歧分量，不依赖固定曲线。
+4. 同步数学手证、中文 ctexbook、精确代码、日志、错误记录与九个入口。沿用同一独立分支及 PR，不合并。未严格独立验证完整一般证明或实际反例前保持开放。
+
 ## 第九十六卷起点 · G6288
 
 沿用本项目 G 盘 `work/checkout` 和 `research/20261229-contracted-lines`。核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、[验证](VERIFICATION.md)、未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 与最新提交。先查第 10 至 94 卷历史重放，有进程则沿用。从 [G6287](./omitted-exponents-20261231/entrynext95.md) 或更新已复核断点继续。

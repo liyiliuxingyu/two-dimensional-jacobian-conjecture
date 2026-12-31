@@ -1,5 +1,15 @@
 # 续研记录
 
+## 第九十六卷状态 · G6367
+
+**一般证明和真实反例均未取得。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 保持开放，[本卷论文](./conjugate-traces-20261231/book.pdf)含 80 章。以下为待独立复核的手证。
+
+1. [G6298](./conjugate-traces-20261231/firstcorner96.md)、[G6303](./conjugate-traces-20261231/firstnonconstant96.md) 在辅助多项式非一次时给出两种相同的局部次数 $\min(k,E)$，$k$ 是原域在中间域上的次数，$E$ 为长边横截指数。[G6310](./conjugate-traces-20261231/norational96.md) 强化一元底判据，[G6312](./conjugate-traces-20261231/criticalcyclic96.md) 排除最小反例中的 $k=E$。一次情形只得到 [G6317](./conjugate-traces-20261231/linearinvariant96.md) 的自同构交。
+2. [G6322](./conjugate-traces-20261231/retainedfine96.md) 说明下层保留完整细前缀时 $m=k$。[G6325](./conjugate-traces-20261231/lossformula96.md) 另处理更早省项。[G6331](./conjugate-traces-20261231/paramends96.md) 按指定片逐支区分高重常数与普通极限。
+3. [G6335](./conjugate-traces-20261231/evenconductor96.md) 将分母的纵次数写成有限正规化余长的两倍，[G6338](./conjugate-traces-20261231/noverticalline96.md) 排除竖线。[G6343](./conjugate-traces-20261231/incidentorder96.md) 的有序对应只在角点固定域以下。[G6350](./conjugate-traces-20261231/generatedsubgroup96.md) 给出稳定子的生成元。
+4. [G6358](./conjugate-traces-20261231/fourcycle96.md) 的二阶零点在所选的三倍增长节点给出四轮换。[G6361](./conjugate-traces-20261231/arithmeticlimit96.md) 保留 $3:2$ 时两组通过的整数。[G6364](./conjugate-traces-20261231/highcharge96.md) 由有理微分得到逐因子高重根，[G6366](./conjugate-traces-20261231/rankordinary96.md) 的更强次数界需要较低层没有高重常数片。
+5. [验证](VERIFICATION.md)列出 4 份精确脚本、30 条 Lean 局部定理及历史重放状态。整体覆盖、赋值和解析手证未形式化。
+
 ## 第九十五卷状态 · G6287
 
 **一般情形开放。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 仍是独立分支。[本卷论文](./omitted-exponents-20261231/book.pdf)含 80 章。以下为待整体复核的手证结果。
