@@ -10,7 +10,7 @@ $$
 $$
 再对第一坐标开根，乘以 $-2\chi_0/(t(1-\chi_0^2))$，得
 $$
-   [H_i^{-b}](Q_i/H_i)=(-1)^i C_* A(p),\qquad
+   [H_i^{-b}] (Q_i/H_i)=(-1)^i C_* A(p),\qquad
          C_*=\frac{4 C_{0,b}}{3tR_0 F_t^{3/2}},\quad
                    A(p)=\frac{\chi_0}{\sqrt{1-\chi_0^2}} .
 $$
