@@ -1,0 +1,4 @@
+synthetic B=2..40: admitted degree, self rotations, ordered cross pairs, cross rotations
+1098 21110 672 9754
+All sampled phase counts, strict inequalities and integrality checks passed.
+No polynomial map or actual boundary tree is asserted.

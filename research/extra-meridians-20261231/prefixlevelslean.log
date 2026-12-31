@@ -1,0 +1,7 @@
+'PrefixLevels.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixLevels.different' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixLevels.nextDenominator' depends on axioms: [propext]
+'PrefixLevels.ratioStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixLevels.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixLevels.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixLevels.actualGap' depends on axioms: [propext, Classical.choice, Quot.sound]
