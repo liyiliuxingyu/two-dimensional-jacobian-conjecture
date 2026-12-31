@@ -1,0 +1,187 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\pdfstringdefDisableCommands{\def\mu{μ}\def\le{≤}\def\ge{≥}}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 角点赋值与分歧支撑},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}角点赋值与分歧支撑}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第九十三卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}角点赋值与分歧支撑\par}
+\vspace{4mm}
+{\Large 三次短式、拓扑排除及两组交数\hfill\small G6048--G6127\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 从假想矩形 Keller 反例的两个无穷方向出发，在同一角点选取保面积坐标。两个源次数成为同一个加权次数在两个端点的值。通过旋转、近似根和半群的缺口，可以同时控制中间的所有权。
+
+\medskip
+\noindent\textbf{三次短式上的图线。}
+对次数为 $2a,3a$ 的本原多项式参数，若
+\[
+       0<m=\deg(Y^2-X^3-A X)<a,
+\]
+则 $A\ne0$。本卷给出 $m/a$ 的两个孤立取值 $2/3,4/5$ 及其模型，并把其余可能值限制到 $[14/17,1)$。将各模型分别与两个结点水平集合在一起，用实相切、非实结点和支撑不交排除若干真分歧配置。多个模型同时出现仍待研究。
+
+\medskip
+\noindent\textbf{分层的交数。}
+从正规闭包的共同解消出发，对片及片对分别取权，逐层消去无穷端贡献。若所选浸入轴有单标记组提升且满足片对传递等条件，下层总片数至少为同一正幂部分的共轭数加三。仅余两片时另有对伴随分量的次数下界。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 31 日（UTC）}\par
+\smallskip
+\noindent 七份精确计算和四十九条 Lean 局部定理核对文中的部分步骤。整体代数、拓扑及曲面论证仍需独立复查。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　两个无穷方向}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\JCvolumeSection{二　共轭根的费用}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\JCvolumeSection{三　末层近似根及缺口}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\JCvolumeSection{四　加权基与微分}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\JCvolumeSection{五　一般层的首差}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{六　从下层重建分裂树}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\JCvolumeSection{七　三次短式上的余项}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\JCvolumeSection{八　相邻系数和取等}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\JCvolumeSection{九　五倍数模型及结点}
+\input{part32}
+\input{part33}
+\input{part34}
+\JCvolumeSection{十　二重平面的实道路}
+\input{part35}
+\input{part36}
+\input{part37}
+\JCvolumeSection{十一　第一次非实相遇}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\input{part40}
+\JCvolumeSection{十二　负水平集的两端}
+\input{part41}
+\input{part42}
+\JCvolumeSection{十三　第二次非实相遇}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\JCvolumeSection{十四　三倍数模型的相切}
+\input{part47}
+\input{part48}
+\input{part49}
+\JCvolumeSection{十五　支撑与传递性}
+\input{part50}
+\input{part51}
+\input{part52}
+\input{part53}
+\JCvolumeSection{十六　临界环的复核}
+\input{part54}
+\input{part55}
+\input{part56}
+\JCvolumeSection{十七　微分方程的有理化}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十八　正系数和一个实际例外}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\JCvolumeSection{十九　分离高度与活动片}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\JCvolumeSection{二十　片对平均与相消}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\JCvolumeSection{二十一　最外层的片数下界}
+\input{part72}
+\input{part73}
+\input{part74}
+\JCvolumeSection{二十二　剩余片与单标号交数}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{从角点到曲线}
+G6051 给端点次数。G6053 的根比较、G6057 的无常数项和 G6060 的同一组基各有用途。G6065 改用实际层的分母，G6069 自叶向上恢复下层整数，不必假设中间覆盖有原层坐标。
+
+\section*{两类小次数}
+G6079 至 G6082 处理三次短式的短余项。G6094、G6099 的拓扑排除分别依赖非实结点的道路和一般水平集的传递性，合用范围见 G6100。G6109 至 G6111 的五次环元来自另一个曲线问题。
+
+\section*{两种投影}
+G6117 和 G6124 对相同的高度交数给出相反方向的约束。G6120 的上界舍弃了内层分块。G6125 保留了有限处修正，G6126 只处理特定的剩余片数。G6127 将条件压缩到实际层的个数。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行 \texttt{research/corner-valuations-20261231/replay93.py}。加 \texttt{--previous} 可先运行第 10 至 92 卷默认链。实际进度见 \texttt{research/VERIFICATION.md}。生成分章后用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

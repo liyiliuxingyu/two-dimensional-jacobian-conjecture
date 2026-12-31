@@ -13,7 +13,7 @@ $$
 
 ## G6069b　下层的循环与亏格
 
-由 [G6040](../critical-products-20261231/saturatedtree92.md)，沿同一路径的各子盘边界在下层活动片上是 $B_i$ 轮换。$B_i$ 也满足 $\gcd(B_i,M_i)=1$，因为上层对应长度与 $M_i$ 互素。沿各 $M_i-M_{i+1}$ 个离开的方向计数，或逐式相减，得
+由 [G6040](../critical-products-20261231/saturatedtree92.md)，每个子盘的边界环在下层活动片上给出 $B_i$ 轮换。且有 $\gcd(B_i,M_i)=1$，因为上层对应长度与 $M_i$ 互素。沿各 $M_i-M_{i+1}$ 个离开的方向计数，或逐式相减，得
 $$
           B_1=E+\sum_i (M_i-M_{i+1})u_i,\qquad
                   2\gamma_0=1-B_1+t(E-1).
