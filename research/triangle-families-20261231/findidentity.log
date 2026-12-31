@@ -1,0 +1,12 @@
+scaled discriminant 50
+1 multiplier 80 row 18 residual 287
+2 multiplier 57 row 19 residual 277
+3 multiplier 33 row 37 residual 253
+4 multiplier 31 row 33 residual 166
+5 multiplier 7 row 57 residual 0
+All integer coefficients vanish.
+weight 6 matrix 121 45 rank 45 solution False
+weight 7 matrix 190 97 rank 95 solution False
+weight 8 matrix 284 186 rank 174 solution False
+weight 9 matrix 408 327 rank 284 solution True
+All five multiplier tables reconstructed.
