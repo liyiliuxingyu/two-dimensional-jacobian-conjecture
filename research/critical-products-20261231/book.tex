@@ -1,0 +1,187 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\pdfstringdefDisableCommands{\def\mu{μ}\def\le{≤}\def\ge{≥}}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 最小环元与分歧盘投影},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}最小环元与分歧盘投影}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第九十二卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}最小环元与分歧盘投影\par}
+\vspace{4mm}
+{\Large 本原曲线取等分类与单轴分裂树\hfill\small G5968--G6047\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 设一条复平面曲线有本原多项式参数 $X(u),Y(u)$，次数为 $qd,md$，其中 $1<q<m$ 互素。任一仿射曲线方程在该参数上若不恒定，其次数至少为 $q$。哪些参数可以取到这个下界？
+
+\medskip
+\noindent\textbf{最低次数的两种来源。}
+本卷的手证给出 $d=1$ 及一个 $(q,m,d)=(2,3,3)$ 的例外。后者经过参数与坐标归一，写为
+\[
+   X=z^3-6z,\qquad Y=u(z^4-9z^2+27/2),\qquad z=u^2 .
+\]
+证明要控制临界商中一个有理向量的实际极点，保留特殊纤维的重数。二次情形另外使用逆分支估计和多项式消元。
+
+\medskip
+\noindent\textbf{更大的次数及真实覆盖。}
+对 $m$ 次环元，二倍数的必要条件可由一个二阶微分方程给出。回到 Keller 层，本卷重查接入道路与交数，证明原层单轴盘投到中间层时，分裂节点的支撑交集限制了投影的纤维大小。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 31 日（UTC）}\par
+\smallskip
+\noindent 四份精确脚本和五份 Lean 源码核对四十四条局部定理及相关运算。曲线分类和覆盖论证为手证，仍须独立审查。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　复合方程与临界值}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\JCvolumeSection{二　奇重根及短余式}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\JCvolumeSection{三　临界环和实际极点}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\JCvolumeSection{四　留数矩的秩}
+\input{part12}
+\input{part13}
+\input{part14}
+\JCvolumeSection{五　线性底参数的权}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\JCvolumeSection{六　七个独立向量}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\input{part20}
+\JCvolumeSection{七　线性代数与长除复核}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\JCvolumeSection{八　交数图及二次投影}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\JCvolumeSection{九　非线性底参数}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\JCvolumeSection{十　三次外层的两行}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\JCvolumeSection{十一　直接消元和分类}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十二　余长缺口与较大生成元}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\JCvolumeSection{十三　可逆递推及二倍数}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\JCvolumeSection{十四　导数商和临界恒等式}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\JCvolumeSection{十五　四次六次全族与新权}
+\input{part53}
+\input{part54}
+\input{part55}
+\JCvolumeSection{十六　微分算子及次数窗口}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十七　相邻次数的有限消元}
+\input{part60}
+\input{part61}
+\input{part62}
+\JCvolumeSection{十八　绕数与接入道路}
+\input{part63}
+\input{part64}
+\input{part65}
+\JCvolumeSection{十九　局部标记和精确交数}
+\input{part66}
+\input{part67}
+\input{part68}
+\input{part69}
+\JCvolumeSection{二十　原层单轴盘的投影}
+\input{part70}
+\input{part71}
+\input{part72}
+\input{part73}
+\JCvolumeSection{二十一　多轴组和共轭高度}
+\input{part74}
+\input{part75}
+\input{part76}
+\JCvolumeSection{二十二　横截指数二的下层}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{曲线取等的分界}
+G5988 处理 $q\ge3$。G5995 至 G5997 给出有限临界值计数及独立的逆分支估计。G6001 至 G6004 处理非线性底参数的三次外层，G6005 直接复算例外模型。合并命题在 G6006。余长的取等与不等分见 G6008、G6009。
+
+\section*{另一个不可分解次数}
+从 G6010 到 G6015，先在原多项式环内反解近似根，再代入参数。G6018 的临界恒等式使用整个导数商。G6025 的次数门槛需要连续两个额外系数。G6030 的四十项排除有明确的次数上限。
+
+\section*{中间层的盘覆盖}
+G6032 沿道路分别运输正负绕数。G6035 按异标记的有序支对重算交数。G6039 的纤维大小仅在一个轨道内计算。G6043 的陪集条件和 G6044 的片数上界要在同一真实盘内使用，G6046 还需核对真分裂确已发生。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行 \texttt{research/critical-products-20261231/replay92.py}。加 \texttt{--previous} 可先运行第 10 至 91 卷默认链。实际进度见 \texttt{research/VERIFICATION.md}。生成分章后用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}
