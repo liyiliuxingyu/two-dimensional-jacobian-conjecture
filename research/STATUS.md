@@ -1,5 +1,15 @@
 # 续研记录
 
+## 第九十七卷状态 · G6447
+
+**仍无一般证明或真实反例。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 保持开放。[论文](./companion-contacts-20261231/book.pdf)含 80 章。以下为待独立复核的手证。
+
+1. [G6368](./companion-contacts-20261231/valuationaudit97.md) 至 [G6371](./companion-contacts-20261231/cutreview97.md) 回查上卷的四个输入。[G6375](./companion-contacts-20261231/orientedgerm97.md) 在光滑着落支按有向参数对分配局部次数。原函数可在有限参数有极点。
+2. [G6377](./companion-contacts-20261231/coefficientimage97.md) 至 [G6386](./companion-contacts-20261231/selfdegree97.md) 对没有一元不变量的中间域构造极化曲面。[G6393](./companion-contacts-20261231/threeweights97.md) 给出解消上相邻极阶总和三。[G6404](./companion-contacts-20261231/twosingular97.md) 将奇点限制到两处，[G6408](./companion-contacts-20261231/matrixmod97.md) 对原目标给出一个行列式同余。
+3. [G6410](./companion-contacts-20261231/degreeinequality97.md) 给纵次数增长下界。[G6416](./companion-contacts-20261231/firstnormal97.md) 给首一式的一次尾系数消失。[G6427](./companion-contacts-20261231/pairindex97.md) 用二重平面和导子排除只新增一对横截参数的下降，要求辅助多项式非一次且上层 $[L:F]>E$。
+4. [G6435](./companion-contacts-20261231/cusppolynomial97.md) 仍允许二次分量、二次分母有重根和多项式三次。后一种由 [G6440](./companion-contacts-20261231/uniqueroot97.md) 至 [G6445](./companion-contacts-20261231/excludeone97.md) 得 $k=3a,m=E=2a,a\ge2$，另有平移项限制。未断言这些条件可实现。
+5. [验证](VERIFICATION.md)列出三份精确脚本、二十条局部 Lean 定理和历史重放状态。曲面、覆盖及几何等号分析尚未形式化。
+
 ## 第九十六卷状态 · G6367
 
 **一般证明和真实反例均未取得。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 保持开放，[本卷论文](./conjugate-traces-20261231/book.pdf)含 80 章。以下为待独立复核的手证。

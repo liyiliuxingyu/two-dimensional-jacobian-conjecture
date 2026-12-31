@@ -1,5 +1,12 @@
 # 未决问题
 
+## 第九十七卷之后的未解问题
+
+1. [G6410](./companion-contacts-20261231/degreeinequality97.md) 的等号在非目标层、上层纵次数大于二时能否发生？可否用各个共轭横坐标的纤维类，比较相互不包含的域？要保留本原扩张和辅助多项式一次的情形。
+2. [G6427](./companion-contacts-20261231/pairindex97.md) 控制新增总交数。如何从交数和得到不同参数对的个数下界？[G6375](./companion-contacts-20261231/orientedgerm97.md) 有光滑条件。还要分别处理分歧着落支、多条长边轴及高次轨道。
+3. [G6435](./companion-contacts-20261231/cusppolynomial97.md) 的三种切线族哪些可与两目标多项式同时存在？[G6444](./companion-contacts-20261231/halfexception97.md) 的两种半阶抵消怎样影响同一纤维的另外两张片？多项式三次的正则平移在 $a>1$ 时是否也可排除？
+4. [G6361](./conjugate-traces-20261231/arithmeticlimit96.md) 的整数试验仍未落在统一首面。要在更早省项、分裂和非固有值集的多分量约束下继续验证。
+
 ## 第九十六卷之后的未解问题
 
 1. [G6364](./conjugate-traces-20261231/highcharge96.md) 使长边像的每个仿射伴随因子都遇高重根。若交点在有限参数，以另一补轴上的横纵坐标阶和两像的局部交数，可以求出因子占用的次数吗？[G6366](./conjugate-traces-20261231/rankordinary96.md) 只有一对横截参数时，纵次数恰二能否实现？

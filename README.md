@@ -1,5 +1,16 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第九十七卷 · 系数曲面与有限交数
+
+**二维雅可比猜想未解决。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 接续至 G6447。见[中文论文](research/companion-contacts-20261231/book.pdf)和 [ctexbook 源码](research/companion-contacts-20261231/book.tex)。以下均属矩形型假想反例下的条件推导，几何手证还须独立审查。
+
+* [G6372](research/companion-contacts-20261231/finitecontact97.md) 至 [G6376](research/companion-contacts-20261231/twoorientations97.md) 按有限补轴计算伴随分量的局部次数。[G6377](research/companion-contacts-20261231/coefficientimage97.md) 至 [G6393](research/companion-contacts-20261231/threeweights97.md) 把横坐标的共轭根写成齐次式。在系数像的正规化上，唯一极曲线的补集仿射，一般截面的自交数是系数公共分母的纵次数 $r_F$。
+* [G6410](research/companion-contacts-20261231/degreeinequality97.md) 对两层 $K\subseteq F'\subset F$、$F\cap\mathbb C(x)=\mathbb C$ 得 $r_{F'}\ge [F:F']r_F$。若 $F'=K$ 为目标域且下降非平凡，不等式严格。
+* 辅助多项式非一次且 $[L:F]>E$ 时，[G6426](research/companion-contacts-20261231/strictminimal97.md)、[G6427](research/companion-contacts-20261231/pairindex97.md) 排除纵次数二的等号，得新增同像参数对的总交数至少为相对次数。此处按交数加权。
+* [G6435](research/companion-contacts-20261231/cusppolynomial97.md)、[G6438](research/companion-contacts-20261231/triplelocation97.md)、[G6445](research/companion-contacts-20261231/excludeone97.md) 限制纵次数二的切线模型，排除带结点的不可约三次分支和一种简单极点。仍有多类候选。
+
+在仓库根运行 `python -B research/companion-contacts-20261231/replay97.py`。参阅[证明依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)及[下一步](research/NEXT_TASK.md)。
+
 ## 第九十六卷 · 共轭横坐标与伴随曲线
 
 **二维雅可比猜想未解决。** 本卷在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 上接续至 G6367。见[中文论文](research/conjugate-traces-20261231/book.pdf)和 [ctexbook 源码](research/conjugate-traces-20261231/book.tex)。以下结果均以复矩形型假想反例为前提，手证还须独立复核。

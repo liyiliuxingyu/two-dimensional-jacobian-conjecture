@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 第九十八卷起点 · G6448
+
+在本项目 G 盘 `work/checkout` 和 `research/20261229-contracted-lines` 接续。先核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、最新提交、[验证](VERIFICATION.md)及未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。核实第 10 至 94 卷递归状态，避免重复启动。从 [G6447](./companion-contacts-20261231/limits97.md) 或更新已复核处继续。
+
+1. **审查。** 分别核对 [G6379](./companion-contacts-20261231/varyinglift97.md) 的变化根、[G6385](./companion-contacts-20261231/verticalhyperplane97.md) 的既约截面、[G6400](./companion-contacts-20261231/localdegree97.md) 的局部次数、[G6410](./companion-contacts-20261231/degreeinequality97.md) 的混合交数和 [G6426](./companion-contacts-20261231/strictminimal97.md) 的有限覆盖。独立重查 [G6439](./companion-contacts-20261231/cuspweight97.md) 的首面论证。
+2. **伴随分量。** 从 [G6441](./companion-contacts-20261231/cuspnormal97.md) 恢复三次纤维的另外两片。分类 [G6444](./companion-contacts-20261231/halfexception97.md) 的半阶抵消与正则平移。对重根分母比较 [G6425](./companion-contacts-20261231/planechart97.md) 的两个平面开图。保留多条长边轴和 [G6361](./conjugate-traces-20261231/arithmeticlimit96.md) 的整数候选。
+3. **一般路线。** 在正规闭包的一张光滑模型上同时取共轭横坐标的纤维类，重算 [G6410](./companion-contacts-20261231/degreeinequality97.md)，研究互不包含的域。探索没有真中间域、辅助多项式一次以及等号时的其他限制。
+4. 维护中文 ctexbook、推导、精确源代码、日志、失败记录及九个入口。沿用本独立分支及 PR，不合并。未严格验证完整一般证明或真实反例前保持开放。
+
 ## 第九十七卷起点 · G6368
 
 在本项目 G 盘 `work/checkout` 和 `research/20261229-contracted-lines` 接续。核实 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、最新提交、[验证](VERIFICATION.md)和未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。先查第 10 至 94 卷递归重放的实际状态，避免重复运行。从 [G6367](./conjugate-traces-20261231/differentialmodel96.md) 或更新已核实处继续。

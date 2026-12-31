@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第九十七卷后的续研约定
+
+在本项目 G 盘 `work/checkout` 和 `research/20261229-contracted-lines` 分支继续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 和用户改动。不重置、不清理、不合并，不操作旧盘、只读归档和其他项目。
+
+1. 先核对分支头、[状态](research/STATUS.md)、[验证](research/VERIFICATION.md)及[下一步](research/NEXT_TASK.md)。本卷至 [G6447](research/companion-contacts-20261231/limits97.md)，从 G6448 或更新已核实处接续。
+2. 在仓库根用 `python -B research/companion-contacts-20261231/replay97.py` 复算本卷。附加 `--previous` 另行递归。第 10 至 91 卷已完成。第 10 至 94 卷于 2026 年 12 月 31 日 UTC 18 时 19 分启动，检查状态后再运行，避免重复。
+3. 审查 [G6379](research/companion-contacts-20261231/varyinglift97.md)、[G6385](research/companion-contacts-20261231/verticalhyperplane97.md)、[G6400](research/companion-contacts-20261231/localdegree97.md)、[G6410](research/companion-contacts-20261231/degreeinequality97.md)、[G6426](research/companion-contacts-20261231/strictminimal97.md)、[G6439](research/companion-contacts-20261231/cuspweight97.md)。同时处理伴随分量及一般共轭，不依赖真中间域的存在。保存数学过程、中文 ctexbook、精确源码和日志、失败与后续任务。严格区分手证、有限核验、形式化和待证命题，不使用证明占位和未证公理。
+
 ## 第九十六卷后的续研约定
 
 在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支继续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 和用户改动。不重置、不清理、不合并，不操作旧盘、只读归档或其他项目。

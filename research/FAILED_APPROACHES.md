@@ -1,5 +1,12 @@
 # 失败方案与限制
 
+## 第九十七卷的失败尝试和限制
+
+* [G6370](./companion-contacts-20261231/formalreview97.md) 的形式逆若没有纵次数界，会出现含自由参数的高阶项。[G6375](./companion-contacts-20261231/orientedgerm97.md) 的光滑局部式不能直接用于被分歧覆盖的着落支。
+* [G6383](./companion-contacts-20261231/openinclusion97.md) 只保留有非竖直仿射提升的素曲线。没有这种提升也可能有竖直仿射提升。[G6406](./companion-contacts-20261231/targetchart97.md) 的原目标开根图未必含更高层的函数域。
+* [G6410](./companion-contacts-20261231/degreeinequality97.md) 的有限态射是等号的后果，反向仍须数值比例。[G6427](./companion-contacts-20261231/pairindex97.md) 给交数加权的总和，不能直接逐个有向轨道约去求和，也不能把相切看成多个不同参数对。
+* [G6433](./companion-contacts-20261231/nodetwo97.md) 的四次斜率需另查对偶最小阶。[G6439](./companion-contacts-20261231/cuspweight97.md) 用整个新平面上的多项式性，不能从有理参数式移用。[G6444](./companion-contacts-20261231/halfexception97.md) 只排除了没有发生半阶抵消的极点，[G6445](./companion-contacts-20261231/excludeone97.md) 仅处理 $a=1$。
+
 ## 第九十六卷的失败尝试和限制
 
 * [G6307](./conjugate-traces-20261231/rationaltest96.md) 中有一元不变量能推出 $m=k$，反推缺少依据。[G6318](./conjugate-traces-20261231/residuetest96.md) 的例子说明剩余有理函数允许低重分歧，不能省掉 [G6309](./conjugate-traces-20261231/lowcritical96.md) 的实际共轭分析。形式角点变换也未必保持原函数域。

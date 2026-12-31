@@ -1,5 +1,12 @@
 # 研究进展
 
+## 第九十七卷研究进度 · 2026 年 12 月 31 日 UTC
+
+* **审查。** [G6368](./companion-contacts-20261231/valuationaudit97.md) 检验全部移动根，[G6369](./companion-contacts-20261231/specialization97.md) 重新区分专门化的片，[G6370](./companion-contacts-20261231/formalreview97.md) 说明逆映射归纳不能丢掉次数界，[G6371](./companion-contacts-20261231/cutreview97.md) 分开零端盘和首面穿孔。
+* **伴随分量。** [G6372](./companion-contacts-20261231/finitecontact97.md) 至 [G6375](./companion-contacts-20261231/orientedgerm97.md) 细化 [G6364](./conjugate-traces-20261231/highcharge96.md) 的有限参数。[G6413](./companion-contacts-20261231/onepairgap97.md) 把一个横截参数对的差额压到二次等号，[G6422](./companion-contacts-20261231/nogapone97.md) 排除它，[G6427](./companion-contacts-20261231/pairindex97.md) 再得统一的相对次数下界。
+* **一般路线。** [G6377](./companion-contacts-20261231/coefficientimage97.md) 至 [G6408](./companion-contacts-20261231/matrixmod97.md) 建立系数曲面、开浸入、一般截面和局部商。[G6409](./companion-contacts-20261231/relativepolar97.md) 至 [G6416](./companion-contacts-20261231/firstnormal97.md) 比较两层极化并计算完整线性系。[G6417](./companion-contacts-20261231/minimalpolar97.md) 至 [G6445](./companion-contacts-20261231/excludeone97.md) 从二次极化识别二重平面，逐一检查切线、斜率、最高权和有限中心。
+* 本卷各章推导、[论文源码](./companion-contacts-20261231/book.tex)、计算源码和逐项输出同目录保存。先前各卷与分支历史保留。
+
 ## 第九十六卷研究进度 · 2026 年 12 月 31 日 UTC
 
 * **独立审查。** [G6288](./conjugate-traces-20261231/reviewmotion96.md) 至 [G6291](./conjugate-traces-20261231/returntransport96.md) 重算积分符号、相位剩余类与最短返回。[G6303](./conjugate-traces-20261231/firstnonconstant96.md) 从剩余域回验 [G6298](./conjugate-traces-20261231/firstcorner96.md) 的局部次数。[G6318](./conjugate-traces-20261231/residuetest96.md)、[G6367](./conjugate-traces-20261231/differentialmodel96.md) 给出局部限制仍能成立的试验模型。

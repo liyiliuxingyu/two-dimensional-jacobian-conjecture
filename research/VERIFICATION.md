@@ -1,5 +1,22 @@
 # 验证记录 · 2026-12-14
 
+## 第九十七卷的重放和核验边界
+
+在仓库根执行 `python -B research/companion-contacts-20261231/verify.py` 和 `python -B research/companion-contacts-20261231/replay97.py`，均返回零。Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及配套 Mathlib。三份脚本及三份 Lean 源码的输出与所存日志逐字相符。20 条局部定理逐条检查名称和公理清单，源码通过证明占位筛查。按 UTF-8、LF 计，[验证日志](./companion-contacts-20261231/verify.log) SHA-256 为 `a8062486af617fb2124f532c36bb2e37d4ad0046d261cf758e13bf2f77c2aade`，[重放日志](./companion-contacts-20261231/replay.log)为 `eb8611a12f2e28bc2aaf43651264de4abb9692e0d4065a1f4cb1c9a1fe72de56`。
+
+| 源码 | 输出 | 核验范围 |
+|---|---|---|
+| [BoundaryWeights.lean](./companion-contacts-20261231/BoundaryWeights.lean) | [boundaryweightslean.log](./companion-contacts-20261231/boundaryweightslean.log) | 边界相邻极阶和自交数，7 条 |
+| [finitecontact97.py](./companion-contacts-20261231/finitecontact97.py) | [finitecontact.log](./companion-contacts-20261231/finitecontact.log) | 逆映射例子与有限接触 |
+| [TowerGap.lean](./companion-contacts-20261231/TowerGap.lean) | [towergaplean.log](./companion-contacts-20261231/towergaplean.log) | 两层交数、Euler 数和行列式，6 条 |
+| [doublechart97.py](./companion-contacts-20261231/doublechart97.py) | [doublechart.log](./companion-contacts-20261231/doublechart.log) | 二重覆盖的开图与切线 |
+| [CubicLift.lean](./companion-contacts-20261231/CubicLift.lean) | [cubicliftlean.log](./companion-contacts-20261231/cubicliftlean.log) | 三次提升和整数排除，7 条 |
+| [polecheck97.py](./companion-contacts-20261231/polecheck97.py) | [polecheck.log](./companion-contacts-20261231/polecheck.log) | 四类斜率、奇偶权及严格整除 |
+
+由[中文源码](./companion-contacts-20261231/book.tex)和[分章程序](./companion-contacts-20261231/make_chapters.py)经三遍 XeLaTeX 编成[论文](./companion-contacts-20261231/book.pdf)。86 页，目录 80 章和 160 个小节逐页匹配，另抽看第 1、4、10、25、31、35、65、85、86 页。终版未检出空页、缺字、溢出或排版警告。PDF SHA-256 为 `c1ad325b1b19ede9906b8285479410ac0c9a20c278e894ee933c24ca7166f20c`。
+
+检查包括 14 组缺次数界的逆映射样例、4 张二次覆盖图、16 个带参数的行列式代入、255 个权次数和 65408 个严格不等阶组合。完整几何证明仍须独立复核。历史递归已通过第 10 至 91 卷。第 10 至 94 卷从 `83995d4a` 于 2026 年 12 月 31 日 UTC 18 时 19 分 45 秒另行启动，以实际退出码和完整日志为准。
+
 ## 第九十六卷的重放和核验边界
 
 仓库根执行 `python -B research/conjugate-traces-20261231/verify.py`、`python -B research/conjugate-traces-20261231/replay96.py` 均返回零。Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及配套 Mathlib。4 个 Python 脚本和 5 份 Lean 源码的输出与日志逐字一致，30 条局部定理的名称、证明占位筛查及公理清单检查通过。按 UTF-8、LF 计，[验证日志](./conjugate-traces-20261231/verify.log) SHA-256 为 `de9c15bf0b3e0ab08d9971497f7de09ae62533700df85f012948e20eaaf33f72`，[重放日志](./conjugate-traces-20261231/replay.log)为 `9589caaa58dc6cdf0350a722ba42ce930661d3e06ae04d5d73d5d60ea1896644`。
