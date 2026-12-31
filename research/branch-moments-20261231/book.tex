@@ -1,0 +1,186 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 单中心分量与循环商曲线},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}单中心分量与循环商曲线}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第八十三卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}单中心分量与循环商曲线\par}
+\vspace{4mm}
+{\Large 从正负幂和到逐权正规化余长\hfill\small G5248--G5327\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 奇异点上的循环群究竟让判别式扣去哪一个特征空间？伴随曲线的各条无穷支是否能够分属不同分量？本卷分开处理这两个问题。前七部分使用特殊二次坐标，后四部分的一般局部对偶与多轴求和从 G5303 开始，可独立阅读。
+
+\medskip
+\noindent\textbf{从迹的空缺限制分量。}
+沿用 G4956 的偶次模型，令 $\deg A=2j$，$z$ 是中心函数在无穷的极阶。先由切线方向得 $5j\le12z+10$。再用有界支上的平方根展开及外侧循环上可见的指数，得出条件结论
+\[
+             \gcd(j+z,5j-2)=1
+                     \quad\Longrightarrow\quad \mathcal D\ \text{不可约}.
+\]
+证明分开处理无外侧支的分量和只取部分外侧支的分量。首根多项式在有理数域的不可约性只在三组小参数上用于最后归并。
+
+\medskip
+\noindent\textbf{在循环商点从普通曲线取迹。}
+改用 $j$ 表示商阶。设局部次数 $D$、横截次数 $e$、轴参数次数 $k$、像支余长 $\delta$。在权 $a$ 的普通部分加入本原参数，长度增加
+\[
+                    (D-2ek)\delta+\lambda_{e-1-a}.
+\]
+从这一方向复查了不变部分的判别式。单独的特征空间还要读出正规化盘上轴方程的阶。最后在有限正规曲面上把这些长度和不同分析支的交数一起求和。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 31 日（UTC）}\par
+\smallskip
+\noindent 七份精确程序和七份 Lean 源码中的 81 条局部定理供复算。手证的适用条件及独立审查仍需保留。本卷没有解决二维雅可比猜想。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　临界像的斜率和首根判据}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\JCvolumeSection{二　外侧循环与复合多项式}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\JCvolumeSection{三　有理首根的有限检验}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\input{part20}
+\input{part21}
+\input{part22}
+\JCvolumeSection{四　留数和有理原函数}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\JCvolumeSection{五　正负幂和的两段空缺}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\JCvolumeSection{六　平方根的尾项与有界支}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\input{part48}
+\JCvolumeSection{七　单中心的分量数}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\input{part53}
+\input{part54}
+\JCvolumeSection{八　普通曲线的对偶格}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\input{part60}
+\input{part61}
+\input{part62}
+\JCvolumeSection{九　稳定子与逐权正规化}
+\input{part63}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\input{part68}
+\input{part69}
+\JCvolumeSection{十　多支交数与全局亏格}
+\input{part70}
+\input{part71}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\input{part76}
+\JCvolumeSection{十一　开平面的仿射原像数}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{按结论回读}
+G5248 至 G5252 给出次数界。G5253 至 G5276 构造有理判据、有限域检验及留数矩阵。G5277 至 G5286 核对两段指数空缺。G5287 至 G5296 用平方根尾项和有界支排除没有外侧支的分量，G5297 至 G5302 处理外侧循环分取及单中心的最终结论。
+
+G5303 至 G5310 用普通部分的两次迹对偶重算 G5097。G5312 求单个权的长度，G5316 与 G5317 针对尖点族比较三套整基。G5318 至 G5324 沿目标各支求和，G5325 至 G5327 加入开平面的欧拉数。
+
+\section*{依赖与复核}
+特殊模型的归一及无穷支见第七十九卷 G4956 起、第八十卷 G5063 起及第八十一卷 G5125 起。一般循环商点使用 G381 的偏导阶及 G1962 的完全交差商。G5321 的图上证明用 G5099，G5322 与 G5323 给出不经过参数图的另一条证明。对 Keller 映射的边界应用另依赖 G380。
+
+\section*{形式化边界}
+\raggedright
+\texttt{SquareTail.lean} 和 \texttt{BoundedWeights.lean} 检查截断和插值。
+\texttt{OrdinaryIndex.lean}、\texttt{ResidualCount.lean} 检查配对、递推与求和中的局部步骤。分量选择及解析几何的全部论证尚未在 Lean 中实现。
+
+\section*{独立复算}
+\raggedright
+本卷位于 \texttt{research/branch-moments-20261231/}。在仓库根用 \texttt{python -B} 执行本卷 \texttt{replay83.py}，加 \texttt{--previous} 时先重放第 10 至 82 卷默认链。可选扩展和实测边界见 \texttt{research/VERIFICATION.md}。
+
+先运行本卷 \texttt{make\_chapters.py}，再在本卷目录以 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。源码、逐项输出和章节原稿均在同一目录。
+\end{document}
