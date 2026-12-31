@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第九十五卷后的续研约定
+
+只在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留原有未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 和用户改动。不重置、不清理、不合并，不接触旧盘、只读归档和其他项目。
+
+1. 对照分支头、[状态](research/STATUS.md)、[验证](research/VERIFICATION.md)、[下一步](research/NEXT_TASK.md)。本卷至 [G6287](research/omitted-exponents-20261231/entrynext95.md)，从 G6288 或以后新核实处续做。
+2. 在仓库根用 `python -B research/omitted-exponents-20261231/replay95.py` 验当卷。加 `--previous` 的递归链另行登记。第 10 至 91 卷已通过，第 10 至 94 卷于 2026 年 12 月 31 日 UTC 18 时 19 分启动，先查现状，避免重复运行。
+3. 独立复核 [G6227](research/omitted-exponents-20261231/cutformula95.md)、[G6257](research/omitted-exponents-20261231/markedimage95.md)、[G6272](research/omitted-exponents-20261231/projectedlength95.md)、[G6282](research/omitted-exponents-20261231/polynomialfield95.md)，继续研究多条真像、分母增长和一般共轭。维护推导、中文 ctexbook、精确源码、重放日志、错误和待查问题。不得以局部形式化或有限枚举代替完整证明，不用占位、未证公理。
+
 ## 第九十四卷后的续研约定
 
 只在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保护原有未跟踪 `research/contracted-lines-20261229/PAUSE.md` 及用户改动，不重置、清理、合并，不操作旧盘、归档和其他项目。

@@ -1,5 +1,16 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第九十五卷 · 省项与中间域
+
+**二维雅可比猜想仍未解决。** 本卷 G6208–G6287 在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 上续写，见[中文论文](research/omitted-exponents-20261231/book.pdf)和 [ctexbook 源码](research/omitted-exponents-20261231/book.tex)。结论是复矩形假想反例的必要条件，整体手证仍须独立复核。
+
+* [G6209](research/omitted-exponents-20261231/exactpreimage95.md) 至 [G6214](research/omitted-exponents-20261231/uniqueprimitive95.md) 利用共同保留的分歧盘证明活动片取完整逆像，从而每个固定反例的函数域扩张有唯一最小非平凡中间域。该域可以就是原域。
+* [G6227](research/omitted-exponents-20261231/cutformula95.md) 从一般纤维的边界绕数算出任意中间尺度的活动片数。[G6231](research/omitted-exponents-20261231/forcednodes95.md)、[G6232](research/omitted-exponents-20261231/rootlevel95.md) 分开处理首次省去的指数大于或等于 $1/B$ 的情形。[G6243](research/omitted-exponents-20261231/noimmediate95.md) 排除省项切口上的正段直接终止。
+* [G6257](research/omitted-exponents-20261231/markedimage95.md) 至 [G6266](research/omitted-exponents-20261231/genuine95.md) 在保留的分母增长处用带指定点的球面覆盖重构下层首面方程。[G6275](research/omitted-exponents-20261231/retainedtest95.md) 推得若中间层提前停止，则其已保留的部分必须有一次至少三倍的分母增长。
+* [G6279](research/omitted-exponents-20261231/allconjugates95.md) 至 [G6284](research/omitted-exponents-20261231/uniqueaxis95.md) 独立地用代数共轭的两个无穷赋值，判别中间域何时含有横坐标的非常数多项式。
+
+仓库根执行 `python -B research/omitted-exponents-20261231/replay95.py`。另见[依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md)和[下一步](research/NEXT_TASK.md)。
+
 ## 第九十四卷 · 活动片与分数正幂
 
 **二维雅可比猜想仍未解决。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 在原分支续至 G6207。[中文论文](research/residual-sheets-20261231/book.pdf)及 [ctexbook 源码](research/residual-sheets-20261231/book.tex)给出新的必要条件，整体手证仍须独立复核。

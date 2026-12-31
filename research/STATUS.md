@@ -1,5 +1,15 @@
 # 续研记录
 
+## 第九十五卷状态 · G6287
+
+**一般情形开放。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 仍是独立分支。[本卷论文](./omitted-exponents-20261231/book.pdf)含 80 章。以下为待整体复核的手证结果。
+
+1. [G6212](./omitted-exponents-20261231/orbitm95.md) 得到每个盘外轨道的整数在非平凡商层逐一保留。[G6214](./omitted-exponents-20261231/uniqueprimitive95.md) 的最小域对给定的函数域扩张唯一，没有把所有中间域排成链。
+2. [G6227](./omitted-exponents-20261231/cutformula95.md)、[G6228](./omitted-exponents-20261231/annularlabels95.md) 以正宽度树给出活动片数和整轮换。[G6230](./omitted-exponents-20261231/deficit95.md) 的四项非负差排除省项处普通单零、空零方向、普通负组及未分裂的穿过段。短边临界情况另用 [G6232](./omitted-exponents-20261231/rootlevel95.md)。
+3. [G6256](./omitted-exponents-20261231/markedcount95.md) 指定一个可能无分歧的点，[G6257](./omitted-exponents-20261231/markedimage95.md) 得到多项式分解。[G6266](./omitted-exponents-20261231/genuine95.md) 只恢复局部首面。[G6274](./omitted-exponents-20261231/largeroot95.md)、[G6275](./omitted-exponents-20261231/retainedtest95.md) 使所有保留的增长均为二时不能再提前停止。其他增长尚未排尽。
+4. [G6282](./omitted-exponents-20261231/polynomialfield95.md)、[G6283](./omitted-exponents-20261231/tracepair95.md) 给一元多项式底与显式迹坐标。辅助多项式非一次时，[G6284](./omitted-exponents-20261231/uniqueaxis95.md)、[G6285](./omitted-exponents-20261231/firstpole95.md) 分清次数等于或超过长边横截指数时的情形。[G6286](./omitted-exponents-20261231/lowestlost95.md) 还未把临界有理函数提升到整个中间域。
+5. [验证](VERIFICATION.md)记录 4 份精确计算、39 条 Lean 局部定理及历史重放。完整的曲面、覆盖和赋值论证尚未整体形式化。
+
 ## 第九十四卷状态 · G6207
 
 **开放问题。** 已在 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 续写[第九十四卷](./residual-sheets-20261231/book.pdf)，不合并。当前主要成果为假想反例的必要条件。

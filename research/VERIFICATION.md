@@ -1,5 +1,27 @@
 # 验证记录 · 2026-12-14
 
+## 第九十五卷的重放与核验边界
+
+从仓库根执行 `python -B research/omitted-exponents-20261231/verify.py` 和 `python -B research/omitted-exponents-20261231/replay95.py` 均返回零。Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及配套 Mathlib。4 份 Python 计算和 5 份 Lean 源码重放，与日志逐字相符。39 条定理按名称、证明占位和所列公理依赖逐条检查，未检出规定范围外依赖。按 UTF-8、LF 计算，[验证日志](./omitted-exponents-20261231/verify.log) SHA-256 为 `5f1653ca27f2865fc7cf684dc7029552c5e52c6c889f4673874fefeca1e4e264`，[当卷重放](./omitted-exponents-20261231/replay.log)为 `c0c1076114442254e571cdc7f226b866597163d6544c4d8e5580a0d7b7e08e5d`。
+
+| 源码 | 输出 | 核验范围 |
+|---|---|---|
+| [ActivityDescent.lean](./omitted-exponents-20261231/ActivityDescent.lean) | [activitydescentlean.log](./omitted-exponents-20261231/activitydescentlean.log) | 活动逆像与分划，8 条 |
+| [supports95.py](./omitted-exponents-20261231/supports95.py) | [supports.log](./omitted-exponents-20261231/supports.log) | 有限置换生成元对 |
+| [PrefixDifference.lean](./omitted-exponents-20261231/PrefixDifference.lean) | [prefixdifferencelean.log](./omitted-exponents-20261231/prefixdifferencelean.log) | 四项差数及逐项消失，8 条 |
+| [TerminalGap.lean](./omitted-exponents-20261231/TerminalGap.lean) | [terminalgaplean.log](./omitted-exponents-20261231/terminalgaplean.log) | 两种返回、终式上界，7 条 |
+| [nodeorders95.py](./omitted-exponents-20261231/nodeorders95.py) | [nodeorders.log](./omitted-exponents-20261231/nodeorders.log) | 节点与终式整数表 |
+| [moments95.py](./omitted-exponents-20261231/moments95.py) | [moments.log](./omitted-exponents-20261231/moments.log) | 首面微分方程的显式族 |
+| [MarkedSphere.lean](./omitted-exponents-20261231/MarkedSphere.lean) | [markedspherelean.log](./omitted-exponents-20261231/markedspherelean.log) | 闭路、余数和重构宽度，8 条 |
+| [rotation95.py](./omitted-exponents-20261231/rotation95.py) | [rotation.log](./omitted-exponents-20261231/rotation.log) | 整数相位及有限纤维表 |
+| [ExcessNode.lean](./omitted-exponents-20261231/ExcessNode.lean) | [excessnodelean.log](./omitted-exponents-20261231/excessnodelean.log) | 大分母增长、赋值和单极轴算术，8 条 |
+
+由[中文源码](./omitted-exponents-20261231/book.tex)及[分章程序](./omitted-exponents-20261231/make_chapters.py)经三遍 XeLaTeX 编成[论文](./omitted-exponents-20261231/book.pdf)。共 86 页，目录 80 章及 160 个小节逐页匹配，另抽看第 1、4、18、35、59、65、75、84、86 页。终版无空页、缺字、溢出或排版警告。PDF SHA-256 为 `30c76286c90737617caf22ca01f18a4499efa89140439c7bed313c52a20a3c1b`。
+
+有限验证含 2082 组生成元对、121285 行配平数据、88073 个终式整数例、23308 个通过补充整除的端点及 2784 组分歧表。[G6267](./omitted-exponents-20261231/phasecheck95.md) 保留先前漏掉整除条件的错误输入。解析提升、曲面几何及域论整体仍为手证。
+
+第 10 至 91 卷已递归重放通过。第 10 至 94 卷从 `83995d4a` 于 2026 年 12 月 31 日 UTC 18 时 19 分 45 秒另行启动，须等实际退出码和完整日志，不计入上述通过范围。
+
 ## 第九十四卷的复算和验证范围
 
 从根目录执行 `python -B research/residual-sheets-20261231/verify.py` 与 `python -B research/residual-sheets-20261231/replay94.py` 均返回零。Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及配套 Mathlib。4 份 Python 脚本及 6 份 Lean 源码的输出逐字匹配。37 条定理逐条检查名称、证明占位和公理依赖，打印结果中的依赖限于 `propext`、`Classical.choice` 和 `Quot.sound`。按 UTF-8、LF 计算，[验证记录](./residual-sheets-20261231/verify.log)的 SHA-256 为 `dcaaa21ff96952b03d1c0f0aad141b546356a7203053ce805677bbe928bb22cc`，[默认重放记录](./residual-sheets-20261231/replay.log)为 `5a3323fea913bccbfde1abd11e8d53d88fd1a604162c31cbd9cbf26e858d30ef`。

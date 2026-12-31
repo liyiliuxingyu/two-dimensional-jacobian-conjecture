@@ -1,5 +1,12 @@
 # 研究进展
 
+## 第九十五卷研究进度 · 2026 年 12 月 31 日 UTC
+
+* **审查。** [G6216](./omitted-exponents-20261231/twoblocks95.md) 对照子群生成与固定域交，给出两个抽掉假设后的失败模型。[G6224](./omitted-exponents-20261231/keptcore95.md) 至 [G6226](./omitted-exponents-20261231/insideone95.md) 分别查极点、长边分歧和剩余一次盘。[G6267](./omitted-exponents-20261231/phasecheck95.md) 补入单独使用相位整数时遗漏的整除，保留七元组反向测试。
+* **分歧盘。** [G6218](./omitted-exponents-20261231/firstlost95.md) 至 [G6244](./omitted-exponents-20261231/descendants95.md) 回答 [G6207](./residual-sheets-20261231/endpoints94.md) 的普通单零问题。[G6247](./omitted-exponents-20261231/heldscale95.md) 至 [G6266](./omitted-exponents-20261231/genuine95.md) 在任意共同保留的增长处引入缩放坐标，读出零极阶与局部次数。[G6270](./omitted-exponents-20261231/levelmatch95.md) 至 [G6278](./omitted-exponents-20261231/terminalfactor95.md) 沿正段传递下层长度，找到一次必要的大分母增长。
+* **一般路线。** [G6279](./omitted-exponents-20261231/allconjugates95.md) 把 [G346](./contact-20261220/symmetry20.md) 的导数比较用于一切嵌入。[G6280](./omitted-exponents-20261231/generates95.md) 由一般竖线参数给出单生成元，[G6281](./omitted-exponents-20261231/horizontaldegree95.md) 限制全部正则系数。[G6282](./omitted-exponents-20261231/polynomialfield95.md) 至 [G6286](./omitted-exponents-20261231/lowestlost95.md) 不作矩形最小性假设，得到一元多项式底的判据和第一个带极点的对称式。
+* 论文、生成程序及当卷复算记录保存在 [本卷目录的论文源码](./omitted-exponents-20261231/book.tex)旁。未改写第九十四卷及既有历史。
+
 ## 第九十四卷进展 · G6128 至 G6207
 
 * [G6128](./residual-sheets-20261231/oneleft94.md) 至 [G6138](./residual-sheets-20261231/rulall94.md) 复核少量剩余片的估计。固定首相位以后，盘外表扣除的正整数 $F=(p+q)M-pq s$ 给出更强下界。

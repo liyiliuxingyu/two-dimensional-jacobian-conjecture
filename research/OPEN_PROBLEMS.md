@@ -1,5 +1,12 @@
 # 未决问题
 
+## 第九十五卷之后仍需解决的问题
+
+1. [G6274](./omitted-exponents-20261231/largeroot95.md) 中存在 $2\le n\bar z<e$ 的真节点。对于相应的零点，$d_X>n\bar z$ 要求的分歧能与所有负后继的末组检验同时成立吗？[G6276](./omitted-exponents-20261231/growththree95.md) 的增长三只余三次有限分歧，仍不能把盘边平凡当作盘内群平凡。
+2. [G6266](./omitted-exponents-20261231/genuine95.md) 重构的下层重数是否在前后两个节点完全相容？[G6264](./omitted-exponents-20261231/lowerweights95.md) 给极点、零点的偏差反号，[G6268](./omitted-exponents-20261231/derivativepower95.md) 给幂恒等式。须研究偏差在原线、未分歧轴和穿过段之间的传递。
+3. [G6284](./omitted-exponents-20261231/uniqueaxis95.md) 辅助多项式非一次时，$E=\ell-1$。若 $k>E$，[G6285](./omitted-exponents-20261231/firstpole95.md) 的第一个极点可否与 [G6286](./omitted-exponents-20261231/lowestlost95.md) 有理函数的 $k-E$ 个普通根逐个比较？若下层停止得更早，哪些上方共轭在一般竖线上趋向固定高重根？若 $k\le E$，不作最小性假设时一元底的临界值受到什么限制？
+4. [G6214](./omitted-exponents-20261231/uniqueprimitive95.md) 仍允许原域本原。继续独立探索作用在所有共轭上的导子、混合次数及迹，尤其是没有真中间域或长边含多条极轴时。
+
 ## 第九十四卷尚未解决的情形
 
 1. 下层是否必须保留原覆盖的最后真像？若在 [G6207](./residual-sheets-20261231/endpoints94.md) 的 $\gamma$ 项第一次停止，[G3017](./local-fibres-20261227/nodeorders56.md) 的普通单零和 [G3013](./local-fibres-20261227/fillzero56.md) 的空零方向能否排除某些上方分裂？允许多个节点在同一指数同时出现，切勿把一条后继的条件直接用于全部节点。

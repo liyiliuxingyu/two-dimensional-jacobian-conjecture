@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 第九十六卷起点 · G6288
+
+沿用本项目 G 盘 `work/checkout` 和 `research/20261229-contracted-lines`。核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、[验证](VERIFICATION.md)、未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 与最新提交。先查第 10 至 94 卷历史重放，有进程则沿用。从 [G6287](./omitted-exponents-20261231/entrynext95.md) 或更新已复核断点继续。
+
+1. **独立复核。** 核对 [G6222](./omitted-exponents-20261231/deviation95.md) 的积分符号、[G6255](./omitted-exponents-20261231/passcover95.md) 的相位类、[G6267](./omitted-exponents-20261231/phasecheck95.md) 的闭路阶以及 [G6270](./omitted-exponents-20261231/levelmatch95.md) 至 [G6272](./omitted-exponents-20261231/projectedlength95.md) 的返回长度不变性。区分手证和局部 Lean 证明。
+2. **分量和分裂。** 沿 [G6274](./omitted-exponents-20261231/largeroot95.md) 的大局部次数零点检查实际负后继。比较 [G6285](./omitted-exponents-20261231/firstpole95.md) 的第一个极点、[G6286](./omitted-exponents-20261231/lowestlost95.md) 的 $k-E$ 个有限根与一般竖线上的共轭，优先核对 $k=E$ 及提前省去更多项的情形。
+3. **一般理论。** 推广 [G6279](./omitted-exponents-20261231/allconjugates95.md) 和 [G6281](./omitted-exponents-20261231/horizontaldegree95.md) 到任意赋值，研究最小多项式与迹的相容条件。保留原扩张本原、长边多极轴和多条匹配分量的情形。不得以指定曲线或有限算例替代一般证明。
+4. 保存研究论文、数学推导、复算代码、日志、失败记录和九个入口，继续同一分支及 PR，不合并。一般证明或实际多项式反例未经严格独立复核前仍标为开放。
+
 ## 第九十五卷起点 · G6208
 
 核对本地分支 `research/20261229-contracted-lines`、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、[验证](VERIFICATION.md)和未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。仅在本项目 G 盘 `work/checkout` 操作。先检查第 10 至 94 卷递归重放的状态，避免重复启动。从 [G6207](./residual-sheets-20261231/endpoints94.md) 或更晚已复核提交继续。

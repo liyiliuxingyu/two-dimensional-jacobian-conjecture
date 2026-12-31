@@ -1,5 +1,12 @@
 # 失败方案与限制
 
+## 第九十五卷的失败方案和边界
+
+* [G6216](./omitted-exponents-20261231/twoblocks95.md) 给出缺少上层轨道传递或商层非平凡性的失败模型。商已不保留所选真像时不能直接套 [G6209](./omitted-exponents-20261231/exactpreimage95.md)。
+* [G6230](./omitted-exponents-20261231/deficit95.md) 不可将空零方向算作普通标记，也不可只从首面的一个单零推出整个上层连通关系。[G6245](./omitted-exponents-20261231/localized95.md) 的显式族表明逐节点的次数下界可以取等，也可以严格。
+* [G6254](./omitted-exponents-20261231/passshift95.md) 在穿过段要保留恰好该次的平移项。[G6256](./omitted-exponents-20261231/markedcount95.md) 在一上方须指定一个可能无分歧的点。[G6267](./omitted-exponents-20261231/phasecheck95.md) 发现仅两条整数条件会错误放行 $(2,1,1,2,0,1,0)$，实际首面还给 $e\mid n a_r+q_r$。
+* [G6263](./omitted-exponents-20261231/entryheight95.md) 的模数一不能按通常正代表处理。[G6273](./omitted-exponents-20261231/firstexcess95.md) 只在选中的节点排除它。[G6286](./omitted-exponents-20261231/lowestlost95.md) 的极限有理函数未自动给出中间域元素。[G6284](./omitted-exponents-20261231/uniqueaxis95.md) 中 $k=E$ 有一元底但不保留末真像。
+
 ## 第九十四卷的失败方案与适用边界
 
 * [G6129](./residual-sheets-20261231/finitecost94.md) 的有限奇性修正带正号，不能为了取得上界而删掉。[G6142](./residual-sheets-20261231/minimalresolution94.md) 的典范类符号要用相对极小解消。[G6143](./residual-sheets-20261231/allcritical94.md) 逐轴估计也不能随意删除有接触的真轴。
