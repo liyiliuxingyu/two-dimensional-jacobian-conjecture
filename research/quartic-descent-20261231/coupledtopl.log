@@ -1,0 +1,9 @@
+'CoupledTop.triple' does not depend on any axioms
+'CoupledTop.firstUnknown' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledTop.secondDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledTop.sixthOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledTop.sixBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledTop.cubicWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledTop.singleDrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledTop.quarticWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledTop.topNonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
