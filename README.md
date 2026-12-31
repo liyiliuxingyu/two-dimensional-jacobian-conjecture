@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第九十八卷 · 共轭交数与无分歧补轴
+
+**猜想仍未解决。** 本卷把中间域的纵次数写为共轭横坐标的交数行和。在 [G6462](research/conjugate-intersections-20261231/fourfields98.md) 的完整方格条件下得到四域不等式。[G6472](research/conjugate-intersections-20261231/cyclic98.md) 讨论域塔中正规扩张的循环性。[G6486](research/conjugate-intersections-20261231/finiteiff98.md)、[G6489](research/conjugate-intersections-20261231/normclass98.md) 分别刻画边界增长取等和纵次数取等。
+
+[G6526](research/conjugate-intersections-20261231/symmetrytest98.md) 将含无分歧补轴的假想反例，与多项式三次模型、非平凡换片和两坐标环交中的 Keller 对联系起来。它们是允许更换原映射的存在性等价。未证明这些对象存在，也未排除全部真分歧情形。
+
+[中文论文](research/conjugate-intersections-20261231/book.pdf) · [ctexbook 源码](research/conjugate-intersections-20261231/book.tex) · [本卷重放](research/conjugate-intersections-20261231/replay98.py) · [分段重放](research/conjugate-intersections-20261231/segments98.py) · [证明依赖](research/PROOF_DEPENDENCIES.md) · [核验记录](research/VERIFICATION.md) · [未决问题](research/OPEN_PROBLEMS.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
 ## 第九十七卷 · 系数曲面与有限交数
 
 **二维雅可比猜想未解决。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 接续至 G6447。见[中文论文](research/companion-contacts-20261231/book.pdf)和 [ctexbook 源码](research/companion-contacts-20261231/book.tex)。以下均属矩形型假想反例下的条件推导，几何手证还须独立审查。

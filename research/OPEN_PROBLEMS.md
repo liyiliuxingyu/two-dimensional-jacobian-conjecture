@@ -1,5 +1,12 @@
 # 未决问题
 
+## 第九十八卷之后的未解问题
+
+1. [G6527](./conjugate-intersections-20261231/openend98.md) 在 $a=2$ 时给 $Z^2=1-z^2u$。[G6434](./companion-contacts-20261231/cuspsplit97.md) 的重根情形还有 $1/z$ 项时，两个原函数的差能否存在？反向三次切线代换会不会在整条中心线取极点？
+2. [G6521](./conjugate-intersections-20261231/leadingprice98.md) 只限制最高纵项。如何同时限制两个目标及各次括号？当 $s=1$ 时 [G6516](./conjugate-intersections-20261231/recenter98.md) 停止严格下降，如何另取严格量？即使全排除此族，也仍需处理所有补轴都真分歧的情况。
+3. 在 [G6462](./conjugate-intersections-20261231/fourfields98.md) 缺少子群乘积条件时，能否按 [G6464](./conjugate-intersections-20261231/crossgains98.md) 的非对角轨道补出有效的交叉界？如何把 [G6465](./conjugate-intersections-20261231/pairtypes98.md) 的交数下界用于高次数伴随曲线、同像多分量及本原群？
+4. [G6498](./conjugate-intersections-20261231/descenttwo98.md) 唯一未排除的纵次数二有限下降是否真的能来自原映射？边界条件怎样限制较大纵次数？
+
 ## 第九十七卷之后的未解问题
 
 1. [G6410](./companion-contacts-20261231/degreeinequality97.md) 的等号在非目标层、上层纵次数大于二时能否发生？可否用各个共轭横坐标的纤维类，比较相互不包含的域？要保留本原扩张和辅助多项式一次的情形。

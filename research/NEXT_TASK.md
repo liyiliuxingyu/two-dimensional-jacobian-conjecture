@@ -1,5 +1,13 @@
 # 下一轮起点
 
+## 第九十九卷起点 · G6528
+
+沿用 G 盘本项目 `work/checkout` 和 `research/20261229-contracted-lines` 分支、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。先对照最新头、[状态](STATUS.md)、[验证](VERIFICATION.md)和未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，从 [G6527](./conjugate-intersections-20261231/openend98.md) 或其后最新可核处继续。第 10 至 94 卷整链及第 95 至 97 卷分段可核，另有一次中断重跑，避免重复启动同一工作。
+
+1. **审查。** 重新核对 [G6472](./conjugate-intersections-20261231/cyclic98.md) 的开集和正规性、[G6486](./conjugate-intersections-20261231/finiteiff98.md) 的收缩、[G6504](./conjugate-intersections-20261231/wholeplane98.md) 的全局正则、[G6514](./conjugate-intersections-20261231/rationaltest98.md) 的常数项及 [G6518](./conjugate-intersections-20261231/ringcondition98.md) 的量词。对 [G6434](./companion-contacts-20261231/cuspsplit97.md) 含简单极项的重根模型直接在两张仿射图比较正合原函数。
+2. **伴随分量。** 检查 [G6527](./conjugate-intersections-20261231/openend98.md) 的 $a=2$ 代换与两张图的中心线。展开切线族，算候选换元的行列式、域次数、轴上分歧、最高项和伴随分量。保留 [G6522](./conjugate-intersections-20261231/otherbranches98.md) 中的纵向单值问题。
+3. **一般理论。** 把 [G6451](./conjugate-intersections-20261231/sumrow98.md)、[G6464](./conjugate-intersections-20261231/crossgains98.md) 的交数比较用于无真中间域和非完整方格。继续研究交环上的高次括号与所有补轴真分歧的情形。保留原推导，补齐论文、验证、失败记录和九份入口。未有经严格复核的一般证明或真实反例前保持开放。
+
 ## 第九十八卷起点 · G6448
 
 在本项目 G 盘 `work/checkout` 和 `research/20261229-contracted-lines` 接续。先核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、最新提交、[验证](VERIFICATION.md)及未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。核实第 10 至 94 卷递归状态，避免重复启动。从 [G6447](./companion-contacts-20261231/limits97.md) 或更新已复核处继续。

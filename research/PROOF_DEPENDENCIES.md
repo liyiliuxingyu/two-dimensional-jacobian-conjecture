@@ -1,5 +1,13 @@
 # 命题依赖与证据边界
 
+## 第九十八卷的证明依赖与边界
+
+1. [G6448](./conjugate-intersections-20261231/fields98.md)–[G6454](./conjugate-intersections-20261231/centers98.md) 依赖一般根分离、射影齐次式的乘积无公共零点和 Hodge 指数定理。[G6456](./conjugate-intersections-20261231/residualtest98.md) 另取纵向无穷赋值。[G6462](./conjugate-intersections-20261231/fourfields98.md) 需要 [G6461](./conjugate-intersections-20261231/permute98.md) 的完整方格，[G6465](./conjugate-intersections-20261231/pairtypes98.md) 需另核有限同像参数的交数解释。
+2. [G6469](./conjugate-intersections-20261231/rulings98.md) 用对数多重亏格消失、光滑复仿射曲面的直线纤维化定理和普通竖线支配底。[G6471](./conjugate-intersections-20261231/order98.md) 完备底分支引用旧卷正合二形式论证。[G6472](./conjugate-intersections-20261231/cyclic98.md) 先沿素曲线找一条指数一的提升，再用正规性和光滑底的纯性。[G6473](./conjugate-intersections-20261231/maxnormal98.md) 还使用原平面的唯一分解。
+3. [G6485](./conjugate-intersections-20261231/boundarycompare98.md)、[G6486](./conjugate-intersections-20261231/finiteiff98.md) 用负定例外格及正边界。纵次数等号在 [G6489](./conjugate-intersections-20261231/normclass98.md) 另需换片保持极化数值类。[G6496](./conjugate-intersections-20261231/lineargraph98.md) 依赖分支图筛选。[G6498](./conjugate-intersections-20261231/descenttwo98.md) 另需截面的目标像双有理及原线反演。
+4. [G6500](./conjugate-intersections-20261231/restriction98.md) 由 [G6439](./companion-contacts-20261231/cuspweight97.md) 的较小平面与三次整关系得到补轴。[G6501](./conjugate-intersections-20261231/smallgap98.md) 至 [G6504](./conjugate-intersections-20261231/wholeplane98.md) 在一般点取解析根，利用二形式与留数截断，借 Laurent 系数恒等消去负幂。[G6505](./conjugate-intersections-20261231/towercusp98.md)、[G6507](./conjugate-intersections-20261231/cusppolynomial98.md) 独立核实次数及最小多项式。[G6515](./conjugate-intersections-20261231/exactshift98.md) 还需短边中心归一和 [G6514](./conjugate-intersections-20261231/rationaltest98.md) 的有理性检验。
+5. [G6516](./conjugate-intersections-20261231/recenter98.md) 至 [G6519](./conjugate-intersections-20261231/generators98.md) 将无分歧类的存在性化为交环问题。[G6520](./conjugate-intersections-20261231/bracket98.md) 的二形式正合不蕴含存在 Keller 对。[G6526](./conjugate-intersections-20261231/symmetrytest98.md) 在固定次数比下允许更换反例。[G6525](./conjugate-intersections-20261231/modelcheck98.md) 仅报告部分代数恒等式的复算。
+
 ## 第九十七卷的证明依赖和适用范围
 
 1. [G6368](./companion-contacts-20261231/valuationaudit97.md) 至 [G6371](./companion-contacts-20261231/cutreview97.md) 重查 [G6302](./conjugate-traces-20261231/residuefactor96.md)、[G6330](./conjugate-traces-20261231/ordinaryend96.md)、[G6338](./conjugate-traces-20261231/noverticalline96.md)、[G6353](./conjugate-traces-20261231/actualzeros96.md)。[G6372](./companion-contacts-20261231/finitecontact97.md) 至 [G6376](./companion-contacts-20261231/twoorientations97.md) 用 [G364](./orbits-20261220/uniform21.md) 的循环图、[G6347](./conjugate-traces-20261231/orienteddegree96.md) 的有向对和 [G6362](./conjugate-traces-20261231/exactdx96.md) 的原函数。

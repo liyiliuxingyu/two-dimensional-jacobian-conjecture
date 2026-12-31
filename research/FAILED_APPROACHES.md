@@ -1,5 +1,13 @@
 # 失败方案与限制
 
+## 第九十八卷的失败尝试和限制
+
+* [G6462](./conjugate-intersections-20261231/fourfields98.md) 的交叉式由可交换的平均投影得到。不能把任意两个子域当成完整方格。[G6467](./conjugate-intersections-20261231/gridcheck98.md) 中的数值可行例不保证几何实现。
+* [G6468](./conjugate-intersections-20261231/opens98.md) 的两个开集可相差整条曲线。[G6472](./conjugate-intersections-20261231/cyclic98.md) 中有限正规覆盖的上方也可能包含更多曲线。直接以两边已知的基本群阶相除缺少依据。[G6489](./conjugate-intersections-20261231/normclass98.md) 不能只凭保持边界就断定保持极化。
+* [G6514](./conjugate-intersections-20261231/rationaltest98.md) 的有理性不能在 $n=2m$ 时排除四次项。实际只用一次、三次及五次项。[G6524](./conjugate-intersections-20261231/swapped98.md) 交换变量也可能失去最高系数的归一。
+* [G6516](./conjugate-intersections-20261231/recenter98.md) 在 $s=1$ 时不再严格下降。[G6520](./conjugate-intersections-20261231/bracket98.md) 中无简单极项时二形式已经正合，单独的上同调类不能排除该环。[G6522](./conjugate-intersections-20261231/otherbranches98.md) 的局部分支数不能直接解释成整条轴上的全局分量数。
+* [G6525](./conjugate-intersections-20261231/modelcheck98.md) 的有理测试对含负幂。早期逐项展开整式使计算量激增，现改为显式递推主部和多项式系数运算。中断的历史回放只按实有日志记录。
+
 ## 第九十七卷的失败尝试和限制
 
 * [G6370](./companion-contacts-20261231/formalreview97.md) 的形式逆若没有纵次数界，会出现含自由参数的高阶项。[G6375](./companion-contacts-20261231/orientedgerm97.md) 的光滑局部式不能直接用于被分歧覆盖的着落支。

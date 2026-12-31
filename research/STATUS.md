@@ -1,5 +1,15 @@
 # 续研记录
 
+## 第九十八卷状态 · G6527
+
+**暂无一般证明或真实反例。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 保持开放，[中文论文](./conjugate-intersections-20261231/book.pdf)共 86 页。以下均为条件手证，整体尚待独立审查。
+
+* [G6451](./conjugate-intersections-20261231/sumrow98.md)、[G6454](./conjugate-intersections-20261231/centers98.md) 用交数行和及正交投影比较不同子域，[G6462](./conjugate-intersections-20261231/fourfields98.md) 的四域式要求相应子群可交换相乘。[G6465](./conjugate-intersections-20261231/pairtypes98.md) 另按有限参数相交计数。
+* [G6473](./conjugate-intersections-20261231/maxnormal98.md) 给每个下层域在原域内的最大正规上层。[G6485](./conjugate-intersections-20261231/boundarycompare98.md) 至 [G6491](./conjugate-intersections-20261231/ranksmall98.md) 区分两种取等。[G6496](./conjugate-intersections-20261231/lineargraph98.md) 的三类解消图为必要条件。
+* [G6504](./conjugate-intersections-20261231/wholeplane98.md)、[G6515](./conjugate-intersections-20261231/exactshift98.md) 从假想无分歧输入得到多项式三次模型及唯一例外平移。[G6518](./conjugate-intersections-20261231/ringcondition98.md) 把该类存在性归到两个环的交，[G6521](./conjugate-intersections-20261231/leadingprice98.md) 给首项整除。[G6526](./conjugate-intersections-20261231/symmetrytest98.md) 中的换片可能只存在于新映射上。
+
+5 份精确脚本、30 条局部 Lean 声明和本卷重放均已核对。第 10 至 94 卷有递归记录，第 95 至 97 卷有独立衔接记录，详见[验证](VERIFICATION.md)。
+
 ## 第九十七卷状态 · G6447
 
 **仍无一般证明或真实反例。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 保持开放。[论文](./companion-contacts-20261231/book.pdf)含 80 章。以下为待独立复核的手证。

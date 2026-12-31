@@ -1,5 +1,27 @@
 # 验证记录 · 2026-12-14
 
+## 第九十八卷的重放与核验范围
+
+在仓库根执行 `python -B research/conjugate-intersections-20261231/verify.py` 及 `python -B research/conjugate-intersections-20261231/replay98.py`。两者均退出零。Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及配套 Mathlib。5 份精确脚本与 4 份 Lean 文件的输出逐字核对。30 条局部声明逐条核验名称与公理清单，仅允许标准基础依赖，源码另查证明占位。几何推导未整体形式化。
+
+| 源码 | 输出 | 核验范围 |
+|---|---|---|
+| [FourFields.lean](./conjugate-intersections-20261231/FourFields.lean) | [fourfieldslean.log](./conjugate-intersections-20261231/fourfieldslean.log) | 交数投影与方格，7 条 |
+| [grid98.py](./conjugate-intersections-20261231/grid98.py) | [grid.log](./conjugate-intersections-20261231/grid.log) | 格点和有限轨道 |
+| [PolarGrowth.lean](./conjugate-intersections-20261231/PolarGrowth.lean) | [polargrowthlean.log](./conjugate-intersections-20261231/polargrowthlean.log) | 边界数值与整数余量，7 条 |
+| [polar98.py](./conjugate-intersections-20261231/polar98.py) | [polar.log](./conjugate-intersections-20261231/polar.log) | 图的行列式、商群与秩一余量 |
+| [diagram98.py](./conjugate-intersections-20261231/diagram98.py) | [diagram.log](./conjugate-intersections-20261231/diagram.log) | 带标记的例外树 |
+| [CuspTransfer.lean](./conjugate-intersections-20261231/CuspTransfer.lean) | [cusptransferlean.log](./conjugate-intersections-20261231/cusptransferlean.log) | 三次方程、系数、整除及极阶，8 条 |
+| [transfer98.py](./conjugate-intersections-20261231/transfer98.py) | [transfer.log](./conjugate-intersections-20261231/transfer.log) | 有理模型和 66 张局部图 |
+| [TwoCharts.lean](./conjugate-intersections-20261231/TwoCharts.lean) | [twochartslean.log](./conjugate-intersections-20261231/twochartslean.log) | 换图、括号及半阶极点，8 条 |
+| [twocharts98.py](./conjugate-intersections-20261231/twocharts98.py) | [twocharts.log](./conjugate-intersections-20261231/twocharts.log) | 13 组主部和 221 项首系数 |
+
+按 UTF-8 与 LF 计，[验证日志](./conjugate-intersections-20261231/verify.log) SHA-256 为 `3b626f8c880e1a27b9c64b8630d26ff887a6cc3552ba81865fe3e96647f5985b`，[重放日志](./conjugate-intersections-20261231/replay.log)为 `09fd7bea2b14024674894807fad42089f599eea24eae8654f6dd643ca1ec5797`。运行 [分章脚本](./conjugate-intersections-20261231/make_chapters.py)，XeLaTeX 三遍编译 [ctexbook 源码](./conjugate-intersections-20261231/book.tex)。[成稿](./conjugate-intersections-20261231/book.pdf) 86 页，SHA-256 为 `c176022b7587b16a0f8be26887129b01e03c1894d775e2263a4a9e93cfcb2f08`。文本检查覆盖 G6448–6527 各两小节，抽看封面、目录、正文和末页，编译未报缺字和溢出。
+
+### 历史链衔接
+
+第 10 至 97 卷的递归重跑在第 19 卷执行 `fixed19.py` 时出现退出值 `1073807364`，无成功退出记录。保留第 10 至 94 卷已完成的递归日志。另在 `fcf6b6f327f412352d43fe311ad10f816712ab8a` 所含前卷上执行 `python -B research/conjugate-intersections-20261231/segments98.py`。[脚本](./conjugate-intersections-20261231/segments98.py)核对第 94 卷末端实际摘要、逐卷重跑 95 至 97 并按各卷格式核验前卷相接关系。[分段输出](./conjugate-intersections-20261231/segments.log) SHA-256 为 `1b442b73862cd0e2a0aad6c3ff2ba1d5ed8221d1c0f04188940d39696cdd8d4b`。末端合成摘要与 [本卷前序预期](./conjugate-intersections-20261231/previous.expected)一致。这次检查没有从第 10 卷重新执行整个前缀。
+
 ## 第 10 至 94 卷递归重放完成
 
 从提交 `83995d4afc4078dca20db62359a91f8596673edc` 启动 `python -B research/residual-sheets-20261231/replay94.py --previous`。UTC 从 2026 年 12 月 31 日 18 时 19 分 45 秒 至 同日 20 时 56 分 18 秒，实际退出码为零。按 UTF-8 与 LF 对照，[完整输出](./omitted-exponents-20261231/previous.log)与[预期输出](./omitted-exponents-20261231/previous.expected)逐字一致，SHA-256 为 `5aa934e44d9ba65e95ff2231cb40be00de22a3496062dfdd1b9aed2c9bb23b5b`。各级默认脚本自行核对前卷输出。此结果只覆盖脚本列出的检验，未将手写数学证明整体形式化。

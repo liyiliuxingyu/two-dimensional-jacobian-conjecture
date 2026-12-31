@@ -1,5 +1,12 @@
 # 研究进展
 
+## 第九十八卷研究进度 · 2026 年 12 月 31 日 UTC
+
+* **独立审查。** [G6449](./conjugate-intersections-20261231/pairdegree98.md) 至 [G6456](./conjugate-intersections-20261231/residualtest98.md) 以统一解消上的纤维重建纵次数和取等检验。[G6468](./conjugate-intersections-20261231/opens98.md) 至 [G6479](./conjugate-intersections-20261231/disk98.md) 区分两个开集，检查支配柱面、基本群、横截小环与正规覆盖。[G6480](./conjugate-intersections-20261231/torsion98.md) 至 [G6498](./conjugate-intersections-20261231/descenttwo98.md) 用整数格和奇点图复核次数二情形。
+* **伴随分量。** [G6464](./conjugate-intersections-20261231/crossgains98.md)、[G6465](./conjugate-intersections-20261231/pairtypes98.md) 将两个分块之间的交数拆给各个共轭轨道。[G6522](./conjugate-intersections-20261231/otherbranches98.md) 逐片核对三次方程，奇数极阶时两大根合成二次横截。[G6523](./conjugate-intersections-20261231/largecenter98.md)、[G6524](./conjugate-intersections-20261231/swapped98.md) 给两种半阶抵消的条件构造。
+* **一般理论。** [G6460](./conjugate-intersections-20261231/square98.md)、[G6462](./conjugate-intersections-20261231/fourfields98.md) 研究无包含的域。[G6500](./conjugate-intersections-20261231/restriction98.md) 至 [G6512](./conjugate-intersections-20261231/cuspequivalence98.md) 建立一个子问题的双向构造。[G6516](./conjugate-intersections-20261231/recenter98.md) 至 [G6521](./conjugate-intersections-20261231/leadingprice98.md) 由旋转归到长边单零，再由负幂消失归到三生成元曲面。各构造未覆盖所有真分歧反例。
+* **复算。** [历史分段记录](./conjugate-intersections-20261231/segments.log)和[当卷核查记录](./conjugate-intersections-20261231/verify.log)分别标明输入。原有第 10 至 94 卷成功结果保留。
+
 ## 第九十七卷研究进度 · 2026 年 12 月 31 日 UTC
 
 * **审查。** [G6368](./companion-contacts-20261231/valuationaudit97.md) 检验全部移动根，[G6369](./companion-contacts-20261231/specialization97.md) 重新区分专门化的片，[G6370](./companion-contacts-20261231/formalreview97.md) 说明逆映射归纳不能丢掉次数界，[G6371](./companion-contacts-20261231/cutreview97.md) 分开零端盘和首面穿孔。

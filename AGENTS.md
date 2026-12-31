@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第九十八卷后的续研约定
+
+只在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支上继续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。不合并，不重置或清理，不覆盖他人改动。不动未跟踪的 `research/contracted-lines-20261229/PAUSE.md`、旧盘、只读归档和其他项目。
+
+1. 核实本地与远端最新提交、[状态](research/STATUS.md)、[验证](research/VERIFICATION.md)和[下一步](research/NEXT_TASK.md)。当前卷至 [G6527](research/conjugate-intersections-20261231/openend98.md)。从 G6528 或更新已复核处继续。
+2. 在仓库根运行 `python -B research/conjugate-intersections-20261231/replay98.py`。已有第 10 至 94 卷整链成功日志，以及 `python -B research/conjugate-intersections-20261231/segments98.py` 对第 95 至 97 卷的分段验证。第 10 至 97 卷重新递归时中断，不能记作整链成功。检查实际运行状态后再决定是否追加 `--previous`。
+3. 复核 [G6454](research/conjugate-intersections-20261231/centers98.md)、[G6462](research/conjugate-intersections-20261231/fourfields98.md)、[G6472](research/conjugate-intersections-20261231/cyclic98.md)、[G6486](research/conjugate-intersections-20261231/finiteiff98.md)、[G6504](research/conjugate-intersections-20261231/wholeplane98.md) 和 [G6518](research/conjugate-intersections-20261231/ringcondition98.md)。保留共轭与多伴随分量、无分歧补轴、全部补轴真分歧三种讨论。每轮保存数学推导、中文 ctexbook、精确源码、日志和九份入口。严格区分局部形式化、有限计算、手证及未证猜想，禁止证明占位与未经证明的公理。
+
 ## 第九十七卷后的续研约定
 
 在本项目 G 盘 `work/checkout` 和 `research/20261229-contracted-lines` 分支继续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 和用户改动。不重置、不清理、不合并，不操作旧盘、只读归档和其他项目。
