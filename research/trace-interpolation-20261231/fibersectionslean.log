@@ -1,0 +1,8 @@
+'FiberSections.sections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberSections.emptySupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberSections.genusDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberSections.simpleCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberSections.nodeCredit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberSections.torusWord' depends on axioms: [propext]
+'FiberSections.crossingCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiberSections.contactGap' depends on axioms: [propext, Classical.choice, Quot.sound]
