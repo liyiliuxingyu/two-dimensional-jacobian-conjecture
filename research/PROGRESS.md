@@ -1,5 +1,19 @@
 # 研究进展
 
+## 第八十五卷 · G5408–G5487
+
+由第八十四卷 [G5407](./translated-contacts-20261231/continue84.md) 接续，记录于[不交对与分量交数](./extra-meridians-20261231/book.pdf)。
+
+| 区间 | 本次实际推进 | 核查边界 |
+|---|---|---|
+| G5408–G5422 | 从同调有限阶、矩形平铺与中心方向得到一次绕缆，筛选三种树 | [G5422](./extra-meridians-20261231/periodreview85.md)检查群等式和特征多项式 |
+| G5423–G5439 | 精确解出两种三次投影，审查补群和额外经线闭包 | [G5432](./extra-meridians-20261231/checktwopairs85.md)、[G5439](./extra-meridians-20261231/closurelimits85.md) |
+| G5440–G5455 | 微分交数下界，勒让德内根，移动取样与两两交数 | [G5454](./extra-meridians-20261231/heightreview85.md) |
+| G5456–G5469 | 多不交对的权比较，三次投影的第三条曲线，完整边界交数上界 | [G5464](./extra-meridians-20261231/thirdreview85.md)、[G5468](./extra-meridians-20261231/lonelypair85.md) |
+| G5470–G5487 | 必要的高倍数伴随，一般矩形的分层和余长 | [G5486](./extra-meridians-20261231/prefixreview85.md)、[G5487](./extra-meridians-20261231/nextdirection85.md) |
+
+六个脚本和十九条局部 Lean 定理已实跑，未获得一般性证明或真实反例。
+
 ## 第八十四卷 · 2026-12-31 UTC
 
 1. [G5328](./translated-contacts-20261231/setup84.md)至[G5340](./translated-contacts-20261231/shiftchecks84.md)以第一坐标纤维积和高度差的分歧重做同像参数求和。保留平移引起的常值分量、同投影值上的非对角共轭和有限非零的无穷极限。核对 2743 对互素指数和一个三次投影例。

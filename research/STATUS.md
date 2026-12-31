@@ -1,5 +1,14 @@
 # 续研记录
 
+## 第八十五卷后 · 结论和适用范围
+
+**总问题仍开放。** [G5487](./extra-meridians-20261231/nextdirection85.md)为本卷断点。[论文](./extra-meridians-20261231/book.pdf)的几何部分是手写证明候选。程序输出和局部形式化的边界见[验证记录](VERIFICATION.md)。
+
+* [G5433](./extra-meridians-20261231/classification85.md)将不交的奇异多项式参数曲线对约至奇数路径和两种三次投影。[G5435](./extra-meridians-20261231/abelianone85.md)给单个成员的补群，[G5438](./extra-meridians-20261231/fiberclosure85.md)得到额外穿孔经线在纤维群像内的正规闭包传递。
+* [G5443](./extra-meridians-20261231/extrapoles85.md)在路径型中给随倍数增大的交数下界。[G5446](./extra-meridians-20261231/minimalcontacts85.md)用勒让德导数找到全部二次投影的极小参数，[G5451](./extra-meridians-20261231/allnodes85.md)给结点判定。[G5460](./extra-meridians-20261231/fourlow85.md)、[G5462](./extra-meridians-20261231/uniqueeight85.md)分别有三条、唯一一条极小候选。
+* [G5467](./extra-meridians-20261231/integercap85.md)先在完整原边界重核共同截断，[G5468](./extra-meridians-20261231/lonelypair85.md)推出仿射相交图至多缺一条边。若有缺边，还须有[G5470](./extra-meridians-20261231/bigmandatory85.md)的高倍数真分歧像。未排除这样的一条缺边。
+* [G5478](./extra-meridians-20261231/cutoff85.md)至[G5483](./extra-meridians-20261231/fromcurves85.md)不要求存在互素次数分量或不交对，给约简矩形中的正幂截断、跨层交数及单条曲线的余长修正。依赖第五十六卷的切口估计，尚未据此排除全部分量同时存在。
+
 ## 第八十四卷后 · 结论与边界
 
 **总问题仍开放。** 当前检查点为[G5407](./translated-contacts-20261231/continue84.md)。[本卷论文](./translated-contacts-20261231/book.pdf)中的几何论证是待独立复核的手证。局部形式定理及精确计算见[验证记录](VERIFICATION.md)。

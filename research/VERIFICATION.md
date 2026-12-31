@@ -1,5 +1,27 @@
 # 验证记录 · 2026-12-14
 
+## 第八十五卷的复算
+
+在仓库根用 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 与配套 Mathlib，执行 `python -B research/extra-meridians-20261231/verify.py` 和 `python -B research/extra-meridians-20261231/replay85.py`。两次退出码均为零。六个精确脚本和三份 Lean 源码的十九条局部定理逐项输出吻合。另查证明占位和公理清单，几何证明尚未整体形式化。
+
+按 UTF-8、LF 计算，[整卷输出](./extra-meridians-20261231/verify.log)的 SHA-256 为 `332cc097c7f39e7b9ee1e2c7949607c671a3fbb7a1bb61124a74ce3f5887f151`，[单卷重放](./extra-meridians-20261231/replay.log)为 `8b8ab7f1148fd68c59b6f6ca0cca285e7a4459695a13e13fe2bb3b360f2d211d`。
+
+| 源码 | 输出 | 核对内容 |
+|---|---|---|
+| [CableCenters.lean](./extra-meridians-20261231/CableCenters.lean) | [cablecenterslean.log](./extra-meridians-20261231/cablecenterslean.log) | 子群中心、外围方向及斜率，6 条 |
+| [arms85.py](./extra-meridians-20261231/arms85.py) | [arms.log](./extra-meridians-20261231/arms.log) | 三臂及偶数路径的特征多项式 |
+| [eliminate85.py](./extra-meridians-20261231/eliminate85.py) | [eliminate.log](./extra-meridians-20261231/eliminate.log) | 三次投影两组系数和退化主元 |
+| [models85.py](./extra-meridians-20261231/models85.py) | [models.log](./extra-meridians-20261231/models.log) | 两模型的本原参数与临界点 |
+| [height85.py](./extra-meridians-20261231/height85.py) | [height.log](./extra-meridians-20261231/height.log) | 勒让德、平方根、固定网格反例 |
+| [HeightRoots.lean](./extra-meridians-20261231/HeightRoots.lean) | [heightrootslean.log](./extra-meridians-20261231/heightrootslean.log) | 半波计数、反射比较及单调式，6 条 |
+| [lowthird85.py](./extra-meridians-20261231/lowthird85.py) | [lowthird.log](./extra-meridians-20261231/lowthird.log) | 第三曲线消元和重合点 |
+| [phasecount85.py](./extra-meridians-20261231/phasecount85.py) | [phasecount.log](./extra-meridians-20261231/phasecount.log) | 人工有理支撑的换根计数 |
+| [PrefixLevels.lean](./extra-meridians-20261231/PrefixLevels.lean) | [prefixlevelslean.log](./extra-meridians-20261231/prefixlevelslean.log) | 截断分层和负幂修正，7 条 |
+
+[previous.expected](./extra-meridians-20261231/previous.expected)为第 10–84 卷预期摘要。本次单卷重放未加 `--previous`。分段实跑另记，已核实第 10–79 卷默认链。
+
+[中文论文](./extra-meridians-20261231/book.pdf)从 Markdown 分章生成。将第七十章首段的顶点改为行间公式后再用 XeLaTeX 编译两遍，终遍无警告、缺字、空页或溢出。共 86 页、80 章，逐页核对 160 节，抽查第 1、5、31、49、62、66、75、78、86 页。PDF 的 SHA-256 为 `ef5e9325e240ae3bdf278420215b8a796ec3ddd87494783166220bf8ef9c8649`。
+
 ## 第八十四卷的复算
 
 在仓库根启用断言，沿用 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及配套 Mathlib，执行 `python -B research/translated-contacts-20261231/verify.py` 和 `python -B research/translated-contacts-20261231/replay84.py`。两进程均以零退出，四个精确脚本和七份 Lean 文件的 68 条局部定理逐项输出匹配，另核对证明占位和打印的公理清单。几何与全覆盖推导未整体形式化。

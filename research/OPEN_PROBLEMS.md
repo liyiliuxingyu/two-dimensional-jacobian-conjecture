@@ -1,5 +1,14 @@
 # 未决问题
 
+## 第八十五卷的已处理项和缺口
+
+已给出手写推导的子问题有[G5433](./extra-meridians-20261231/classification85.md)的抽象不交对分类、[G5438](./extra-meridians-20261231/fiberclosure85.md)的额外经线正规闭包、[G5468](./extra-meridians-20261231/lonelypair85.md)的至多一条缺边，以及[G5478](./extra-meridians-20261231/cutoff85.md)的公共正幂截断。它们仍待独立复核，均不能代替二维雅可比猜想的证明。
+
+1. 唯一缺边能否出现。[G5469](./extra-meridians-20261231/smallcatalog85.md)只控制互素次数候选，[G5475](./extra-meridians-20261231/sizedichotomy85.md)又迫使第二类真分歧像非空。还须控制一般纤维上新增的穿孔和把手群作用。
+2. [G5482](./extra-meridians-20261231/selflevels85.md)中正幂可区分全部共轭时，自交与经线标记能否排除孤立的真分歧分量。须同时处理覆盖非本原、同像多轴和非浸入点。
+3. 对未区分全部共轭的分量，能否用后续负幂和分裂树给修正项下界。尤其不能复用无负幂修正时的等式。
+4. [G5301](./branch-moments-20261231/onecenter83.md) 的单中心限制仍需突破。分别核对多重中心构成的局部轨道和全局伴随分量的次数。
+
 ## 第八十四卷后尚待解决
 
 * **复审连通性。** [G5391](./translated-contacts-20261231/connectedbranch84.md)须独立检查外部邻域交替包含、链接数符号、曲面字长、余片固定及 Stein 分解。[G5401](./translated-contacts-20261231/equalthm84.md)再核对固定目标时从一般纤维到全覆盖的唯一性，尤其是[G5396](./translated-contacts-20261231/wholemonodromy84.md)中经线提升的选择。

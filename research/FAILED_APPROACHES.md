@@ -1,5 +1,12 @@
 # 失败方案与限制
 
+## 第八十五卷的失败与限制
+
+* [G5448](./extra-meridians-20261231/wronggrid85.md)用有理数和代数数比较否定固定余弦网格在整个参数区间交替符号的判据。该例不是极小内根，不能据此否定实根性。[G5449](./extra-meridians-20261231/oscillator85.md)至[G5451](./extra-meridians-20261231/allnodes85.md)改用随分支点移动的网格，仅覆盖极小内根。
+* [G5439](./extra-meridians-20261231/closurelimits85.md)的三张片表示说明，全部共轭传递不能推出一套固定接入路的经线传递。不得据此直接累加生成族的指标下界。
+* [G5455](./extra-meridians-20261231/paircoordinates85.md)的多对变换不能对每条额外曲线直接套用。必须先证它有不交伙伴。[G5469](./extra-meridians-20261231/smallcatalog85.md)列出的只是互素次数的抽象候选，[G5470](./extra-meridians-20261231/bigmandatory85.md)仍要求更高倍数的真分歧像。
+* [G5478](./extra-meridians-20261231/cutoff85.md)的最后一项在辅助多项式一次和非一次时不同。[G5482](./extra-meridians-20261231/selflevels85.md)计算自身判别式时需删去恒等旋转，正幂未分开其余共轭时有负修正，不能一律取等。
+
 ## 第八十四卷的失败与限制
 
 1. [G5333](./translated-contacts-20261231/shiftinteger84.md)至[G5340](./translated-contacts-20261231/shiftchecks84.md)记录竖直平移引起的常值差分量。把它当作有限映射用分歧公式会漏掉修正项。无穷有界非零极限也会改变总交数。

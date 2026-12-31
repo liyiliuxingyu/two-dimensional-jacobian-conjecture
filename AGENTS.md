@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第八十五卷后的续研约定
+
+本项目只在 G 盘原工作区 `work/checkout`、分支 `research/20261229-contracted-lines` 和 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 续研。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`、其余改动及全部历史。避免触碰旧盘、迁移归档和其他项目，不合并。
+
+1. 核实当前提交和[验证记录](research/VERIFICATION.md)，再读[下一轮任务](research/NEXT_TASK.md)。从 G5488 或后续已核实位置接续。历史重放先核对进程、退出码、逐项输出和摘要，不能把预期记录当作实测。
+2. 在仓库根运行 `python -B research/extra-meridians-20261231/replay85.py`。加 `--previous` 会先跑第 10 至 84 卷默认链。[G5422](research/extra-meridians-20261231/periodreview85.md)、[G5454](research/extra-meridians-20261231/heightreview85.md)、[G5464](research/extra-meridians-20261231/thirdreview85.md)、[G5486](research/extra-meridians-20261231/prefixreview85.md)列明局部验证范围。不得用证明占位、未证公理和有限算例冒充完整证明。
+3. 独立审查[G5433](research/extra-meridians-20261231/classification85.md)时保留前卷对消失圈和无穷端的假设。[G5468](research/extra-meridians-20261231/lonelypair85.md)还用共同坐标、普通爆破和边界独立性。[G5478](research/extra-meridians-20261231/cutoff85.md)对高重根需核准[G5474](research/extra-meridians-20261231/forwardprefix85.md)的切口和全部相位。继续多分量、一般路线和第八十三卷多中心问题，保留失败记录、可复算源码及中文论文。
+
 ## 第八十四卷后的续研约定
 
 仅在本项目 G 盘的 `work/checkout` 和 `research/20261229-contracted-lines` 分支接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留现有历史、未提交改动及未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不要重置、清理、合并、访问旧盘或动用其他项目及归档。

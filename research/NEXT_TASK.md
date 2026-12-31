@@ -1,5 +1,13 @@
 # 下一轮起点
 
+## 第八十五卷后从 G5488 接续
+
+先在本项目 G 盘 `work/checkout` 核实 `research/20261229-contracted-lines`、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、最新提交及[验证记录](VERIFICATION.md)。保留暂停文件及未提交内容。历史重放依据现有进程与日志接续，不重复启动。
+
+1. 从[G5487](./extra-meridians-20261231/nextdirection85.md)复查[G5478](./extra-meridians-20261231/cutoff85.md)至[G5483](./extra-meridians-20261231/fromcurves85.md)的相位数。对照 [G382](./ramification-20261220/axes22.md) 的闭包交数，考察一个分量在本层已用正幂区分全部换根，且同层没有其他真分歧像时，能否与自交、单值群和非浸入点预算相容。先辨明使用的分歧像集合。
+2. 审查[G5433](./extra-meridians-20261231/classification85.md)与[G5468](./extra-meridians-20261231/lonelypair85.md)。逐一确认前卷树形步骤和[G5414](./extra-meridians-20261231/finiteouter85.md)的周期提升、[G5418](./extra-meridians-20261231/nocabling85.md)的中心方向，以及[G5466](./extra-meridians-20261231/onepoint85.md)对横向一次轴的处理。保留唯一缺边时[G5438](./extra-meridians-20261231/fiberclosure85.md)中正规闭包的共轭条件。
+3. 从第八十三卷 [G5301](./branch-moments-20261231/onecenter83.md) 复算多中心问题。先核对单中心证明所需迹和长度，允许多个五重中心及多条伴随分量。
+
 ## 第八十四卷后从 G5408 接续
 
 仅在本项目 G 盘 `work/checkout` 中核对 `research/20261229-contracted-lines`、[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、最新提交和[验证记录](VERIFICATION.md)，保留暂停文件。历史重放按已有进程及日志分段接续，不重复启动。

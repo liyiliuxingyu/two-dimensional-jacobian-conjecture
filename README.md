@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第八十五卷 · 不交对与分量交数
+
+**二维雅可比猜想仍未解决。** [中文论文](research/extra-meridians-20261231/book.pdf)和[主文件](research/extra-meridians-20261231/book.tex)保存在本仓库，范围为 G5408–G5487。续研见[状态](research/STATUS.md)、[任务](research/NEXT_TASK.md)、[依赖](research/PROOF_DEPENDENCIES.md)与[验证](research/VERIFICATION.md)。当前独立分支接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。
+
+* [G5433](research/extra-meridians-20261231/classification85.md)给出两个不交的奇异多项式参数曲线的三类约简模型。[G5468](research/extra-meridians-20261231/lonelypair85.md)给出同一非固有值集的相交图至多缺一条边的手写证明候选。
+* [G5451](research/extra-meridians-20261231/allnodes85.md)、[G5464](research/extra-meridians-20261231/thirdreview85.md)核对极小交数的第三曲线。[G5469](research/extra-meridians-20261231/smallcatalog85.md)列出互素参数次数的候选，[G5470](research/extra-meridians-20261231/bigmandatory85.md)说明另须有高倍数的真分歧像。
+* [G5478](research/extra-meridians-20261231/cutoff85.md)从一般矩形给出正幂截断。[G5480](research/extra-meridians-20261231/commonweights85.md)比较任意两个不同层，[G5482](research/extra-meridians-20261231/selflevels85.md)保留自身旋转中的负幂修正。上述几何与展开步骤仍需独立复审。六个精确脚本、三份 Lean 源码的十九条局部定理已逐项复算。
+
 ## 第八十四卷 · 不交曲线与覆盖的连通性
 
 **二维雅可比猜想仍未解决。** [中文论文](research/translated-contacts-20261231/book.pdf) · [ctexbook 源码](research/translated-contacts-20261231/book.tex) · [复算入口](research/translated-contacts-20261231/replay84.py) · [研究状态](research/STATUS.md) · [验证范围](research/VERIFICATION.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)

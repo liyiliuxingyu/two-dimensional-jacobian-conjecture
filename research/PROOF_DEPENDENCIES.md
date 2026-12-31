@@ -1,5 +1,19 @@
 # 命题依赖与证据边界
 
+## 第八十五卷的依赖
+
+| 结论 | 必须复核的输入 |
+|---|---|
+| [G5418](./extra-meridians-20261231/nocabling85.md)和[G5420](./extra-meridians-20261231/whichpair85.md) | 上卷 G5345、G5372、G5380，[G5411](./extra-meridians-20261231/reduceddegrees85.md)的终止坐标，[G5412](./extra-meridians-20261231/finitehomology85.md)的循环覆盖，[G5414](./extra-meridians-20261231/finiteouter85.md)的周期提升和[G5415](./extra-meridians-20261231/gluedcenter85.md)至[G5417](./extra-meridians-20261231/cableroom85.md)的中心计算 |
+| [G5433](./extra-meridians-20261231/classification85.md) | [G5421](./extra-meridians-20261231/twodegree85.md)、[G5424](./extra-meridians-20261231/twotraces85.md)的两对称式、[G5425](./extra-meridians-20261231/fourcolumns85.md)至[G5431](./extra-meridians-20261231/fivemodel85.md)的全部消元分支与参数回代 |
+| [G5438](./extra-meridians-20261231/fiberclosure85.md) | 上卷 G5391 对所有中间层的结论，[G5437](./extra-meridians-20261231/meridianclosure85.md)的分块和纤维丛中的正规性 |
+| [G5451](./extra-meridians-20261231/allnodes85.md)和[G5453](./extra-meridians-20261231/paircontacts85.md) | [G5442](./extra-meridians-20261231/squaredwronskian85.md)、[G5445](./extra-meridians-20261231/legendre85.md)、[G5446](./extra-meridians-20261231/minimalcontacts85.md)、[G5449](./extra-meridians-20261231/oscillator85.md)的奇端点方程、[G5450](./extra-meridians-20261231/halfwaves85.md)的半波比较及[G5452](./extra-meridians-20261231/deepercoef85.md)的平移修正 |
+| [G5468](./extra-meridians-20261231/lonelypair85.md) | [G5433](./extra-meridians-20261231/classification85.md)、[G5440](./extra-meridians-20261231/commonprincipal85.md)、[G5455](./extra-meridians-20261231/paircoordinates85.md)至[G5457](./extra-meridians-20261231/threepairs85.md)，G137 及第十一卷 B6-38 经[G5465](./extra-meridians-20261231/wholeboundary85.md)至[G5467](./extra-meridians-20261231/integercap85.md)复核的整数幂特例 |
+| [G5478](./extra-meridians-20261231/cutoff85.md) | G247、G248、G255、G471、G3007、G3015 至 G3017，[G5473](./extra-meridians-20261231/negativesector85.md)、[G5474](./extra-meridians-20261231/forwardprefix85.md)的负后继选择及[G5477](./extra-meridians-20261231/withoutbase85.md)的最后一项 |
+| [G5480](./extra-meridians-20261231/commonweights85.md)和[G5482](./extra-meridians-20261231/selflevels85.md) | [G5478](./extra-meridians-20261231/cutoff85.md)、[G5479](./extra-meridians-20261231/staircase85.md)、[G5476](./extra-meridians-20261231/intersectionscale85.md)的共轭乘积、上卷 G5344 的导数与正规化余长公式 |
+
+[G5478](./extra-meridians-20261231/cutoff85.md)至[G5483](./extra-meridians-20261231/fromcurves85.md)的论证不需要[G5433](./extra-meridians-20261231/classification85.md)或任何不交对。[G5476](./extra-meridians-20261231/intersectionscale85.md)中的共轭乘积在此只用首相位计数。
+
 ## 第八十四卷的依赖
 
 | 结论 | 主要依赖与尚需复核的步骤 |
