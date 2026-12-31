@@ -1,0 +1,8 @@
+order 7 z <= 19 : empty
+order 8 z <= 3 : empty
+order 9 z <= 3 : empty
+H,j,z,l,D: [(4, 10, 8, 3, 6), (6, 34, 14, 2, 14), (6, 46, 20, 3, 19)]
+test z <= 240, order 3 {'large': 1292, 'edge': 16, 'small': 1085}
+test z <= 240, order 4 {'large': 1476, 'small': 1054, 'edge': 23}
+test z <= 240, order 6 {'edge': 16, 'small': 296}
+All checks concern necessary integer conditions only.
