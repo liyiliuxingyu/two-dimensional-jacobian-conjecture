@@ -1,5 +1,13 @@
 # 失败方案与限制
 
+## 第八十九卷排除的捷径
+
+- **忽略拆开中心。** [G5729](./trace-interpolation-20261231/allnoise89.md) 中五个根分开后可逐个选，不能一概当作五个一起的迹。[G5730](./trace-interpolation-20261231/latemark89.md) 的较迟扰动还需单列一次偶部。
+- **把整闭包当成原环。** [G5758](./trace-interpolation-20261231/polarlagrange89.md) 用共轭插值证明回到原坐标环才有后续整除。在重根上直接除以导数没有意义。
+- **有限计算当成全部倍数。** [G5788](./trace-interpolation-20261231/universalbounds89.md) 的初始范围要配合 [G5789](./trace-interpolation-20261231/characterrec89.md) 的特征递推。未经行首系数归一的两次消元因有理数增长停止，采用逐项乘回和次数界，详见 [G5794](./trace-interpolation-20261231/polarreview89.md)。
+- **从光滑接触外推到奇异支。** [G5801](./trace-interpolation-20261231/contactindex89.md) 只在局部开根时用经线幂。一般接触只知共轭乘积、指标上界和奇偶性。
+- **把不同分量的固定片相加。** [G5805](./trace-interpolation-20261231/commonword89.md) 对每个分量分别限制同一置换的幂，固定片集之间并无已证的不交性。正规闭包传递仍不保证指定经线一次取遍即可传递。
+
 ## 第八十八卷排除或修正的做法
 
 - [G5651](./outer-parity-20261231/firstodd88.md) 到 [G5659](./outer-parity-20261231/oddvanish88.md)。仅追踪 $K$ 的非零性不足以处理退化。改为找平移函数的第一次偏离，并选其导数不消失的行。

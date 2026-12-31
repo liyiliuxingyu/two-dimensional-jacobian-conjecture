@@ -1,5 +1,20 @@
 # 续研记录
 
+## 第八十九卷 · G5728–5807
+
+**未获一般证明或反例。** [中文论文](./trace-interpolation-20261231/book.pdf) · [范围说明](./trace-interpolation-20261231/scope89.md) · [验证](VERIFICATION.md) · [待办](NEXT_TASK.md)
+
+| 结论 | 依据和限制 |
+|---|---|
+| 真实偶次模型中普通部分不可约 | [G5756](./trace-interpolation-20261231/auditresult89.md) 复核了两种指标区间和边界阶数。仍用指定中心分离和两条迹输入。 |
+| 两个固定方程上最小正次数的取等分类 | [G5793](./trace-interpolation-20261231/sharpclassification89.md) 手证结合精确代数检验，已讨论任意参数倍数。[G5794](./trace-interpolation-20261231/polarreview89.md) 说明哪些推导仍共用。 |
+| 中间层经线恒等时至少有 $\lceil S_C/L\rceil$ 条截面 | [G5795](./trace-interpolation-20261231/onebranch89.md) 至 [G5796](./trace-interpolation-20261231/fixedsections89.md) 用原边界和有限正规化。一般经线恒等本身不足。 |
+| 有不交对时的一般亏格和普通部分亏格 | [G5798](./trace-interpolation-20261231/endswithpunctures89.md)、[G5802](./trace-interpolation-20261231/ordinarygenera89.md) 保留接触修正。奇异支只用乘积给出的不等式。 |
+| 所有第二类经线消失时的必要条件 | [G5805](./trace-interpolation-20261231/commonword89.md) 另用三次模型和共同指数。所得置换幂可以有共同固定片，尚未排除。 |
+| 混合中心小交数 | [G5806](./trace-interpolation-20261231/mixedgap89.md) 先由缺数给一般限制，再用两个特殊方程的分类加强。 |
+
+精确重放核对输出。Lean 文件只覆盖局部代数、算术和群恒等式，未形式化全体几何推理。
+
 ## 第八十八卷状态 · G5648–G5727
 
 截至本卷，没有二维雅可比猜想的一般证明或反例。沿 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 继续，见 [论文](./outer-parity-20261231/book.pdf) 和 [下一步](NEXT_TASK.md)。

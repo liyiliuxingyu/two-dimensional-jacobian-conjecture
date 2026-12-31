@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第八十九卷后的续研约定
+
+仅在本项目 G 盘 `work/checkout`、`research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留用户未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 和全部已有改动。不清理、不重置、不合并，不操作旧盘或其他项目。
+
+1. 从 [状态](research/STATUS.md)、[验证](research/VERIFICATION.md) 和 [下一步](research/NEXT_TASK.md) 核对本地 HEAD 与远端。已写至 [G5807](research/trace-interpolation-20261231/scope89.md)，下一编号 G5808。若已有更新，在最新可验证处继续。
+2. 根目录执行 `python -B research/trace-interpolation-20261231/replay89.py`。本卷显式使用 python-flint。加 `--previous` 才递归重放第 10 至 88 卷。先查历史链进程、退出码和日志，避免重复启动。单独保留预期摘要与实跑输出。
+3. 独立复核 [G5758](research/trace-interpolation-20261231/polarlagrange89.md) 的共轭插值、[G5787](research/trace-interpolation-20261231/universalpull89.md) 的投影、[G5796](research/trace-interpolation-20261231/fixedsections89.md) 的整条截面。一般路线从 [G5726](research/outer-parity-20261231/generaltrace88.md) 的奇偶次数推广和 [G5806](research/trace-interpolation-20261231/mixedgap89.md) 的小交数限制接续。保留全部推导、源码、验证输出与失败记录，更新中文 ctexbook 论文。已证局部结论、计算检验、待复核手证和一般猜想必须分开。
+
 ## 第八十八卷后的续研约定
 
 只在本项目 G 盘的 `work/checkout`、`research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留历史、用户未提交改动及未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不重置、不清理、不合并，不操作旧盘、迁移档案或其他项目。

@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第八十九卷 · 共轭插值与中间覆盖
+
+**二维雅可比猜想仍未解决。** [中文论文](research/trace-interpolation-20261231/book.pdf) · [ctexbook 源码](research/trace-interpolation-20261231/book.tex) · [依赖](research/PROOF_DEPENDENCIES.md) · [验证](research/VERIFICATION.md) · [接续入口](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+- **取等分类。** 对 [G5426](research/extra-meridians-20261231/fourmodel85.md)、[G5703](research/outer-parity-20261231/eightelliptic88.md) 的两个固定方程 $F_6,F_8$，分别取 $m=4,5$。当 $x(u)$ 和 $F(x(u),y(u))$ 都非常数时，最小正次数为 $m$。[G5793](research/trace-interpolation-20261231/sharpclassification89.md) 给出任意倍数的手写分类证明。取等时参数次数必为 $(3,m)$，在既定坐标中模可逆仿射换参分别只有三组与一组。[G5794](research/trace-interpolation-20261231/polarreview89.md) 列明两条计算路径的共同前提。
+- **中间覆盖。** [G5796](research/trace-interpolation-20261231/fixedsections89.md) 在经线消失时给出沿非固有值曲线正规化的截面。[G5798](research/trace-interpolation-20261231/endswithpunctures89.md) 至 [G5803](research/trace-interpolation-20261231/simplecontacts89.md) 在有不交对时比较一般和特殊纤维的亏格，包含所有额外真分歧分量。[G5805](research/trace-interpolation-20261231/commonword89.md) 给高倍数分量的共同幂限制。
+- **独立审查。** [G5756](research/trace-interpolation-20261231/auditresult89.md) 补足多中心误差和低阶变化的复核，只在给定偶次模型的条件内使用。[G5807](research/trace-interpolation-20261231/scope89.md) 汇总未解决部分。八份精确脚本和 43 条局部 Lean 定理均有可复算输出。
+
 ## 第八十八卷 · 外侧奇偶性与三次投影
 
 **二维雅可比猜想仍未解决。** [中文论文](research/outer-parity-20261231/book.pdf) · [ctexbook 源码](research/outer-parity-20261231/book.tex) · [证明依赖](research/PROOF_DEPENDENCIES.md) · [验证记录](research/VERIFICATION.md) · [接续入口](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)

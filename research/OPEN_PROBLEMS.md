@@ -1,5 +1,14 @@
 # 未决问题
 
+## 第八十九卷后的问题
+
+**当前范围内已处理。** [G5793](./trace-interpolation-20261231/sharpclassification89.md) 分类 [G5716](./outer-parity-20261231/positivebound88.md) 两个固定方程的最小正值参数，[G5756](./trace-interpolation-20261231/auditresult89.md) 在模型输入下复核 [G5680](./outer-parity-20261231/evenresult88.md)。后续更新须保留 [G5794](./trace-interpolation-20261231/polarreview89.md) 的共同依赖。
+
+1. **独立核验。** 能否由坐标环的导子直接重建 [G5758](./trace-interpolation-20261231/polarlagrange89.md)，并从任意阶余项重新推出 [G5787](./trace-interpolation-20261231/universalpull89.md)？检查多项式投影在降秩后有没有漏掉斜率。
+2. **一般三次方程。** 对 $z^2=P(x)$、$\tau=-Q(x)-2P(x)z$，令 $m=\deg Q,\ l=\deg P$ 且 $3l<2m$。怎样不依靠特殊矩阵，控制 $R(\tau)-x$ 的简单零点数？[G5726](./outer-parity-20261231/generaltrace88.md) 的极点条件在 $l$ 偶数时须重新表述。求统一的次数限制或确实违反推广的例子。
+3. **多分量和单值。** [G5796](./trace-interpolation-20261231/fixedsections89.md) 的整条截面与 [G5805](./trace-interpolation-20261231/commonword89.md) 的无穷条件如何同时利用？能否从有限交点的闭路排除共同固定片？第二类经线传递时，怎样在没有指定生成族的前提下加强 [G5803](./trace-interpolation-20261231/simplecontacts89.md) 的指标下界？
+4. **一般反例。** 推广 [G5806](./trace-interpolation-20261231/mixedgap89.md) 中 $I=p,q$ 的必要条件，保留 $d=1$ 和唯一的 $d>1$ 小表。是否可从不要求固定曲线的结构直接推出矛盾，仍待研究。
+
 ## 第八十八卷后未决的问题
 
 1. [G5680](./outer-parity-20261231/evenresult88.md) 的普通部分不可约论证是否保留了所有同阶修正？优先从未归一化的两条迹和轴参数重求 [G5657](./outer-parity-20261231/nonzerochange88.md)、[G5674](./outer-parity-20261231/presenthead88.md)、[G5678](./outer-parity-20261231/responsefour88.md) 的系数及余项。

@@ -1,5 +1,15 @@
 # 下一轮起点
 
+## 第九十卷起点 · G5808
+
+只在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 续做 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。先核对 HEAD、[验证](VERIFICATION.md)、[G5807](./trace-interpolation-20261231/scope89.md) 以及后续提交。保留未跟踪暂停文件和已有改动。先查第 10 至 88 卷递归进程和输出，已成功时对照 [previous.expected](./trace-interpolation-20261231/previous.expected) 再记实跑，不重复启动。
+
+1. **审查。** 在 $T(u)$ 有重分歧、$x(u)$ 有分支重合时独立推导 [G5758](./trace-interpolation-20261231/polarlagrange89.md)，核对 [G5787](./trace-interpolation-20261231/universalpull89.md) 的投影和 [G5790](./trace-interpolation-20261231/shortouter89.md) 的严格次数，检查 [G5796](./trace-interpolation-20261231/fixedsections89.md) 中截面数能否加强。
+2. **一般路线。** 从 [G5726](./outer-parity-20261231/generaltrace88.md) 出发，在 $\mathbb C[x,z]/(z^2-P)$ 直接使用 $\tau=-Q-2Pz$ 上的自由模。令 $U=Q'+3P'z$。若 $R(\tau)-x$ 简单零点很少，尝试以小次数 $H$ 消去这些点，考察 $HP(R'U+1)^2/(R-x)$ 的整除和最高权。须同时处理奇数与偶数次的 $P$，给出严格上界、失败范围或反例。
+3. **多分量。** 保留 [G5801](./trace-interpolation-20261231/contactindex89.md) 的奇异支贡献。分析 [G5805](./trace-interpolation-20261231/commonword89.md) 的有限环路和无穷幂的联立限制。用 [G5806](./trace-interpolation-20261231/mixedgap89.md) 将小交数检验推广到更长的半群初段。
+
+在任何模型内的结论之外，继续检验能否覆盖全部潜在反例。未获完整证明和独立复核前保持未解决状态。
+
 ## 第八十九卷起点 · G5728
 
 只在 G 盘本项目 `work/checkout` 的 `research/20261229-contracted-lines` 继续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。先核对分支头、[验证](VERIFICATION.md)、[G5727](./outer-parity-20261231/scope88.md) 及后续提交。保留未跟踪暂停文件和其他改动。第 81 卷历史重放先核进程、输出和退出码，已有成功实跑则对照预期逐项验证后保存，不重复启动。

@@ -1,5 +1,29 @@
 # 验证记录 · 2026-12-14
 
+## 第八十九卷实跑与复核范围
+
+根目录运行 `python -B research/trace-interpolation-20261231/verify.py` 和 `python -B research/trace-interpolation-20261231/replay89.py` 均退出零。环境为 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0、Lean 4.37.1 和对应 Mathlib。八份精确脚本、五个 Lean 文件共 43 条局部定理，输出逐字一致。核对占位、定理名及每条公理依赖。按 UTF-8 和 LF 计算，[整卷验证](./trace-interpolation-20261231/verify.log) SHA-256 为 `b8beaf81b828738bf77462807677e4fedb2f94444e74aab0185af36c8079453d`，[重放](./trace-interpolation-20261231/replay.log) 为 `7d67d70da4babb34b426847b4b07dd3d476b49dc67fa4988fe8c4d6c0bc55c33`。
+
+| 源码 | 输出 | 核验内容 |
+|---|---|---|
+| [ShiftAudit.lean](./trace-interpolation-20261231/ShiftAudit.lean) | [shiftauditlean.log](./trace-interpolation-20261231/shiftauditlean.log) | 平移与小标号，8 条 |
+| [upperwindow89.py](./trace-interpolation-20261231/upperwindow89.py) | [upperwindow.log](./trace-interpolation-20261231/upperwindow.log) | 多中心误差和两种区间 |
+| [axisresponse89.py](./trace-interpolation-20261231/axisresponse89.py) | [axisresponse.log](./trace-interpolation-20261231/axisresponse.log) | 固定坐标的微分响应 |
+| [AxisVariation.lean](./trace-interpolation-20261231/AxisVariation.lean) | [axisvariationlean.log](./trace-interpolation-20261231/axisvariationlean.log) | 正系数与首阶变化，6 条 |
+| [polartable89.py](./trace-interpolation-20261231/polartable89.py) | [polartable.log](./trace-interpolation-20261231/polartable.log) | 相切代数及有理余式 |
+| [PolarBounds.lean](./trace-interpolation-20261231/PolarBounds.lean) | [polarboundslean.log](./trace-interpolation-20261231/polarboundslean.log) | 整数权和消元边界，10 条 |
+| [exceptional89.py](./trace-interpolation-20261231/exceptional89.py) | [exceptional.log](./trace-interpolation-20261231/exceptional.log) | 六倍数的两次消元 |
+| [constantvector89.py](./trace-interpolation-20261231/constantvector89.py) | [constantvector.log](./trace-interpolation-20261231/constantvector.log) | 常斜率全体秩检验 |
+| [dickson89.py](./trace-interpolation-20261231/dickson89.py) | [dickson.log](./trace-interpolation-20261231/dickson.log) | 特殊斜率的 Dickson 展开 |
+| [affineslope89.py](./trace-interpolation-20261231/affineslope89.py) | [affineslope.log](./trace-interpolation-20261231/affineslope.log) | 一次斜率投影和消元 |
+| [dualcheck89.py](./trace-interpolation-20261231/dualcheck89.py) | [dualcheck.log](./trace-interpolation-20261231/dualcheck.log) | 另一顺序降次后重做投影及结果式 |
+| [UniversalRows.lean](./trace-interpolation-20261231/UniversalRows.lean) | [universalrowslean.log](./trace-interpolation-20261231/universalrowslean.log) | 特征递推、权界和小次数，11 条 |
+| [FiberSections.lean](./trace-interpolation-20261231/FiberSections.lean) | [fibersectionslean.log](./trace-interpolation-20261231/fibersectionslean.log) | 截面数、亏格差和对易幂，8 条 |
+
+[G5792](./trace-interpolation-20261231/independentend89.md) 的另一消元与 [G5786](./trace-interpolation-20261231/specialthree89.md) 均得到次数 40 和 48 的结果式，公因式为一。[G5794](./trace-interpolation-20261231/polarreview89.md) 与 [G5807](./trace-interpolation-20261231/scope89.md) 区别手证和局部核验。[make_chapters.py](./trace-interpolation-20261231/make_chapters.py)、[book.tex](./trace-interpolation-20261231/book.tex) 生成[中文论文](./trace-interpolation-20261231/book.pdf)，XeLaTeX 最终 86 页，80 章、160 小节，无最终警告、缺字或空白页。抽样渲染第 1、4、35、64、75、85、86 页。PDF SHA-256 为 `1db2f78f5e8a7d95386ff34ae1d434062fdd6ea3c16ccf987d4f82dc9369eb46`。
+
+第 10 至 81 卷的递归已完成。第 10 至 88 卷链仍在运行。[previous.expected](./trace-interpolation-20261231/previous.expected) 是由第 88 卷两份文件生成的预期摘要，未作为本轮递归实际输出。
+
 ## 2026 年 12 月 31 日 · 第 10 至 81 卷默认链实跑完成
 
 在项目 G 盘的仓库根运行 `python -B research/outer-cycles-20261230/replay81.py --previous`，于 11:14 UTC 退出零。启用断言，保留项目已有 python-flint 0.9.0 的导入路径，SymPy 按原脚本使用 Python 整数实现。第 80 卷输出与第 81 卷预期相符，随后本卷验证输出也逐字匹配。已对外层输出的两个 SHA-256 分别以实际文件重算。

@@ -1,5 +1,12 @@
 # 研究进展
 
+## 第八十九卷进展 · 2026 年 12 月 31 日（UTC）
+
+1. **审查。** [G5728](./trace-interpolation-20261231/auditentry89.md) 至 [G5730](./trace-interpolation-20261231/latemark89.md) 将迟出现的中心与早出现且可拆开的中心分别计阶。[G5752](./trace-interpolation-20261231/invertresponse89.md) 固定第一坐标后得到非零恢复系数，[G5756](./trace-interpolation-20261231/auditresult89.md) 汇总对 [G5680](./outer-parity-20261231/evenresult88.md) 的复核。
+2. **高倍数参数。** [G5758](./trace-interpolation-20261231/polarlagrange89.md) 先在一般共轭上插值，得到落在原坐标环的乘积。[G5759](./trace-interpolation-20261231/polaralgebra89.md) 把整除转入固定秩相切代数。[G5769](./trace-interpolation-20261231/finitecases89.md) 降为八种次数组合。[G5770](./trace-interpolation-20261231/exceptionalrep89.md) 至 [G5786](./trace-interpolation-20261231/specialthree89.md) 分别检查六倍数、常斜率和一次斜率。[G5787](./trace-interpolation-20261231/universalpull89.md) 至 [G5792](./trace-interpolation-20261231/independentend89.md) 以独立变量的投影、特征递推及另一消元复核。结论见 [G5793](./trace-interpolation-20261231/sharpclassification89.md)。
+3. **拓扑和一般限制。** [G5795](./trace-interpolation-20261231/onebranch89.md) 至 [G5797](./trace-interpolation-20261231/nodallayer89.md) 沿每个中间层的局部部分分开解析支。[G5802](./trace-interpolation-20261231/ordinarygenera89.md) 从两类亏格公式消去公共项，[G5803](./trace-interpolation-20261231/simplecontacts89.md) 至少保留两次完整的指标贡献。[G5804](./trace-interpolation-20261231/outerannulus89.md) 至 [G5805](./trace-interpolation-20261231/commonword89.md) 用无穷端的两个角度限制高倍数经线消失的情形。[G5806](./trace-interpolation-20261231/mixedgap89.md) 在混合中心上使用两生成元半群的缺数。
+4. **保存。** [论文](./trace-interpolation-20261231/book.pdf)、[整卷验证](./trace-interpolation-20261231/verify.log)、[重放](./trace-interpolation-20261231/replay.log) 及九个研究入口接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。本轮另完成第 10 至 81 卷实际递归重放，对照记录见 [验证](VERIFICATION.md)。
+
 ## 2026 年 12 月 31 日 · 第八十八卷
 
 - [G5648](./outer-parity-20261231/revisit88.md) 至 [G5663](./outer-parity-20261231/deviationcheck88.md)。从行列式重建四条系数递推，定位第一次偏离，绕过导数判据 $K=0$ 的退化。模型内可约性只余 $a=1$。
