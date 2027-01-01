@@ -1,0 +1,186 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\pdfstringdefDisableCommands{\def\mu{μ}\def\le{≤}\def\ge{≥}}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 共轭差与旋转短边},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}共轭差与旋转短边}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第一百零四卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}共轭差与旋转短边\par}
+\vspace{4mm}
+{\Large 逆根留数、平方积分和多方向插值\hfill\small G6928--G7007\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 对矩形 Keller 对，写两组顶点为 $u(A,B),v(A,B)$，令 $m$ 为映射次数。在一般纤维上比较开根截断的不同共轭。把根对间共同的极部和横坐标的分歧一起计入，沿分裂路径积分，可以在下述范围内得到
+\[
+  B\le3(u+v)\quad\Longrightarrow\quad
+               2g_F-2+2uB\le 2(uB-1)m/v .
+\]
+这个手写推导对两种目标次序分别适用，未要求目标具有对称性。
+
+\medskip
+\noindent\textbf{独立复核迹的作用。}
+用根的微分重算相对迹。利用含全循环的有理置换表示，给出从逆根留数反推右因子存在的有限长度。此处必须保留右因子次数的整除关系。
+
+\medskip
+\noindent\textbf{带仿射对称的情形。}
+在前卷所述一般直线条件下，设有阶 $e>1$ 的旋转。若映射不可逆，本卷将归约后的限制推到 $B\ge2e+4$。在等号处得到新的双重根分组和一个必须保留的低次修正项。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2027 年 1 月 1 日（UTC）}\par
+\smallskip
+\noindent 四份精确脚本与四份 Lean 文件核对样本和 55 条局部定理。手写几何推导仍待独立复核。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　一般纤维和相对迹}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\JCvolumeSection{二　有理关系与逆根}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\JCvolumeSection{三　有限见证的准备}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\JCvolumeSection{四　首次非零相位}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\JCvolumeSection{五　截断与算例}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{六　判别式和极阶}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\JCvolumeSection{七　根组与分歧}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\JCvolumeSection{八　共同主部的贡献}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\JCvolumeSection{九　两倍范围和修正项}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\JCvolumeSection{十　抽象样本的限度}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十一　路径上的面积}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\JCvolumeSection{十二　超额的有序对代价}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\JCvolumeSection{十三　三倍范围的正性}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\JCvolumeSection{十四　分裂表与早期上界}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\JCvolumeSection{十五　一个正方向的后继}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十六　两倍阶加三的简单轨道}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\JCvolumeSection{十七　双重轨道与短边新界}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\JCvolumeSection{十八　外边和下一层候选}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\JCvolumeSection{十九　大中心与多项式图}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\JCvolumeSection{二十　两条尚待检查的路径}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{三段逻辑}
+G6928 至 G6947 核对迹及其逆向应用。外部有理表示定理只在逆向推论中使用。G6948 至 G6987 直接比较共轭差，分别记录一般截断次数和一般纤维的亏格上界。G6988 至 G7007 对带有仿射旋转的矩形做独立的次数归约。
+
+\section*{不能省略的假设}
+G6979 没有证明所有根的实际极阶都不超过预计值。即便两条亏格上界同时成立，应用 G6984 仍要核对唯一底值、初始高度和正方向数。G6994 的旋转假设也不能从齐次首式的对称性推出。
+
+\section*{下一步}
+G7006 的三次换底与 G7007 的二次换底给出不同的根组半径。前者要检查低次修正与首项并列时的面积余式，后者要控制两组近根的插值误差。阶三情形须另查高重根。历史脚本在本轮采用分段验证。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行 \texttt{research/conjugate-differences-20270101/replay104.py}。加 \texttt{--previous} 可先运行第 10 至 103 卷默认链。实际进度见 \texttt{research/VERIFICATION.md}。生成分章后用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}
