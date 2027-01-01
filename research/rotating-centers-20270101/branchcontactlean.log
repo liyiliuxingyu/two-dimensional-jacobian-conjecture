@@ -1,0 +1,7 @@
+'BranchContact.smoothImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchContact.contacts' depends on axioms: [propext, Quot.sound]
+'BranchContact.coprimeSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchContact.orbitIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchContact.coprimeStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchContact.transverse' depends on axioms: [propext, Quot.sound]
+'BranchContact.lowerDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
