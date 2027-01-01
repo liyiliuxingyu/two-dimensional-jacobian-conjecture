@@ -1,0 +1,8 @@
+Integral inner slopes forcing a forbidden multiple 3
+Tied cases, integer k, then k=e 1 176 83
+Admissible monomial samples, including the double-pole edge 11224
+Direct determinant modulo T equals both displayed coefficients
+Highest constant-row coefficient sampled for 11 odd orders; e=3 gives -9/4
+Fourth row: 2950 high vertices of vertical degree two
+Tied e=21 case: remainder verified; sampled admissible monomials 116
+Coefficient checks only. No global realization assumed.
