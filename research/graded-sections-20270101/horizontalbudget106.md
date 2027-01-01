@@ -5,7 +5,7 @@
 仍用 $a_j$ 是常数来定义水平的 $L_j$。假定至少有一条。设
 $$
        M=\sum_{O\in\mathcal Z}(a_O-1)d_O,\qquad
-       T=\sum_{k:\ a_k\ {\rm 真一次}}p_k^*,\qquad
+       T=\sum_{k:\ a_k\ {\text{真一次}}}p_k^*,\qquad
        \lambda_*=A_*-1+T-M .
 $$
 每条水平直线与所有非水平直线各交一次，平行的其他直线均不交。故对水平长点线，按 G7120、G7121 对全部 $p_0$ 求和得 $M=A_*-1+T$，即 $\lambda_*=0$。

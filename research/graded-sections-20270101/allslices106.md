@@ -4,8 +4,8 @@
 
 回到 G7088 的假设，允许 $D=0$。写 $W_K=\mathcal V_{K/g_0}$，$W_0=\mathbb C$，$W_1=W$。在一般 $P$ 曲线的完备模型 $C_P$ 上定义
 $$
-     M_K=K\sum_{\rm 长点}p_j+
-                      \sum_{\rm 短点}\lfloor KR_j/s_j\rfloor p_j .
+     M_K=K\sum_{\text{长点}}p_j+
+                      \sum_{\text{短点}}\lfloor KR_j/s_j\rfloor p_j .
 $$
 G7093 给点的真实局部次数。故任意 $H\in W_K$ 在这些点上的极阶都不超过相应系数，其余点正则。
 

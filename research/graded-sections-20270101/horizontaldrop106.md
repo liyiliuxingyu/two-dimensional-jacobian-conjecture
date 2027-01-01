@@ -6,7 +6,7 @@
 $$
     D_\infty=\sum_{O\in\mathcal Z_\infty} n_O d_O,\qquad
     D_b=d_b^0+\sum_{O\in\mathcal Z_b}n_Od_O+
-                     \sum_{l:\ c_l=b,\ a_l\ {\rm 真一次}} n_l .
+                     \sum_{l:\ c_l=b,\ a_l\ {\text{真一次}}} n_l .
 $$
 G7114 的分母与分子关于 $p$ 的次数分别是 $D_\infty$ 和 $D_b$。限制到任意水平线 $j$，$b=c_j$，同时除去本线因子 $v_j^{n_j}$。任一 $H_O$ 的限制仍有 $d_O$ 次，因为 G7109 的参数化给 $q_O-a_j$ 的根数，常数零的情形由不同曲线排除。$H_b^0$ 同理。于是限制后的分子、分母次数仍是这两个数。
 
