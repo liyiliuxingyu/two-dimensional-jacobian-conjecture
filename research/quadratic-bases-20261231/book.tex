@@ -1,0 +1,185 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\pdfstringdefDisableCommands{\def\mu{μ}\def\le{≤}\def\ge{≥}}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 单临界点与中间域},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}单临界点与中间域}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第一百零一卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}单临界点与中间域\par}
+\vspace{4mm}
+{\Large 从迹与主部到多项式逆和单值群\hfill\small G6688--G6767\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 本卷先复查中间层的无分歧开集及括号次序，再处理一个可以完全消项的特殊情形。全卷有两条可分别阅读的论证。
+
+\medskip
+\noindent\textbf{从原多项式对出发。}
+设 $z,v\in\mathbb C[T,w]$ 满足 $dv\wedge dz=dw\wedge dT$。若 $z$ 关于 $w$ 的次数为 $a\ge2$，并且一般 $T$ 上只有一个不同的有限临界点，则
+\[
+                       z=A(T)+C(T)(w-\beta(T))^a .
+\]
+由面积递推可取出一个 $a$ 次根，随后以整闭性将有理表达式降回多项式环，得到显式逆。这部分见 G6741 至 G6746。
+
+\medskip
+\noindent\textbf{从中间域出发。}
+在 $K\subsetneq I\subsetneq J\subseteq L$ 中，取两层仿射直线纤维化的底 $z$ 和 $T$。当两底独立时，先用迹平移，再沿每个有限底值分析主部。若一般 $T$ 纤维上的 $z$ 只有一个临界点，则上层最大无分歧开集不能为平面。由此提高全轴真分歧情形下的条件短边界。末段比较两种模型的根旋转，计算正规闭包群和全部中间域。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 31 日（UTC）}\par
+\smallskip
+\noindent 四份精确脚本与六份 Lean 文件共核对三十六条局部定理及多组样本。尚未完整形式化。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　开集及符号复核}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\JCvolumeSection{二　迹与各分支的留数}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\JCvolumeSection{三　二次式的成对极点}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\JCvolumeSection{四　余项与一元整性}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\JCvolumeSection{五　双底值的排除}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{六　无主部及固定顶点}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\JCvolumeSection{七　开根与平面换片}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\JCvolumeSection{八　二次排除和短边界}
+\input{part28}
+\input{part29}
+\input{part30}
+\JCvolumeSection{九　零纤维的分裂}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\JCvolumeSection{十　实现与奇偶核对}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十一　任意次数的根旋转}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\JCvolumeSection{十二　排除混合主部}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\JCvolumeSection{十三　两种顶点和内在底}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\JCvolumeSection{十四　单临界点定理}
+\input{part52}
+\input{part53}
+\input{part54}
+\JCvolumeSection{十五　独立的系数递推}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十六　高次根与指标群}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\input{part64}
+\JCvolumeSection{十七　判别式和旋转核}
+\input{part65}
+\input{part66}
+\input{part67}
+\input{part68}
+\JCvolumeSection{十八　群的阶与分块}
+\input{part69}
+\input{part70}
+\input{part71}
+\JCvolumeSection{十九　固定顶点的扩张}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\JCvolumeSection{二十　复算和适用范围}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{两种排除的逻辑边界}
+G6741 的直接证明在原平面上用去迹坐标的正则性。G6743 至 G6745 从系数递推取根，以整闭性收尾。两者都保留了单临界点条件。G6740 在中间域中允许下层短坐标带极，改用完整的无分歧开集。G6718 所得 $B_L\ge3A_I-2B_I$ 需要一个真中间域。
+
+\section*{单值群与平面图}
+G6749 和 G6735 给出不同的有图条件。G6757 的两个群有时相差一半，差别来自判别式与旋转总和的奇偶关系。G6758 和 G6761 的分块分类只属于相应的扩张。任何一个这样的群都不能单独产生 Keller 反例。
+
+\section*{下一步}
+在一般直线上，多个不同的临界点可能仍保持部分旋转，也可能完全没有这样的对称。需先复核中心的有限极点和轮换时短坐标的变换，再考虑两个或更多临界值的情况。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行 \texttt{research/quadratic-bases-20261231/replay101.py}。加 \texttt{--previous} 可先运行第 10 至 100 卷默认链。实际进度见 \texttt{research/VERIFICATION.md}。生成分章后用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}
