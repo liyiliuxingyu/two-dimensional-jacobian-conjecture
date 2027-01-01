@@ -1,5 +1,15 @@
 # 续研记录
 
+## 2027 年 1 月 1 日 · 第一百零六卷
+
+**开放**　[本卷论文](./graded-sections-20270101/book.pdf) 覆盖 G7088 至 G7167，无一般证明或真实反例。下述全局结果为手写条件推导。
+
+**分歧取等**　设 [G7061](./paired-branches-20270101/indexdefects105.md) 的 $\Delta=0$。[G7149](./graded-sections-20270101/straightlift106.md) 在高度 $1/g_0$ 逐次消去 $Zj<nN$ 的位置，[G7150](./graded-sections-20270101/shrunken106.md) 给每条正中心轨道上的点数 $f_O=\gcd(m_O/g_0,z_O/g_0)$，[G7151](./graded-sections-20270101/universalpencil106.md) 得特选多项式的有理一般纤维。[G7161](./graded-sections-20270101/twoprimitive106.md) 证明 $f_O=1$ 的正轨道至多两个，[G7164](./graded-sections-20270101/everyroot106.md) 证明 $a(x)$ 至多有两个不同根。因此任一计数达到三便有 $\Delta\ge1$。尚未排除取等。
+
+**独立路线**　[G7091](./graded-sections-20270101/polesbasis106.md)、[G7095](./graded-sections-20270101/parameterplane106.md) 从一个简单极取得双有理参数。[G7112](./graded-sections-20270101/detplane106.md) 对缺失曲线给二形式的完整因式分解。[G7136](./graded-sections-20270101/zerodifference106.md) 在额外假设 $z_O=g_0,\ D>0$ 下另证轨道数上界。[G7140](./graded-sections-20270101/nonintegral106.md) 的根处整数留数障碍不使用 $\Delta=0$。
+
+**验证**　[局部核验](./graded-sections-20270101/verify.log)、[本卷重放](./graded-sections-20270101/replay.log) 均已通过。第 10 至 98 卷历史整链和第 99 至 103 卷分段重放按[实际区间](VERIFICATION.md)保留。
+
 ## 2027 年 1 月 1 日 · 第一百零五卷
 
 **开放**　[本卷](./paired-branches-20270101/book.pdf) 覆盖 G7008 至 G7087，尚无完整证明或真实反例。

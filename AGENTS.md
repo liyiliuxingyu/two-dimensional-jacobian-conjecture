@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第一百零六卷后的核查顺序
+
+只在 G 盘本项目 `work/checkout` 的 `research/20261229-contracted-lines` 继续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，先核对本地与远端头、[下一轮起点](research/NEXT_TASK.md) 以及已有未提交内容。保留原有 `research/contracted-lines-20261229/PAUSE.md` 和全部历史。不要合并、清理、重置、移动、接触旧盘或其他项目。
+
+- [G7136](research/graded-sections-20270101/zerodifference106.md) 在 $z_O=g_0,\ D>0$ 的情形用辅助平面比较水平直线。[G7148](research/graded-sections-20270101/straightweights106.md) 起去掉这两个条件，仍需 [G7061](research/paired-branches-20270101/indexdefects105.md) 的 $\Delta=0$。[G7151](research/graded-sections-20270101/universalpencil106.md) 只对消去低项后得到的特选元素证明一般纤维有理。
+- 独立检查 [G7149](research/graded-sections-20270101/straightlift106.md) 的降序、[G7150](research/graded-sections-20270101/shrunken106.md) 的 $f=\gcd(N,Z)$、[G7157](research/graded-sections-20270101/uniquehorizontal106.md) 的赋值唯一性、[G7159](research/graded-sections-20270101/thirdpath106.md) 的共轭距离和 [G7164](research/graded-sections-20270101/everyroot106.md) 的原线交数。曲面分解和几何整性继续按手证记录。
+- 新一轮应把 [G7167](research/graded-sections-20270101/nextdivisor106.md) 的缩小圆盘用于不取等的分歧差。更新中文 ctexbook、九份索引、精确计算和 Lean 公理记录。有限样本和局部形式化均不能代替完整证明。
+
 ## 第一百零五卷后的研究约定
 
 只在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支继续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。先核对远端头与本地、[下一轮起点](research/NEXT_TASK.md)、原有改动及未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。保持历史，勿清理、重置、合并、移动或访问旧盘与其他项目。重放按实际完成的区间记录。

@@ -1,5 +1,13 @@
 # 下一轮起点
 
+## 接续第一百零六卷 · 从 G7168 开始
+
+在本项目 G 盘 `work/checkout` 核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 和 `research/20261229-contracted-lines` 的提交头。第 106 卷论文与复算提交 `69bc9fe7`，随后为索引提交。保留原有未跟踪 `research/contracted-lines-20261229/PAUSE.md`，不触碰旧盘和其他项目。
+
+1. 按 [G7167](./graded-sections-20270101/nextdivisor106.md) 设 $N=m_O/g_0,\ Z=z_O/g_0$，将所有质量和纵首系数的根重数同时除以 $g_0$。暂不假设 $\Delta=0$。在每条正轨道上把尺度改成 [G7150](./graded-sections-20270101/shrunken106.md) 的 $\rho'=\rho-Z/(rsN)$，逐一核对其他中心、分母和零高度。用 [G7039](./paired-branches-20270101/globalconditions105.md) 至 [G7043](./paired-branches-20270101/globallattice105.md) 的行列式复算，检验指标是否为 $k(1-\Delta/g_0)$，先分清严格纵次与加宽的一维。
+2. 独立检查 [G7149](./graded-sections-20270101/straightlift106.md) 的消去许可、[G7159](./graded-sections-20270101/thirdpath106.md) 的中位点、[G7164](./graded-sections-20270101/everyroot106.md) 的原线限制。比较 [G7160](./graded-sections-20270101/medianweight106.md) 的根重数与相邻极分量，寻找两个不同根及单根位置的进一步限制。
+3. 对 $\Delta>0$ 保留局部余核和未实现首项，继续多条补轴、同一目标像及高次数伴随的复核。四份脚本和 Lean 局部定理的结果不能替代曲面几何或一般证明。
+
 ## 接续第一百零五卷 · 从 G7088 开始
 
 先核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、本地 `research/20261229-contracted-lines` 与原有未跟踪 `research/contracted-lines-20261229/PAUSE.md`。本卷论文及日志提交 `f1e124a5`，随后为索引提交。只用当前 G 盘项目的 `work/checkout`，保留原有文件。

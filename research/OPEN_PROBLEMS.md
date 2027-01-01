@@ -1,5 +1,12 @@
 # 未决问题
 
+## 第一百零六卷后 · 分歧差的整数性和无穷纤维
+
+1. [G7150](./graded-sections-20270101/shrunken106.md) 的缩小尺度在没有 $P$ 时也由原始数据定义。将每个质量除以 $g_0$，能否对所有零组和缩小组重建 [G7043](./paired-branches-20270101/globallattice105.md) 的格指标，得到 $\Delta/g_0$ 的整性或进一步下界。
+2. [G7149](./graded-sections-20270101/straightlift106.md) 未取等时的逐层线性方程有多少真实障碍。哪些障碍能由另一条投影核对。若有某个更高的满纵次元素在缩小后的所有圆盘上有界，其高度与亏格应满足什么条件。
+3. [G7160](./graded-sections-20270101/medianweight106.md) 的中位点若有多个方向，能否逐一计算相邻极重数模 $h$ 的值。如何将 [G7140](./graded-sections-20270101/nonintegral106.md) 的单根处留数、根单位作用和 [G7155](./graded-sections-20270101/divisibilitytree106.md) 的两方向例外限制结合起来。
+4. [G7165](./graded-sections-20270101/twoedges106.md) 的两个不同根和单根位置仍待研究。有限补轴可能有重合的原目标像。[G7116](./graded-sections-20270101/missingmatrix106.md) 的可逆重数矩阵只属于双有理辅助平面，如何控制原映射的高次伴随分量。
+
 ## 第一百零五卷后 · 分歧差及终点线性系
 
 1. [G7087](./paired-branches-20270101/nextgeometry105.md) 的剩余零首根上，是否能排除 $\mathcal V_{1/g_0}$ 的额外极点。非零首根的简单极点能否给出完整线性系。在 $D>0$ 时二维像是否双有理，$D=0$ 时怎样控制仅有一支铅笔的情形。

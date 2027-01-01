@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第一百零六卷 · 分歧取等与有理铅笔
+
+**二维雅可比猜想仍未解决。** [中文论文](research/graded-sections-20270101/book.pdf) · [ctexbook 源码](research/graded-sections-20270101/book.tex) · [研究状态](research/STATUS.md) · [验证记录](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+- **普通矩形的条件性结论**　[G7151](research/graded-sections-20270101/universalpencil106.md) 从 [G7061](research/paired-branches-20270101/indexdefects105.md) 的分歧取等 $\Delta=0$ 构造一支有理铅笔。[G7164](research/graded-sections-20270101/everyroot106.md) 由原线交数推得此时纵首系数至多有两个不同根。若有至少三个，有限分歧下界相应提高。
+- **多条中心轨道**　[G7161](research/graded-sections-20270101/twoprimitive106.md) 在同一等号前提下，推得归一质量和归一分子互素的正中心轨道至多两条。[G7136](research/graded-sections-20270101/zerodifference106.md) 在有长点且归一分子全为一时从辅助平面的二形式另作核查。
+- **一般局部判据**　[G7140](research/graded-sections-20270101/nonintegral106.md)、[G7141](research/graded-sections-20270101/integersector106.md) 在正宽度且尚未到达终点的分裂处给留数与根方向限制，不要求分歧取等。
+
+四份精确脚本和 61 条 Lean 局部定理已重放。整个几何论证仍待独立复核，单根位置、双根位置以及分歧差为正的情形仍未排除。
+
 ## 第一百零五卷 · 末组插值与一般纤维
 
 **二维雅可比猜想仍未解决。** [中文论文](research/paired-branches-20270101/book.pdf) · [ctexbook 源码](research/paired-branches-20270101/book.tex) · [研究状态](research/STATUS.md) · [复算记录](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)

@@ -1,5 +1,11 @@
 # 研究进展
 
+## 第一百零六卷 · G7088–7167
+
+1. **证明审查**　[G7089](./graded-sections-20270101/remainder106.md) 给剩余根的极阶取整，[G7091](./graded-sections-20270101/polesbasis106.md) 和 [G7093](./graded-sections-20270101/shortperiod106.md) 分别用单极函数和微分阶复核有理性。[G7104](./graded-sections-20270101/reciprocal106.md) 以共轭倒数和恢复完整赋值群及剩余域，[G7108](./graded-sections-20270101/planechart106.md) 单独处理竖直缺失线。[G7119](./graded-sections-20270101/pullpolars106.md) 保留单根时并列的后一项。
+2. **多分量**　[G7098](./graded-sections-20270101/productlaw106.md) 至 [G7107](./graded-sections-20270101/nointegralpair106.md) 给简单极坐标的整除、插值和例外零轨道。[G7112](./graded-sections-20270101/detplane106.md)、[G7116](./graded-sections-20270101/missingmatrix106.md) 给二形式与重数矩阵，[G7124](./graded-sections-20270101/shortintersections106.md) 至 [G7127](./graded-sections-20270101/positivehorizontal106.md) 逐线比较交数和底值。[G7134](./graded-sections-20270101/coefficientprimitive106.md) 至 [G7136](./graded-sections-20270101/zerodifference106.md) 通过有理原函数与剩余域合并两种情况。
+3. **一般路线**　[G7138](./graded-sections-20270101/directnode106.md) 至 [G7143](./graded-sections-20270101/terminalmass106.md) 给独立于分歧取等的局部条件。[G7144](./graded-sections-20270101/allslices106.md) 至 [G7147](./graded-sections-20270101/firstcover106.md) 处理只有短点的辅助坐标。[G7148](./graded-sections-20270101/straightweights106.md) 至 [G7152](./graded-sections-20270101/rationalfield106.md) 去掉单位分子的限制，用降序消去及缩盘取得有理铅笔。[G7153](./graded-sections-20270101/lowerpole106.md) 至 [G7165](./graded-sections-20270101/twoedges106.md) 比较两个纤维结构，得到正轨道及全部纵首系数根的必要条件。
+
 ## 第一百零五卷 · G7008–7087
 
 1. **独立审查**　[G7008](./paired-branches-20270101/threefold105.md) 至 [G7017](./paired-branches-20270101/commonarea105.md) 核对三次换底，将并列化为 $e+20\mid825$，单独排除 $e=145$。[G7028](./paired-branches-20270101/thirdorder105.md) 至 [G7030](./paired-branches-20270101/innerthird105.md) 用最高次系数整除和内边极阶两种方法检查阶三。[G7068](./paired-branches-20270101/repeatselection105.md) 至 [G7072](./paired-branches-20270101/localquantitative105.md) 再证选根和纵次限制。

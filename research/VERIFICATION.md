@@ -1,5 +1,26 @@
 # 验证记录 · 2026-12-14
 
+## 第一百零六卷 · 2027 年 1 月 1 日
+
+Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 与 Mathlib。进入 [核验脚本](./graded-sections-20270101/verify.py) 的目录运行 `python verify.py` 和 `python replay106.py`，均以 0 退出。[默认重放](./graded-sections-20270101/replay106.py) 的范围为本卷，未重新声称第 10 至 105 卷整链通过。Lean 共 61 条局部定理，公理依赖只接受 `propext`、`Classical.choice`、`Quot.sound`。
+
+| 源码 | 原始记录 | 复算内容 |
+| --- | --- | --- |
+| [ShortCenters.lean](./graded-sections-20270101/ShortCenters.lean) | [shortcenterslean.log](./graded-sections-20270101/shortcenterslean.log) | 15 条长度、阶数与插值定理 |
+| [short106.py](./graded-sections-20270101/short106.py) | [short.log](./graded-sections-20270101/short.log) | 15873 组极阶，59 个导数比与 84 个整除恒等式 |
+| [LineOrders.lean](./graded-sections-20270101/LineOrders.lean) | [lineorderslean.log](./graded-sections-20270101/lineorderslean.log) | 15 条逐线比较定理 |
+| [orders106.py](./graded-sections-20270101/orders106.py) | [orders.log](./graded-sections-20270101/orders.log) | 12032 组水平参数，21 个外积和 54 个直线交数 |
+| [PrimitiveChoice.lean](./graded-sections-20270101/PrimitiveChoice.lean) | [primitivechoicelean.log](./graded-sections-20270101/primitivechoicelean.log) | 15 条原函数、相位与权重定理 |
+| [primitive106.py](./graded-sections-20270101/primitive106.py) | [primitive.log](./graded-sections-20270101/primitive.log) | 39 组有理原函数方程，18600 组层差和 322 个初层 |
+| [MarkedFibers.lean](./graded-sections-20270101/MarkedFibers.lean) | [markedfiberslean.log](./graded-sections-20270101/markedfiberslean.log) | 16 条局部定理，含重数生成和三方向整除 |
+| [trees106.py](./graded-sections-20270101/trees106.py) | [trees.log](./graded-sections-20270101/trees.log) | 8237 组参数，139051 个位置，24711 个标记，10395 种六步点吹起 |
+
+- [核验记录](./graded-sections-20270101/verify.log) SHA-256　`2148cdb5ec96e502d7f234d66ade5df0d2b8ee9ea59e8769cbeb211eca31e821`
+- [重放记录](./graded-sections-20270101/replay.log) SHA-256　`7f1d18403ec82eea9408a00661dbd725aa71f456e1aea7c12835a78d9cc80f2e`
+- [中文论文](./graded-sections-20270101/book.pdf) SHA-256　`9fc9c5dccbb0b8d9e5a77099540c18cfd1a6ceca6b7d58f220189d881fcd345f`。修正六份公式的中文字体，三遍 XeLaTeX 目录一致，86 页，160 个分节标题对照通过，抽看第 1、28、43、59、82 页，见 [编译记录](./graded-sections-20270101/book.log)。
+
+[标记形式化](./graded-sections-20270101/MarkedFibers.lean) 证明给定方向内重数按复制和相加生成时的整除性质。曲面消解、各圆盘赋值的实现与位置、几何一般纤维的亏格仍依赖手证。
+
 ## 第一百零五卷 · 2027 年 1 月 1 日
 
 在本项目环境使用 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 与 Mathlib。进入 [本卷核验脚本](./paired-branches-20270101/verify.py) 所在目录运行 `python verify.py` 和 `python replay105.py`，均以 0 退出。[重放源码](./paired-branches-20270101/replay105.py) 默认只核对本卷，未把前卷的整链运行计入本轮。Lean 逐条打印公理依赖，核验仅接受标准的 `propext`、`Classical.choice`、`Quot.sound`。

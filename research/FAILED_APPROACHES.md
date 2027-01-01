@@ -1,5 +1,13 @@
 # 失败方案与限制
 
+## 第一百零六卷 · 已剔除的错误推断
+
+- **辅助坐标**　[G7095](./graded-sections-20270101/parameterplane106.md) 给双有理性。若 $D>1$，另一个单极函数直接显示坐标环还可能欠缺多项式。[G7101](./graded-sections-20270101/crossinterpolation106.md) 的商在零组上可有恒零剩余，须用 [G7105](./graded-sections-20270101/smallaxis106.md) 限制例外数。
+- **遗漏整条曲线**　[G7108](./graded-sections-20270101/planechart106.md) 逐个排查竖直线。[G7146](./graded-sections-20270101/polynomialvalues106.md) 只有短点时存在需要另查的特殊值，不能把辅助平面上所有缺失图像一律当成直线。
+- **计算订正**　[原函数检验](./graded-sections-20270101/primitive106.py) 中若原函数写成 $H/D$，其导数通分到 $D^2$，目标分子须有各极点的 $e_i-2$ 次因子。初稿误用常数，单极高阶样本即失败。修正后 39 组通过。[G7141](./graded-sections-20270101/integersector106.md) 的扇形宽度须严格，等角可能相消。
+- **树中误判**　两个标记重数均为一，中间仍能有重数二。[G7155](./graded-sections-20270101/divisibilitytree106.md) 需要三方向，[G7158](./graded-sections-20270101/closest106.md) 需先最小化共轭代表间的距离指数。[G7165](./graded-sections-20270101/twoedges106.md) 的补轴到像的次数一不等于 $P$ 在该轴上一次。
+- **结论范围**　[G7151](./graded-sections-20270101/universalpencil106.md) 没有给所有满纵次元素都证明亏格零，[G7161](./graded-sections-20270101/twoprimitive106.md) 没有限制 $f>1$ 的全部轨道数。矩形上的 $\Delta=0$ 尚未证明为必然。
+
 ## 第一百零五卷 · 容易失效的推断
 
 - **并列主项**　[G7011](./paired-branches-20270101/tiearithmetic105.md) 的整除筛选留下 $e=145$，须用 [G7016](./paired-branches-20270101/areaexact105.md) 的面积差。近支有相同方向时，直接把两个不同斜率令成相同会丢掉差商信息，见 [G7022](./paired-branches-20270101/paireddivided105.md)。
