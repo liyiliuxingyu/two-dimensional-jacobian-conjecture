@@ -1,5 +1,11 @@
 # 二维雅可比猜想研究
 
+## 第一百零二卷后的续研约定
+
+仅用本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支和 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留已有工作、Git 历史和未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不清理、不重置、不合并、不触碰旧盘和归档、不改变其他项目。先核对本地和远端最新头，核实已有历史验证进程后再决定是否运行。
+
+先检查 [G6833](research/rotating-centers-20270101/negativewidth102.md) 至 [G6837](research/rotating-centers-20270101/twobound102.md) 的有符号微分方程、末组整除与清分母。再按 [G6847](research/rotating-centers-20270101/nextrotation102.md) 分开 [G6842](research/rotating-centers-20270101/nextfamilies102.md) 四种首面。目标坐标只有在一般直线上存在有限仿射对称时才可使用本卷的旋转下界。给每个辅助判据写明严格不等式、失败样本和全局适用前提。继续保存中文 ctexbook、数学推导、可复算源码和日志，区分手证、局部形式化和待复核结论。
+
 ## 第一百零一卷后的续研约定
 
 沿本项目 G 盘 `work/checkout` 与 `research/20261229-contracted-lines` 分支继续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留现有改动、全部历史及未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，不合并、不清理、不触碰旧盘和归档，不动其他项目。若头已更新，先核对两端较新成果。

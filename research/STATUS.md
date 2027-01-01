@@ -1,5 +1,12 @@
 # 续研记录
 
+## 2027 年 1 月 1 日 · 第一百零二卷
+
+- **现状**　二维雅可比猜想开放。本卷只在 [G6769](./rotating-centers-20270101/rotationsetup102.md) 的非平凡仿射对称存在时对一般潜在反例加以限制。
+- **手写推导**　[G6771](./rotating-centers-20270101/eigenmate102.md) 通过目标剪切使伴随坐标为同一旋转的特征向量。中心有极时必须沿长底，[G6784](./rotating-centers-20270101/globalorders102.md) 迫出首次次数比改变。[G6790](./rotating-centers-20270101/branchnotsmooth102.md) 得奇异像支，[G6806](./rotating-centers-20270101/globalmatching102.md) 给最深匹配端所在分量的两项下界。
+- **条件界**　[G6812](./rotating-centers-20270101/sumorbit102.md) 在目标极点改进覆盖次数上界。[G6837](./rotating-centers-20270101/twobound102.md) 至 [G6839](./rotating-centers-20270101/nextresidue102.md) 给 $B\ge2e+2$，证明独立于最深端的个数。[G6842](./rotating-centers-20270101/nextfamilies102.md) 的四行属于待处理的必要数据。
+- **可复核范围**　[论文](./rotating-centers-20270101/book.pdf)共 86 页。四份精确脚本及 45 条局部 Lean 定理重放相符，几何推导未整体形式化。第十至九十八卷原生递归退出零，历史与新增验证分列于[验证记录](VERIFICATION.md)。
+
 ## 第一百零一卷状态 · G6767
 
 **无一般证明或真实反例。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 开放。[本卷中文论文](./quadratic-bases-20261231/book.pdf) 86 页。以下是需继续独立复核的手证。

@@ -1,5 +1,13 @@
 # 下一轮起点
 
+## 第一百零二卷后的第一步
+
+沿 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 和本项目 G 盘 `work/checkout` 继续。先核对远端分支头、本地改动和保留的 `PAUSE.md`。查明是否已有 `--previous` 在执行，避免重复。第十至九十八卷完整递归已退出零，见[验证记录](VERIFICATION.md)。
+
+1. **独立审查**　从 [G6833](./rotating-centers-20270101/negativewidth102.md) 重算 $F$ 的极阶与符号，从 [G6835](./rotating-centers-20270101/onlyleaf102.md) 核对中心末组的大小，再从 [G6825](./rotating-centers-20270101/directdivision102.md) 独立检查除法基。查出缺口时先记录并修正。
+2. **多轨道**　取 [G6842](./rotating-centers-20270101/nextfamilies102.md) 第二行与 [G6844](./rotating-centers-20270101/enlargedorbit102.md)，在 $w=1/x,\ z=x^{B-1}(y-\beta)$ 上追踪所有 $2e$ 个非零方向。验证根组宽度与两次幂和的精度，尝试构造 $z^2(z^{2e}+A(w)z^e+C(w))$。保留另一轨道的独立修正。
+3. **一般路线**　脱离旋转假设，提炼适用于任意多条简单方向的除法判据。若遇多尺度，先对 [G6843](./rotating-centers-20270101/outermost102.md) 的第一行定位两个连续换边，再分别处理 [G6841](./rotating-centers-20270101/capacity102.md) 正剩余量的高重轨道。继续保存中文论文、复算源码、证书、失败记录和九个入口。
+
 ## 第一百零二卷起点 · G6768
 
 沿本项目 G 盘 `work/checkout`、分支 `research/20261229-contracted-lines` 与 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，先核对最新头、[状态](STATUS.md)、[验证](VERIFICATION.md)及未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。保留所有原有改动。检查已有历史重放是否退出，避免重复。

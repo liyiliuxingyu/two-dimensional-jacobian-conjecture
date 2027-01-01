@@ -1,5 +1,12 @@
 # 命题依赖与证据边界
 
+## 第一百零二卷 · 对称假设下的两条依赖链
+
+- [G6769](./rotating-centers-20270101/rotationsetup102.md) 至 [G6776](./rotating-centers-20270101/normalizedcenter102.md) 从 $\mathbb C(T)[w]$ 中的非平凡仿射对称出发，利用相对代数闭、直线单射、长底正则和 [G247](./rulings-20261219/rectangle18.md) 的矩形化。[G6778](./rotating-centers-20270101/graphsection102.md) 至 [G6784](./rotating-centers-20270101/globalorders102.md) 只在完成去迹及保对称消项后使用 $qB\equiv1\bmod e$。
+- **像支**　[G6785](./rotating-centers-20270101/limitaxis102.md) 至 [G6790](./rotating-centers-20270101/branchnotsmooth102.md) 确定零权与强制奇性。[G6791](./rotating-centers-20270101/primitiveorders102.md) 至 [G6799](./rotating-centers-20270101/roottwists102.md) 区分本原参数、覆盖重数和稳定子。[G6800](./rotating-centers-20270101/firstcase102.md) 的全层等号有互素前提。[G6802](./rotating-centers-20270101/transverseone102.md) 的积分另需 $r=d_\infty=1$。
+- **短边**　[G248](./rulings-20261219/orders18.md) 至 [G251](./rulings-20261219/edges18.md) 加上 [G6776](./rotating-centers-20270101/normalizedcenter102.md) 和 [G6783](./rotating-centers-20270101/highstrict102.md) 给 [G6809](./rotating-centers-20270101/centerbound102.md) 至 [G6813](./rotating-centers-20270101/innercount102.md)。[G6827](./rotating-centers-20270101/abstractobstruction102.md) 为独立的代数判据。[G6829](./rotating-centers-20270101/averagededge102.md)、[G255](./rulings-20261219/link18.md)、[G245](./rulings-20261219/moving18.md) 与 [G360](./orbits-20261220/split21.md) 给 [G6831](./rotating-centers-20270101/prefixsize102.md) 至 [G6836](./rotating-centers-20270101/rootchart102.md) 的底图，接 [G6837](./rotating-centers-20270101/twobound102.md) 及 [G6839](./rotating-centers-20270101/nextresidue102.md) 得 $B\ge2e+2$。此链不调用最深匹配端计数。
+- [G6842](./rotating-centers-20270101/nextfamilies102.md) 只给等号下的首面候选。由此至一般不可逆映射仍缺少无旋转的论证。
+
 ## 第一百零一卷的证明依赖
 
 1. [G6663](./vertical-centers-20261231/etaleopen100.md)、[G241](./rulings-20261219/ruling18.md)、[G243](./rulings-20261219/hamilton18.md) → [G6688](./quadratic-bases-20261231/etaleaudit101.md) 至 [G6691](./quadratic-bases-20261231/bracketorder101.md)。左括号的符号订正不改变次数。[G6692](./quadratic-bases-20261231/centertrace101.md) 的 Lagrange 迹和 [G6694](./quadratic-bases-20261231/residuetrace101.md) 的有理原函数分解给 [G6696](./quadratic-bases-20261231/chartchoice101.md)，只用一般横切可见的分量。

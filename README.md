@@ -1,5 +1,11 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第一百零二卷 · 旋转中心与短边下界
+
+**二维雅可比猜想仍未解决。** [中文论文](research/rotating-centers-20270101/book.pdf) · [ctexbook 源码](research/rotating-centers-20270101/book.tex) · [研究状态](research/STATUS.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+若某目标在一般坐标直线上有阶 $e>1$ 的仿射对称，[G6847](research/rotating-centers-20270101/nextrotation102.md) 导出假想反例在保对称矩形归约后必须满足 $B\ge 2e+2$，其中两纵次数为 $pB,qB$，$p,q$ 互素。这部分为待独立审查的手证。[G6827](research/rotating-centers-20270101/abstractobstruction102.md) 给出不含 Jacobian 假设的多方向插值判据，[G6838](research/rotating-centers-20270101/borderexample102.md) 给出最高权取等时的反例。[G6790](research/rotating-centers-20270101/branchnotsmooth102.md) 与 [G6799](research/rotating-centers-20270101/roottwists102.md) 则从中心图线找出奇异像支和一批匹配端。
+
 ## 第一百零一卷 · 单临界点与中间域
 
 **二维雅可比猜想仍未解决。** 对 $dv\wedge dz=dw\wedge dT$ 的复多项式对，若 $z$ 在一般 $T$ 的直线上作为 $w$ 的多项式只有一个不同的有限临界点，[G6741](research/quadratic-bases-20261231/directpair101.md) 给出显式逆。[G6743](research/quadratic-bases-20261231/coefficientroute101.md) 至 [G6745](research/quadratic-bases-20261231/integralshortcut101.md) 用系数递推和整闭性再作一次手证。它们共用积分消项，尚未覆盖多个不同临界点。

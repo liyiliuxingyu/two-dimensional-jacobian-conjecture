@@ -1,5 +1,12 @@
 # 失败方案与限制
 
+## 第一百零二卷 · 插值和旋转中的错误推广
+
+- 将 $\delta>0$ 的边方程结论直接沿用到负宽度会漏掉有理解的极点。必须如 [G6833](./rotating-centers-20270101/negativewidth102.md) 与 [G6834](./rotating-centers-20270101/noroots102.md) 检查可能的极阶共振。
+- 只检查 $W=0$ 不够。[G6826](./rotating-centers-20270101/ordinarydivision102.md) 给出乘任意高幂仍在该值消失的例子。只做截断而不检查负一次项也不能达到 [G6820](./rotating-centers-20270101/powersum102.md) 的所需精度。
+- [G6838](./rotating-centers-20270101/borderexample102.md) 的 $P=z^4(z^3-w^3)^2+w^3-z^3$ 否定把 [G6827](./rotating-centers-20270101/abstractobstruction102.md) 的严格权界换成非严格界。它是辅助判据的反例。
+- [G6844](./rotating-centers-20270101/enlargedorbit102.md) 的 $2e$ 元首面不能外推为整个多项式对的 $2e$ 阶旋转。[G6799](./rotating-centers-20270101/roottwists102.md) 的端点轨道数也不能直接当作全局不可约分量数。
+
 ## 第一百零一卷的失败尝试和修正
 
 * 在 [G6667](./vertical-centers-20261231/gapbetween100.md) 把左括号和 $\partial_v$ 混用会反号，[G6691](./quadratic-bases-20261231/bracketorder101.md) 已统一采用右括号。对面积积分必须保留这个区别。

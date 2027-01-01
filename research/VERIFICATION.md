@@ -1,5 +1,24 @@
 # 验证记录 · 2026-12-14
 
+## 第一百零二卷 · 重放与验证范围
+
+在仓库根执行 `python -B research/rotating-centers-20270101/verify.py` 与 `python -B research/rotating-centers-20270101/replay102.py`，均退出零。Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 与配套 Mathlib。[核对脚本](./rotating-centers-20270101/verify.py)逐项比对四份精确脚本及四份 Lean 文件的输出，共 45 条局部定理，见 [G6788](./rotating-centers-20270101/faceverify102.md)、[G6804](./rotating-centers-20270101/contactformal102.md)、[G6845](./rotating-centers-20270101/dimensions102.md)、[G6846](./rotating-centers-20270101/exactinterval102.md)。
+
+| 源码 | 记录 | 覆盖内容 |
+| --- | --- | --- |
+| [WeightSwitch.lean](./rotating-centers-20270101/WeightSwitch.lean) | [weightswitchlean.log](./rotating-centers-20270101/weightswitchlean.log) | 权重换比及同余，7 条 |
+| [weightcheck102.py](./rotating-centers-20270101/weightcheck102.py) | [weightcheck.log](./rotating-centers-20270101/weightcheck.log) | 110 组首面与 270 组多图样本 |
+| [BranchContact.lean](./rotating-centers-20270101/BranchContact.lean) | [branchcontactlean.log](./rotating-centers-20270101/branchcontactlean.log) | 接触与参数整数关系，7 条 |
+| [tangent102.py](./rotating-centers-20270101/tangent102.py) | [tangent.log](./rotating-centers-20270101/tangent.log) | 72 组模型与 38245 对旋转 |
+| [OrbitBounds.lean](./rotating-centers-20270101/OrbitBounds.lean) | [orbitboundslean.log](./rotating-centers-20270101/orbitboundslean.log) | 消元、编码和权预算，15 条 |
+| [orbitdisks102.py](./rotating-centers-20270101/orbitdisks102.py) | [orbitdisks.log](./rotating-centers-20270101/orbitdisks.log) | 根组插值和 137 组辅助模型 |
+| [RotationInterval.lean](./rotating-centers-20270101/RotationInterval.lean) | [rotationintervallean.log](./rotating-centers-20270101/rotationintervallean.log) | 共振、换底及边界计算，16 条 |
+| [interval102.py](./rotating-centers-20270101/interval102.py) | [interval.log](./rotating-centers-20270101/interval.log) | 8660 组互素余数和四行首面 |
+
+- [核对日志](./rotating-centers-20270101/verify.log) SHA-256 为 `1234e8083d53348993bae9f9bd9dfd364e991d625a09f7a391f33c16d74e0b26`。[本卷重放](./rotating-centers-20270101/replay.log) SHA-256 为 `5eaa0cb23fa6347c39ee5b6922bac29ba72a7e68afc8c5fe8cb56313b4605d4b`。
+- [中文论文](./rotating-centers-20270101/book.pdf) SHA-256 为 `c59e77aa83f50e46004c5b2473144c3e1a97c2b14316b78c6c78c55955f49fc8`。XeLaTeX 三遍构建 86 页，无编译警告和缺字。文本逐一找到 160 个小节标号，另渲染检查封面、目录、正文、四行表和末页。
+- 这里本卷的默认重放与历史全链分开。[上卷预存文本](./rotating-centers-20270101/previous.expected) 不代表已经在本卷运行 `--previous`。第十至九十八卷的实际完整递归见下条。
+
 ## 2027 年 1 月 1 日 · 第十至九十八卷的原生递归已独立跑通
 
 从 `b63a875a7f1729f5987245cd24a8c6f039af93a5` 启动 `python -B research/conjugate-intersections-20261231/replay98.py --previous`，UTC 2026 年 12 月 31 日 21 时 57 分 43 秒开始，2027 年 1 月 1 日 00 时 37 分 43 秒结束，外层与子进程退出码均为零。[实际输出](./double-origin-20261231/previous.log)按 LF 归一后与第九十九卷的[预存文本](./double-origin-20261231/previous.expected)逐字相同，SHA-256 为 `724075d3fd92f0f703ab008cc95cadec4b584740a0bbf18cb3110d39a608910c`。预存文本在运行途中由 `376f020` 入库。第九十八卷目录从启动至核对没有跟踪文件差异。

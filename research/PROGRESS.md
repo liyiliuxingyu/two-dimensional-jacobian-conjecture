@@ -1,5 +1,13 @@
 # 研究进展
 
+## 第一百零二卷 · G6768–6847
+
+1. [G6768](./rotating-centers-20270101/recheck102.md) 复查 [G6741](./quadratic-bases-20261231/directpair101.md) 至 [G6745](./quadratic-bases-20261231/integralshortcut101.md) 单临界点证明中的三个环。[G6772](./rotating-centers-20270101/fixedline102.md) 用直线单射定理处理多项式中心，[G6773](./rotating-centers-20270101/axisregular102.md) 论证有极点的中心只能在内在长底上。
+2. [G6779](./rotating-centers-20270101/firstweight102.md) 至 [G6787](./rotating-centers-20270101/wholebounds102.md) 分开有限底值和无穷点的首个断点与零权。[G6792](./rotating-centers-20270101/contactresidual102.md) 至 [G6799](./rotating-centers-20270101/roottwists102.md) 在本原像参数上计算两交数、最深层和旋转稳定子。[G6802](./rotating-centers-20270101/transverseone102.md) 处理横截一次的情形。
+3. [G6808](./rotating-centers-20270101/centralface102.md) 至 [G6813](./rotating-centers-20270101/innercount102.md) 在全部图线上同时计算根重数。[G6823](./rotating-centers-20270101/leastexcluded102.md) 以幂和插值排除最小候选，[G6825](./rotating-centers-20270101/directdivision102.md) 用多项式除法放宽所需权界。
+4. [G6828](./rotating-centers-20270101/widerange102.md) 至 [G6839](./rotating-centers-20270101/nextresidue102.md) 排除 $B\le2e+1$，再从 [G6842](./rotating-centers-20270101/nextfamilies102.md) 的四行中推出第一行相邻边半径和第二行首面额外对称。后者尚未延伸到全部系数。
+5. 保存 [中文论文](./rotating-centers-20270101/book.pdf)、[章节生成器](./rotating-centers-20270101/make_chapters.py)、[局部验证入口](./rotating-centers-20270101/verify.py)与 [重放入口](./rotating-centers-20270101/replay102.py)，沿原分支更新 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。
+
 ## 第一百零一卷研究进度 · 2026 年 12 月 31 日至 2027 年 1 月 1 日 UTC
 
 * **审查。** [G6688](./quadratic-bases-20261231/etaleaudit101.md) 区分目标曲线和正规化上的真分歧提升，[G6689](./quadratic-bases-20261231/affineaudit101.md) 至 [G6691](./quadratic-bases-20261231/bracketorder101.md) 复查仿射性、首项、导数次序。[G6745](./quadratic-bases-20261231/integralshortcut101.md) 指出必须在已知分式域内使用整闭性。
