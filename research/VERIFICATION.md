@@ -1,5 +1,26 @@
 # 验证记录 · 2026-12-14
 
+## 第一百零五卷 · 2027 年 1 月 1 日
+
+在本项目环境使用 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 与 Mathlib。进入 [本卷核验脚本](./paired-branches-20270101/verify.py) 所在目录运行 `python verify.py` 和 `python replay105.py`，均以 0 退出。[重放源码](./paired-branches-20270101/replay105.py) 默认只核对本卷，未把前卷的整链运行计入本轮。Lean 逐条打印公理依赖，核验仅接受标准的 `propext`、`Classical.choice`、`Quot.sound`。
+
+| 源码 | 原始输出 | 检查范围 |
+| --- | --- | --- |
+| [PairedRays.lean](./paired-branches-20270101/PairedRays.lean) | [pairedrayslean.log](./paired-branches-20270101/pairedrayslean.log) | 17 条局部定理 |
+| [pairs105.py](./paired-branches-20270101/pairs105.py) | [pairs.log](./paired-branches-20270101/pairs.log) | 69 种组型，920 个差商与 105 个均值样本 |
+| [DiskIndex.lean](./paired-branches-20270101/DiskIndex.lean) | [diskindexlean.log](./paired-branches-20270101/diskindexlean.log) | 13 条局部定理 |
+| [index105.py](./paired-branches-20270101/index105.py) | [index.log](./paired-branches-20270101/index.log) | 39 组行列式，1779 组零组、672 组正组及 222 组短轨道 |
+| [StrictRows.lean](./paired-branches-20270101/StrictRows.lean) | [strictrowslean.log](./paired-branches-20270101/strictrowslean.log) | 15 条局部定理 |
+| [strict105.py](./paired-branches-20270101/strict105.py) | [strict.log](./paired-branches-20270101/strict.log) | 29133 组选择，4090 组取整及指标检查 |
+| [ContactChoice.lean](./paired-branches-20270101/ContactChoice.lean) | [contactchoicelean.log](./paired-branches-20270101/contactchoicelean.log) | 5 条选择定理 |
+| [choice105.py](./paired-branches-20270101/choice105.py) | [choice.log](./paired-branches-20270101/choice.log) | 1296 组重复标签，627 组凸壳比较，1137 组弦检验 |
+
+- [核验实录](./paired-branches-20270101/verify.log) SHA-256　`8d83b235a34b32d68a4bd4880f64c5dbb77c32d65eaa2cd4eb34cf17490bac24`
+- [重放实录](./paired-branches-20270101/replay.log) SHA-256　`7299c19541cdbbe99333b75127a457646c3f575e0d996a8884e082cb829e0ba1`
+- [中文论文](./paired-branches-20270101/book.pdf) SHA-256　`36ec0dd45f30d3c761dcf7b8d79559927d12e882a84033c149d96b57a0ef32f0`。三遍 XeLaTeX 编译，目录稳定，86 页，160 个分节标题逐一对照，另抽看第 1、36、62、85 页。见 [编译实录](./paired-branches-20270101/book.log)。
+
+脚本检验给定范围内的等式和取整，50 条定理只覆盖所列局部步骤。全局几何论证仍须人工复核。
+
 ## 第一百零四卷 · 四份独立脚本和历史分段
 
 在仓库根以 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 与配套 Mathlib 运行 `python -B research/conjugate-differences-20270101/verify.py` 和 `python -B research/conjugate-differences-20270101/replay104.py`，均退出零。[核验器](./conjugate-differences-20270101/verify.py) 比较实际输出和记录，检查 55 条局部定理名、公理打印及占位声明，仅准标准环境公理。[核验记录](./conjugate-differences-20270101/verify.log) 的 LF 文本 SHA256 为 `8b0afcc3964113a5014cf21eea7d984681d5306f3f8bcfba3bae7077e8cb690e`。[重放](./conjugate-differences-20270101/replay104.py) 的[实录](./conjugate-differences-20270101/replay.log)为 `aa0e08378cd0f28e9c6236cd154cedafdaefa94970827a6d203cbb673c54c546`。

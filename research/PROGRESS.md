@@ -1,5 +1,11 @@
 # 研究进展
 
+## 第一百零五卷 · G7008–7087
+
+1. **独立审查**　[G7008](./paired-branches-20270101/threefold105.md) 至 [G7017](./paired-branches-20270101/commonarea105.md) 核对三次换底，将并列化为 $e+20\mid825$，单独排除 $e=145$。[G7028](./paired-branches-20270101/thirdorder105.md) 至 [G7030](./paired-branches-20270101/innerthird105.md) 用最高次系数整除和内边极阶两种方法检查阶三。[G7068](./paired-branches-20270101/repeatselection105.md) 至 [G7072](./paired-branches-20270101/localquantitative105.md) 再证选根和纵次限制。
+2. **多分量**　[G7019](./paired-branches-20270101/meanprecision105.md) 用组内均值消掉一次误差，[G7022](./paired-branches-20270101/paireddivided105.md) 用近支差商恢复重数。[G7024](./paired-branches-20270101/multipleclusters105.md) 至 [G7027](./paired-branches-20270101/manyconclusion105.md) 推到同方向任意多组且等距的充分条件。[G7040](./paired-branches-20270101/zerowidth105.md) 至 [G7042](./paired-branches-20270101/positiveperiod105.md) 和 [G7046](./paired-branches-20270101/shortroot105.md) 逐轨计算有限分歧、分数幂周期与短轨道。
+3. **一般路线**　[G7033](./paired-branches-20270101/localdenominator105.md) 至 [G7039](./paired-branches-20270101/globalconditions105.md) 给全部圆盘条件的线性描述，[G7043](./paired-branches-20270101/globallattice105.md) 得指标。[G7053](./paired-branches-20270101/extension105.md)、[G7055](./paired-branches-20270101/initialdegree105.md) 给一般纤维延拓和每个终点的最高次。[G7059](./paired-branches-20270101/jumpindex105.md) 至 [G7067](./paired-branches-20270101/generatorcheck105.md) 比较首项和分歧。[G7078](./paired-branches-20270101/genusidentity105.md) 至 [G7086](./paired-branches-20270101/rationalpencil105.md) 以曲线微分、惯性轨道和上凸壳限制辅助曲线亏格。
+
 ## 第一百零四卷 · G6928–7007
 
 1. **独立审查**　[G6928](./conjugate-differences-20270101/traceaudit104.md) 用韦达恒等式重算 [G6910](./simple-directions-20270101/leadingtrace103.md) 所用的迹消去。[G6935](./conjugate-differences-20270101/inversefilter104.md) 至 [G6943](./conjugate-differences-20270101/finitecriterion104.md) 用有理置换模、Wronskian 和留数比较，给出首次非零相位的有限长度。[G6944](./conjugate-differences-20270101/longdelay104.md) 保留二次规模的长延迟例。

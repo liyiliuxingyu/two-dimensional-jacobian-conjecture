@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第一百零五卷 · 末组插值与一般纤维
+
+**二维雅可比猜想仍未解决。** [中文论文](research/paired-branches-20270101/book.pdf) · [ctexbook 源码](research/paired-branches-20270101/book.tex) · [研究状态](research/STATUS.md) · [复算记录](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+- **一般矩形**　[G7053](research/paired-branches-20270101/extension105.md) 推导 $0\le t<u$ 时，给一般 $F$ 纤维规定逐点取整的极阶上界，可将全部允许函数唯一延拓为受控全局多项式。[G7054](research/paired-branches-20270101/symmetrichilbert105.md) 比较两个目标次序的线性系。
+- **多组共同约束**　[G7043](research/paired-branches-20270101/globallattice105.md) 的局部格指标与 [G7059](research/paired-branches-20270101/jumpindex105.md) 的首项计数相消，[G7061](research/paired-branches-20270101/indexdefects105.md) 得到有限分歧下界。[G7086](research/paired-branches-20270101/rationalpencil105.md) 在取等和逐轨单位条件下给出一族亏格零的辅助曲线。
+- **仿射对称**　[G7031](research/paired-branches-20270101/thirdconclusion105.md) 推得有实际仿射对称的不可逆候选归约后须 $B\ge2e+5$。大中心并列、近根与三阶分别处理。
+
+四份精确脚本与 50 条局部 Lean 定理已复算，包含 [允许重复标签的严格选择证明](research/paired-branches-20270101/ContactChoice.lean)。全部几何推导仍待独立复核。
+
 ## 第一百零四卷 · 共轭差与旋转短边
 
 **二维雅可比猜想仍未解决。** [中文论文](research/conjugate-differences-20270101/book.pdf) · [ctexbook 源码](research/conjugate-differences-20270101/book.tex) · [研究状态](research/STATUS.md) · [复算记录](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)

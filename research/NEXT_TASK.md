@@ -1,5 +1,13 @@
 # 下一轮起点
 
+## 接续第一百零五卷 · 从 G7088 开始
+
+先核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)、本地 `research/20261229-contracted-lines` 与原有未跟踪 `research/contracted-lines-20261229/PAUSE.md`。本卷论文及日志提交 `f1e124a5`，随后为索引提交。只用当前 G 盘项目的 `work/checkout`，保留原有文件。
+
+1. 从 [G7087](./paired-branches-20270101/nextgeometry105.md) 取 $\Delta=0$ 且全部正轨道 $z=g_0$。固定代表中心后，证明零首根的局部次数除以 $r$ 至多为 $N\bmod s$，检查短轨道上的整数极阶。结合 [G7086](./paired-branches-20270101/rationalpencil105.md) 的维数和 [G7076](./paired-branches-20270101/minimalfull105.md) 的几何整性，判定一般辅助纤维上的完整线性系。
+2. 若 $D=\sum\lfloor N/s\rfloor>0$，从两点分离证明二维映射的函数域次数，并核对像的次数与可能删去的边界。若 $D=0$，另计更高权的首项，不能套用正次数结论。
+3. 回到 [G7061](./paired-branches-20270101/indexdefects105.md) 及 [G7041](./paired-branches-20270101/zeroorbit105.md)，检查不取等和多条补轴情形。独立复核 [G7053](./paired-branches-20270101/extension105.md) 及 [G7078](./paired-branches-20270101/genusidentity105.md)，保存失败条件和可复算样本。仍无完整证明或真实反例。
+
 ## 第一百零四卷后的第一步
 
 仅在 G 盘本项目 `work/checkout` 的 `research/20261229-contracted-lines` 分支沿 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 继续。核对最新提交、工作树、未跟踪 `PAUSE.md` 与[验证记录](VERIFICATION.md)。第 10 至 98 卷有整链记录，第 99 至 103 卷已按段重放，第 104 卷本身已通过，未将两次中断登记为通过。

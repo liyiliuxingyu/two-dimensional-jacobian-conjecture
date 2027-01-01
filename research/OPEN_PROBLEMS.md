@@ -1,5 +1,12 @@
 # 未决问题
 
+## 第一百零五卷后 · 分歧差及终点线性系
+
+1. [G7087](./paired-branches-20270101/nextgeometry105.md) 的剩余零首根上，是否能排除 $\mathcal V_{1/g_0}$ 的额外极点。非零首根的简单极点能否给出完整线性系。在 $D>0$ 时二维像是否双有理，$D=0$ 时怎样控制仅有一支铅笔的情形。
+2. [G7061](./paired-branches-20270101/indexdefects105.md) 中 $\Delta>0$ 时，能否把未实现的首项、整数余类和局部条件余核分开量化。结合 [G7064](./paired-branches-20270101/evaluatezero105.md) 的联合评价和 [G7074](./paired-branches-20270101/leadingbudget105.md) 的首系数筛选，在缺少最高纵次的情形确定一个能生成的辅助函数。
+3. [G7041](./paired-branches-20270101/zeroorbit105.md) 的分歧和能否从完整补轴的横向指数独立恢复。匹配分量数、像曲线重合与高次伴随分量对 [G7078](./paired-branches-20270101/genusidentity105.md) 的正组损失有何限制。
+4. 复核 [G7031](./paired-branches-20270101/thirdconclusion105.md) 的提升是否只依赖已列假设。[G7024](./paired-branches-20270101/multipleclusters105.md) 的等距分组能否推广到每组内部又有不同分裂层的情形，且保留实际取整。
+
 ## 第一百零四卷后 · 两种近根和一般上界
 
 1. [G6942](./conjugate-differences-20270101/wronskiansum104.md) 的 Wronskian 界是三次规模。能否对特定整除相位限制首次非零项，同时容纳 [G6944](./conjugate-differences-20270101/longdelay104.md) 的延迟族。对矩形两族逆根，伴随项的导数怎样约束有限底值处的系数极点。

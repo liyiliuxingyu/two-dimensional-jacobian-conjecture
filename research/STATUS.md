@@ -1,5 +1,15 @@
 # 续研记录
 
+## 2027 年 1 月 1 日 · 第一百零五卷
+
+**开放**　[本卷](./paired-branches-20270101/book.pdf) 覆盖 G7008 至 G7087，尚无完整证明或真实反例。
+
+**普通矩形**　[G7032](./paired-branches-20270101/diskspace105.md) 用所有末组定义局部条件。[G7052](./paired-branches-20270101/rationalweight105.md) 从这些上界推出纵次至多 $tB$，[G7053](./paired-branches-20270101/extension105.md) 在 $0\le t<u$ 时得到限制同构。在 $t=u$ 时恰多一维核。[G7061](./paired-branches-20270101/indexdefects105.md) 推导 $H-J-G_*+2g_0$ 为非负偶数，[G7078](./paired-branches-20270101/genusidentity105.md) 给达到纵次上界的元素的亏格式。[G7086](./paired-branches-20270101/rationalpencil105.md) 进一步使用分歧等号和每条正轨道的归一单位条件。尚未证明它们总成立。
+
+**仿射对称分支**　[G7006](./conjugate-differences-20270101/largefour104.md) 的五次并列由 [G7011](./paired-branches-20270101/tiearithmetic105.md) 和 [G7016](./paired-branches-20270101/areaexact105.md) 排除，[G7007](./conjugate-differences-20270101/splitfour104.md) 的双重方向由 [G7022](./paired-branches-20270101/paireddivided105.md) 排除，[G7029](./paired-branches-20270101/centralinteger105.md) 不假定唯一底值即排除阶三。[G7031](./paired-branches-20270101/thirdconclusion105.md) 推至 $B\ge2e+5$，仍有实际对称的前提。
+
+**验证**　[本卷核验](./paired-branches-20270101/verify.log) 和 [本卷重放](./paired-branches-20270101/replay.log) 已通过。第 10 至 98 卷整链与第 99 至 103 卷分段运行仍按[原始范围](VERIFICATION.md)记录。
+
 ## 2027 年 1 月 1 日 · 第一百零四卷
 
 **开放**　[本卷](./conjugate-differences-20270101/book.pdf) 覆盖 G6928 至 G7007。没有完整证明或真实反例。

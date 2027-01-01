@@ -1,5 +1,12 @@
 # 失败方案与限制
 
+## 第一百零五卷 · 容易失效的推断
+
+- **并列主项**　[G7011](./paired-branches-20270101/tiearithmetic105.md) 的整除筛选留下 $e=145$，须用 [G7016](./paired-branches-20270101/areaexact105.md) 的面积差。近支有相同方向时，直接把两个不同斜率令成相同会丢掉差商信息，见 [G7022](./paired-branches-20270101/paireddivided105.md)。
+- **指标与维数**　[G7043](./paired-branches-20270101/globallattice105.md) 中二阶差恒等式只对指标成立。[G7061](./paired-branches-20270101/indexdefects105.md) 的余核、低项亏损和最高纵次空缺须分别追踪，单凭指标无从断言满射。[G7053](./paired-branches-20270101/extension105.md) 在端点已有一维限制核。
+- **轨道长度**　[G7046](./paired-branches-20270101/shortroot105.md) 的短轨道不能按满周期计算。[G7078](./paired-branches-20270101/genusidentity105.md) 的正组根数不能直接代替点数，重合时还要减去组内接触损失。[G7082](./paired-branches-20270101/integralboundary105.md) 的局部最小值未保证各组能同时在一个全局多项式上达到。
+- **有理性**　[G7086](./paired-branches-20270101/rationalpencil105.md) 需要分歧取等和逐轨参数限制。光滑完备模型亏格为零仍容许仿射部分删去多个点，不能据此套用坐标判据，也不能认定 $F,G$ 的一般曲线有理。
+
 ## 第一百零四卷 · 有限逆判据与错误的换底
 
 - [G6938](./conjugate-differences-20270101/compositecontrol104.md) 的合数例表明整相位消失只保证有非平凡右因子次数整除指定数。不能据此推出存在该确切次数的因子。

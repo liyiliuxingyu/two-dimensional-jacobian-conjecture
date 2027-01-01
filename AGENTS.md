@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第一百零五卷后的研究约定
+
+只在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支继续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。先核对远端头与本地、[下一轮起点](research/NEXT_TASK.md)、原有改动及未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。保持历史，勿清理、重置、合并、移动或访问旧盘与其他项目。重放按实际完成的区间记录。
+
+- [G7031](research/paired-branches-20270101/thirdconclusion105.md) 的 $B\ge2e+5$ 要求一般直线确有指定仿射对称。[G7032](research/paired-branches-20270101/diskspace105.md) 以后回到普通矩形，允许任意多个正极组与零组。
+- 分开复核 [G7043](research/paired-branches-20270101/globallattice105.md) 的局部格指标、[G7053](research/paired-branches-20270101/extension105.md) 的几何一般纤维延拓、[G7061](research/paired-branches-20270101/indexdefects105.md) 的三个维数差。注意各处 $s$ 的分母和短轨道点。严格选根有 [G7048](research/paired-branches-20270101/strictselection105.md)、[G7069](research/paired-branches-20270101/exchangeequality105.md) 两条路径，另有 [G7072](research/paired-branches-20270101/localquantitative105.md) 的权重证明。
+- [G7086](research/paired-branches-20270101/rationalpencil105.md) 的有理一般纤维结论使用分歧取等和逐轨参数条件。不要把辅助元素当成源坐标，或把局部最优根表当成全局反例。持续维护中文论文、精确脚本、Lean 公理审计和失败记录。
+
 ## 第一百零四卷后的研究约定
 
 继续在 G 盘本项目 `work/checkout` 的 `research/20261229-contracted-lines` 分支接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，先核本地与远端提交、保留的未跟踪 `research/contracted-lines-20261229/PAUSE.md` 和 [下一轮起点](research/NEXT_TASK.md)。保留全部历史和原改动，不要清理、重置、合并、移动或操作旧盘和其他项目。分段日志按实际完成的区间登记，完整递归必须另有成功退出与真实输出。
