@@ -1,5 +1,13 @@
 # 下一轮起点
 
+## 第一百零四卷后的第一步
+
+仅在 G 盘本项目 `work/checkout` 的 `research/20261229-contracted-lines` 分支沿 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 继续。核对最新提交、工作树、未跟踪 `PAUSE.md` 与[验证记录](VERIFICATION.md)。第 10 至 98 卷有整链记录，第 99 至 103 卷已按段重放，第 104 卷本身已通过，未将两次中断登记为通过。
+
+1. **独立复核**　由 [G7006](./conjugate-differences-20270101/largefour104.md) 的三次换底求 $C_1$ 的余类，确认 $e(1-\lambda)$ 整数并列时的全部可能。检查 $e=145$。参照 [G6889](./simple-directions-20270101/tiedremainder103.md) 重做余式，保留所有并列权。
+2. **多分量路线**　从 [G7007](./conjugate-differences-20270101/splitfour104.md) 的 $w^{-e}$ 距离与 $w^{-e-2}$ 半径出发，先求各组均值，按误差二次消去恢复辅助乘积，再对重复方向作插值。另列 $e=3$ 所有中心值。
+3. **一般路线**　复核 [G6979](./conjugate-differences-20270101/triplerange104.md) 的根对及分歧项，从 [G6982](./conjugate-differences-20270101/beyondtriple104.md) 识别仅能在实际末组成立的附加约束。检查 [G6943](./conjugate-differences-20270101/finitecriterion104.md) 的首次留数能否通过伴随微分给出新的必要条件。保留多条匹配分量与高次数伴随分量，不预设旋转。
+
 ## 第一百零三卷后的第一步
 
 沿 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 的现有分支在 G 盘本项目 `work/checkout` 继续，核对远端头、工作树和保留的 `PAUSE.md`。第十至一百零二卷递归已于 00 时 51 分 UTC 启动，先查实际退出、输出及[验证记录](VERIFICATION.md)，不重复运行。

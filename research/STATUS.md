@@ -1,5 +1,15 @@
 # 续研记录
 
+## 2027 年 1 月 1 日 · 第一百零四卷
+
+**开放**　[本卷](./conjugate-differences-20270101/book.pdf) 覆盖 G6928 至 G7007。没有完整证明或真实反例。
+
+**一般情形的手写推导**　[G6928](./conjugate-differences-20270101/traceaudit104.md) 至 [G6929](./conjugate-differences-20270101/derivativeaudit104.md) 直接核对中间域迹。[G6943](./conjugate-differences-20270101/finitecriterion104.md) 给一元逆根相位的有限检验。[G6979](./conjugate-differences-20270101/triplerange104.md) 由实际极阶与分歧项合算，在矩形 $B\le3(u+v)$ 时得到 $2g_F-2+2uB\le2(uB-1)m/v$，其中 $(u,v)$ 可交换。更大的短边仍有 [G6975](./conjugate-differences-20270101/losscoefficient104.md) 的损失项。
+
+**对称情形**　[G6994](./conjugate-differences-20270101/rotationplusfour104.md) 在 [G6847](./rotating-centers-20270101/nextrotation102.md) 的条件下推出 $B\ge2e+4$，偶数阶时至少 $2e+5$。等号在 $e\ge5$ 时只余大中心简单轨道和半数原线根的双重轨道。$e=3$ 尚未完成归约。
+
+**验证范围**　本卷复算通过。前面的第 10 至 98 卷整链及第 99 至 103 卷逐卷记录可查。两次更新后的整链尝试中断，详见[验证记录](VERIFICATION.md)。
+
 ## 2027 年 1 月 1 日 · 第一百零三卷
 
 **开放**　尚无一般证明或真实反例。[本卷](./simple-directions-20270101/book.pdf) 覆盖 G6848 至 G6927。

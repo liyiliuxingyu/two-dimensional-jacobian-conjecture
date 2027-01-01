@@ -1,5 +1,12 @@
 # 未决问题
 
+## 第一百零四卷后 · 两种近根和一般上界
+
+1. [G6942](./conjugate-differences-20270101/wronskiansum104.md) 的 Wronskian 界是三次规模。能否对特定整除相位限制首次非零项，同时容纳 [G6944](./conjugate-differences-20270101/longdelay104.md) 的延迟族。对矩形两族逆根，伴随项的导数怎样约束有限底值处的系数极点。
+2. [G6979](./conjugate-differences-20270101/triplerange104.md) 的亏格上界能否越过三倍区间。[G6982](./conjugate-differences-20270101/beyondtriple104.md) 的抽象距离表不是 Keller 数据。应在高次数伴随分量上利用根组间实际平移、相位和多个中心同时存在的条件，避免只增大计数常数。
+3. 在 [G7006](./conjugate-differences-20270101/largefour104.md) 中须排除修正项达到最高权的可能，或在并列时求面积余式。分开检查换底作用和旋转。[G7007](./conjugate-differences-20270101/splitfour104.md) 中应从同组均值重建二重因子，估计同方向两支靠近造成的精度损失。
+4. 若 $e=3,B=10$，不能由 $C\equiv4\bmod3$ 得 $C\ge4$。如何同时控制中心正则、中心有极而中心值有限、中心值有极三种底值。
+
 ## 第一百零三卷后 · 共轭差和多条匹配分量
 
 1. [G6910](./simple-directions-20270101/leadingtrace103.md) 的结论能否由任意右因子的完备局部迹独立推出，能否准确判定 [G6912](./simple-directions-20270101/averagedcoefficient103.md) 相位消失条件何时也充分。

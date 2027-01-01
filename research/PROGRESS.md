@@ -1,5 +1,11 @@
 # 研究进展
 
+## 第一百零四卷 · G6928–7007
+
+1. **独立审查**　[G6928](./conjugate-differences-20270101/traceaudit104.md) 用韦达恒等式重算 [G6910](./simple-directions-20270101/leadingtrace103.md) 所用的迹消去。[G6935](./conjugate-differences-20270101/inversefilter104.md) 至 [G6943](./conjugate-differences-20270101/finitecriterion104.md) 用有理置换模、Wronskian 和留数比较，给出首次非零相位的有限长度。[G6944](./conjugate-differences-20270101/longdelay104.md) 保留二次规模的长延迟例。
+2. **一般路线**　[G6948](./conjugate-differences-20270101/discbase104.md) 从共轭差与横坐标分歧的总和入手。[G6961](./conjugate-differences-20270101/doubledrange104.md) 先到 $2(p+q+1)$，[G6969](./conjugate-differences-20270101/areaidentity104.md) 至 [G6979](./conjugate-differences-20270101/triplerange104.md) 利用分裂质量的平方积分和有序对数，到 $3(p+q)$。[G6982](./conjugate-differences-20270101/beyondtriple104.md) 显示再放宽的障碍。
+3. **多分量路线**　[G6983](./conjugate-differences-20270101/earlybranch104.md) 允许初始正方向后续任意分裂。[G6987](./conjugate-differences-20270101/adjacentexclusion104.md) 排除一族旋转首面。[G6988](./conjugate-differences-20270101/nextresidue104.md) 至 [G6995](./conjugate-differences-20270101/rotationindependent104.md) 排完 $2e+3$。[G6996](./conjugate-differences-20270101/outeruniform104.md) 至 [G7005](./conjugate-differences-20270101/doubledfull104.md) 核对下一层的外边、唯一底值及两类圆盘。[G7006](./conjugate-differences-20270101/largefour104.md) 和 [G7007](./conjugate-differences-20270101/splitfour104.md) 保留尚未排除的两类局部数据。
+
 ## 第一百零三卷 · G6848–6927
 
 1. **独立审查**　[G6848](./simple-directions-20270101/signrecheck103.md) 从 Laurent 反演推导首式微分方程。[G6852](./simple-directions-20270101/multiplicities103.md) 在非正宽度下由两个展开上界得到简单根障碍，不把负宽度有理解直接当多项式。

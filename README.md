@@ -1,5 +1,15 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第一百零四卷 · 共轭差与旋转短边
+
+**二维雅可比猜想仍未解决。** [中文论文](research/conjugate-differences-20270101/book.pdf) · [ctexbook 源码](research/conjugate-differences-20270101/book.tex) · [研究状态](research/STATUS.md) · [复算记录](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+- [G6943](research/conjugate-differences-20270101/finitecriterion104.md) 从逆根留数给出右因子次数整除条件的有限判据。此处用到 [G6931](research/conjugate-differences-20270101/periodicspace104.md) 引用的有理表示定理。
+- [G6979](research/conjugate-differences-20270101/triplerange104.md) 比较一般纤维上的共轭差，在普通矩形 $B\le3(p+q)$ 时推得两种次序的亏格上界。[G6975](research/conjugate-differences-20270101/losscoefficient104.md) 保留范围以外的显式系数。
+- [G6994](research/conjugate-differences-20270101/rotationplusfour104.md) 在一般直线上有阶 $e>1$ 的仿射对称时，将不可逆矩形的必要条件推至 $B\ge2e+4$。等号还有 [G7006](research/conjugate-differences-20270101/largefour104.md)、[G7007](research/conjugate-differences-20270101/splitfour104.md) 及阶三问题。
+
+四份精确脚本与 55 条局部 Lean 定理已复算。几何推导仍待独立复核。
+
 ## 第一百零三卷 · 简单方向与相对迹
 
 **二维雅可比猜想仍未解决。** [中文论文](research/simple-directions-20270101/book.pdf) · [ctexbook 源码](research/simple-directions-20270101/book.tex) · [当前状态](research/STATUS.md) · [复算记录](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)

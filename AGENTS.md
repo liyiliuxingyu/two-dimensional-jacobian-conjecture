@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第一百零四卷后的研究约定
+
+继续在 G 盘本项目 `work/checkout` 的 `research/20261229-contracted-lines` 分支接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，先核本地与远端提交、保留的未跟踪 `research/contracted-lines-20261229/PAUSE.md` 和 [下一轮起点](research/NEXT_TASK.md)。保留全部历史和原改动，不要清理、重置、合并、移动或操作旧盘和其他项目。分段日志按实际完成的区间登记，完整递归必须另有成功退出与真实输出。
+
+- 复核 [G6943](research/conjugate-differences-20270101/finitecriterion104.md) 时分清右因子存在、次数整除和次数相等。外部表示定理的依赖见 [G6931](research/conjugate-differences-20270101/periodicspace104.md)。
+- [G6979](research/conjugate-differences-20270101/triplerange104.md) 约束普通矩形的亏格，尚不能在相同范围直接界定每根的极阶。[G6994](research/conjugate-differences-20270101/rotationplusfour104.md) 的短边结论须先核对一般直线上的仿射对称。
+- [G7006](research/conjugate-differences-20270101/largefour104.md) 的三次换底和 [G7007](research/conjugate-differences-20270101/splitfour104.md) 的二次换底须按实际体积宽度、根组半径与特征分别计算。在 $e=3$ 时重查高重根。保持中文 ctexbook、精确脚本、Lean 公理审计及失败记录。
+
 ## 第一百零三卷后的研究约定
 
 在本项目 G 盘的 `work/checkout` 和 `research/20261229-contracted-lines` 分支接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，先核对远端头、本地工作树与 [下一步](research/NEXT_TASK.md)。保留 `research/contracted-lines-20261229/PAUSE.md` 的未跟踪状态、已有改动和全部历史。禁止清理、重置、合并、变动旧盘与其他项目。历史递归重放须先核对已有进程，实际日志不能由期望文本代替。

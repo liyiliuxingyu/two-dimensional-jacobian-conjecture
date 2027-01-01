@@ -1,5 +1,32 @@
 # 验证记录 · 2026-12-14
 
+## 第一百零四卷 · 四份独立脚本和历史分段
+
+在仓库根以 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 与配套 Mathlib 运行 `python -B research/conjugate-differences-20270101/verify.py` 和 `python -B research/conjugate-differences-20270101/replay104.py`，均退出零。[核验器](./conjugate-differences-20270101/verify.py) 比较实际输出和记录，检查 55 条局部定理名、公理打印及占位声明，仅准标准环境公理。[核验记录](./conjugate-differences-20270101/verify.log) 的 LF 文本 SHA256 为 `8b0afcc3964113a5014cf21eea7d984681d5306f3f8bcfba3bae7077e8cb690e`。[重放](./conjugate-differences-20270101/replay104.py) 的[实录](./conjugate-differences-20270101/replay.log)为 `aa0e08378cd0f28e9c6236cd154cedafdaefa94970827a6d203cbb673c54c546`。
+
+| 源码 | 输出 | 核对内容 |
+|---|---|---|
+| [FinitePhase.lean](./conjugate-differences-20270101/FinitePhase.lean) | [finitephaselean.log](./conjugate-differences-20270101/finitephaselean.log) | 12 条局部定理 |
+| [phase104.py](./conjugate-differences-20270101/phase104.py) | [phase.log](./conjugate-differences-20270101/phase.log) | 64 个多项式与 140 次整除比较 |
+| [RootHeights.lean](./conjugate-differences-20270101/RootHeights.lean) | [rootheightslean.log](./conjugate-differences-20270101/rootheightslean.log) | 15 条局部定理 |
+| [heights104.py](./conjugate-differences-20270101/heights104.py) | [heights.log](./conjugate-differences-20270101/heights.log) | 5376 个抽象分裂表 |
+| [SquaredProfile.lean](./conjugate-differences-20270101/SquaredProfile.lean) | [squaredprofilelean.log](./conjugate-differences-20270101/squaredprofilelean.log) | 13 条局部定理 |
+| [squares104.py](./conjugate-differences-20270101/squares104.py) | [squares.log](./conjugate-differences-20270101/squares.log) | 938 组有理距离及三次多项式恒等式 |
+| [ShortRows.lean](./conjugate-differences-20270101/ShortRows.lean) | [shortrowslean.log](./conjugate-differences-20270101/shortrowslean.log) | 15 条局部定理 |
+| [short104.py](./conjugate-differences-20270101/short104.py) | [short.log](./conjugate-differences-20270101/short.log) | 2193 组外边、666 组双重行、1577 组大中心 |
+
+**历史**　第 10 至 98 卷默认整链已有[真实输出](./double-origin-20261231/previous.log)。本轮核对第 10 至 102 卷及第 10 至 103 卷两次整链尝试时，原进程均已结束，未取得正常退出记录或非空输出，因此不记通过。改用 [分段程序](./conjugate-differences-20270101/suffix104.py) 逐卷调用，实际标准输出和原卷重放记录相同。各段均退出零，分段结果不能改写成整链成功。
+
+| 卷 | 实际输出的 LF 文本 SHA256 |
+|---|---|
+| [99](./conjugate-differences-20270101/suffix99.log) | `7f8130ca2d9a453d88411add6ee3179a74c5d76c51a2e203232ad39e65b67de5` |
+| [100](./conjugate-differences-20270101/suffix100.log) | `a5506959512ca476c1f20bc904f54c956045e4254d6783dafb436dfc220fc662` |
+| [101](./conjugate-differences-20270101/suffix101.log) | `9f6b2829af65a817e4fe574a2885071101437fb5587991919a5247fc2e21062b` |
+| [102](./conjugate-differences-20270101/suffix102.log) | `5eaa0cb23fa6347c39ee5b6922bac29ba72a7e68afc8c5fe8cb56313b4605d4b` |
+| [103](./conjugate-differences-20270101/suffix103.log) | `2aea18b5ef58dbffb9fc45155aea53918630c404726f103acddeb0422abb8670` |
+
+[生成八十章](./conjugate-differences-20270101/make_chapters.py) 后 XeLaTeX 三遍目录散列相同。[PDF](./conjugate-differences-20270101/book.pdf) 共 86 页，两节标题均逐章定位，抽查封面、物理页 48、85。PDF SHA256 为 `e982862390ab3044649c57be77ffe7c18a01ad8625792754236420bcf7e01995`。本卷有限测试没有证明几何引理。
+
 ## 第一百零三卷 · 重放与验证范围
 
 在仓库根执行 `python -B research/simple-directions-20270101/verify.py` 及 `python -B research/simple-directions-20270101/replay103.py`，两者退出零。使用 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 和配套 Mathlib。[复算](./simple-directions-20270101/verify.py) 核对八项，[本卷重放](./simple-directions-20270101/replay103.py) 比较实际日志。五十六条 Lean 局部定理仅用标准环境公理，未形式化全部几何推导。

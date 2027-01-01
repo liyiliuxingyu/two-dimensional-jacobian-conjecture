@@ -1,5 +1,12 @@
 # 失败方案与限制
 
+## 第一百零四卷 · 有限逆判据与错误的换底
+
+- [G6938](./conjugate-differences-20270101/compositecontrol104.md) 的合数例表明整相位消失只保证有非平凡右因子次数整除指定数。不能据此推出存在该确切次数的因子。
+- [G6982](./conjugate-differences-20270101/beyondtriple104.md) 只否定一项放宽估计。抽象距离、正极阶和根数相容，不能代替真实多项式映射。不能从 [G6979](./conjugate-differences-20270101/triplerange104.md) 逆推开根截断的次数上界。
+- [G7002](./conjugate-differences-20270101/uniquefour104.md) 简单图线的初稿误取一次换底。$A/B=t-1/3$ 强制三次，面积指数为 $B-5$，[G7004](./conjugate-differences-20270101/twosimple104.md) 重新检查了全部简单方向。[G7007](./conjugate-differences-20270101/splitfour104.md) 二次换底的中心参数由 $2(e-2S\theta)=e-\theta$ 给出。辅助整除式也修正了符号，见 [局部核验](./conjugate-differences-20270101/ShortRows.lean)。
+- [有限样本](./conjugate-differences-20270101/short.log) 出现 $e=p=145,q=109,k=55$ 的潜在并列，尚须检查，不能把它解释为反例。两次历史整链中断已分别记录，不能以期望文本代替真实输出。
+
 ## 第一百零三卷 · 移项错误与两个不能省略的检验
 
 - 第三行在 $c=3$ 时曾误用 $6-e$，正确系数为 $e+6$。[G6872](./simple-directions-20270101/noninteger103.md) 得到 $e=21,\ p=21,\ q=11,\ k=27$，不能删去同权项。[G6888](./simple-directions-20270101/resonant103.md) 和 [G6889](./simple-directions-20270101/tiedremainder103.md) 保留完整常数行并另证矛盾。
