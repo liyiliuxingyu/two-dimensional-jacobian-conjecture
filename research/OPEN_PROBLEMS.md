@@ -1,5 +1,12 @@
 # 未决问题
 
+## 第一百零一卷之后的未解问题
+
+1. [G6767](./quadratic-bases-20261231/nextcritical101.md) 中 $z$ 有多个不同临界点却保持 $w\mapsto\zeta w+(1-\zeta)\beta(T)$ 时，能否先从面积将另一个目标调整为特征一？若 $\beta$ 有极，固定曲线可能缺点。此时能否利用无分歧补轴上的主部和非固有值集？
+2. 一般纤维恰有两个不同临界点时，[G6743](./quadratic-bases-20261231/coefficientroute101.md) 的递推怎样与两临界值之差结合？两根未必在原函数域内。
+3. [G6718](./quadratic-bases-20261231/gapthree101.md) 的条件界需要真中间域。对本原扩张，能否把 [G6692](./quadratic-bases-20261231/centertrace101.md) 的迹、[G6742](./quadratic-bases-20261231/directsmall101.md) 的多临界点限制与多条匹配分量及高次伴随分量的交数结合？
+4. [G6749](./quadratic-bases-20261231/manydegrees101.md) 只在已有无分歧补轴的假设下反向构造。排除这种轴仍是独立难题。
+
 ## 第一百卷之后的未解问题
 
 1. 对 [G6686](./vertical-centers-20261231/intrinsicproblem100.md) 的二次式 $z=A(T)+C(T)(w-\beta)^2$，若 $A$ 非常数，能否只由面积、最高系数整性和极点限制推出 [G6571](./double-origin-20261231/higher99.md) 的双图结构？若 $A$ 常数，重数二的纤维可能没有平面图。

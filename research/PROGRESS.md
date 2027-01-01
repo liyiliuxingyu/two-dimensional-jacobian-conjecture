@@ -1,5 +1,11 @@
 # 研究进展
 
+## 第一百零一卷研究进度 · 2026 年 12 月 31 日至 2027 年 1 月 1 日 UTC
+
+* **审查。** [G6688](./quadratic-bases-20261231/etaleaudit101.md) 区分目标曲线和正规化上的真分歧提升，[G6689](./quadratic-bases-20261231/affineaudit101.md) 至 [G6691](./quadratic-bases-20261231/bracketorder101.md) 复查仿射性、首项、导数次序。[G6745](./quadratic-bases-20261231/integralshortcut101.md) 指出必须在已知分式域内使用整闭性。
+* **多分量。** [G6698](./quadratic-bases-20261231/pairsplit101.md) 至 [G6705](./quadratic-bases-20261231/nomixed101.md) 从多对主部出发排除混合情形。[G6721](./quadratic-bases-20261231/oddinertia101.md)、[G6748](./quadratic-bases-20261231/highodd101.md) 把零纤维全部分裂写成整除式。[G6754](./quadratic-bases-20261231/productdisc101.md) 发现判别式和开根乘积相关，[G6757](./quadratic-bases-20261231/monodromyformula101.md) 至 [G6762](./quadratic-bases-20261231/automorphisms101.md) 定出群与域。
+* **一般路线。** [G6729](./quadratic-bases-20261231/characterone101.md) 的赋值比较选出唯一旋转特征。[G6735](./quadratic-bases-20261231/normalprincipal101.md) 至 [G6740](./quadratic-bases-20261231/onecritical101.md) 给单临界段的限制。[G6741](./quadratic-bases-20261231/directpair101.md) 至 [G6745](./quadratic-bases-20261231/integralshortcut101.md) 给原目标的特殊情形证明。[G6766](./quadratic-bases-20261231/scopeaudit101.md) 标出共同依赖。
+
 ## 第一百卷研究进度 · 2026 年 12 月 31 日 UTC
 
 * **独立审查。** 在 [G6579](./double-origin-20261231/eliminated99.md) 的表达式中保留中心参数，[G6609](./vertical-centers-20261231/regularcenter100.md) 证明正则时必须为一次幂并满足高阶同余。[G6616](./vertical-centers-20261231/betaresidue100.md) 从留数排除一个系数。[G6685](./vertical-centers-20261231/nofields100.md) 用目标素曲线的提升代替未经证明的满射性。

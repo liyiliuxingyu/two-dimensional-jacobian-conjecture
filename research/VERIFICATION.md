@@ -1,5 +1,26 @@
 # 验证记录 · 2026-12-14
 
+## 第一百零一卷的重放与核验范围
+
+在仓库根执行 `python -B research/quadratic-bases-20261231/verify.py` 与 `python -B research/quadratic-bases-20261231/replay101.py` 均退出零。使用 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及配套 Mathlib。[验证脚本](./quadratic-bases-20261231/verify.py)逐份核对输出，六份 Lean 文件共 36 条局部定理。形式化范围见 [G6706](./quadratic-bases-20261231/localformal101.md)、[G6726](./quadratic-bases-20261231/quadraticformal101.md)、[G6746](./quadratic-bases-20261231/formalvertex101.md)、[G6764](./quadratic-bases-20261231/sumformal101.md)。
+
+| 源码 | 记录 | 覆盖内容 |
+| --- | --- | --- |
+| [TraceArea.lean](./quadratic-bases-20261231/TraceArea.lean) | [tracearealean.log](./quadratic-bases-20261231/tracearealean.log) | 隐导数、迹和短边，8 条 |
+| [MixedPoles.lean](./quadratic-bases-20261231/MixedPoles.lean) | [mixedpoleslean.log](./quadratic-bases-20261231/mixedpoleslean.log) | 一次项与单一非零根，5 条 |
+| [paired101.py](./quadratic-bases-20261231/paired101.py) | [paired.log](./quadratic-bases-20261231/paired.log) | 44 组矩、插值与 300 个分子 |
+| [QuadraticGap.lean](./quadratic-bases-20261231/QuadraticGap.lean) | [quadraticgaplean.log](./quadratic-bases-20261231/quadraticgaplean.log) | 固定点、整除及次数间隔，8 条 |
+| [oddbranch101.py](./quadratic-bases-20261231/oddbranch101.py) | [oddbranch.log](./quadratic-bases-20261231/oddbranch.log) | 150 组外积与 23370 组轨道 |
+| [CriticalRecurrence.lean](./quadratic-bases-20261231/CriticalRecurrence.lean) | [criticalrecurrencelean.log](./quadratic-bases-20261231/criticalrecurrencelean.log) | 初值、递推和最高指标，4 条 |
+| [VertexDescent.lean](./quadratic-bases-20261231/VertexDescent.lean) | [vertexdescentlean.log](./quadratic-bases-20261231/vertexdescentlean.log) | 整闭下降和显式逆，5 条 |
+| [unicritical101.py](./quadratic-bases-20261231/unicritical101.py) | [unicritical.log](./quadratic-bases-20261231/unicritical.log) | 144 组插值、56 组递推、25 个逆 |
+| [rotations101.py](./quadratic-bases-20261231/rotations101.py) | [rotations.log](./quadratic-bases-20261231/rotations.log) | 108 组置换的群阶、分块及中心化子 |
+| [RotationSums.lean](./quadratic-bases-20261231/RotationSums.lean) | [rotationsumslean.log](./quadratic-bases-20261231/rotationsumslean.log) | 总平移子群、重数和图数，6 条 |
+
+以 UTF-8 和 LF 计，[验证日志](./quadratic-bases-20261231/verify.log) SHA-256 为 `8d7e54a26eaa04dc92a38a613fe5114c33bc704e34283ec1b4c9c6a46b11042b`，[重放日志](./quadratic-bases-20261231/replay.log)为 `9f6b2829af65a817e4fe574a2885071101437fb5587991919a5247fc2e21062b`。[分章脚本](./quadratic-bases-20261231/make_chapters.py)及 [ctexbook 源](./quadratic-bases-20261231/book.tex)经三遍 XeLaTeX 生成 [86 页论文](./quadratic-bases-20261231/book.pdf)，SHA-256 为 `3dab06ee9ecbdfc68a643403f909252cb440bdc5d0d8725854e5cb200436969b`。末遍无溢出或缺字，160 个小节编号齐全，抽查第 1、3、11、28、36、58、59、61、75、86 页。第 59 页还引用 G6736a，已核实实际标题为 G6741。
+
+[本卷重放](./quadratic-bases-20261231/replay101.py)默认只复算本卷。[前卷期望记录](./quadratic-bases-20261231/previous.expected)来自第 100 卷已有文件。卷 10 至 98 的独立原递归在这条记录写入时尚未取得退出码，整段结果另记。
+
 ## 第一百卷的重放与核验范围
 
 仓库根执行 `python -B research/vertical-centers-20261231/verify.py` 与 `python -B research/vertical-centers-20261231/replay100.py` 都退出零。环境为 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及配套 Mathlib。[验证脚本](./vertical-centers-20261231/verify.py)逐份核对输出，四份 Lean 文件共 25 条局部定理，未覆盖全部几何推导。

@@ -1,5 +1,12 @@
 # 失败方案与限制
 
+## 第一百零一卷的失败尝试和修正
+
+* 在 [G6667](./vertical-centers-20261231/gapbetween100.md) 把左括号和 $\partial_v$ 混用会反号，[G6691](./quadratic-bases-20261231/bracketorder101.md) 已统一采用右括号。对面积积分必须保留这个区别。
+* [G6701](./quadratic-bases-20261231/onlypoles101.md) 说明主部若保留简单极项，有限极点阶数比较不够。先用 [G6694](./quadratic-bases-20261231/residuetrace101.md) 的各分支留数。
+* [G6745](./quadratic-bases-20261231/integralshortcut101.md) 不可用 $\mathbb C[z,u]$ 自身整闭直接推出 $r$ 在其中。必须先知道分式域归属。[G6747](./quadratic-bases-20261231/generaltest101.md) 记录高次平移展开试算耗时过长，改用链式法则并完成复算。
+* [G6757](./quadratic-bases-20261231/monodromyformula101.md) 的六次例子表明，相同指标群和相同根数可以给出不同的旋转核。只沿临时开根后的底算环路也不能直接推出原底上界。
+
 ## 第一百卷的失败尝试与限制
 
 * [G6639](./vertical-centers-20261231/singularpoints100.md) 表明单用两种重数的最大公因数会高估商点上方的分裂数。还需除去稳定子引起的剩余次数。

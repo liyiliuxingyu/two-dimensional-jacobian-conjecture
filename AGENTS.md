@@ -1,5 +1,11 @@
 # 二维雅可比猜想研究
 
+## 第一百零一卷后的续研约定
+
+沿本项目 G 盘 `work/checkout` 与 `research/20261229-contracted-lines` 分支继续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留现有改动、全部历史及未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，不合并、不清理、不触碰旧盘和归档，不动其他项目。若头已更新，先核对两端较新成果。
+
+按 [G6691](research/quadratic-bases-20261231/bracketorder101.md) 统一用 $df\wedge dz=\delta_z f\,\omega$，在 $\omega=dv\wedge dz$ 下才有 $\delta_z=\partial_v$。先核对 [G6743](research/quadratic-bases-20261231/coefficientroute101.md) 至 [G6745](research/quadratic-bases-20261231/integralshortcut101.md) 的直接证明，再按 [G6767](research/quadratic-bases-20261231/nextcritical101.md) 区分特殊旋转、两个不同临界点和一般情形。只在原底验证过的群上界才能用于原扩张。继续维护中文 ctexbook、推导、精确复算与形式化范围。已有历史递归进程时不重复启动。
+
 ## 第一百卷后的续研约定
 
 只在 G 盘本项目 `work/checkout` 和 `research/20261229-contracted-lines` 分支继续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 和其他改动。禁止重置、清理、触碰旧盘或其他项目，不合并。先核对远端最新头和研究入口，若发现更新，保留各方成果。

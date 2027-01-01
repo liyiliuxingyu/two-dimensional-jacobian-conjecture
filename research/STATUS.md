@@ -1,5 +1,14 @@
 # 续研记录
 
+## 第一百零一卷状态 · G6767
+
+**无一般证明或真实反例。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 开放。[本卷中文论文](./quadratic-bases-20261231/book.pdf) 86 页。以下是需继续独立复核的手证。
+
+* [G6691](./quadratic-bases-20261231/bracketorder101.md) 更正左括号导数的符号，保留 [G6667](./vertical-centers-20261231/gapbetween100.md) 的次数界。[G6692](./quadratic-bases-20261231/centertrace101.md) 至 [G6696](./quadratic-bases-20261231/chartchoice101.md) 给任意底次数至少二时的去迹、留数和可见平面图。
+* [G6717](./quadratic-bases-20261231/excludedtwo101.md) 排除最大无分歧开集为平面时的二次独立底。[G6718](./quadratic-bases-20261231/gapthree101.md) 把全轴真分歧、有真中间域时的下界提高到 $3A_I-2B_I$。[G6740](./quadratic-bases-20261231/onecritical101.md) 排除任意次数下的一般纤维单临界点。
+* [G6741](./quadratic-bases-20261231/directpair101.md) 至 [G6745](./quadratic-bases-20261231/integralshortcut101.md) 直接处理原多项式对，不用中间域。结果要求一般纤维上的导数只有一个不同根，因而未解决多临界点情形。
+* [G6749](./quadratic-bases-20261231/manydegrees101.md) 从已给无分歧补轴实现任意单临界次数。[G6757](./quadratic-bases-20261231/monodromyformula101.md)、[G6760](./quadratic-bases-20261231/fixedgroup101.md) 算出相应模型的群。只有函数域数据不能说明反例存在。
+
 ## 第一百卷状态 · G6687
 
 **没有一般证明或真实反例。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 保持开放。[论文](./vertical-centers-20261231/book.pdf)共 86 页。本卷主要结论均为有明确假设的手证，尚未完整形式化。

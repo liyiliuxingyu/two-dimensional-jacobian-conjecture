@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第一百零一卷 · 单临界点与中间域
+
+**二维雅可比猜想仍未解决。** 对 $dv\wedge dz=dw\wedge dT$ 的复多项式对，若 $z$ 在一般 $T$ 的直线上作为 $w$ 的多项式只有一个不同的有限临界点，[G6741](research/quadratic-bases-20261231/directpair101.md) 给出显式逆。[G6743](research/quadratic-bases-20261231/coefficientroute101.md) 至 [G6745](research/quadratic-bases-20261231/integralshortcut101.md) 用系数递推和整闭性再作一次手证。它们共用积分消项，尚未覆盖多个不同临界点。
+
+在全部补轴均真分歧的假想反例中，若有真中间域 $K\subsetneq I\subsetneq L$，[G6718](research/quadratic-bases-20261231/gapthree101.md) 给出 $B_L\ge3A_I-2B_I$。[G6740](research/quadratic-bases-20261231/onecritical101.md) 进一步限制底函数。[G6757](research/quadratic-bases-20261231/monodromyformula101.md) 区分两种正规闭包群的旋转奇偶条件。
+
+[中文论文](research/quadratic-bases-20261231/book.pdf) · [ctexbook 源码](research/quadratic-bases-20261231/book.tex) · [证明依赖](research/PROOF_DEPENDENCIES.md) · [复算](research/VERIFICATION.md) · [续研](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
 ## 第一百卷 · 补轴与中间域的底函数
 
 **二维雅可比猜想仍未解决。** 在假想反例的多项式换底问题里，[G6632](research/vertical-centers-20261231/choicecount100.md) 数出可行的主部，[G6638](research/vertical-centers-20261231/ramtable100.md) 计算每条旧轴的分裂，[G6655](research/vertical-centers-20261231/passport100.md) 把恢复平面图的可能次数联系到多项式的临界分拆。

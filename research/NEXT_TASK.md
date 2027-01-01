@@ -1,5 +1,13 @@
 # 下一轮起点
 
+## 第一百零二卷起点 · G6768
+
+沿本项目 G 盘 `work/checkout`、分支 `research/20261229-contracted-lines` 与 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，先核对最新头、[状态](STATUS.md)、[验证](VERIFICATION.md)及未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。保留所有原有改动。检查已有历史重放是否退出，避免重复。
+
+1. 复核 [G6743](./quadratic-bases-20261231/coefficientroute101.md) 至 [G6745](./quadratic-bases-20261231/integralshortcut101.md)，尤其 $r$ 的首一方程、一般纤维坐标和有限极点。
+2. 从 [G6767](./quadratic-bases-20261231/nextcritical101.md) 的非平凡旋转入手。先求另一目标的变换律，再区分固定中心是多项式还是有有限极点。研究相应换图、目标曲线与分歧轴。
+3. 对没有旋转的多个临界点，先处理导数只有两个不同根的情形。保留两根可能被交换的情况。继续独立核对及中文论文，不能把 [G6742](./quadratic-bases-20261231/directsmall101.md) 的必要条件当成一般证明。
+
 ## 第一百零一卷起点 · G6688
 
 只在本项目 G 盘 `work/checkout`、分支 `research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。核实最新提交、[状态](STATUS.md)、[验证](VERIFICATION.md)和未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。保留所有已有改动和归档。先核对正在运行的历史递归是否结束。
