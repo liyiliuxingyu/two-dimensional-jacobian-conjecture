@@ -1,5 +1,15 @@
 # 下一轮起点
 
+## 第一百零三卷后的第一步
+
+沿 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 的现有分支在 G 盘本项目 `work/checkout` 继续，核对远端头、工作树和保留的 `PAUSE.md`。第十至一百零二卷递归已于 00 时 51 分 UTC 启动，先查实际退出、输出及[验证记录](VERIFICATION.md)，不重复运行。
+
+1. **独立审查**　复核 [G6909](./simple-directions-20270101/intermediateaverage103.md) 的求导与 [G6910](./simple-directions-20270101/leadingtrace103.md) 的迹，特别检查任意非正规中间域和几何一般纤维上的常数域。另查 [G6889](./simple-directions-20270101/tiedremainder103.md) 的并列权。
+2. **一般路线**　从 [G6925](./simple-directions-20270101/commonshift103.md) 出发。对 $x$ 的 $N$ 个根上的辅助值 $Z_i$ 取 $\prod_{i<j}(Z_i-Z_j)^2$。按底值核对极点和分歧的符号，分开有极和无极的轨道，再按 [G6919](./simple-directions-20270101/verticalends103.md) 的质量计同组损失，尝试改进 [G6924](./simple-directions-20270101/allsizes103.md)。
+3. **多分量**　接 [G6906](./simple-directions-20270101/firstgone103.md) 的 $B=2e+3$，由 $qB\equiv1\bmod e$ 和 $e\mid p$ 开始，保留多条图线、低重根及所有后继边。避免把局部相位计数当作全局分量数。
+
+[本卷论文](./simple-directions-20270101/book.pdf) 与 [重放程序](./simple-directions-20270101/replay103.py) 已存档。所有手写的新几何结果仍应复核，猜想开放。
+
 ## 第一百零二卷后的第一步
 
 沿 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 和本项目 G 盘 `work/checkout` 继续。先核对远端分支头、本地改动和保留的 `PAUSE.md`。查明是否已有 `--previous` 在执行，避免重复。第十至九十八卷完整递归已退出零，见[验证记录](VERIFICATION.md)。

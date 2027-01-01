@@ -1,5 +1,24 @@
 # 验证记录 · 2026-12-14
 
+## 第一百零三卷 · 重放与验证范围
+
+在仓库根执行 `python -B research/simple-directions-20270101/verify.py` 及 `python -B research/simple-directions-20270101/replay103.py`，两者退出零。使用 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 和配套 Mathlib。[复算](./simple-directions-20270101/verify.py) 核对八项，[本卷重放](./simple-directions-20270101/replay103.py) 比较实际日志。五十六条 Lean 局部定理仅用标准环境公理，未形式化全部几何推导。
+
+| 源码 | 实际输出 | 内容 |
+|---|---|---|
+| [SimpleRays.lean](./simple-directions-20270101/SimpleRays.lean) | [simplerayslean.log](./simple-directions-20270101/simplerayslean.log) | 根重数和幂和递推，13 条 |
+| [simple103.py](./simple-directions-20270101/simple103.py) | [simple.log](./simple-directions-20270101/simple.log) | 14843 组重数、120 组矩、73840 个候选 |
+| [ThirdRow.lean](./simple-directions-20270101/ThirdRow.lean) | [thirdrowlean.log](./simple-directions-20270101/thirdrowlean.log) | 较大中心及二次余式，22 条 |
+| [third103.py](./simple-directions-20270101/third103.py) | [third.log](./simple-directions-20270101/third.log) | 并列权、11224 个单项式及并列处 116 个样本 |
+| [FiberBounds.lean](./simple-directions-20270101/FiberBounds.lean) | [fiberboundslean.log](./simple-directions-20270101/fiberboundslean.log) | 根组和亏格消元，11 条 |
+| [fibers103.py](./simple-directions-20270101/fibers103.py) | [fibers.log](./simple-directions-20270101/fibers.log) | 472 组极阶、3776 次分组比较和 51 次截断核对 |
+| [CrossTerms.lean](./simple-directions-20270101/CrossTerms.lean) | [crosstermslean.log](./simple-directions-20270101/crosstermslean.log) | 临界分裂和正超额，10 条 |
+| [traces103.py](./simple-directions-20270101/traces103.py) | [traces.log](./simple-directions-20270101/traces.log) | 24 个常 Jacobian 例、11 个对照和 264924 次比较 |
+
+按 LF 计算文本摘要。[复算日志](./simple-directions-20270101/verify.log) `7c20ddd4212506ad408d387b53b4407042bf3361a841702583d790a5b0aa27df`，[本卷日志](./simple-directions-20270101/replay.log) `2aea18b5ef58dbffb9fc45155aea53918630c404726f103acddeb0422abb8670`。[中文论文](./simple-directions-20270101/book.pdf) 86 页，SHA-256 `5ef861b394614df2b5ec64bb1ed713cdeb486eb4e6985e7b7d024d15a975de88`。XeLaTeX 三轮后未见缺字或溢出。第 6 至 85 页逐页含对应章的 a、b 标记，另抽看八页。
+
+第十至九十八卷的实际递归已有记录。本次在 `0fda550b` 上启动第十至一百零二卷原生递归，UTC 2027 年 1 月 1 日 00 时 51 分 22 秒。[期望文本](./simple-directions-20270101/previous.expected) 只记录应有摘要，本条未把该次递归计为已通过。
+
 ## 第一百零二卷 · 重放与验证范围
 
 在仓库根执行 `python -B research/rotating-centers-20270101/verify.py` 与 `python -B research/rotating-centers-20270101/replay102.py`，均退出零。Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 与配套 Mathlib。[核对脚本](./rotating-centers-20270101/verify.py)逐项比对四份精确脚本及四份 Lean 文件的输出，共 45 条局部定理，见 [G6788](./rotating-centers-20270101/faceverify102.md)、[G6804](./rotating-centers-20270101/contactformal102.md)、[G6845](./rotating-centers-20270101/dimensions102.md)、[G6846](./rotating-centers-20270101/exactinterval102.md)。

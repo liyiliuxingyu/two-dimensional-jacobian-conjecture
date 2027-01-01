@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第一百零三卷 · 简单方向与相对迹
+
+**二维雅可比猜想仍未解决。** [中文论文](research/simple-directions-20270101/book.pdf) · [ctexbook 源码](research/simple-directions-20270101/book.tex) · [当前状态](research/STATUS.md) · [复算记录](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+- [G6906](research/simple-directions-20270101/firstgone103.md) 在一般直线的仿射对称阶为 $e>1$ 时，手写推导把不可逆矩形候选的短边下界提升到 $B\ge2e+3$。推导包括 [G6888](research/simple-directions-20270101/resonant103.md) 的二十一阶并列权。
+- [G6910](research/simple-directions-20270101/leadingtrace103.md) 对一般 Keller 对 $(F,G)$ 给出独立的相对迹约束。若 $N=\deg_y F$ 不整除 $M=\deg_y G$，则 $\mathbb C(x,F)$ 以上的任一真中间域在 $\mathbb C(x,y)$ 中的指数也不整除 $M$。
+- [G6913](research/simple-directions-20270101/genusnecessary103.md)、[G6922](research/simple-directions-20270101/shortplus103.md) 和 [G6924](research/simple-directions-20270101/allsizes103.md) 把生成性用于两族一般纤维。短边 $B\le p+q+2$ 时给出无交叉超额的次数界。四份精确脚本和五十六条局部 Lean 定理均已复算，整体几何推导待复核。
+
 ## 第一百零二卷 · 旋转中心与短边下界
 
 **二维雅可比猜想仍未解决。** [中文论文](research/rotating-centers-20270101/book.pdf) · [ctexbook 源码](research/rotating-centers-20270101/book.tex) · [研究状态](research/STATUS.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)

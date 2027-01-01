@@ -1,5 +1,15 @@
 # 续研记录
 
+## 2027 年 1 月 1 日 · 第一百零三卷
+
+**开放**　尚无一般证明或真实反例。[本卷](./simple-directions-20270101/book.pdf) 覆盖 G6848 至 G6927。
+
+**条件性手写结果**　[G6842](./rotating-centers-20270101/nextfamilies102.md) 的四种首面在等号 $B=2e+2$ 下均导出矛盾。最后排除的第一行所需的双层根组提供两个低次数函数，用小次数与亏格冲突。见 [G6906](./simple-directions-20270101/firstgone103.md)。这里必须有直线上的实际仿射对称。
+
+**一般性手写结果**　[G6911](./simple-directions-20270101/anyaux103.md) 在 $N\nmid M$ 时给出辅助有理函数的纵次充分条件 $\gcd(N,b)\mid M$。[G6922](./simple-directions-20270101/shortplus103.md) 在矩形归约中把 $d_F\le m/v$ 推到 $B\le p+q+2$。[G6924](./simple-directions-20270101/allsizes103.md) 在更大短边保留显式损失系数。没有推出所有整数参数均矛盾。
+
+**核对范围**　[G6907](./simple-directions-20270101/warncases103.md) 记录一次符号错误及改正。[G6926](./simple-directions-20270101/tracetrials103.md) 区分乘法矩阵、斜率样本与一般证明。见[验证日志](VERIFICATION.md)。第十至一百零二卷全递归本次另行运行，结论按实际退出及摘要登记。
+
 ## 2027 年 1 月 1 日 · 第一百零二卷
 
 - **现状**　二维雅可比猜想开放。本卷只在 [G6769](./rotating-centers-20270101/rotationsetup102.md) 的非平凡仿射对称存在时对一般潜在反例加以限制。

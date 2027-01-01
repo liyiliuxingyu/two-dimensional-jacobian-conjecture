@@ -1,5 +1,11 @@
 # 失败方案与限制
 
+## 第一百零三卷 · 移项错误与两个不能省略的检验
+
+- 第三行在 $c=3$ 时曾误用 $6-e$，正确系数为 $e+6$。[G6872](./simple-directions-20270101/noninteger103.md) 得到 $e=21,\ p=21,\ q=11,\ k=27$，不能删去同权项。[G6888](./simple-directions-20270101/resonant103.md) 和 [G6889](./simple-directions-20270101/tiedremainder103.md) 保留完整常数行并另证矛盾。
+- 低次数与非常数都不足以保证 $x,Z$ 生成。先核对 [G6904](./simple-directions-20270101/commonfactor103.md) 的旋转及非零项，或直接使用 [G6911](./simple-directions-20270101/anyaux103.md) 的充分条件。不能仅凭 [G6912](./simple-directions-20270101/averagedcoefficient103.md) 的局部相位消失宣布有全局中间域。
+- [G6921](./simple-directions-20270101/edgeexception103.md) 的单个小组未必预先指定为零方向，只用共同中心和首面整数条件。[G6923](./simple-directions-20270101/lostheight103.md) 的交叉正超额是上界，不能把它认作实际极点。共同平移要处理全部根且明确常数域。
+
 ## 第一百零二卷 · 插值和旋转中的错误推广
 
 - 将 $\delta>0$ 的边方程结论直接沿用到负宽度会漏掉有理解的极点。必须如 [G6833](./rotating-centers-20270101/negativewidth102.md) 与 [G6834](./rotating-centers-20270101/noroots102.md) 检查可能的极阶共振。

@@ -1,5 +1,13 @@
 # 研究进展
 
+## 第一百零三卷 · G6848–6927
+
+1. **独立审查**　[G6848](./simple-directions-20270101/signrecheck103.md) 从 Laurent 反演推导首式微分方程。[G6852](./simple-directions-20270101/multiplicities103.md) 在非正宽度下由两个展开上界得到简单根障碍，不把负宽度有理解直接当多项式。
+2. **多方向**　[G6858](./simple-directions-20270101/multiplerays103.md) 至 [G6866](./simple-directions-20270101/secondremoved103.md) 以任意多方向的幂和和除法坐标排除 [G6842](./rotating-centers-20270101/nextfamilies102.md) 第二行。[G6870](./simple-directions-20270101/noinnerface103.md) 至 [G6884](./simple-directions-20270101/alternate103.md) 追踪较大中心组，用二次余式处理第三行普通权。[G6872](./simple-directions-20270101/noninteger103.md) 修正移项后，[G6889](./simple-directions-20270101/tiedremainder103.md) 另以常数行次数至多三十排除所需四十一次。[G6886](./simple-directions-20270101/fourthremoved103.md) 排除第四行。
+3. **两层分离**　[G6893](./simple-directions-20270101/singlesite103.md) 到 [G6899](./simple-directions-20270101/highprojection103.md) 固定唯一高重根，按外层与图线两次分开。[G6901](./simple-directions-20270101/degreecontrol103.md) 给两侧次数和至多 $e$，[G6904](./simple-directions-20270101/commonfactor103.md) 用旋转证明生成，[G6905](./simple-directions-20270101/uppergenus103.md) 比较亏格，得 [G6906](./simple-directions-20270101/firstgone103.md)。
+4. **一般路线**　[G6909](./simple-directions-20270101/intermediateaverage103.md) 固定第一目标求导，将相对迹导数化为常数插值的最高项。[G6910](./simple-directions-20270101/leadingtrace103.md) 比较无穷共轭得到指数限制，[G6912](./simple-directions-20270101/averagedcoefficient103.md) 还检测负次系数。[G6913](./simple-directions-20270101/genusnecessary103.md) 以后合并轴贡献与辅助次数。[G6921](./simple-directions-20270101/edgeexception103.md) 以首面整数性处理一个临界分裂，[G6923](./simple-directions-20270101/lostheight103.md) 按分裂顺序控制更大次数的损失。
+5. [G6925](./simple-directions-20270101/commonshift103.md) 允许在有限个底值同时减去共同主部。[G6927](./simple-directions-20270101/winterconclusion103.md) 留下共轭差与分歧的直接检验。
+
 ## 第一百零二卷 · G6768–6847
 
 1. [G6768](./rotating-centers-20270101/recheck102.md) 复查 [G6741](./quadratic-bases-20261231/directpair101.md) 至 [G6745](./quadratic-bases-20261231/integralshortcut101.md) 单临界点证明中的三个环。[G6772](./rotating-centers-20270101/fixedline102.md) 用直线单射定理处理多项式中心，[G6773](./rotating-centers-20270101/axisregular102.md) 论证有极点的中心只能在内在长底上。

@@ -1,5 +1,12 @@
 # 未决问题
 
+## 第一百零三卷后 · 共轭差和多条匹配分量
+
+1. [G6910](./simple-directions-20270101/leadingtrace103.md) 的结论能否由任意右因子的完备局部迹独立推出，能否准确判定 [G6912](./simple-directions-20270101/averagedcoefficient103.md) 相位消失条件何时也充分。
+2. 在 [G6925](./simple-directions-20270101/commonshift103.md) 中，哪些根组上的主部依赖一般纤维参数。对共轭差的平方乘积，如何同时处理极点与分歧项，能否降低 [G6924](./simple-directions-20270101/allsizes103.md) 的超额。
+3. 对 [G6906](./simple-directions-20270101/firstgone103.md) 下一条 $B=2e+3$，先排除 $3\mid e$，再按原线和全部图线列重数。允许多条匹配轴、不同稳定子和后继边，不能预设只有一条全局分量。
+4. 除去旋转假设后，是否可由一般纤维的亏格或相对迹直接约束任意高次数伴随分量。还需覆盖 $B$ 远大于 $p+q$ 的对象。
+
 ## 第一百零二卷后 · 边界与多分量
 
 1. 独立检查 [G6833](./rotating-centers-20270101/negativewidth102.md) 在 $\delta<0$ 时的系数反演及 [G6835](./rotating-centers-20270101/onlyleaf102.md) 的截断重合数。能否消除对 [G360](./orbits-20261220/split21.md) 的依赖。

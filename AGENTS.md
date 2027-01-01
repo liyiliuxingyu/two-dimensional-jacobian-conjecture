@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第一百零三卷后的研究约定
+
+在本项目 G 盘的 `work/checkout` 和 `research/20261229-contracted-lines` 分支接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，先核对远端头、本地工作树与 [下一步](research/NEXT_TASK.md)。保留 `research/contracted-lines-20261229/PAUSE.md` 的未跟踪状态、已有改动和全部历史。禁止清理、重置、合并、变动旧盘与其他项目。历史递归重放须先核对已有进程，实际日志不能由期望文本代替。
+
+- 将 [G6906](research/simple-directions-20270101/firstgone103.md) 的旋转下界与 [G6910](research/simple-directions-20270101/leadingtrace103.md) 的相对迹引理分别审查。后者无需旋转，仍用到整个平面上无临界点及有理函数域的多项式生成元。
+- 保留 [G6872](research/simple-directions-20270101/noninteger103.md) 的修正及 [G6889](research/simple-directions-20270101/tiedremainder103.md) 的独立并列处理。每个严格不等号都须另查等号，取根相位与全局自同构分开记录。
+- 继续用中文 ctexbook、独立精确脚本、Lean 定理和公理输出、实际重放与九个入口交付。几何论证与有限测试分列，不能用证明占位或引入未经证明的公理。
+
 ## 第一百零二卷后的续研约定
 
 仅用本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支和 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留已有工作、Git 历史和未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不清理、不重置、不合并、不触碰旧盘和归档、不改变其他项目。先核对本地和远端最新头，核实已有历史验证进程后再决定是否运行。
