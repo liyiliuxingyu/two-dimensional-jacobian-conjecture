@@ -1,0 +1,5 @@
+Keller averages 24 non-Keller controls 11
+gcd grid 849 545
+saturated comparisons 264924 positive excesses 4416
+first face integer checks 341
+Exact comparisons passed. No global existence tested.
