@@ -1,5 +1,11 @@
 # 验证记录 · 2026-12-14
 
+## 2027 年 1 月 1 日 · 第十至九十八卷的原生递归已独立跑通
+
+从 `b63a875a7f1729f5987245cd24a8c6f039af93a5` 启动 `python -B research/conjugate-intersections-20261231/replay98.py --previous`，UTC 2026 年 12 月 31 日 21 时 57 分 43 秒开始，2027 年 1 月 1 日 00 时 37 分 43 秒结束，外层与子进程退出码均为零。[实际输出](./double-origin-20261231/previous.log)按 LF 归一后与第九十九卷的[预存文本](./double-origin-20261231/previous.expected)逐字相同，SHA-256 为 `724075d3fd92f0f703ab008cc95cadec4b584740a0bbf18cb3110d39a608910c`。预存文本在运行途中由 `376f020` 入库。第九十八卷目录从启动至核对没有跟踪文件差异。
+
+本次补上原生整链执行证据。早先第九十七卷递归中断与后续分段验证记录保留。脚本输出复现只覆盖各卷脚本实际检查的内容，正文仍需单独审查。
+
 ## 第一百零一卷的重放与核验范围
 
 在仓库根执行 `python -B research/quadratic-bases-20261231/verify.py` 与 `python -B research/quadratic-bases-20261231/replay101.py` 均退出零。使用 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 及配套 Mathlib。[验证脚本](./quadratic-bases-20261231/verify.py)逐份核对输出，六份 Lean 文件共 36 条局部定理。形式化范围见 [G6706](./quadratic-bases-20261231/localformal101.md)、[G6726](./quadratic-bases-20261231/quadraticformal101.md)、[G6746](./quadratic-bases-20261231/formalvertex101.md)、[G6764](./quadratic-bases-20261231/sumformal101.md)。
