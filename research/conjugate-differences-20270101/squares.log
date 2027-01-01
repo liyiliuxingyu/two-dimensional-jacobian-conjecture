@@ -1,0 +1,3 @@
+Cubic difference and square certificates identical.
+Counts [('equality', 118), ('profiles', 938), ('rise', 795), ('tied', 578), ('triple', 286)]
+Tests concern abstract distances; no map is constructed.
