@@ -1,0 +1,4 @@
+Polynomials, divisor comparisons, vanishing, no exact factor 64 140 88 3
+Largest first witness 35 (10, 5, 'y**10 + y', '35/128')
+Composite controls through r=12 passed.
+All computations exact. These samples do not prove the finite bound.
