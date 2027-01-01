@@ -1,0 +1,5 @@
+'ContactChoice.removeOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactChoice.chooseMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactChoice.meanBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactChoice.forceStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactChoice.chooseRows' depends on axioms: [propext, Classical.choice, Quot.sound]
