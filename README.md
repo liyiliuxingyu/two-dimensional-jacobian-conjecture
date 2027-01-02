@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第一百一十四卷 · 雅可比逐层延拓与终止问题
+
+**二维雅可比猜想仍未解决。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 新增 G7728–G7807、[中文论文](research/resonance-20270102/book.pdf)、[ctexbook 源文件](research/resonance-20270102/book.tex)和[默认重放记录](research/resonance-20270102/replay.log)。
+
+- [G7736](research/resonance-20270102/nogap114.md) 证明旧层产生的非齐次右端自动满足雅可比的兼容关系。[G7804](research/resonance-20270102/residuesfree114.md)、[G7805](research/resonance-20270102/futuremethodopen114.md) 在正参数首式与特征零下把第一图全部形式解归结为两条形式级数、一个常数与 $u+v-1$ 个标量。终止性仍待判别。
+- [G7782](research/resonance-20270102/targetcondition114.md) 用十一层约束排除 $(u,v)=(19,12)$ 的特定三图输入。[G7784](research/resonance-20270102/conditionk3114.md) 合并前两组排除，在 [G7408](research/mixed-primitives-20270102/mixedinput110.md) 的多首根、模数三及局部取等的普通矩形条件且短边九时，剩余参数 $a_0\ge3$。
+- [G7791](research/resonance-20270102/partialjac114.md) 与 [G7795](research/resonance-20270102/secondtarget114.md) 在各自的非退化输入下给出同一雅可比对的正则性传递。一般混合根、多个匹配分量及独立路线仍开放。
+
 ## 第一百一十三卷 · 三图六层与雅可比线性化
 
 **二维雅可比猜想仍未解决。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 新增 G7648–G7727、[中文论文](research/six-layers-20270102/book.pdf)、[ctexbook 源文件](research/six-layers-20270102/book.tex)和[默认重放记录](research/six-layers-20270102/replay.log)。

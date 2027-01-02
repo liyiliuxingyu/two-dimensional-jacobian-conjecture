@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 接续第一百一十四卷 · 从 G7808 开始
+
+在本项目 G 盘 `work/checkout` 核实分支 `research/20261229-contracted-lines` 与 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。[论文](./resonance-20270102/book.pdf)和[默认重放](./resonance-20270102/replay.log)位于 `2c27da70`，随后更新九份记录。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，不操作旧盘或其他项目。
+
+1. 优先复核 [G7734](./resonance-20270102/eulertrace114.md) 的次数界、[G7799](./resonance-20270102/comparisonq114.md) 的临界同构与 [G7803](./resonance-20270102/originissues114.md) 的零次行。由 [G7807](./resonance-20270102/continued114.md) 取 $X'=Xh(s)$、$s'=S_0(s)$，求解 $h^2S_0'=1$ 与 $h^3 S_0^m=s^m(1-s)$。检查能否构造最高列符合几何要求、其余列仍不终止的显式形式解。
+2. 以 $Y=F^{1/(3u)}$ 在 $X$ 无穷远展开 $G$，由固定 $Y$ 求导找出常数段。核对是否恰好对应 [G7805](./resonance-20270102/futuremethodopen114.md) 的 $S-1$ 个标量。需证明换序及三次根对称性，再检验下一个系数对其他列的限制。
+3. 独立复核 [G7758](./resonance-20270102/directorder114.md)、[G7779](./resonance-20270102/locallift114.md) 的越界与提升。沿 [G7784](./resonance-20270102/conditionk3114.md)、[G7785](./resonance-20270102/sampleaudit114.md) 推进 $(27,17)$，优先检查归一和所有首式的覆盖。任何少数点试算只作探索。
+4. 保留 [G7444](./mixed-primitives-20270102/refinelow110.md) 的其他混合根、多个匹配分量、非取等情形及无固定图的一般路线。一般猜想未解决。
+
 ## 接续第一百一十三卷 · 从 G7728 开始
 
 本项目 G 盘 `work/checkout` 核对 `research/20261229-contracted-lines` 与 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。[论文](./six-layers-20270102/book.pdf)和[默认重放](./six-layers-20270102/replay.log)在 `fb46d139`，随后更新九份记录。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，不操作旧盘或其他项目。

@@ -1,5 +1,18 @@
 # 续研记录
 
+## 第一百一十四卷 · 2027 年 1 月 2 日
+
+[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 已至 [G7807](./resonance-20270102/continued114.md)。二维雅可比猜想未解决。
+
+| 类型 | 结论与边界 |
+| --- | --- |
+| 形式证明 | [G7736](./resonance-20270102/nogap114.md) 的低层兼容性含指定正特征。[G7804](./resonance-20270102/residuesfree114.md) 的全层结论限于特征零。[G7806](./resonance-20270102/chartborder114.md) 固定最高列后，剩余列未必终止。 |
+| 精确计算 | [G7754](./resonance-20270102/rootnormalize114.md) 在三十一特征下归一九十九类首式，[G7773](./resonance-20270102/recompute114.md) 比对两种算法，[G7777](./resonance-20270102/repetitions114.md) 核内检查 670 个不同的非零证书。 |
+| 代数排除 | [G7780](./resonance-20270102/weightedzero114.md) 的权十一矩阵迫使 $C=0$，[G7782](./resonance-20270102/targetcondition114.md) 因此排除 [G7748](./resonance-20270102/caseform114.md) 的复多项式输入。 |
+| 有条件的几何排除 | [G7784](./resonance-20270102/conditionk3114.md) 的 $a_0\ge3$ 限于 [G7408](./mixed-primitives-20270102/mixedinput110.md) 所列分支及短边九。早先的无穷远归约还需独立审查。 |
+| 其他图 | [G7791](./resonance-20270102/partialjac114.md)、[G7795](./resonance-20270102/secondtarget114.md) 给出一侧正则性足以传递的条件，均使用完整雅可比等式。 |
+| 核验 | 四份默认脚本、44 条局部 Lean 定理与 [86 页论文](./resonance-20270102/book.pdf)。几何推论与程序构造之间仍有手写步骤。 |
+
 ## 第一百一十三卷 · 2027 年 1 月 2 日
 
 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 已至 [G7727](./six-layers-20270102/generalnext113.md)。二维雅可比猜想未解决。

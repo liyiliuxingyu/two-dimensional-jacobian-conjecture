@@ -1,5 +1,24 @@
 # 验证记录 · 2026-12-14
 
+## 第一百一十四卷 · 2027 年 1 月 2 日
+
+从仓库根运行 [verify.py](./resonance-20270102/verify.py) 和 [replay114.py](./resonance-20270102/replay114.py) 均退出零。Python 3.12.16、SymPy 1.14.0。[核验记录](./resonance-20270102/verify.log)按 LF 的 SHA-256 为 `d46425c8c4a4a1f0ea54c15ad8aef3d8b501f1fe4228d5d1f25093f86589404b`。[默认重放](./resonance-20270102/replay.log)按 LF 为 `46ea2e434f757341f92efa2e308df569288899ecd6c799ca28758cca61766a73`。前卷为 `six-layers-20270102`。本卷未重新运行 `--previous`，分段历史范围沿用下方记录。
+
+| 源码 | 日志 | 核验内容 |
+| --- | --- | --- |
+| [EulerTrace.lean](./resonance-20270102/EulerTrace.lean) | [eulertracelean.log](./resonance-20270102/eulertracelean.log) | 11 条，欧拉散度、常数项与指数 |
+| [orbit114.py](./resonance-20270102/orbit114.py) | [orbit.log](./resonance-20270102/orbit.log) | 1287 个五元子集、99 类与 30 条轨道 |
+| [columns114.py](./resonance-20270102/columns114.py) | [columns.log](./resonance-20270102/columns.log) | 十一层方阵、二十四阶子式和三个纯系数，总积 6 |
+| [WeightEleven.lean](./resonance-20270102/WeightEleven.lean) | [weightelevenlean.log](./resonance-20270102/weightelevenlean.log) | 12 条，目标调整、可逆矩阵与权十一单项式的推论 |
+| [compress114.py](./resonance-20270102/compress114.py) | [compress.log](./resonance-20270102/compress.log) | 降幂递推和正向换元逐项比对 5280 个对象 |
+| [bind114.py](./resonance-20270102/bind114.py) | [bind.log](./resonance-20270102/bind.log) | 780 个量与 670 个不同的三元组 |
+| [OrbitUnits.lean](./resonance-20270102/OrbitUnits.lean) | [orbitunitslean.log](./resonance-20270102/orbitunitslean.log) | 11 条，卷积、具体证书的核内判定和域上非零 |
+| [AxisJets.lean](./resonance-20270102/AxisJets.lean) | [axisjetslean.log](./resonance-20270102/axisjetslean.log) | 10 条，极部、原点行和递推范围 |
+
+[辅助搜索](./resonance-20270102/search114.py)使用 python-flint 0.9.0，[记录](./resonance-20270102/search.log)另存。默认重放无需重复选择行。Lean 公理依赖限于标准清单。[G7777](./resonance-20270102/repetitions114.md) 说明数表到域中结论的接口，未形式化几何归约全链。
+
+[中文 ctexbook](./resonance-20270102/book.tex) 经 XeLaTeX 编译，末次未见警告、缺字或溢出。[论文](./resonance-20270102/book.pdf)共 86 页，逐页查 160 个分节编号，抽看第 1、43、77、84 页。PDF SHA-256 为 `1425fe634d46312e781267a77cef258050ad454a40fd282e77c8aa62bbb2bf2c`。
+
 ## 第一百一十三卷 · 2027 年 1 月 2 日
 
 从仓库根运行 [verify.py](./six-layers-20270102/verify.py) 和 [replay113.py](./six-layers-20270102/replay113.py) 均退出零。Python 3.12.16、SymPy 1.14.0。[核验记录](./six-layers-20270102/verify.log)按 LF 的 SHA-256 为 `599271cfb28d62a11767f877ffe840e8dd110304264e69507264ad6881527547`。[默认重放](./six-layers-20270102/replay.log)按 LF 为 `10a1b85383395615e5641c9d7523d96995f0c913eaf2261121e71c50196a9145`。前卷为 `edge-reduction-20270102`。未再次执行 `--previous`，历史分段范围沿用下方记录。

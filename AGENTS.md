@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第一百一十四卷后的研究入口
+
+在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。读 [下一步](research/NEXT_TASK.md) 并核实最新头，保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。不重置、不清理、不合并，不操作旧盘或其他项目。
+
+- 先审 [G7736](research/resonance-20270102/nogap114.md) 的特征条件和 [G7804](research/resonance-20270102/residuesfree114.md) 的零次、临界层。[G7805](research/resonance-20270102/futuremethodopen114.md) 的函数坐标不保证多项式性。把 [G7791](research/resonance-20270102/partialjac114.md)、[G7795](research/resonance-20270102/secondtarget114.md) 用于整性传递时先核对完整雅可比方程、所选图的支撑和限制。
+- [G7782](research/resonance-20270102/targetcondition114.md) 只排除 [G7748](research/resonance-20270102/caseform114.md) 的三图输入。[G7784](research/resonance-20270102/conditionk3114.md) 依赖 [G7408](research/mixed-primitives-20270102/mixedinput110.md)、[G7437](research/mixed-primitives-20270102/mixedresult110.md) 的几何条件。检查 [G7758](research/resonance-20270102/directorder114.md)、[G7773](research/resonance-20270102/recompute114.md)、[G7777](research/resonance-20270102/repetitions114.md)、[G7779](research/resonance-20270102/locallift114.md) 的程序接口及提升。自由量未必整，严禁直接约化未知的复解。
+- 本卷默认重放用 `python -B research/resonance-20270102/replay114.py`。分段历史范围见 [验证](research/VERIFICATION.md)。继续保存证明、反例检验、源码、日志、中文论文及九份记录，在同一独立分支和 PR 交付，严守局部与一般命题的边界。
+
 ## 第一百一十三卷后的研究入口
 
 在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。先核对本地与远端头及 [下一步](research/NEXT_TASK.md)。不重置、不清理、不合并，不访问旧盘或其他项目。
