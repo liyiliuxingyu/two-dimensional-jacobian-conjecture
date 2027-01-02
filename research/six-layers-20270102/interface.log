@@ -1,0 +1,5 @@
+layer and parameter evaluations 693
+row 5 correction 8B at T=0 0 3
+all weight six entries agree after one row operation 49
+Lean definitions matched H dH lastG lastF blockOne blockTwo blockThree blockFour blockFive blockSix lastMatrix
+PASS - vector identities checked against the full table

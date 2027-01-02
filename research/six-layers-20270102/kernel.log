@@ -1,0 +1,7 @@
+level 1 kernel 1 columns 13 first row 50 selected omission 50 dual0 1 Utop0 2
+level 2 kernel 1 columns 13 first row 47 selected omission 47 dual0 1 Utop0 7
+level 3 kernel 1 columns 13 first row 44 selected omission 48 dual0 2 Utop0 13
+level 4 kernel 2 columns 15 first row 41 selected omission 41 dual0 1 Utop0 12
+level 5 kernel 1 columns 13 first row 38 selected omission 46 dual0 21 Utop0 26
+level 6 kernel 1 columns 13 first row 35 selected omission 51 dual0 13 Utop0 5
+PASS - kernel, dual rows and first omitted series coefficient
