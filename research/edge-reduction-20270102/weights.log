@@ -1,0 +1,11 @@
+positive parameter one 3 11 7 99 first prime 29
+positive parameter one 4 15 11 3978 first prime 37
+positive parameter one 5 19 15 178296 first prime 53
+positive parameter one 6 23 19 8554275 first prime 61
+positive parameter one 7 27 23 429874830 first prime 73
+equal weights 3 20 163 102 53 primitive 10 orbits 99 checked 99
+equal weights 4 70 774 563 191 primitive 5 orbits 3978 checked 3978
+quotient counts 1 1 2 3 5 6 9 11 15 17 21 23 27 28 31 31 33 31 31 28 27 23 21 17 15 11 9 6 5 3 2 1 1 0 0 0 0
+weight 33..36 full ranks 378 411 441 478
+bound 495 unscaled 99
+PASS - two equal-weight fibers and four weighted rank bounds
