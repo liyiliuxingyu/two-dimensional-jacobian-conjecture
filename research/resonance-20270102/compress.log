@@ -1,0 +1,33 @@
+orbit / compressed determinants at levels 3 to 11
+0-1-2-6-9 b000 m000 q000 e000 4000 c000 e000 7000 g000
+0-1-3-5-6 g000 r000 4000 m000 6000 s000 a000 1000 o000
+0-1-3-7-11 p000 k000 3000 t000 e000 m000 h000 g000 l000
+0-1-2-3-4 ha41 i000 08s7 66ld u9g4 479a c9g4 mi18 bcbq
+0-1-2-3-8 a27p b6ld hlru ff6h 1eik 5s59 frhc 1f6h f1js
+0-1-2-4-11 urhc 63qm duc3 f4ej n79a irhc k27p 2jk5 hlru
+0-1-2-7-8 plru elru olru p3qm kn3o 3bnt kbnt 1rhc abnt
+0-1-4-7-8 53qm 6to6 b52g t8s7 2i18 q000 tuc3 srhc 5mfr
+0-1-4-7-10 227p 7cbq p4ej 4cbq lgpe mlru ra41 bbnt pf6h
+0-1-2-3-5 cuqo 9ba9 rfd1 l7t1 63m7 7eef 4h33 e4em qbqh
+0-1-2-3-6 034e 7bj6 a6mm femj r568 u31b 8t43 tpu9 1noc
+0-1-2-3-7 96kc 1kqo 5gfl 1540 fq31 bk9d dj9k a68o jnhk
+0-1-2-4-5 9p1r k5kd kidc cl5m md99 fa78 umqb cj8m gpg0
+0-1-2-4-6 q6g5 4k9d ja4s lbu6 mths 2nhh 0ld9 mcom 166q
+0-1-2-4-7 5ac0 g74g 5a3n eb9d rnsl l5fa b87o 30kb am8j
+0-1-2-4-8 g0mh i3o3 14mp ro44 m4co fdj1 b082 h0g6 1jst
+0-1-2-4-9 mcfo ap72 ja6j h9qb 2c5j 1bh7 keab 3543 0qqb
+0-1-2-4-10 rcjr rf6r h0lm urgt bn78 fi0g 646f ms03 q3te
+0-1-2-5-6 4fut 51jr 5774 um1l 3h7j 11o4 0eo1 s8rh 4ums
+0-1-2-5-7 imsq sq86 0i3a tk8l 8j1k othg ilkj 5g3l pupj
+0-1-2-5-9 m1ig 618u hpmm q25g gg20 d7ip 70n1 cmt4 9lo9
+0-1-2-6-7 34fs fakh c12m e2sd c5oc 1lu9 5s3h m474 j4n8
+0-1-2-6-8 4kpi fk8b 6me4 ucdo uckc 15n1 3o89 81kc 9h7p
+0-1-3-4-6 fn4j qdst b4se jpkq as93 nnr6 kfqf aqq5 9pas
+0-1-3-4-7 139s 4rbq 0r73 add3 t6qi jpbd nct2 l50u grgb
+0-1-3-5-7 jark 9prk 1j5u odac q0b5 ojan 13ha 88k1 dd47
+0-1-3-5-9 spn4 99om ukun ftsb 4kbh aa87 68ch k225 abkg
+0-1-3-7-9 ar2q bbet 4m7c kg0s hqp3 s5r6 jk7m hcg6 5quj
+0-1-3-7-10 38mq 72og pafj psbq 27mi us6u c3ps jpqh tosk
+0-1-3-9-10 5m9s dk0r milh 8f6u nn3u r0jp isu0 los1 l9he
+layer entries, parameters and residual polynomials matched 5280
+PASS - direct matrices agree with the descending recurrence and forward chart
