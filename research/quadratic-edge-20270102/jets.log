@@ -1,0 +1,22 @@
+restoration and differential on an arbitrary homogeneous layer
+two independent formulas agree for test data k = 3
+two independent formulas agree for test data k = 4
+two independent formulas agree for test data k = 5
+two independent formulas agree for test data k = 6
+leading coefficients of g modulo 19 [1, 1, 17, 14, 9, 14]
+12 0 0 0 4 2
+10 16 0 3 12 9
+1 7 3 1 17 13
+0 14 10 6 9 9
+16 0 0 0 9 3
+2 15 0 6 7 3
+integer determinant 135460 residue 9
+leading coefficients of g modulo 19 [1, 1, 10, 5, 14, 5]
+12 0 0 0 4 1
+10 16 0 3 12 0
+2 7 3 1 15 4
+0 9 10 12 4 11
+4 0 0 0 7 4
+1 18 0 11 13 1
+integer determinant -518369 residue 8
+PASS - six by six obstruction for both normalized k=3 edges
