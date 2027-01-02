@@ -1,5 +1,12 @@
 # 失败方案与限制
 
+## 第一百零八卷 · 易错环节
+
+- 按某个底值的公因数除过质量，不能在别处继续使用这一单位。[G7264](./local-quotients-20270102/localfour108.md) 的四单位判断需要先证 $g=1$ 才能接回 [G257](./rulings-20261219/four18.md)。短边四本身仍然开放。
+- [G7291](./local-quotients-20270102/localresidues108.md) 至 [G7294](./local-quotients-20270102/sumdrops108.md) 要保留缺省零方向的余类和允许为负的整数。删除虚设零方向会破坏余类总和。末端总量可以对照，两张树不要求逐点对应。
+- [G7315](./local-quotients-20270102/strictidentity108.md) 初稿中临界导数乘子曾误取 $\lambda_c^3$。代入 $C_j(c)=\lambda_c^j$ 后系数分别为 $3\lambda_c^4,-2\lambda_c^3$，所以 $M$ 前只乘 $\lambda_c$，在提交前已修正。临界处也不能用严格次数界强迫差恒为零。
+- [G7317](./local-quotients-20270102/exactforms108.md) 固定的是目标首根，$i=0$ 时常数项的导数消失。[G7323](./local-quotients-20270102/quarticdet108.md) 在三次幂和中保留 $h'$ 项。[G7326](./local-quotients-20270102/centeredjets108.md) 得出的均值反射尚不能直接代回目标。
+
 ## 第一百零七卷 · 已排除的推断
 
 - **同距离不保证同解空间**　[G7186](./balanced-disks-20270101/twomodels107.md) 给出距离、尺度和 $\delta$ 完全相同的两族形式圆盘，次项改变后可从多项式代数变为只有常数。该样本没有对应的 Keller 对。[G7185](./balanced-disks-20270101/defects107.md) 的第一层线性方程不能只看指标。

@@ -1,5 +1,28 @@
 # 验证记录 · 2026-12-14
 
+## 第一百零八卷 · 2027 年 1 月 2 日
+
+在本卷目录以原环境运行 [verify.py](./local-quotients-20270102/verify.py) 和 [replay108.py](./local-quotients-20270102/replay108.py) 的默认模式，退出码均为零。逐份比对实际输出，见 [核验记录](./local-quotients-20270102/verify.log)、[重放记录](./local-quotients-20270102/replay.log)。这次没有从第十卷开始递归重跑。
+
+| 源码 | 原始输出 | 范围 |
+| --- | --- | --- |
+| [FirstSplits.lean](./local-quotients-20270102/FirstSplits.lean) | [firstsplitslean.log](./local-quotients-20270102/firstsplitslean.log) | 17 条局部定理 |
+| [edges108.py](./local-quotients-20270102/edges108.py) | [edges.log](./local-quotients-20270102/edges.log) | 首边整除和小质量参数抽查 |
+| [PoleResidues.lean](./local-quotients-20270102/PoleResidues.lean) | [poleresidueslean.log](./local-quotients-20270102/poleresidueslean.log) | 18 条局部定理 |
+| [vertex108.py](./local-quotients-20270102/vertex108.py) | [vertex.log](./local-quotients-20270102/vertex.log) | 极顶点整数样本和留数恒等式 |
+| [SignedSplits.lean](./local-quotients-20270102/SignedSplits.lean) | [signedsplitslean.log](./local-quotients-20270102/signedsplitslean.log) | 18 条局部定理 |
+| [signed108.py](./local-quotients-20270102/signed108.py) | [signed.log](./local-quotients-20270102/signed.log) | 有符号的分裂与末段参数抽查 |
+| [MomentBounds.lean](./local-quotients-20270102/MomentBounds.lean) | [momentboundslean.log](./local-quotients-20270102/momentboundslean.log) | 19 条局部定理 |
+| [moments108.py](./local-quotients-20270102/moments108.py) | [moments.log](./local-quotients-20270102/moments.log) | 有理数及模 1009 的秩、四次式余式互素 |
+
+共 72 条 Lean 局部定理。逐条列出公理依赖。[G7321](./local-quotients-20270102/gapcertificate108.md) 的满秩和 [G7323](./local-quotients-20270102/quarticdet108.md) 的互素计算用于排除特定代数方程的全体复数解，论证另需 [G7320](./local-quotients-20270102/fullrows108.md)。有限枚举不能替代其余的手写证明。
+
+[ctexbook](./local-quotients-20270102/book.tex) 经三遍 XeLaTeX，目录一致。[PDF](./local-quotients-20270102/book.pdf) 共 86 页，160 个分节标号已核对，另抽看第 1、48、77、85 页。SHA-256 如下。
+
+- PDF `d3da45e04a7092fe74e6c46ee42800db431195d1e622b76a84f3ffba54813183`
+- 核验 `081823d2243edb76239472b55d0a62be8fd336493b626f77a8c048678e4922f9`
+- 重放 `bb65c3d983d40124fe2b572f26377d9a2e4dd3f691f80389e80fb1461c001f8a`
+
 ## 第一百零七卷 · 2027 年 1 月 2 日
 
 在 [核验程序](./balanced-disks-20270101/verify.py) 所在目录运行 `python verify.py` 与 `python replay107.py` 均以 0 退出，Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 与 Mathlib。[默认重放](./balanced-disks-20270101/replay107.py) 仅核对本卷，历史整链第 10 至 98 卷、分段第 99 至 103 卷以及第 104 至 106 卷默认重放沿用此前记录。Lean 共 66 条局部定理，允许的公理输出仅为 `propext`、`Classical.choice`、`Quot.sound`。

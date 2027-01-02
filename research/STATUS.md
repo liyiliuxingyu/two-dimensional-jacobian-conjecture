@@ -1,5 +1,15 @@
 # 续研记录
 
+## 第一百零八卷 · G7248–G7327
+
+论文和默认重放已到 `474a1c37`，见 [论文](./local-quotients-20270102/book.pdf)、[本卷核验](./local-quotients-20270102/verify.log) 和 [重放](./local-quotients-20270102/replay.log)。以下结论属于指定矩形假设下的手写推导，需复核前提和推理。
+
+- [G7259](./local-quotients-20270102/threedivision108.md) 与 [G7263](./local-quotients-20270102/terminalfive108.md) 给高重根 $n=B/(g_0b_c)\ge4$，$n=4$ 要求实际 $B=4$。[G7276](./local-quotients-20270102/divisibilityexit108.md) 和 [G7285](./local-quotients-20270102/highthree108.md) 给 $L_c>B_0$ 及两处以上高重根的 $\delta\ge3$。
+- [G7294](./local-quotients-20270102/sumdrops108.md) 至 [G7299](./local-quotients-20270102/unramifiedchild108.md) 不逐点识别两种树，改用总量和下降值。局部取等时尺度大于一的分裂排成一条严格约去的路径。模数三的参数见 [G7303](./local-quotients-20270102/modulusthree108.md)。一高一低的特例见 [G7306](./local-quotients-20270102/lowthree108.md)。
+- [G7314](./local-quotients-20270102/highratio108.md) 至 [G7326](./local-quotients-20270102/centeredjets108.md) 给同类多根条件下的次数及原函数限制。四次偶式上的中心反射尚不能直接给目标反射。$R=k=3$ 和 $R>k$ 仍待研究。
+
+无一般性解答或真实反例。[本卷检查](./local-quotients-20270102/verify.py)覆盖四个脚本和 72 条局部定理，未形式化全部几何论证。
+
 ## 2027 年 1 月 2 日 · 第一百零七卷
 
 **开放**　[本卷论文](./balanced-disks-20270101/book.pdf) 覆盖 G7168 至 G7247。已完成一轮条件推导和局部复算，尚无一般证明或实际反例。

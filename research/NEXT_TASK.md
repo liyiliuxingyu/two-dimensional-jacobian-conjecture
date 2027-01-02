@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 接续第一百零八卷 · 从 G7328 开始
+
+核对本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 与 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。第 108 卷 [论文](./local-quotients-20270102/book.pdf) 及 [默认重放](./local-quotients-20270102/replay.log) 已在 `474a1c37`，随后为九份记录。保留原有未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 和全部历史，不改旧盘、其他项目或迁移归档。
+
+1. 从 [G7327](./local-quotients-20270102/momentchecks108.md) 继续。将固定目标改为次数较小的一侧，重算 [G7316](./local-quotients-20270102/inversemean108.md) 至 [G7319](./local-quotients-20270102/simultaneousgaps108.md) 的原函数和原线宽度。对 [G7323](./local-quotients-20270102/quarticdet108.md) 的余下偶四次式，先证明截断幂和能否恢复目标，再检查仿射作用的固定点。尝试推广至任意阶旋转。
+2. 不依赖原线幂和插值，直接比较目标多项式之差首个非零剩余项在两个中心的重数。检查最后一次等号时是否仍多一个次数单位。
+3. 若 $R=k=3$，由 [G7319](./local-quotients-20270102/simultaneousgaps108.md) 规格化 $h$，在三次商环中分开检查每个反演像的维数、导数和多个中心的相容性。更多根与混合类型另行处理。
+4. 复核 [G7294](./local-quotients-20270102/sumdrops108.md)、[G7297](./local-quotients-20270102/descendingpath108.md) 的下降，继续 [G7306](./local-quotients-20270102/lowthree108.md) 的一高一低、[G257](./rulings-20261219/four18.md) 的短边四、[G7246](./balanced-disks-20270101/gluingclass107.md) 的粘合问题与一般路线。保存论证、源码、原始日志、中文 ctexbook 和九份记录，不合并。
+
 ## 接续第一百零七卷 · 从 G7248 开始
 
 核对本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 与 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。第 107 卷 [论文](./balanced-disks-20270101/book.pdf) 及 [复算](./balanced-disks-20270101/replay.log) 提交 `dddd2937`，随后为九份索引。保留原有未跟踪 `research/contracted-lines-20261229/PAUSE.md` 和全部历史，不改旧盘、其他项目或归档。

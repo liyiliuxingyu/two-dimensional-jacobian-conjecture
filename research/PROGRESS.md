@@ -1,5 +1,17 @@
 # 研究进展
 
+## 2027 年 1 月 2 日 · 第一百零八卷
+
+| 提交 | 阶段 | 结果 |
+| --- | --- | --- |
+| `1196fc5` | [G7248](./local-quotients-20270102/localunit108.md)–[G7267](./local-quotients-20270102/recurrenceaudit108.md) | 复查缩盘余式及局部约去，重证微分方程和首边约束，区分四单位与短边四 |
+| `4057f1b` | [G7268](./local-quotients-20270102/verticalmodel108.md)–[G7287](./local-quotients-20270102/arithmeticcheck108.md) | 极顶点邻接余类、首幂二的矛盾、两个十五重根的截面留数 |
+| `ab4dc5f` | [G7288](./local-quotients-20270102/allsplits108.md)–[G7307](./local-quotients-20270102/splitverification108.md) | 带符号的逐分裂求和、严格下降的路径及模数三参数 |
+| `9105780` | [G7308](./local-quotients-20270102/manycenters108.md)–[G7327](./local-quotients-20270102/momentchecks108.md) | 幂和插值、临界导数、带权原函数及加权满秩证书 |
+| `474a1c37` | [论文](./local-quotients-20270102/book.pdf) 和 [重放](./local-quotients-20270102/replay.log) | 86 页，160 个分节，核对四个脚本与 72 条 Lean 局部定理 |
+
+没有将一般多中心问题约化成只剩四个短边。该列表在 [G7314](./local-quotients-20270102/highratio108.md) 另有局部取等、模数三和没有低重根等假设。
+
 ## 第一百零七卷 · G7168–7247
 
 1. **独立复核**　[G7171](./balanced-disks-20270101/shrinkindex107.md) 先用格基求指标，[G7173](./balanced-disks-20270101/parity107.md)、[G7174](./balanced-disks-20270101/parityend107.md) 用不同中心之间的 Vandermonde 符号再验局部奇偶。[G7189](./balanced-disks-20270101/jetcount107.md)、[G7190](./balanced-disks-20270101/extraction107.md) 从部分分式和泰勒系数两边复核 [G7148](./graded-sections-20270101/straightweights106.md) 的消去位置。[G7220](./balanced-disks-20270101/directionzero107.md) 用整数图重证 [G7155](./graded-sections-20270101/divisibilitytree106.md) 的方向限制。

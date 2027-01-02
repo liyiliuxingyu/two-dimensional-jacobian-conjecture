@@ -1,5 +1,12 @@
 # 未决问题
 
+## 第一百零八卷后的问题
+
+1. [G7324](./local-quotients-20270102/reflectedmoments108.md) 至 [G7326](./local-quotients-20270102/centeredjets108.md) 的偶四次根集给原线中心的反射。对 $q\ge3$，原线根的低次幂和也参与提升。能否用次数限制和正中心宽度独立恢复足够多的原线系数，直到恢复整个首一多项式。
+2. [G7319](./local-quotients-20270102/simultaneousgaps108.md) 的负幂间隙在 $R=k=3$ 约束很少。需算更高反演系数的同时带权原像，检查根处的一阶及二阶信息。对于 $D>1$，不同 $i$ 的非空区间随 $D$ 改变，[G7321](./local-quotients-20270102/gapcertificate108.md) 的四个矩阵不足以控制任意 $D$。
+3. [G7306](./local-quotients-20270102/lowthree108.md) 的一高一低、[G7263](./local-quotients-20270102/terminalfive108.md) 的原短边四，以及 [G7297](./local-quotients-20270102/descendingpath108.md) 中下降多次的路径仍未排除。需研究非取等的分裂及多条正末组的共同约束。
+4. 从 [G7246](./balanced-disks-20270101/gluingclass107.md) 的粘合问题和 [G7294](./local-quotients-20270102/sumdrops108.md) 的带符号分裂树核对一般分歧差。保留多条匹配分量、高次数伴随分量、单值群和不预设矩形局部数据的一般方法。
+
 ## 第一百零七卷后 · 分歧差、方向和全局存在性
 
 1. [G7240](./balanced-disks-20270101/regional107.md) 的局部余量如何取到最小值。若某一高重根的方向模数满足 $B_0/b_c=4$，按 [G7241](./balanced-disks-20270101/threequotient107.md) 在单个底值约去该公因数，全部中心的首幂、重数和最后分裂能否与正组首式同时相容。

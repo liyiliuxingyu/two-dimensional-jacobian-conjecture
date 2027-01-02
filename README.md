@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第一百零八卷 · 高重根的分裂与分歧差
+
+**二维雅可比猜想仍未解决。** [中文论文](research/local-quotients-20270102/book.pdf) · [ctexbook 源码](research/local-quotients-20270102/book.tex) · [验证](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+在沿用矩形归约和末组条件时，[G7276](research/local-quotients-20270102/divisibilityexit108.md) 推得每个高重根的局部贡献严格超过 $B_0$。两个不同高重根还要求 $\delta\ge3$，见 [G7285](research/local-quotients-20270102/highthree108.md)。[G7294](research/local-quotients-20270102/sumdrops108.md) 给出按各次分裂直接复算这个局部贡献的等式。
+
+在所有高重根都以模数三取等、至少两根且无低重根的子族，[G7314](research/local-quotients-20270102/highratio108.md) 把短边限为 $9,12,15,18$。[G7321](research/local-quotients-20270102/gapcertificate108.md) 在五根和六根的两个最小情形用满秩矩阵得到矛盾，[G7323](research/local-quotients-20270102/quarticdet108.md) 在四根情形留下偶四次式。仍需处理更多根、其他分裂及一般情形。
+
 ## 第一百零七卷 · 缩小圆盘与分歧差
 
 **二维雅可比猜想仍未解决。** [中文论文](research/balanced-disks-20270101/book.pdf) · [ctexbook 源码](research/balanced-disks-20270101/book.tex) · [研究状态](research/STATUS.md) · [验证记录](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)

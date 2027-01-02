@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第一百零八卷后的核查顺序
+
+在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留旧有未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。先核对远端、本地提交及 [下一轮起点](research/NEXT_TASK.md)，不清理、重置、合并或改动旧盘及其他项目。
+
+- 用 [G7248](research/local-quotients-20270102/localunit108.md) 区分 $g_0$、$b_c$ 和 $g=g_0b_c$。[G7259](research/local-quotients-20270102/threedivision108.md)、[G7263](research/local-quotients-20270102/terminalfive108.md) 中的三、四单位排除有各自的前提，原短边四仍须查 [G257](research/rulings-20261219/four18.md)。从 [G7276](research/local-quotients-20270102/divisibilityexit108.md) 至 [G7285](research/local-quotients-20270102/highthree108.md) 审查逐底值严格不等式、两根时的插值和留数。
+- 从 [G7294](research/local-quotients-20270102/sumdrops108.md) 的独立带符号求和对照 [G7240](research/balanced-disks-20270101/regional107.md)，再用 [G7297](research/local-quotients-20270102/descendingpath108.md) 和 [G7299](research/local-quotients-20270102/unramifiedchild108.md) 的等号条件。[G7303](research/local-quotients-20270102/modulusthree108.md) 的模数三参数族依赖取等。[G7314](research/local-quotients-20270102/highratio108.md) 的四个短边还要求无低重根且全部高重根同类。
+- 接续 [G7327](research/local-quotients-20270102/momentchecks108.md)。复核正中心宽度和原线提升，检查同一横坐标作用对两种固定目标的影响。保持中文 ctexbook、九份记录和原始日志。区分手写几何推导、局部 Lean 定理、精确矩阵证书和有限抽样。猜想未解决。
+
 ## 第一百零七卷后的核查顺序
 
 只在本项目 G 盘 `work/checkout` 及 `research/20261229-contracted-lines` 继续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。先核对本地与远端提交、[下一轮起点](research/NEXT_TASK.md) 和未提交内容。保留原有 `research/contracted-lines-20261229/PAUSE.md`，不合并、不重置、不清理、不改动其他项目或旧盘。
