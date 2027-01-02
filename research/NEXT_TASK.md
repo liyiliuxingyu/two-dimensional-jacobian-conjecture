@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 接续第一百零九卷 · 从 G7408 开始
+
+核对本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 和 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。第 109 卷 [论文](./root-jets-20270102/book.pdf)、[默认重放](./root-jets-20270102/replay.log) 已在 `de331983`，随后为九份记录。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，不改其他项目、旧盘和只读归档。
+
+1. 先按 [G7406](./root-jets-20270102/dependencies109.md) 独立审查 [G7329](./root-jets-20270102/othermean109.md)、[G7330](./root-jets-20270102/inversechange109.md)、[G7349](./root-jets-20270102/inversevalues109.md)、[G7370](./root-jets-20270102/lowexception109.md)、[G7375](./root-jets-20270102/squarepole109.md) 的共同输入。保留 [G7404](./root-jets-20270102/costbound109.md) 的限定条件。
+2. 从 [G7407](./root-jets-20270102/finale109.md) 及 [G7308](./local-quotients-20270102/manycenters108.md) 的 $I,J,h$ 继续。引入 $N=\prod_{a\in J}(x-a)^{j_a}$，重算固定目标首根及其三条原函数。比较每个低重根的极阶和 [G7372](./root-jets-20270102/fixedcharacter109.md) 的无穷常数，不直接假定原像为多项式。
+3. 先做 $k=3$。查 [G7305](./local-quotients-20270102/perorbit108.md) 的低重根分母，判定相邻项分母在低重根上是否必为零。若有四高一低的次数边界，取低重根为零，检验带权原函数的间隙和余式。[G7306](./local-quotients-20270102/lowthree108.md) 的一高一低需另行处理。
+4. 继续 [G7294](./local-quotients-20270102/sumdrops108.md) 的局部分裂，[G7385](./root-jets-20270102/denominatorcheck109.md) 的较高首幂、短边四、多分量和一般方法。保持中文 ctexbook、脚本与原始日志，更新九份记录，沿用同一分支及 PR，不合并。
+
 ## 接续第一百零八卷 · 从 G7328 开始
 
 核对本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 与 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。第 108 卷 [论文](./local-quotients-20270102/book.pdf) 及 [默认重放](./local-quotients-20270102/replay.log) 已在 `474a1c37`，随后为九份记录。保留原有未跟踪的 `research/contracted-lines-20261229/PAUSE.md` 和全部历史，不改旧盘、其他项目或迁移归档。

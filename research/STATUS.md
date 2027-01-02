@@ -1,5 +1,13 @@
 # 续研记录
 
+## 第一百零九卷 · G7328–G7407
+
+本卷已核验的论文和默认重放提交为 `de331983`，见 [PDF](./root-jets-20270102/book.pdf)、[本卷日志](./root-jets-20270102/verify.log) 及 [重放](./root-jets-20270102/replay.log)。未获得一般性证明或真实反例。
+
+- **手写的条件结论**　在 [G7328](./root-jets-20270102/hypothesis109.md) 的无低重、多根、每处模数三取等假设下，[G7377](./root-jets-20270102/totalderivative109.md) 只留 $(k,D)=(3,1),(4,1),(3,2)$。[G7365](./root-jets-20270102/cubicconclusion109.md)、[G7345](./root-jets-20270102/smallestquartic109.md) 和 [G7403](./root-jets-20270102/rotationsix109.md) 分别排除。撤去每处取等的假设后，[G7405](./root-jets-20270102/consistency109.md) 仍给无低重多根时 $2\delta-2\ge(R-2)B_0+R+1$。
+- **形式化与计算**　[G7363](./root-jets-20270102/integeridentity109.md) 在特征零交换环中核验三个明确多项式不相容，[G7386](./root-jets-20270102/formalspan109.md) 对插值与常数行列式的多项式部分作了形式证明。[G7393](./root-jets-20270102/testfortynine109.md) 用整数表、[G7395](./root-jets-20270102/exactbasis109.md) 用有理 Gröbner 基分别验证六次式的一个必要条件。几何推导尚未全部形式化。
+- **继续复核**　[G7406](./root-jets-20270102/dependencies109.md) 标明共享输入。[G7407](./root-jets-20270102/finale109.md) 先查高低混合时各原像的极点。[G257](./rulings-20261219/four18.md) 的短边四及 [G7246](./balanced-disks-20270101/gluingclass107.md) 的粘合问题未排除。
+
 ## 第一百零八卷 · G7248–G7327
 
 论文和默认重放已到 `474a1c37`，见 [论文](./local-quotients-20270102/book.pdf)、[本卷核验](./local-quotients-20270102/verify.log) 和 [重放](./local-quotients-20270102/replay.log)。以下结论属于指定矩形假设下的手写推导，需复核前提和推理。

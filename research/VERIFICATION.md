@@ -1,5 +1,31 @@
 # 验证记录 · 2026-12-14
 
+## 第一百零九卷 · 2027 年 1 月 2 日
+
+在仓库根运行 [verify.py](./root-jets-20270102/verify.py) 及 [replay109.py](./root-jets-20270102/replay109.py) 默认重放，均退出零。Python 3.12.16，SymPy 1.14.0，四份实际输出和四份 Lean 定理记录逐项匹配。本次未递归重放第十卷以来的全部历史。
+
+| 源码 | 原始输出 | 核验范围 |
+| --- | --- | --- |
+| [RotationJets.lean](./root-jets-20270102/RotationJets.lean) | [rotationjetslean.log](./root-jets-20270102/rotationjetslean.log) | 19 条定理，旋转及整数界 |
+| [rotation109.py](./root-jets-20270102/rotation109.py) | [rotation.log](./root-jets-20270102/rotation.log) | 有限阶数、二项式矩阵及根因子 |
+| [CubicObstruction.lean](./root-jets-20270102/CubicObstruction.lean) | [cubicobstructionlean.log](./root-jets-20270102/cubicobstructionlean.log) | 7 条定理，含整系数恒等式与特征零不相容 |
+| [cubic109.py](./root-jets-20270102/cubic109.py) | [cubic.log](./root-jets-20270102/cubic.log) | 三次商环、导数、结式和乘子重建 |
+| [AdjacentSections.lean](./root-jets-20270102/AdjacentSections.lean) | [adjacentsectionslean.log](./root-jets-20270102/adjacentsectionslean.log) | 16 条定理，含插值和常数 Wronskian 矛盾 |
+| [adjacent109.py](./root-jets-20270102/adjacent109.py) | [adjacent.log](./root-jets-20270102/adjacent.log) | 形式恒等式、边界样本 |
+| [SexticBoundary.lean](./root-jets-20270102/SexticBoundary.lean) | [sexticboundarylean.log](./root-jets-20270102/sexticboundarylean.log) | 13 条定理，含六根的标量分支 |
+| [sextic109.py](./root-jets-20270102/sextic109.py) | [sextic.log](./root-jets-20270102/sextic.log) | 权四十九的整数证书及有理基检验 |
+
+[完整乘子表](./root-jets-20270102/certificate49.tsv) 有 662 行非零乘子。[G7393](./root-jets-20270102/testfortynine109.md) 的乘法核对了 682 个系数，再以整数消元和有理回代重建同一张表。可运行 `python -B research/root-jets-20270102/sextic109.py --multiply` 单独复算乘积与剩余小分支。[G7395](./root-jets-20270102/exactbasis109.md) 的有理基另行检查同一必要条件。
+
+[中文论文源码](./root-jets-20270102/book.tex) 经三遍 XeLaTeX 核对目录，[PDF](./root-jets-20270102/book.pdf) 共 86 页，全部 160 个分节标号逐页检查，抽看第 1、26、40、73、86 页。SHA-256 如下。
+
+- PDF `b2a312310b87c1d10ed9883b732063e3605c225d1b3d5449983ae2dc09b55b4c`
+- [核验日志](./root-jets-20270102/verify.log) `1ef37aaad44776123ee29f00cefbf31bee96adf412daf9614ae2f8a284bafa35`
+- [重放日志](./root-jets-20270102/replay.log) `71d5f829b67e3bfda59ef2f5670232271d74a8cc5a853ee49fb81486bf17cab2`
+- 整数表按 LF 规范化 `5525a9490619c33947d2f5a0f83e804170f734cb1b44582e77217847ac046eff`
+
+未对完整的末组几何、固定目标首根的原函数存在性和所有代数消元作端到端形式化。
+
 ## 第一百零八卷 · 2027 年 1 月 2 日
 
 在本卷目录以原环境运行 [verify.py](./local-quotients-20270102/verify.py) 和 [replay108.py](./local-quotients-20270102/replay108.py) 的默认模式，退出码均为零。逐份比对实际输出，见 [核验记录](./local-quotients-20270102/verify.log)、[重放记录](./local-quotients-20270102/replay.log)。这次没有从第十卷开始递归重跑。

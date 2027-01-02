@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第一百零九卷 · 相邻原函数与多根插值
+
+**二维雅可比猜想仍未解决。** [中文论文](research/root-jets-20270102/book.pdf) · [ctexbook](research/root-jets-20270102/book.tex) · [验证](research/VERIFICATION.md) · [续研起点](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+本卷给出一项有条件的排除论证。若普通矩形中至少有两个不同纵首根且均为高重根，则不可能每处都在模数三达到局部下界。由 [G7404](research/root-jets-20270102/costbound109.md)、[G7405](research/root-jets-20270102/consistency109.md)，在这些前提下至少一处应有 $L_c\ge B_0+2$。手写的几何归约仍待独立复核。
+
+[G7373](research/root-jets-20270102/rationaldata109.md) 至 [G7377](research/root-jets-20270102/totalderivative109.md) 从相邻两项反演原像得到 $kD\le2D+2$。剩余三根、四根和六根分别见 [G7365](research/root-jets-20270102/cubicconclusion109.md)、[G7345](research/root-jets-20270102/smallestquartic109.md)、[G7403](research/root-jets-20270102/rotationsix109.md)。可直接核对 [三根整数恒等式](research/root-jets-20270102/CubicObstruction.lean) 和 [六根整数乘子表](research/root-jets-20270102/certificate49.tsv)。低重根、多个正中心以及更大的局部贡献需要继续研究。
+
 ## 第一百零八卷 · 高重根的分裂与分歧差
 
 **二维雅可比猜想仍未解决。** [中文论文](research/local-quotients-20270102/book.pdf) · [ctexbook 源码](research/local-quotients-20270102/book.tex) · [验证](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)

@@ -1,5 +1,17 @@
 # 研究进展
 
+## 2027 年 1 月 2 日 · 第一百零九卷
+
+| 提交 | 范围 | 已完成内容 |
+| --- | --- | --- |
+| `8acf98da` | [G7328](./root-jets-20270102/hypothesis109.md)–[G7347](./root-jets-20270102/jetchecks109.md) | 从根集旋转恢复较小目标，分别用幂和及差多项式重数检查 |
+| `26fcc8b4` | [G7348](./root-jets-20270102/threevalues109.md)–[G7367](./root-jets-20270102/degreeaudit109.md) | 三根的导数消元、结式及 Lean 整系数矛盾 |
+| `7d28ade4` | [G7368](./root-jets-20270102/adjacentvalues109.md)–[G7387](./root-jets-20270102/compareoutputs109.md) | 相邻原像降次、低次截面、常数行列式及严格界的检验例 |
+| `c8a75a05` | [G7388](./root-jets-20270102/sexticcase109.md)–[G7407](./root-jets-20270102/finale109.md) | 六根的权四十九证书、退化分支、同类多根排除与分歧差 |
+| `de331983` | [论文](./root-jets-20270102/book.pdf) 与 [重放](./root-jets-20270102/replay.log) | 86 页，160 个分节标号，四个脚本和 55 条 Lean 局部定理 |
+
+原来第 108 卷未覆盖的三、四根和 $D>1$ 已在 [G7328](./root-jets-20270102/hypothesis109.md) 的指定子族内给出排除链。[G7404](./root-jets-20270102/costbound109.md) 不适用于任意一个孤立高重根，也没有证明所有反例都在这个子族。
+
 ## 2027 年 1 月 2 日 · 第一百零八卷
 
 | 提交 | 阶段 | 结果 |

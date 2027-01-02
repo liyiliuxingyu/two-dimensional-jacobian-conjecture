@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第一百零九卷后的核查顺序
+
+保持在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，先核对本地和远端提交、未提交内容及 [下一轮起点](research/NEXT_TASK.md)。保留早先的 `research/contracted-lines-20261229/PAUSE.md`，不擅自合并、不重置或清理、不访问旧盘和其他项目。
+
+- [G7404](research/root-jets-20270102/costbound109.md) 的整族排除限于普通矩形中至少有两个不同纵首根、没有低重根且所有高重根在模数三局部取等。核对 [G7303](research/local-quotients-20270102/modulusthree108.md)、[G7329](research/root-jets-20270102/othermean109.md)、[G7330](research/root-jets-20270102/inversechange109.md)、[G7349](research/root-jets-20270102/inversevalues109.md) 的几何与原函数输入后，再查 [G7377](research/root-jets-20270102/totalderivative109.md) 的次数上界及三个边界。
+- [G7363](research/root-jets-20270102/integeridentity109.md) 的整系数恒等式、[G7386](research/root-jets-20270102/formalspan109.md) 的两个多项式命题和 [G7393](research/root-jets-20270102/testfortynine109.md) 的乘子表承担不同步骤。保留全部表格、源码、原始输出和中文 ctexbook。报告时分别说明手写几何证明、Lean 的结论、精确多项式计算和参数抽查。
+- 从 [G7407](research/root-jets-20270102/finale109.md) 开始重新处理低重根的极点，另查 [G7405](research/root-jets-20270102/consistency109.md) 非取等的局部贡献和一般方法。继续维护九份研究文档。没有一般性证明或真实反例之前，保持猜想未解决的状态。
+
 ## 第一百零八卷后的核查顺序
 
 在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 分支接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。保留旧有未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。先核对远端、本地提交及 [下一轮起点](research/NEXT_TASK.md)，不清理、重置、合并或改动旧盘及其他项目。
