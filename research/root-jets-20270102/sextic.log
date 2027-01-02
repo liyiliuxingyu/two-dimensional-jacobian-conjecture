@@ -1,0 +1,13 @@
+two formulas for the expansions through weights 15 and 14 agree
+weights and support sizes [(11, 9), (12, 14), (13, 13), (14, 19), (42, 424), (43, 441), (44, 492), (15, 20)]
+TSV multipliers 662 monomials checked 682 out of 682
+normalized SHA256 5525a9490619c33947d2f5a0f83e804170f734cb1b44582e77217847ac046eff
+multipliers by input [(11, 307), (12, 173), (13, 115), (14, 58), (42, 3), (43, 4), (44, 1), (15, 1)]
+A=0, b=1, c nonzero: Bezout constant 1088, resultant -5659776
+remaining shapes x^6+d*x and x^6+x^3+e with 27*e^2-9*e+1=0
+rows, columns 1073 682
+rank 661 pivot length 272 bits 761
+remainder length 0 steps 5
+size 662 max bits 513 last -48517530580753178701871759411215770632680882568653149486268453165259386275417590395352523710297395042925065922698440279057778432071815921664
+A=1, rational basis sizes 35 32 remainder of weight 15 = 0
+PASS - necessary sextic equations and exact integer identity
