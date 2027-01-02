@@ -1,0 +1,198 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\pdfstringdefDisableCommands{\def\mu{μ}\def\le{≤}\def\ge{≥}}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 相邻原函数与多根插值},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}相邻原函数与多根插值}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第一百零九卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}相邻原函数与多根插值\par}
+\vspace{4mm}
+{\Large 模数三取等的多根排除及两个整数证书\hfill\small G7328--G7407\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 在普通矩形的纵首系数至少有两个不同根且均为高重根时，本卷检验所有根的局部贡献同时取最小增量一的可能性。沿用前卷记号，这要求每处在 $\gamma=3$ 时局部取等。我们给出该子族的排除论证。
+
+\medskip
+\noindent\textbf{相邻项的作用。}
+设 $B=3k$，$R=kD$，$h$ 是 $R$ 个不同根组成的首一多项式。第 $k$ 和第 $k+1$ 个反演系数的原像可以同时降低次数。对每个根 $c$，得到
+\[
+        \lambda_c^k=h'(c)\eta(c),\qquad
+        \lambda_c^{k+1}=h'(c)T(c),\qquad
+        \deg\eta\le1,\qquad\deg T\le D+1 .
+\]
+配合二次幂和，若 $R>2D+2$，即得一个不允许的低次截面。
+
+\medskip
+\noindent\textbf{小根数。}
+三根使用四、五次平移幂和的一阶项，得到 Lean 核验的整系数矛盾。四根和六根利用根集的旋转迫使一个目标在固定点有零梯度。六根还需一张含 $662$ 个整数乘子的表。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2027 年 1 月 2 日（UTC）}\par
+\smallskip
+\noindent 四份精确脚本与四份 Lean 文件核对样本和 55 条局部定理。手写几何推导仍待独立复核。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　根集的仿射作用}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\JCvolumeSection{二　幂和差的整除}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\JCvolumeSection{三　原线系数的恢复}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\JCvolumeSection{四　目标系数的两种比较}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\JCvolumeSection{五　旋转结论的边界}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{六　三根的反演系数}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\JCvolumeSection{七　商环取值的秩}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\JCvolumeSection{八　一阶幂和的相容性}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\JCvolumeSection{九　整系数消元}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\JCvolumeSection{十　三根的复核与推广}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十一　相邻两项的原像}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\JCvolumeSection{十二　有理插值的次数界}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\JCvolumeSection{十三　截面上的行列式}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\JCvolumeSection{十四　六根的原像条件}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\JCvolumeSection{十五　较高首幂的推广}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十六　六次式的七个方程}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\JCvolumeSection{十七　权四十九的整数证书}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\JCvolumeSection{十八　四次项消失后的分支}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\JCvolumeSection{十九　三次式的消元}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\JCvolumeSection{二十　旋转矛盾与局部贡献}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{结论与核查入口}
+\noindent 由 G7404 和 G7405，在所有不同纵首根均为高重根且 $R\ge2$ 的指定矩形中，至少一处应有 $L_c\ge B_0+2$。于是
+\[
+           \delta\ \ge\ \left\lceil\frac{(R-2)B_0+R+3}{2}\right\rceil .
+\]
+仍需独立复核局部取等的归约和末组几何。这个下界没有排除贡献更大的根。
+
+\medskip
+\noindent\textbf{三根证书。}
+G7354、G7360 给出三条方程。可在 \texttt{CubicObstruction.lean} 逐项检查使其整系数线性组合成为非零常数的乘子。G7362 另取两个结式。
+
+\medskip
+\raggedright
+\noindent\textbf{六根证书。}
+G7388 至 G7393 说明怎样从两组形式幂生成八个本原整式，再按 \texttt{certificate49.tsv} 逐项相乘。可用 \texttt{python -B sextic109.py --multiply} 单独复核整数表。G7397 至 G7403 再处理未被该表排除的形状。
+
+\medskip
+\noindent\textbf{未解决的情形。}
+G7407 从允许低重根的相邻原函数开始。非取等、多分量、高次数伴随及一般证明均保留为开放问题。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行 \texttt{research/root-jets-20270102/replay109.py}。加 \texttt{--previous} 可先运行第 10 至 108 卷默认链。实际进度见 \texttt{research/VERIFICATION.md}。生成分章后用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}
