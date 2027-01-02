@@ -1,0 +1,7 @@
+'CubicObstruction.certificate' depends on axioms: [propext, Quot.sound]
+'CubicObstruction.obstruction' depends on axioms: [propext, Quot.sound]
+'CubicObstruction.commonFactor' depends on axioms: [propext]
+'CubicObstruction.shiftedThird' depends on axioms: [propext]
+'CubicObstruction.functional' depends on axioms: [propext, Quot.sound]
+'CubicObstruction.fourthFifth' depends on axioms: [propext, Quot.sound]
+'CubicObstruction.freeShift' depends on axioms: [propext, Quot.sound]
