@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 接续第一百一十二卷 · 从 G7648 开始
+
+在本项目 G 盘 `work/checkout` 核对 `research/20261229-contracted-lines` 与 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。第 112 卷[论文](./edge-reduction-20270102/book.pdf)和[默认重放](./edge-reduction-20270102/replay.log)在 `d2d26d2e`，随后为九份记录。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，不访问其他项目和旧盘。
+
+1. 审查 [G7587](./edge-reduction-20270102/algebraicexit112.md) 的归一差整性与原点条件，核乘 [G7593](./edge-reduction-20270102/identitytable112.md) 的表，检查 [G7606](./edge-reduction-20270102/conditionalfour112.md) 的几何适用范围。另从 [G7632](./edge-reduction-20270102/tangentmatrix112.md) 至 [G7638](./edge-reduction-20270102/injectionlift112.md) 复核计数与单射，再审 [G7644](./edge-reduction-20270102/weightend112.md) 的维数上下界。
+2. 取 [G7647](./edge-reduction-20270102/nextscope112.md) 的 $(11,7)$，从 [G7641](./edge-reduction-20270102/halfpower112.md) 的四个间隙开始。试算提示模 29 下 $g_1$ 全部非零。先令 $g_1=0$ 对其余四元权二至五作消元证明，再归一为 $g_1=1$。重建 99 维商环。试算中第二个系数可区分所有点，特征多项式的无重因子次数为 1、5、8、33、52，须给出可核验的恢复式和源码。
+3. 用 $X=w^{11}p,s=w^{-4}$ 的分次法，把 $w$ 次低一至六层分别代入行列式和第三张图的最高系数。先判定线性方程的自由度，核对每个分母的非零，再研究余下的齐次条件。未知参数的约化必须有证明。
+4. 保留 [G7627](./edge-reduction-20270102/conditionals112.md)、[G7636](./edge-reduction-20270102/zerolevel112.md) 的一般零参数、[G7444](./mixed-primitives-20270102/refinelow110.md) 的混合根集、多分量、未取等与一般证明路线。按原分支与原 PR 保存中文论文、推导、脚本、重放和九份记录。
+
 ## 接续第一百一十一卷 · 从 G7568 开始
 
 在本项目 G 盘 `work/checkout` 核对 `research/20261229-contracted-lines` 和 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。[论文](./quadratic-edge-20270102/book.pdf)、[默认重放](./quadratic-edge-20270102/replay.log)及[第 104 至 111 卷分段记录](./quadratic-edge-20270102/bridge111.log)在 `d59ce4ce`，随后为九份记录。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，勿访问旧盘或其他项目。

@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第一百一十二卷 · 首边的良约化与根配置
+
+**二维雅可比猜想仍未解决。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 新增 G7568–G7647、[中文论文](research/edge-reduction-20270102/book.pdf)、[ctexbook 源文件](research/edge-reduction-20270102/book.tex)与[重放记录](research/edge-reduction-20270102/replay.log)。
+
+- [G7587](research/edge-reduction-20270102/algebraicexit112.md) 给出一类一元首边的良约化证明，[G7582](research/edge-reduction-20270102/totaldegree112.md) 反驳删去原点条件的过强版本。[G7605](research/edge-reduction-20270102/singlefour112.md) 结合[模 37 的乘子表](research/edge-reduction-20270102/multipliers37.tsv)，在复数域排除四次与三次的特定间隙和六行条件。几何应用 [G7606](research/edge-reduction-20270102/conditionalfour112.md) 仅涉及一高一低、短边十二且 $(u,v)=(4,3)$。
+- [G7618](research/edge-reduction-20270102/twobytwo112.md) 将六阶行列式化到二阶，[G7620](research/edge-reduction-20270102/squarecompat112.md) 恢复平方关系，[G7623](research/edge-reduction-20270102/residualfree112.md) 保留可能导致除零的分支。[G7635](research/edge-reduction-20270102/freescale112.md) 在正参数下用加权幂和计算首式数目。$(11,7)$ 有九十九类，[G7644](research/edge-reduction-20270102/weightend112.md) 给出一种归一后的四百九十五维商环。
+- [独立核乘](research/edge-reduction-20270102/products112.py)只需 Python 标准库。默认重放包括四份精确脚本和 52 条 Lean 局部定理。几何推导与一般计数仍需独立复核。详见 [现状](research/STATUS.md)、[依赖](research/PROOF_DEPENDENCIES.md)、[验证](research/VERIFICATION.md) 和 [下一步](research/NEXT_TASK.md)。
+
 ## 第一百一十一卷 · 共轭首式与第二次修正
 
 **二维雅可比猜想仍未解决。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 追加 G7488–G7567、[中文论文](research/quadratic-edge-20270102/book.pdf)、[ctexbook 源文件](research/quadratic-edge-20270102/book.tex)和[默认重放记录](research/quadratic-edge-20270102/replay.log)。手写的几何输入仍待独立复核。

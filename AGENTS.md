@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第一百一十二卷后的研究入口
+
+在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，先核对本地提交、远端与 [下一步](research/NEXT_TASK.md)。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，不重置、不清理、不合并，不访问旧盘和其他项目。
+
+- 从 [G7587](research/edge-reduction-20270102/algebraicexit112.md) 的一元良约化、[G7593](research/edge-reduction-20270102/identitytable112.md) 的八元多项式恒等式、[G7605](research/edge-reduction-20270102/singlefour112.md) 的特征零排除和 [G7606](research/edge-reduction-20270102/conditionalfour112.md) 的几何输入分别复查。运行 `python -B research/edge-reduction-20270102/products112.py` 可用标准库核乘。任意幂右端的无条件版本有 [G7582](research/edge-reduction-20270102/totaldegree112.md) 的反例。
+- [G7627](research/edge-reduction-20270102/conditionals112.md) 只判定零参数的两次修正。[G7635](research/edge-reduction-20270102/freescale112.md) 对正参数计数。下一组 $(11,7)$ 以 [G7644](research/edge-reduction-20270102/weightend112.md) 的商环和 [G7647](research/edge-reduction-20270102/nextscope112.md) 的原权分次为起点。禁止把零参数的二阶行列式直接用于正参数。
+- 继续审查多分量、其他混合根集和一般方法。每轮保存精确证书、原始日志、形式依赖和中文论文，维护九份记录。区分手写证明、局部形式化与有限计算。
+
 ## 第一百一十一卷后的核查顺序
 
 在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。核对远端、本地、未提交改动和 [下一步](research/NEXT_TASK.md)。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，不重置、不清理、不合并，不访问旧盘或其他项目。

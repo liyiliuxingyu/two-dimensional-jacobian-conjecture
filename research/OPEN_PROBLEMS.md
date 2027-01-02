@@ -1,5 +1,12 @@
 # 未决问题
 
+## 第一百一十二卷 · 新的可检验问题
+
+1. $(11,7)$ 的 99 类首式能否全部被下一层系数排除？从 [G7644](./edge-reduction-20270102/weightend112.md) 的模 29 商环开始，检查一次系数能否在全部点归一，构造乘法矩阵。按 [G7647](./edge-reduction-20270102/nextscope112.md) 的指数公差恢复完整的线性条件。清理分母时须证明相关元素在各类均为单位。
+2. [G7625](./edge-reduction-20270102/obstructionroots112.md) 中不超过四次的权多项式能否使根和为零？同时保留 [G7620](./edge-reduction-20270102/squarecompat112.md) 的平方条件、[G7623](./edge-reduction-20270102/residualfree112.md) 的零留数和分支以及 [G7552](./quadratic-edge-20270102/affinegeneral111.md) 的几何关系。
+3. [G7636](./edge-reduction-20270102/zerolevel112.md) 的零参数有至多两个非零抵消组。能否用它们的重数计算非退化首式的精确数目？[G7635](./edge-reduction-20270102/freescale112.md) 的正参数计数没有回答这一点。
+4. [G7606](./edge-reduction-20270102/conditionalfour112.md) 留下短边十二的其他根配置。继续 [G7444](./mixed-primitives-20270102/refinelow110.md) 的混合低重根、未取等方向、多条匹配和高次数伴随分量。所有一般性方法都须保留真正的原平面整性与完整雅可比检验。
+
 ## 第一百一十一卷 · 首式消元后的问题
 
 - 在 [G7567](./quadratic-edge-20270102/valuationnext111.md) 的 $k=4$ 中，$f^3\equiv g^4\bmod t^{19}$，$\deg g=8$。能否证明全部非退化首式都使 [G7563](./quadratic-edge-20270102/translatecurve111.md) 的行列式非零？约化策略须控制最高系数和复解的赋值。保留 $g_1=0$。

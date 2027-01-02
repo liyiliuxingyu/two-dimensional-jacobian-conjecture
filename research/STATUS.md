@@ -1,5 +1,19 @@
 # 续研记录
 
+## 第一百一十二卷 · 2027 年 1 月 2 日
+
+[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 已至 [G7647](./edge-reduction-20270102/nextscope112.md)。二维雅可比猜想未解决。
+
+| 层次 | 当前结论 |
+| --- | --- |
+| 一元证明 | [G7587](./edge-reduction-20270102/algebraicexit112.md) 对线性右端证明大素数下可保持两个一次系数。[G7582](./edge-reduction-20270102/totaldegree112.md) 的反例说明高阶原点共振不可忽略。 |
+| 计算支持的代数排除 | [G7605](./edge-reduction-20270102/singlefour112.md) 排除 $f^3\equiv g^4\bmod t^{19}$、次数十一和八、两者常数项一且六阶矩阵奇异。[G7600](./edge-reduction-20270102/powerbound112.md) 在模三十七的输入理想中得到 $x_8^{33}$。 |
+| 条件性几何应用 | [G7606](./edge-reduction-20270102/conditionalfour112.md) 排除 [G7448](./mixed-primitives-20270102/singlechart110.md) 一高一低中 $k=4,a_0=0$。这个应用与 [G7526](./quadratic-edge-20270102/specialexclude111.md) 的短边九情形依赖不同的根集假设。 |
+| 一般零参数 | [G7627](./edge-reduction-20270102/conditionals112.md) 给前两次修正的判定，未排除全部 $k$。 |
+| 正参数 | [G7635](./edge-reduction-20270102/freescale112.md) 按共同缩放计首一式的类数。$(11,7)$ 有 99 类。[G7644](./edge-reduction-20270102/weightend112.md) 中五次项归一后为 495 个点，尚未处理全部低层。 |
+
+已按 [验证记录](./edge-reduction-20270102/verify.log)重放四份脚本和 52 条局部形式定理。正文的几何输入、紧致性论证和赋值环构造尚未全程形式化。
+
 ## 第一百一十一卷 · 2027 年 1 月 2 日
 
 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 上的 [第 111 卷](./quadratic-edge-20270102/book.pdf) 至 [G7567](./quadratic-edge-20270102/valuationnext111.md)。二维雅可比猜想未解决。

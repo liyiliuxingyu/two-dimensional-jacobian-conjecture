@@ -1,5 +1,13 @@
 # 研究进展
 
+## 第一百一十二卷 · 2027 年 1 月 2 日
+
+1. `81913043`，[G7568](./edge-reduction-20270102/edgesubst112.md) 至 [G7587](./edge-reduction-20270102/algebraicexit112.md)。从原权的两个一元式推得良约化，修正一般右端的原点限制，给出反例并降低素数界。
+2. `c8603ee1`，[G7588](./edge-reduction-20270102/orderedfour112.md) 至 [G7607](./edge-reduction-20270102/nextparts112.md)。在模 37 发现常数关系，恢复为 234 步、184165 个非零乘子单项式的齐次证书。以卷积、高次截断和八元整数运算重新核乘。结合良约化得到一项几何条件排除。
+3. `9a59c3bc`，[G7608](./edge-reduction-20270102/toprational112.md) 至 [G7627](./edge-reduction-20270102/conditionals112.md)。用首一式的两个有理比值代替形式幂，提取五个根和，将六行系统化为二阶式、平方条件和独立的零值分支。
+4. `e54b217e`，[G7628](./edge-reduction-20270102/compressed112.md) 至 [G7647](./edge-reduction-20270102/nextscope112.md)。用加权幂和、碰撞分组、紧致变形计数正参数首式，证明子集和条件下的约化单射。检查两组等权剩余域和 $(11,7)$ 的四个间隙方程。
+5. [论文](./edge-reduction-20270102/book.pdf) 与 [本卷默认重放](./edge-reduction-20270102/replay.log) 已核对，详细范围见 [验证](VERIFICATION.md)。
+
 ## 第一百一十一卷 · 从首边到六阶行列式
 
 1. `55f1dec2`，[G7488](./quadratic-edge-20270102/minimal111.md) 至 [G7507](./quadratic-edge-20270102/startlinear111.md)。从三次与二次的首边微分求得四个缺项。四份整数乘子证书排除归一化退化，留下 $\xi^2=-3$ 的一对共轭首式。

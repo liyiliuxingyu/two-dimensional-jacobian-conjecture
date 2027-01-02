@@ -1,5 +1,13 @@
 # 失败方案与限制
 
+## 第一百一十二卷 · 已识别的假设缺口
+
+- [G7582](./edge-reduction-20270102/totaldegree112.md) 严格反驳任意 $p^b$ 右端无条件可作良约化的说法。若原点两个消失阶共振，首次差在原点也可能共振。改用 [G7580](./edge-reduction-20270102/triplecollapse112.md) 的限制，线性右端不受影响。
+- 搜索时暂取 $x_8=1$ 不足以给出复数域排除。必须在特征零中先有 [G7589](./edge-reduction-20270102/orderfour112.md) 的单位保证，再由 [G7593](./edge-reduction-20270102/identitytable112.md) 的八元恒等式核查每一次除法。最后一行是 $x_8^2$ 不表示最初的理想含 $x_8^2$，[G7600](./edge-reduction-20270102/powerbound112.md) 逐步回溯得 $x_8^{33}$。
+- [G7619](./edge-reduction-20270102/reducednonzero112.md) 除以 $w_4B_4$ 需要非零假设。[G7623](./edge-reduction-20270102/residualfree112.md) 的零分支应在除法前单列。[G7625](./edge-reduction-20270102/obstructionroots112.md) 有非零权多项式也不能用实数的正性控制复数根和。
+- [G7633](./edge-reduction-20270102/finitepath112.md) 的连续变形只在所有非空子集权和均非零时使用。[G7636](./edge-reduction-20270102/zerolevel112.md) 的退化配置说明不能直接把正参数计数赋给零参数。一般约化单射只保证下界，[G7644](./edge-reduction-20270102/weightend112.md) 另需最高权满秩。
+- [G7645](./edge-reduction-20270102/comparecounts112.md) 的商环只编码首式，不能把零参数的行列式限制移到 $(11,7)$。消去新的未知量时仍须控制约化及各层的次数。
+
 ## 第一百一十一卷 · 防止消元越界
 
 - 直接以 $g_1$ 归一会漏掉一次项为零的可能。[G7497](./quadratic-edge-20270102/certificate111.md) 的证书加 $g_5\ne0$ 才在最小参数允许这样做。对一般 $k$ 只用 [G7564](./quadratic-edge-20270102/sixrows111.md) 的齐次性。

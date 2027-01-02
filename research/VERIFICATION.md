@@ -1,5 +1,24 @@
 # 验证记录 · 2026-12-14
 
+## 第一百一十二卷 · 2027 年 1 月 2 日
+
+在仓库根执行 [verify.py](./edge-reduction-20270102/verify.py) 和 [replay112.py](./edge-reduction-20270102/replay112.py) 均退出零。Python 3.12.16 与 SymPy 1.14.0。[逐文件记录](./edge-reduction-20270102/verify.log) 规范换行摘要为 `1ec659be4a7ee3a3fffe6ba23fc6416b5a01975d1f06afc7c1bf6d4c1ce634a4`。[本卷默认重放](./edge-reduction-20270102/replay.log) 再次匹配。前卷引用已核对为 `quadratic-edge-20270102`，没有使用 `--previous`。较早的实际分段范围沿用下方记录。
+
+| 源码 | 记录 | 范围 |
+| --- | --- | --- |
+| [EdgeEuler.lean](./edge-reduction-20270102/EdgeEuler.lean) | [edgeeulerlean.log](./edge-reduction-20270102/edgeeulerlean.log) | 12 条，欧拉导数、无核判据和次数 |
+| [reduction112.py](./edge-reduction-20270102/reduction112.py) | [reduction.log](./edge-reduction-20270102/reduction.log) | 原点共振的反例、指数与界的样本 |
+| [products112.py](./edge-reduction-20270102/products112.py) | [products.log](./edge-reduction-20270102/products.log) | 八元多项式逐项核乘与两种幂次 |
+| [DescentChain.lean](./edge-reduction-20270102/DescentChain.lean) | [descentchainlean.log](./edge-reduction-20270102/descentchainlean.log) | 11 条，理想归纳与域中约消 |
+| [moments112.py](./edge-reduction-20270102/moments112.py) | [moments.log](./edge-reduction-20270102/moments.log) | 有理尾项、乘法迹及 40 组矩阵比较 |
+| [MomentRows.lean](./edge-reduction-20270102/MomentRows.lean) | [momentrowslean.log](./edge-reduction-20270102/momentrowslean.log) | 17 条，消元、三次平移与留数 |
+| [WeightedRoots.lean](./edge-reduction-20270102/WeightedRoots.lean) | [weightedrootslean.log](./edge-reduction-20270102/weightedrootslean.log) | 12 条，范德蒙德、子集和与比例条件 |
+| [weights112.py](./edge-reduction-20270102/weights112.py) | [weights.log](./edge-reduction-20270102/weights.log) | 等权枚举与四元间隙的逐权精确秩 |
+
+[表](./edge-reduction-20270102/multipliers37.tsv)含 234 个降次步骤、17553 个非零乘子和 184165 个非零单项式。单独运行 `python -B research/edge-reduction-20270102/products112.py` 只需标准库。[可选生成程序](./edge-reduction-20270102/generate37.py)采用 python-flint 0.9.0，本次实际生成并与试算核对同一张表，规范换行 SHA-256 为 `5523201bbbbcb05329734b554dd211257b2375fbda792367b53ccf1a3bf99ed9`。形式验证涵盖 52 条局部定理，依赖限于标准清单。数表的具体乘积在 Python 中验证。
+
+[ctexbook](./edge-reduction-20270102/book.tex) 连续三次 XeLaTeX 目录摘要相同，末遍无警告、溢出或缺字。[论文](./edge-reduction-20270102/book.pdf) 共 86 页，逐页核对 160 个分节号，抽看第 1、38、67、83、85 页。PDF 的 SHA-256 为 `1ff9966e65dd1e9e5de483dfb9df19f7ea414eb3d025276f4f4839afda6a3730`。
+
 ## 第一百一十一卷 · 2027 年 1 月 2 日
 
 Python 3.12.16、SymPy 1.14.0。在仓库根分别运行 [verify.py](./quadratic-edge-20270102/verify.py) 和 [replay111.py](./quadratic-edge-20270102/replay111.py)，均退出零。[逐文件日志](./quadratic-edge-20270102/verify.log)的规范换行 SHA-256 为 `981fcd7998f5e0d282a5192ec3289815f0934392fed24cb0174fa00b42f445ae`。[默认重放](./quadratic-edge-20270102/replay.log)与重新运行的一致。49 条 Lean 定理的依赖均在标准清单内。
