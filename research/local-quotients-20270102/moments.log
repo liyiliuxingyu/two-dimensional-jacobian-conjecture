@@ -1,0 +1,10 @@
+gap weights and indices [(10, -1), (11, -1), (12, -1), (12, 1)]
+k, weight, rows, columns, rank mod 1009, rank Q = 5 30 95 71 71 71
+k, weight, rows, columns, rank mod 1009, rank Q = 5 32 119 83 83 83
+gap weights and indices [(12, -1), (13, -1), (14, -1), (15, -1), (14, 1), (15, 1), (15, 2)]
+k, weight, rows, columns, rank mod 1009, rank Q = 6 30 175 149 149 149
+k, weight, rows, columns, rank mod 1009, rank Q = 6 32 236 180 180 180
+quartic determinant remainder = 34108271532876069916200048828125/3541774862152233910272 - 271149964497143021830437904296875*b**2/1770887431076116955136
+mod 1009 low to high [507, 0, 134, 0] gcd over Q and mod 1009 = 1
+critical derivative multiplier = lambda; jet tests = 600
+PASS - weighted ideal and quartic certificates for the specified families
