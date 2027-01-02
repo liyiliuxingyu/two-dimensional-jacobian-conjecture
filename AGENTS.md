@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第一百一十一卷后的核查顺序
+
+在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。核对远端、本地、未提交改动和 [下一步](research/NEXT_TASK.md)。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，不重置、不清理、不合并，不访问旧盘或其他项目。
+
+- 先审 [G7525](research/quadratic-edge-20270102/firstblock111.md) 的独立两环命题。按 [G7497](research/quadratic-edge-20270102/certificate111.md) 核乘四个整数恒等式，用 [G7517](research/quadratic-edge-20270102/consistency111.md) 的平方冲突与 [G7538](research/quadratic-edge-20270102/minors111.md) 的七列独立分别检查。再审 [G7526](research/quadratic-edge-20270102/specialexclude111.md) 从普通矩形到两环输入的每项几何前提。最小参数的排除限于短边九、至少两个不同首根、所有高重根在模数三局部取等且 $(u,v)=(3,2)$。
+- 对一高一低且 $a_0=0$，核 [G7558](research/quadratic-edge-20270102/homogeneous111.md) 的截断、[G7559](research/quadratic-edge-20270102/capsecond111.md) 的两次展开和 [G7566](research/quadratic-edge-20270102/conditionalgeneral111.md) 的必要条件。下一组参数的有限域计算须覆盖代数闭包且证明非退化解可以约化。另行研究正参数、其他根集、多分量和一般路线。
+- 保留源文件、证书表、Lean 依赖、逐卷重放和中文论文。更新九份记录。分开记录默认重放、分段重放和原生递归重放。检查前卷路径可执行 `python -B research/quadratic-edge-20270102/bridge111.py --check-only`。
+
 ## 第一百一十卷后的研究入口
 
 按最新指示在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。核对本地与远端版本、未提交改动和 [下一步](research/NEXT_TASK.md)。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，不重置、不清理、不合并，不访问旧盘及其他项目。

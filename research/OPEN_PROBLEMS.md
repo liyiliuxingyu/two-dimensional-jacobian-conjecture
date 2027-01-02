@@ -1,5 +1,12 @@
 # 未决问题
 
+## 第一百一十一卷 · 首式消元后的问题
+
+- 在 [G7567](./quadratic-edge-20270102/valuationnext111.md) 的 $k=4$ 中，$f^3\equiv g^4\bmod t^{19}$，$\deg g=8$。能否证明全部非退化首式都使 [G7563](./quadratic-edge-20270102/translatecurve111.md) 的行列式非零？约化策略须控制最高系数和复解的赋值。保留 $g_1=0$。
+- 对 $k\ge3,a_0=0$，[G7560](./quadratic-edge-20270102/secondtail111.md) 的低次尾部是否受首边微分约束？若行列式为零，检查核向量的首项和平方关系、[G7552](./quadratic-edge-20270102/affinegeneral111.md) 的几何等式及下一层。检查 $p=0$ 的消失何时能够进一步减小自由度。
+- 在 $(u,v)=(11,7)$ 及其他正参数下，[G7458](./mixed-primitives-20270102/qtop110.md) 的最高横次已不保留首边全体项。能否改按原权分次，在带幂的参数中恢复首两次修正？
+- 审查 [G7444](./mixed-primitives-20270102/refinelow110.md) 的低重极阶、[G7294](./local-quotients-20270102/sumdrops108.md) 的非取等以及多分量拓扑约束。尚无适用于所有潜在反例的证明或完整反例。
+
 ## 第一百一十卷后的问题
 
 1. [G7487](./mixed-primitives-20270102/conjectureexit110.md) 的最小参数 $k=3,a_0=0$。从 [G7465](./mixed-primitives-20270102/tilting110.md) 的一元首式与 [G7475](./mixed-primitives-20270102/thirdedge110.md) 的反序首式开始。要求首尾都非零。把 [G7484](./mixed-primitives-20270102/singularchart110.md) 的基代入 [G7473](./mixed-primitives-20270102/thirdjac110.md) 的全部系数，查第一个可能不相容的层。

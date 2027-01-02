@@ -1,5 +1,18 @@
 # 续研记录
 
+## 第一百一十一卷 · 2027 年 1 月 2 日
+
+[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 上的 [第 111 卷](./quadratic-edge-20270102/book.pdf) 至 [G7567](./quadratic-edge-20270102/valuationnext111.md)。二维雅可比猜想未解决。
+
+| 结论 | 范围与证据 |
+| --- | --- |
+| 已给出代数排除 | [G7525](./quadratic-edge-20270102/firstblock111.md) 的两环次数、两个常数项和三层行列式系数不能共存。[G7497](./quadratic-edge-20270102/certificate111.md)、[G7517](./quadratic-edge-20270102/consistency111.md)、[G7538](./quadratic-edge-20270102/minors111.md) 有精确证书或逐项脚本。 |
+| 有条件的几何应用 | [G7437](./mixed-primitives-20270102/mixedresult110.md) 的短边九与指定多首根、局部取等前提下，[G7526](./quadratic-edge-20270102/specialexclude111.md) 排除 $(3,2)$。从原矩形推得输入的步骤待独立复查。 |
+| 已导出的必要条件 | 在 [G7566](./quadratic-edge-20270102/conditionalgeneral111.md) 列出的前提下，[G7563](./quadratic-edge-20270102/translatecurve111.md) 的六阶矩阵必须奇异。适用于 $a_0=0$ 的一高一低。 |
+| 仍开放 | [G7567](./quadratic-edge-20270102/valuationnext111.md) 的 $k=4$、[G7526](./quadratic-edge-20270102/specialexclude111.md) 的 $(11,7)$、其余混合根集、单首根、非取等、多条分量及一般情形。 |
+
+四份脚本与 49 条局部 Lean 定理的记录匹配。[G7542](./quadratic-edge-20270102/matrixproof111.md) 核验两张具体左逆。没有把坐标环的全部推导形式化。
+
 ## 第一百一十卷 · G7408–G7487
 
 [论文](./mixed-primitives-20270102/book.pdf) 与 [默认重放](./mixed-primitives-20270102/replay.log) 已提交 `40f8f0a9`。没有一般证明或实际反例。

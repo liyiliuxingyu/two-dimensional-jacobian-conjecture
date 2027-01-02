@@ -1,5 +1,24 @@
 # 验证记录 · 2026-12-14
 
+## 第一百一十一卷 · 2027 年 1 月 2 日
+
+Python 3.12.16、SymPy 1.14.0。在仓库根分别运行 [verify.py](./quadratic-edge-20270102/verify.py) 和 [replay111.py](./quadratic-edge-20270102/replay111.py)，均退出零。[逐文件日志](./quadratic-edge-20270102/verify.log)的规范换行 SHA-256 为 `981fcd7998f5e0d282a5192ec3289815f0934392fed24cb0174fa00b42f445ae`。[默认重放](./quadratic-edge-20270102/replay.log)与重新运行的一致。49 条 Lean 定理的依赖均在标准清单内。
+
+| 源码 | 原始记录 | 检查范围 |
+| --- | --- | --- |
+| [edge111.py](./quadratic-edge-20270102/edge111.py) | [edge.log](./quadratic-edge-20270102/edge.log) | 四个缺项、537 行整数表和共轭首式 |
+| [ContactGap.lean](./quadratic-edge-20270102/ContactGap.lean) | [contactgaplean.log](./quadratic-edge-20270102/contactgaplean.log) | 10 条局部命题，接触阶与非零约消 |
+| [quadratic111.py](./quadratic-edge-20270102/quadratic111.py) | [quadratic.log](./quadratic-edge-20270102/quadratic.log) | 二次数域的十列、四列消元与平方关系 |
+| [LayerConflict.lean](./quadratic-edge-20270102/LayerConflict.lean) | [layerconflictlean.log](./quadratic-edge-20270102/layerconflictlean.log) | 13 条局部命题，第二层冲突 |
+| [minor111.py](./quadratic-edge-20270102/minor111.py) | [minor.log](./quadratic-edge-20270102/minor.log) | 独立生成第三张图的子式、整数行列式和余数 |
+| [LiftedMinors.lean](./quadratic-edge-20270102/LiftedMinors.lean) | [liftedminorslean.log](./quadratic-edge-20270102/liftedminorslean.log) | 11 条局部命题，非零提升与模十九左逆 |
+| [TwoCorrections.lean](./quadratic-edge-20270102/TwoCorrections.lean) | [twocorrectionslean.log](./quadratic-edge-20270102/twocorrectionslean.log) | 15 条局部命题，恢复等式与平移 |
+| [jets111.py](./quadratic-edge-20270102/jets111.py) | [jets.log](./quadratic-edge-20270102/jets.log) | 六行公式与直接求导、两种确定余数 |
+
+[整数表](./quadratic-edge-20270102/edgecert.tsv)含四组乘子及目标。[ctexbook](./quadratic-edge-20270102/book.tex) 经三次 XeLaTeX 编译，目录摘要相同，末遍无警告、缺字或溢出。[论文](./quadratic-edge-20270102/book.pdf) 共 86 页，逐页核对全部 160 个分节标号，抽看第 1、52、81、85 页。PDF 的 SHA-256 为 `84d01a529759590b8571c44b53bbb7b52f5ebe1e341a31dcfa8cc19e80b6cede`。
+
+已修复第 109、110 卷的可选递归路径及第 111 卷最初生成的路径。`python -B research/quadratic-edge-20270102/bridge111.py` 解析 104 至 111 卷的前卷路径、卷号和调用选项，核对各自的 `previous.expected`，再逐卷运行默认重放，实际退出零，见[八卷记录](./quadratic-edge-20270102/bridge111.log)。仅查路径与摘要可用 `--check-only`。结合此前归档的 10 至 98 卷和第 104 卷保存的 99 至 103 卷分段记录。没有完成一次从第 10 至 111 卷的原生递归。
+
 ## 第一百一十卷 · 2027 年 1 月 2 日
 
 在仓库根分别运行 [verify.py](./mixed-primitives-20270102/verify.py) 和 [replay110.py](./mixed-primitives-20270102/replay110.py)，均退出零，输出见 [逐文件摘要](./mixed-primitives-20270102/verify.log) 和 [默认重放](./mixed-primitives-20270102/replay.log)。Python 3.12.16 与 SymPy 1.14.0。重放未用 `--previous`，前卷的记录与实际分段范围保留在下方。

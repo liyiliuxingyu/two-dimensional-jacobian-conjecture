@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第一百一十一卷 · 共轭首式与第二次修正
+
+**二维雅可比猜想仍未解决。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 追加 G7488–G7567、[中文论文](research/quadratic-edge-20270102/book.pdf)、[ctexbook 源文件](research/quadratic-edge-20270102/book.tex)和[默认重放记录](research/quadratic-edge-20270102/replay.log)。手写的几何输入仍待独立复核。
+
+- [G7525](research/quadratic-edge-20270102/firstblock111.md) 在两个多项式环中排除一组次数三、二的候选。[G7526](research/quadratic-edge-20270102/specialexclude111.md) 应用到 [G7437](research/mixed-primitives-20270102/mixedresult110.md) 的短边九情形时，还要求 $(u,v)=(3,2)$。四个[整数证书](research/quadratic-edge-20270102/edgecert.tsv)把首式限定为一对共轭值。[G7517](research/quadratic-edge-20270102/consistency111.md) 和 [G7538](research/quadratic-edge-20270102/minors111.md) 在不同坐标中分别给出矛盾。
+- [G7566](research/quadratic-edge-20270102/conditionalgeneral111.md) 给出一高一低、$u=k,v=k-1$ 的六阶必要条件。行列式权为 $6k$。[G7565](research/quadratic-edge-20270102/sixcheck111.md) 对 $k=3$ 的两个归一首式分别得到模十九的九和八。更大 $k$ 尚待联立首式方程。
+- 本卷四份 Python 脚本与 49 条 Lean 局部定理的记录见 [验证](research/VERIFICATION.md)。研究入口见 [现状](research/STATUS.md)、[依赖](research/PROOF_DEPENDENCIES.md) 和 [下一步](research/NEXT_TASK.md)。
+
 ## 第一百一十卷 · 混合根集与三张坐标图
 
 **二维雅可比猜想仍未解决。** [中文论文](research/mixed-primitives-20270102/book.pdf) · [ctexbook](research/mixed-primitives-20270102/book.tex) · [验证](research/VERIFICATION.md) · [续研入口](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)

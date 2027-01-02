@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 接续第一百一十一卷 · 从 G7568 开始
+
+在本项目 G 盘 `work/checkout` 核对 `research/20261229-contracted-lines` 和 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。[论文](./quadratic-edge-20270102/book.pdf)、[默认重放](./quadratic-edge-20270102/replay.log)及[第 104 至 111 卷分段记录](./quadratic-edge-20270102/bridge111.log)在 `d59ce4ce`，随后为九份记录。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，勿访问旧盘或其他项目。
+
+1. 独立检查 [G7525](./quadratic-edge-20270102/firstblock111.md) 的两环消元与 [G7526](./quadratic-edge-20270102/specialexclude111.md) 的几何应用。特别核乘 [G7497](./quadratic-edge-20270102/certificate111.md) 的四个恒等式，分开审查 [G7517](./quadratic-edge-20270102/consistency111.md)、[G7538](./quadratic-edge-20270102/minors111.md) 的两项证据。复查 [G7566](./quadratic-edge-20270102/conditionalgeneral111.md) 的 $p=0$ 条件和 [G7559](./quadratic-edge-20270102/capsecond111.md) 的展开顺序。
+2. 从 [G7567](./quadratic-edge-20270102/valuationnext111.md) 接续。在 $k=4,a_0=0$ 时，研究首一化 $A,D$ 经赋值伸缩后的良约化。若 $C$ 在剩余域为零，先看 $D^4/A^3$，再看首次非零差与有理微分的极阶总和。保留所有 $g_1$。
+3. 将 $g^{4/3}$ 的第十二至十八项和 [G7563](./quadratic-edge-20270102/translatecurve111.md) 的权二十四行列式联立。模 37 取 $g_8=1$ 的初探给出了潜在常数关系，需构造独立核验的乘子证书，并在证明约化合法后才可作特征零排除。
+4. 检查正参数 $(11,7)$ 的权及平移，保留 [G7444](./mixed-primitives-20270102/refinelow110.md) 的一般低重根、非取等、多分量及一般证明路线。按原分支、原 PR 保存中文论文、源码、日志和九份记录。
+
 ## 接续第一百一十卷 · 从 G7488 开始
 
 在本项目 G 盘 `work/checkout` 核对 `research/20261229-contracted-lines` 与 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。第 110 卷 [论文](./mixed-primitives-20270102/book.pdf) 和 [默认重放](./mixed-primitives-20270102/replay.log) 已在 `40f8f0a9`，随后为九份记录。保留 `research/contracted-lines-20261229/PAUSE.md` 的未跟踪状态，勿访问旧盘及其他项目。

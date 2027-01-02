@@ -1,5 +1,13 @@
 # 失败方案与限制
 
+## 第一百一十一卷 · 防止消元越界
+
+- 直接以 $g_1$ 归一会漏掉一次项为零的可能。[G7497](./quadratic-edge-20270102/certificate111.md) 的证书加 $g_5\ne0$ 才在最小参数允许这样做。对一般 $k$ 只用 [G7564](./quadratic-edge-20270102/sixrows111.md) 的齐次性。
+- 首式有两组复解，见 [G7501](./quadratic-edge-20270102/firstroot111.md)。最高边单独不产生矛盾。第一层加法自由度要先消除，且 [G7521](./quadratic-edge-20270102/alternatelead111.md) 的两种规范不能当作同时成立。
+- 不给未知复数参数直接取余。[G7533](./quadratic-edge-20270102/firstdet111.md) 与 [G7538](./quadratic-edge-20270102/minors111.md) 只对已固定的数域系数矩阵取余。[G7567](./quadratic-edge-20270102/valuationnext111.md) 的未知首式仍需良约化与代数闭包上的排除。
+- 第二次修正的齐次解一般不等于 $D$ 的整数幂。[G7557](./quadratic-edge-20270102/nextorders111.md)、[G7558](./quadratic-edge-20270102/homogeneous111.md) 需作形式根截断并控制像的次数。[G7559](./quadratic-edge-20270102/capsecond111.md) 先固定 $q$ 按 $z$ 展开。
+- 第 109、110 卷已提交的可选递归路径和第 111 卷最初生成的可选路径把日期末三位当成卷号，默认重放不读取此路径。已分别恢复正确的前卷目录，模板先替换卷号再插入目录名，[独立检查程序](./quadratic-edge-20270102/bridge111.py) 解析实际调用并重算摘要。
+
 ## 第一百一十卷 · 失败与修正
 
 - 若直接把 [G7377](./root-jets-20270102/totalderivative109.md) 的多根插值移入混合情形，会漏掉 [G7415](./mixed-primitives-20270102/lowbound110.md) 的分数阶修正与极点。[G7420](./mixed-primitives-20270102/polecost110.md) 必须先清分母。[G7443](./mixed-primitives-20270102/exactatlow110.md) 的部分分式法只适用于有整数主因子的特征。

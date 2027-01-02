@@ -1,5 +1,13 @@
 # 研究进展
 
+## 第一百一十一卷 · 从首边到六阶行列式
+
+1. `55f1dec2`，[G7488](./quadratic-edge-20270102/minimal111.md) 至 [G7507](./quadratic-edge-20270102/startlinear111.md)。从三次与二次的首边微分求得四个缺项。四份整数乘子证书排除归一化退化，留下 $\xi^2=-3$ 的一对共轭首式。
+2. `4a9df67a`，[G7508](./quadratic-edge-20270102/twolayers111.md) 至 [G7527](./quadratic-edge-20270102/changecoords111.md)。十列的第一次修正后，第二层迫使代替 $b^2,b$ 的两个值违反平方关系。给出条件性排除。
+3. `8d3fbe72`，[G7528](./quadratic-edge-20270102/ptcoords111.md) 至 [G7547](./quadratic-edge-20270102/nextedge111.md)。更换加法规范，从第三张图的低次系数重新生成十阶和七阶子式，在 Lean 内核检验具体左逆。开始推广第一层。
+4. `e09c53d0`，[G7548](./quadratic-edge-20270102/squarekill111.md) 至 [G7567](./quadratic-edge-20270102/valuationnext111.md)。在 $a_0=0$ 下比较相同二形式的形式平移模型与真实目标，用第二次修正、第三张图整性和根的展开推得六个系数消失。两条算法复算 [G7565](./quadratic-edge-20270102/sixcheck111.md)。
+5. 生成[论文](./quadratic-edge-20270102/book.pdf)，重放 [四组计算与四份形式文件](./quadratic-edge-20270102/verify.log)。核查发现 109 至 111 卷的可选递归路径中日期受数字替换影响，已修正路径并加入[路径和摘要检查](./quadratic-edge-20270102/bridge111.py)。
+
 ## 2027 年 1 月 2 日 · 第一百一十卷
 
 | 提交 | 范围 | 工作 |
