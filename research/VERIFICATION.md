@@ -1,5 +1,22 @@
 # 验证记录 · 2026-12-14
 
+## 第一百一十卷 · 2027 年 1 月 2 日
+
+在仓库根分别运行 [verify.py](./mixed-primitives-20270102/verify.py) 和 [replay110.py](./mixed-primitives-20270102/replay110.py)，均退出零，输出见 [逐文件摘要](./mixed-primitives-20270102/verify.log) 和 [默认重放](./mixed-primitives-20270102/replay.log)。Python 3.12.16 与 SymPy 1.14.0。重放未用 `--previous`，前卷的记录与实际分段范围保留在下方。
+
+| 源码 | 原始输出 | 范围 |
+| --- | --- | --- |
+| [MixedPrimitives.lean](./mixed-primitives-20270102/MixedPrimitives.lean) | [mixedprimitiveslean.log](./mixed-primitives-20270102/mixedprimitiveslean.log) | 11 条局部定理，含多项式截面 |
+| [mixed110.py](./mixed-primitives-20270102/mixed110.py) | [mixed.log](./mixed-primitives-20270102/mixed.log) | 符号导数与有限阶数样本 |
+| [quartic110.py](./mixed-primitives-20270102/quartic110.py) | [quartic.log](./mixed-primitives-20270102/quartic.log) | 逐项整数证书、重建矩阵与有理 Gröbner 基 |
+| [ResidueOrders.lean](./mixed-primitives-20270102/ResidueOrders.lean) | [residueorderslean.log](./mixed-primitives-20270102/residueorderslean.log) | 12 条局部定理，含任意有限指标的留数不等式 |
+| [ReciprocalChart.lean](./mixed-primitives-20270102/ReciprocalChart.lean) | [reciprocalchartlean.log](./mixed-primitives-20270102/reciprocalchartlean.log) | 16 条局部定理，含反演阶与次数上界 |
+| [reverse110.py](./mixed-primitives-20270102/reverse110.py) | [reverse.log](./mixed-primitives-20270102/reverse.log) | 112 组精确反演与 141708 列权上界 |
+| [ThirdChart.lean](./mixed-primitives-20270102/ThirdChart.lean) | [thirdchartlean.log](./mixed-primitives-20270102/thirdchartlean.log) | 15 条局部定理，含逆式、行列式与反序公式 |
+| [third110.py](./mixed-primitives-20270102/third110.py) | [third.log](./mixed-primitives-20270102/third.log) | 极部消去与 213417 列的次数复查 |
+
+[权三十二表](./mixed-primitives-20270102/certificate32.tsv) 与 [权三十四表](./mixed-primitives-20270102/certificate34.tsv) 分别有 337、390 行非零乘子，运行 `python -B research/mixed-primitives-20270102/quartic110.py --multiply` 可直接核乘。54 条 Lean 定理的依赖均在标准清单内。[ctexbook](./mixed-primitives-20270102/book.tex) 经三遍 XeLaTeX 目录一致，最终日志无警告、缺字或溢出。[论文](./mixed-primitives-20270102/book.pdf) 共 86 页，160 个分节标号逐页匹配，抽看第 1、27、45、71、85 页。PDF 的 SHA-256 为 `67bdc64b2bb476e645a26743037eb2665d172ff47463aa684ff1b3187c53554e`。手写归约没有全部形式化。
+
 ## 第一百零九卷 · 2027 年 1 月 2 日
 
 在仓库根运行 [verify.py](./root-jets-20270102/verify.py) 及 [replay109.py](./root-jets-20270102/replay109.py) 默认重放，均退出零。Python 3.12.16，SymPy 1.14.0，四份实际输出和四份 Lean 定理记录逐项匹配。本次未递归重放第十卷以来的全部历史。

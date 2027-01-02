@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第一百一十卷 · 混合根集与三张坐标图
+
+**二维雅可比猜想仍未解决。** [中文论文](research/mixed-primitives-20270102/book.pdf) · [ctexbook](research/mixed-primitives-20270102/book.tex) · [验证](research/VERIFICATION.md) · [续研入口](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+[G7437](research/mixed-primitives-20270102/mixedresult110.md) 在 [G7408](research/mixed-primitives-20270102/mixedinput110.md) 的普通矩形有多个不同纵首根、每个高重根均在模数三取等的条件下，将短边九的可能性压到一高一低。四高一低由 [G7434](research/mixed-primitives-20270102/degreeeight110.md) 和 [G7435](research/mixed-primitives-20270102/extraquartic110.md) 的整数恒等式排除。[G7443](research/mixed-primitives-20270102/exactatlow110.md) 另用各低重末组的有限留数，得到所有正整数特征的正则性。
+
+对一高一低及 $B=3k$，[G7455](research/mixed-primitives-20270102/lowchart110.md)、[G7472](research/mixed-primitives-20270102/targetpoly110.md) 把两个目标写入三张多项式坐标图。新参数的次数固定为 $3k-1,3k-4$。[G7484](research/mixed-primitives-20270102/singularchart110.md) 给出反向换元的显式基，最小参数下两个空间为十九维和十维。[G7473](research/mixed-primitives-20270102/thirdjac110.md) 的非线性方程仍未解决。几何推导仍需独立复核。
+
 ## 第一百零九卷 · 相邻原函数与多根插值
 
 **二维雅可比猜想仍未解决。** [中文论文](research/root-jets-20270102/book.pdf) · [ctexbook](research/root-jets-20270102/book.tex) · [验证](research/VERIFICATION.md) · [续研起点](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)

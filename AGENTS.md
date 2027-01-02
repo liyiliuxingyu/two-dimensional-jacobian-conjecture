@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第一百一十卷后的研究入口
+
+按最新指示在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。核对本地与远端版本、未提交改动和 [下一步](research/NEXT_TASK.md)。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，不重置、不清理、不合并，不访问旧盘及其他项目。
+
+- 从 [G7408](research/mixed-primitives-20270102/mixedinput110.md) 的假设读 [G7437](research/mixed-primitives-20270102/mixedresult110.md)。只有在至少两个不同纵首根、全部高重根满足指定局部等号且 $B=9$ 时，本卷才把可能性压到一高一低。保留 [G7404](research/root-jets-20270102/costbound109.md) 及本卷的共同几何前提。
+- 从 [G7487](research/mixed-primitives-20270102/conjectureexit110.md) 接着检查三张图。对每个候选式先验 [G7473](research/mixed-primitives-20270102/thirdjac110.md) 的完整行列式，再用 [G7478](research/mixed-primitives-20270102/cubicroots110.md)、[G7481](research/mixed-primitives-20270102/recoverx110.md) 和 [G7482](research/mixed-primitives-20270102/smallweight110.md) 检查能否回到原平面。未经实际复核的符号解不能当作反例。
+- 保留原始计算表、Lean 源码及依赖、默认重放与中文论文。分开记录局部形式定理、完整整数恒等式、样本验证与待复核的几何推理。继续研究混合根集、多分量和一般证明，维护九份记录。
+
 ## 第一百零九卷后的核查顺序
 
 保持在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，先核对本地和远端提交、未提交内容及 [下一轮起点](research/NEXT_TASK.md)。保留早先的 `research/contracted-lines-20261229/PAUSE.md`，不擅自合并、不重置或清理、不访问旧盘和其他项目。

@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 接续第一百一十卷 · 从 G7488 开始
+
+在本项目 G 盘 `work/checkout` 核对 `research/20261229-contracted-lines` 与 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。第 110 卷 [论文](./mixed-primitives-20270102/book.pdf) 和 [默认重放](./mixed-primitives-20270102/replay.log) 已在 `40f8f0a9`，随后为九份记录。保留 `research/contracted-lines-20261229/PAUSE.md` 的未跟踪状态，勿访问旧盘及其他项目。
+
+1. 按 [G7486](./mixed-primitives-20270102/thirdaudit110.md) 独立复查 [G7453](./mixed-primitives-20270102/reversecenter110.md) 的反演自由项、[G7469](./mixed-primitives-20270102/cubicpoly110.md) 的两阶消极、[G7473](./mixed-primitives-20270102/thirdjac110.md) 的行列式、[G7482](./mixed-primitives-20270102/smallweight110.md) 的反向构造。只有全部坐标环和原行列式通过检验的实际解才可进入反例复核。
+2. 从 [G7487](./mixed-primitives-20270102/conjectureexit110.md) 开始取 $k=3,a_0=0,c=1$，保留 $d b_2\ne0$ 与 $B_*=0$ 的可能。先用 [G7475](./mixed-primitives-20270102/thirdedge110.md) 将首边反序为常数项一的八次、五次式，从 [G7465](./mixed-primitives-20270102/tilting110.md) 的微分恒等式检查八次式的 $2/3$ 次幂，或直接展开五次式的 $3/2$ 次幂。必须排除最高系数为零的退化解。
+3. 以 [G7484](./mixed-primitives-20270102/singularchart110.md) 的基代入 [G7473](./mixed-primitives-20270102/thirdjac110.md)，从高次逐层解线性方程，保留所有自由参数。独立检查 [G7462](./mixed-primitives-20270102/diskcheck110.md) 的三个缺点和 [G7485](./mixed-primitives-20270102/doubleproof110.md) 的两个维数。另查 $a_0>0$ 同时首一时是否有统一矛盾。
+4. 继续 [G7444](./mixed-primitives-20270102/refinelow110.md) 的低重根极点、[G7294](./local-quotients-20270102/sumdrops108.md) 的非取等、多分量及一般方法。保留全部失败记录、中文 ctexbook、可复算代码及验证日志，更新九份记录并沿用原分支和 PR。
+
 ## 接续第一百零九卷 · 从 G7408 开始
 
 核对本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 和 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。第 109 卷 [论文](./root-jets-20270102/book.pdf)、[默认重放](./root-jets-20270102/replay.log) 已在 `de331983`，随后为九份记录。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，不改其他项目、旧盘和只读归档。

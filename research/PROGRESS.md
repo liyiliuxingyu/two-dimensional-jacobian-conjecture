@@ -1,5 +1,17 @@
 # 研究进展
 
+## 2027 年 1 月 2 日 · 第一百一十卷
+
+| 提交 | 范围 | 工作 |
+| --- | --- | --- |
+| `780f2445` | [G7408](./mixed-primitives-20270102/mixedinput110.md)–[G7427](./mixed-primitives-20270102/scalarlog110.md) | 保留低重因子的反演、四个原函数和两种短边九配置 |
+| `c7bbc507` | [G7428](./mixed-primitives-20270102/fourhigh110.md)–[G7447](./mixed-primitives-20270102/comparisons110.md) | 两张整数表、低重组留数、任意正整数特征的正则性 |
+| `0d557321` | [G7448](./mixed-primitives-20270102/singlechart110.md)–[G7467](./mixed-primitives-20270102/jaclinear110.md) | 两张图的有理变换、反演首个自由项、第二条曲线与一元首式 |
+| `00df62d6` | [G7468](./mixed-primitives-20270102/approachq110.md)–[G7487](./mixed-primitives-20270102/conjectureexit110.md) | 三次换元、常数行列式回代、线性基和维数 |
+| `40f8f0a9` | [论文](./mixed-primitives-20270102/book.pdf) 与 [重放](./mixed-primitives-20270102/replay.log) | 86 页，160 个分节标号，四份脚本与 54 条 Lean 局部定理 |
+
+[G7407](./root-jets-20270102/finale109.md) 提出的四高一低问题在指定假设下已有排除证书。[G7306](./local-quotients-20270102/lowthree108.md) 的一高一低现有具体的低次方程，尚未证其无解或有解。
+
 ## 2027 年 1 月 2 日 · 第一百零九卷
 
 | 提交 | 范围 | 已完成内容 |

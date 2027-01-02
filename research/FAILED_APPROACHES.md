@@ -1,5 +1,12 @@
 # 失败方案与限制
 
+## 第一百一十卷 · 失败与修正
+
+- 若直接把 [G7377](./root-jets-20270102/totalderivative109.md) 的多根插值移入混合情形，会漏掉 [G7415](./mixed-primitives-20270102/lowbound110.md) 的分数阶修正与极点。[G7420](./mixed-primitives-20270102/polecost110.md) 必须先清分母。[G7443](./mixed-primitives-20270102/exactatlow110.md) 的部分分式法只适用于有整数主因子的特征。
+- [G7421](./mixed-primitives-20270102/cubicspecial110.md) 中一次 $h$ 允许非零常数 Wronskian，故不能用多根截面的矛盾排除 [G7425](./mixed-primitives-20270102/atone110.md)。[G7428](./mixed-primitives-20270102/fourhigh110.md) 中平移已固定低重根，再删去四次式三次项会漏解。
+- [G7462](./mixed-primitives-20270102/diskcheck110.md) 的二次图像缺三点，不能直接使用整条直线的单射条件。[G7470](./mixed-primitives-20270102/qratio110.md) 的函数域相等也不能推出全部目标在 $P,Q_*$ 中为多项式。
+- [G7481](./mixed-primitives-20270102/recoverx110.md) 给 $H=z$ 通过第一组整性、未通过第二组的明确例子。[G7483](./mixed-primitives-20270102/straightzero110.md) 的 $J_*^k W$ 扣去它在 $X=0$ 的极部后仍有 $X/s$ 项，表明放宽次数后只验 $X=0$ 不能控制全部负次系数。[G7476](./mixed-primitives-20270102/mixedleading110.md) 的两种最高权行列式实为同一个条件。
+
 ## 第一百零九卷 · 失败方案与修正
 
 - [G7339](./root-jets-20270102/fullcount109.md) 的精度计数只保证到 $3v$。直接把终点改成较大目标的 $3u$ 会在一些参数上失败。旋转保持中心时仍要核对 [G7335](./root-jets-20270102/firsttwo109.md) 的原线均值和目标所有系数。

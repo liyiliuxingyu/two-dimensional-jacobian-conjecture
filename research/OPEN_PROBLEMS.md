@@ -1,5 +1,12 @@
 # 未决问题
 
+## 第一百一十卷后的问题
+
+1. [G7487](./mixed-primitives-20270102/conjectureexit110.md) 的最小参数 $k=3,a_0=0$。从 [G7465](./mixed-primitives-20270102/tilting110.md) 的一元首式与 [G7475](./mixed-primitives-20270102/thirdedge110.md) 的反序首式开始。要求首尾都非零。把 [G7484](./mixed-primitives-20270102/singularchart110.md) 的基代入 [G7473](./mixed-primitives-20270102/thirdjac110.md) 的全部系数，查第一个可能不相容的层。
+2. 对 $a_0>0$，[G7472](./mixed-primitives-20270102/targetpoly110.md) 给两个目标关于 $P$ 同时首一。[G7474](./mixed-primitives-20270102/ddegree110.md) 又固定了 $t_0$ 的次数。是否可以用两种展开和同一个非零行列式作统一排除。
+3. [G7444](./mixed-primitives-20270102/refinelow110.md) 仍允许 $e_a\ge2$ 的较大局部损失。用 [G7445](./mixed-primitives-20270102/powerloss110.md)、[G7446](./mixed-primitives-20270102/boundedmix110.md) 的高阶留数与原线截断继续检查。[G7443](./mixed-primitives-20270102/exactatlow110.md) 尚不能直接推广到非平凡特征。
+4. 在未取等、多条匹配分量及高次数伴随的情形继续审查 [G7294](./local-quotients-20270102/sumdrops108.md) 的下降式、[G7246](./balanced-disks-20270101/gluingclass107.md) 的粘合与 [G257](./rulings-20261219/four18.md) 的短边四。一般性证明不能附加一高一低这类根数条件。
+
 ## 第一百零九卷后的问题
 
 1. [G7407](./root-jets-20270102/finale109.md) 的混合根集。把 $N=\prod(x-a)^{j_a}$ 放回 [G7330](./root-jets-20270102/inversechange109.md) 的固定目标微分，核对第 $0,k,k+1$ 项是否还有低次原像。低重根上的负幂不能直接略去。先处理 $k=3$ 的首幂、二次幂和极阶和相邻原像。

@@ -1,5 +1,13 @@
 # 续研记录
 
+## 第一百一十卷 · G7408–G7487
+
+[论文](./mixed-primitives-20270102/book.pdf) 与 [默认重放](./mixed-primitives-20270102/replay.log) 已提交 `40f8f0a9`。没有一般证明或实际反例。
+
+- **条件性结论**　[G7422](./mixed-primitives-20270102/singlelow110.md) 至 [G7424](./mixed-primitives-20270102/lowequality110.md) 在 $B=9$ 的混合等号情形把低重根固定为一个。[G7434](./mixed-primitives-20270102/degreeeight110.md)、[G7435](./mixed-primitives-20270102/extraquartic110.md) 排除四高一低。加上 [G7404](./root-jets-20270102/costbound109.md) 的无低重情形，[G7437](./mixed-primitives-20270102/mixedresult110.md) 仅余一高一低，尚未排除。
+- **一般混合估计**　[G7442](./mixed-primitives-20270102/residueineq110.md)、[G7443](./mixed-primitives-20270102/exactatlow110.md) 得到 $D\ge-1$。[G7444](./mixed-primitives-20270102/refinelow110.md) 改进平方误差的极点计数。[G7446](./mixed-primitives-20270102/boundedmix110.md)、[G7447](./mixed-primitives-20270102/comparisons110.md) 构造在低重组有界且在每一正组有简单极的原平面多项式。
+- **一高一低**　[G7448](./mixed-primitives-20270102/singlechart110.md)、[G7455](./mixed-primitives-20270102/lowchart110.md)、[G7471](./mixed-primitives-20270102/inverseratio110.md) 的三张图与 [G7473](./mixed-primitives-20270102/thirdjac110.md) 的行列式给出固定 $k,a_0$ 的系数方程。[G7482](./mixed-primitives-20270102/smallweight110.md) 说明什么样的实际解可以独立验证。[G7485](./mixed-primitives-20270102/doubleproof110.md) 的维数尚未加入非线性条件。
+
 ## 第一百零九卷 · G7328–G7407
 
 本卷已核验的论文和默认重放提交为 `de331983`，见 [PDF](./root-jets-20270102/book.pdf)、[本卷日志](./root-jets-20270102/verify.log) 及 [重放](./root-jets-20270102/replay.log)。未获得一般性证明或真实反例。
