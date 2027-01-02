@@ -1,0 +1,7 @@
+adjacent values from two expansions 63
+primitive shift, integer kernel, Wronskian derivative, square difference
+bounded primitive samples 72
+boundary for D>=2 in tested range: k=3 and D=2
+square-only boundary example x**4 + 1 interpolation degree 3
+square-only boundary example x**6 - x**4 + 2*x**3 - x**2 + 1 interpolation degree 5
+PASS - local identities, finite examples and a sharp degree test
