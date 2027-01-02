@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第一百一十三卷后的研究入口
+
+在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`。先核对本地与远端头及 [下一步](research/NEXT_TASK.md)。不重置、不清理、不合并，不访问旧盘或其他项目。
+
+- 审查 [G7697](research/six-layers-20270102/impossible113.md) 时从 [G7667](research/six-layers-20270102/nextlow113.md) 的代数输入逐条开始。[G7700](research/six-layers-20270102/geometryresult113.md) 依赖 [G7408](research/mixed-primitives-20270102/mixedinput110.md)、[G7437](research/mixed-primitives-20270102/mixedresult110.md) 的几何假设，短边九并未全部排除。数表、两条坐标计算及局部形式证明的接口见 [G7711](research/six-layers-20270102/listcheck113.md)。
+- 一般正参数从 [G7712](research/six-layers-20270102/generaljac113.md)、[G7719](research/six-layers-20270102/kernelbasis113.md)、[G7722](research/six-layers-20270102/omitfirst113.md) 开始。首式用 [G7628](research/edge-reduction-20270102/compressed112.md) 的次数与 [G7637](research/edge-reduction-20270102/modulochoose112.md) 的子集和条件。系数矩阵可以在整系数环中提升，真实自由量未必整。禁止把一个剩余域点、数值猜测或缺失的证明步骤当作全体结论。
+- 本卷默认重放入口为 `python -B research/six-layers-20270102/replay113.py`。分段历史范围见 [验证](research/VERIFICATION.md)。每轮继续保存推导、精确源码、日志、中文论文和九份记录，在原独立分支及 PR 交付。
+
 ## 第一百一十二卷后的研究入口
 
 在本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 接续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，先核对本地提交、远端与 [下一步](research/NEXT_TASK.md)。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，不重置、不清理、不合并，不访问旧盘和其他项目。

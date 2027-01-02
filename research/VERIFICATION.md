@@ -1,5 +1,25 @@
 # 验证记录 · 2026-12-14
 
+## 第一百一十三卷 · 2027 年 1 月 2 日
+
+从仓库根运行 [verify.py](./six-layers-20270102/verify.py) 和 [replay113.py](./six-layers-20270102/replay113.py) 均退出零。Python 3.12.16、SymPy 1.14.0。[核验记录](./six-layers-20270102/verify.log)按 LF 的 SHA-256 为 `599271cfb28d62a11767f877ffe840e8dd110304264e69507264ad6881527547`。[默认重放](./six-layers-20270102/replay.log)按 LF 为 `10a1b85383395615e5641c9d7523d96995f0c913eaf2261121e71c50196a9145`。前卷为 `edge-reduction-20270102`。未再次执行 `--previous`，历史分段范围沿用下方记录。
+
+| 源码 | 日志 | 核验内容 |
+| --- | --- | --- |
+| [fiber113.py](./six-layers-20270102/fiber113.py) | [fiber.log](./six-layers-20270102/fiber.log) | 间隙的逐权矩阵、五条 Frobenius 轨道与首式微分式 |
+| [layers113.py](./six-layers-20270102/layers113.py) | [layers.log](./six-layers-20270102/layers.log) | 固定层、权六矩阵、单位和代回 |
+| [FiberTable.lean](./six-layers-20270102/FiberTable.lean) | [fibertablelean.log](./six-layers-20270102/fibertablelean.log) | 17 条，卷积与十个具体非零等式的内核检查 |
+| [direct113.py](./six-layers-20270102/direct113.py) | [direct.log](./six-layers-20270102/direct.log) | 逆向坐标、插值及全部行列式的另一算法 |
+| [interface113.py](./six-layers-20270102/interface113.py) | [interface.log](./six-layers-20270102/interface.log) | 693 个取值、修正后的 49 项及 11 个列表定义 |
+| [ChartWeights.lean](./six-layers-20270102/ChartWeights.lean) | [chartweightslean.log](./six-layers-20270102/chartweightslean.log) | 17 条，移位、雅可比系数和列号支撑 |
+| [LiftSystems.lean](./six-layers-20270102/LiftSystems.lean) | [liftsystemslean.log](./six-layers-20270102/liftsystemslean.log) | 12 条，局部环矩阵的提升、专门化、零核和矛盾 |
+| [LayerKernel.lean](./six-layers-20270102/LayerKernel.lean) | [layerkernellean.log](./six-layers-20270102/layerkernellean.log) | 13 条，辅助多项式双向公式和整数指数 |
+| [kernel113.py](./six-layers-20270102/kernel113.py) | [kernel.log](./six-layers-20270102/kernel.log) | 六层解析核、首项截断公式及余维一行关系 |
+
+[一元证书表](./six-layers-20270102/points99.tsv)的规范换行 SHA-256 为 `524ed0e63796ecc4e5f5047f925c9e993864aebb8efc136d53a0c0d58014e000`。[生成程序](./six-layers-20270102/find99.py)用 python-flint 搜索，常规核验无需重做搜索。Lean 公理依赖限于标准清单。核内证明和 Python 核对的分工见 [G7711](./six-layers-20270102/listcheck113.md)，没有把数表的来源或整个几何论证声称为已形式化。
+
+[中文 ctexbook](./six-layers-20270102/book.tex) 连续三次 XeLaTeX 目录摘要相同，末次未见警告、缺字或溢出。[论文](./six-layers-20270102/book.pdf)共 86 页，逐页核对 160 个分节编号，抽看第 1、51、78、85 页。PDF SHA-256 为 `389a42c6b6e9cd0322dcfb77e376438ac119ae009d3cdf5aaaabc7d6db35516c`。
+
 ## 第一百一十二卷 · 2027 年 1 月 2 日
 
 在仓库根执行 [verify.py](./edge-reduction-20270102/verify.py) 和 [replay112.py](./edge-reduction-20270102/replay112.py) 均退出零。Python 3.12.16 与 SymPy 1.14.0。[逐文件记录](./edge-reduction-20270102/verify.log) 规范换行摘要为 `1ec659be4a7ee3a3fffe6ba23fc6416b5a01975d1f06afc7c1bf6d4c1ce634a4`。[本卷默认重放](./edge-reduction-20270102/replay.log) 再次匹配。前卷引用已核对为 `quadratic-edge-20270102`，没有使用 `--previous`。较早的实际分段范围沿用下方记录。

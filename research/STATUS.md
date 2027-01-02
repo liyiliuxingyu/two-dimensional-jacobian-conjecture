@@ -1,5 +1,18 @@
 # 续研记录
 
+## 第一百一十三卷 · 2027 年 1 月 2 日
+
+[PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 已至 [G7727](./six-layers-20270102/generalnext113.md)。二维雅可比猜想未解决。
+
+| 类型 | 结论与边界 |
+| --- | --- |
+| 有限域恒等式 | [G7659](./six-layers-20270102/allclasses113.md) 的一次归一商环为 $\mathbb F_{29}[T]/(H)$，无重根且维数 99。[G7688](./six-layers-20270102/unitalgebra113.md)、[G7694](./six-layers-20270102/normdet113.md) 的七个行列式全部可逆。 |
+| 由证书支持的代数排除 | [G7697](./six-layers-20270102/impossible113.md) 排除 [G7667](./six-layers-20270102/nextlow113.md) 的输入。自由量在复数域取值，未对所有未知量作整性假设。 |
+| 有条件的几何排除 | [G7700](./six-layers-20270102/geometryresult113.md) 与 [G7526](./quadratic-edge-20270102/specialexclude111.md) 在 [G7408](./mixed-primitives-20270102/mixedinput110.md) 的几何限定及短边九下推出 $a_0\ge2$。仍需独立复核早先的无穷远归约。 |
+| 一般线性结论 | [G7719](./six-layers-20270102/kernelbasis113.md)、[G7722](./six-layers-20270102/omitfirst113.md) 在 [G7712](./six-layers-20270102/generaljac113.md) 的域和 $1\le i<v$ 范围给出齐次核与余维一关系。图的整性并非线性算子方程的自动推论。 |
+| 已核对 | 五份精确脚本、59 条局部 Lean 定理和 [86 页论文](./six-layers-20270102/book.pdf)。坐标输入与程序生成矩阵的对应仍含手写证明。 |
+| 待做 | [G7727](./six-layers-20270102/generalnext113.md) 的一般非齐次条件、$(19,12)$ 的层间约束和 [G7444](./mixed-primitives-20270102/refinelow110.md) 的其他混合根等一般分支。 |
+
 ## 第一百一十二卷 · 2027 年 1 月 2 日
 
 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 已至 [G7647](./edge-reduction-20270102/nextscope112.md)。二维雅可比猜想未解决。

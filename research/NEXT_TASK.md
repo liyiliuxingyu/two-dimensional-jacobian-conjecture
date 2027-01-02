@@ -1,5 +1,14 @@
 # 下一轮起点
 
+## 接续第一百一十三卷 · 从 G7728 开始
+
+本项目 G 盘 `work/checkout` 核对 `research/20261229-contracted-lines` 与 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。[论文](./six-layers-20270102/book.pdf)和[默认重放](./six-layers-20270102/replay.log)在 `fb46d139`，随后更新九份记录。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，不操作旧盘或其他项目。
+
+1. 审查 [G7697](./six-layers-20270102/impossible113.md) 从 [G7667](./six-layers-20270102/nextlow113.md) 出发的几何输入、旧列和矩阵提升。用 [G7709](./six-layers-20270102/exactcorrection113.md) 检查第五行修正，核对 [G7719](./six-layers-20270102/kernelbasis113.md)、[G7722](./six-layers-20270102/omitfirst113.md) 的次数、原点阶及特征界。
+2. 证明或反驳 [G7722](./six-layers-20270102/omitfirst113.md) 的非齐次条件对每层旧项是否自动成立。取 $L=u+v-i$，在无穷远对 $F^{-L/u}dF\wedge dG$ 取 $w^{-1}p^{-1}$ 系数。留意 $i=v$、正特征和第一图原点的例外。由 [G7714](./six-layers-20270102/recovered113.md) 的含 $J$ 公式逐项反解，避免依赖逐首式换主元。
+3. 按 [G7726](./six-layers-20270102/futurelayers113.md) 推进 $(k,a_0,u,v,n)=(3,2,19,12,7)$。素数 31 初算可用，两组权相同。先复核子集和、一次归一与全覆盖。预计有 3 条一次、6 条二次和 21 条四次轨道。再生成两目标的越界条件，逐权消去，检查每一处分母。
+4. [G7444](./mixed-primitives-20270102/refinelow110.md) 等其他分支、非取等、多分量和不借助固定三图的一般路线保持开放。结论仍须区分形式引理、有限计算、条件排除和一般定理。
+
 ## 接续第一百一十二卷 · 从 G7648 开始
 
 在本项目 G 盘 `work/checkout` 核对 `research/20261229-contracted-lines` 与 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。第 112 卷[论文](./edge-reduction-20270102/book.pdf)和[默认重放](./edge-reduction-20270102/replay.log)在 `d2d26d2e`，随后为九份记录。保留未跟踪的 `research/contracted-lines-20261229/PAUSE.md`，不访问其他项目和旧盘。

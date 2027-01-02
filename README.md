@@ -1,5 +1,13 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第一百一十三卷 · 三图六层与雅可比线性化
+
+**二维雅可比猜想仍未解决。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 新增 G7648–G7727、[中文论文](research/six-layers-20270102/book.pdf)、[ctexbook 源文件](research/six-layers-20270102/book.tex)和[默认重放记录](research/six-layers-20270102/replay.log)。
+
+- 在 [G7408](research/mixed-primitives-20270102/mixedinput110.md) 的多个纵首根、模数三且局部取等的普通矩形假设下，[G7700](research/six-layers-20270102/geometryresult113.md) 排除短边九的 $(u,v)=(11,7)$。连同 [G7526](research/quadratic-edge-20270102/specialexclude111.md)，尚存的整数参数为 $a_0\ge2$。第一组为 $(19,12)$。
+- [G7659](research/six-layers-20270102/allclasses113.md) 将归一首式写为一张[九十九点表](research/six-layers-20270102/points99.tsv)。[G7697](research/six-layers-20270102/impossible113.md) 的三图不相容命题只需六层方程。[G7709](research/six-layers-20270102/exactcorrection113.md) 给两种精确复算之间的一次行变换。
+- [G7719](research/six-layers-20270102/kernelbasis113.md) 对任意正参数的低层求出雅可比线性算子的核，[G7722](research/six-layers-20270102/omitfirst113.md) 给出单一可解条件及可统一删除的行。高次非线性限制与一般几何情形仍待继续。
+
 ## 第一百一十二卷 · 首边的良约化与根配置
 
 **二维雅可比猜想仍未解决。** [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 新增 G7568–G7647、[中文论文](research/edge-reduction-20270102/book.pdf)、[ctexbook 源文件](research/edge-reduction-20270102/book.tex)与[重放记录](research/edge-reduction-20270102/replay.log)。
