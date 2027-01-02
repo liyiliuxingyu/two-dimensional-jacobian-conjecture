@@ -1,0 +1,3 @@
+edge-reduction-20270102 previous.expected dbe9ffb182a8b15f1a612eb19b13e5a63076b1893db3e8045538b88cc8745b71
+edge-reduction-20270102 verify.log 1ec659be4a7ee3a3fffe6ba23fc6416b5a01975d1f06afc7c1bf6d4c1ce634a4
+Exact transcript checks passed.
