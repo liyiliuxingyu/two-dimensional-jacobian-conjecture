@@ -1,0 +1,13 @@
+three rows and two tangent decompositions verified
+pole at theta=0 and order-two example verified
+order, repetition, M, L, jacobian coefficient 2 2 4 6 -3/4
+order, repetition, M, L, jacobian coefficient 3 3 6 15 -15/16
+order, repetition, M, L, jacobian coefficient 4 4 8 28 -35/32
+order, repetition, M, L, jacobian coefficient 5 5 10 45 -315/256
+order, repetition, M, L, jacobian coefficient 6 6 12 66 -693/512
+order, repetition, M, L, jacobian coefficient 7 7 14 91 -3003/2048
+order, repetition, M, L, jacobian coefficient 8 8 16 120 -6435/4096
+order, repetition, M, L, jacobian coefficient 9 9 18 153 -109395/65536
+order, repetition, M, L, jacobian coefficient 10 10 20 190 -230945/131072
+models 1142 rows 31564 separate expanded Jacobians 39
+PASS - exact algebraic checks only, not polynomial Keller examples
