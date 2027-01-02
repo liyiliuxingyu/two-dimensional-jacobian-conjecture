@@ -1,5 +1,13 @@
 # 下一轮起点
 
+## 接续第一百零七卷 · 从 G7248 开始
+
+核对本项目 G 盘 `work/checkout` 的 `research/20261229-contracted-lines` 与 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。第 107 卷 [论文](./balanced-disks-20270101/book.pdf) 及 [复算](./balanced-disks-20270101/replay.log) 提交 `dddd2937`，随后为九份索引。保留原有未跟踪 `research/contracted-lines-20261229/PAUSE.md` 和全部历史，不改旧盘、其他项目或归档。
+
+1. 独立核对 [G7194](./balanced-disks-20270101/formalpower107.md) 至 [G7197](./balanced-disks-20270101/nopure107.md) 的逐次余式和 [G7238](./balanced-disks-20270101/localcanonical107.md) 至 [G7240](./balanced-disks-20270101/regional107.md) 的逐底值交数。可尝试直接用末组平衡式重证单个 $L_c$ 的下界，并检查同一首幂不同系数是否混计。
+2. 以 [G7228](./balanced-disks-20270101/firstcluster107.md)、[G7229](./balanced-disks-20270101/heavier107.md)、[G7241](./balanced-disks-20270101/threequotient107.md) 为起点。固定高重根，取 $g'=g_0b_c$，暂令 $B/g'=4$。严格质量限制迫使原线一单位，含正组的首项同类有二或三单位。逐一分析剩余中心、共轭长度、末端尺度、$L_c/b_c$ 和 [G7042](./paired-branches-20270101/positiveperiod105.md) 的分母。将可证下界代回 [G7240](./balanced-disks-20270101/regional107.md)。保留更高质量与分歧差为正的分支。
+3. [G7246](./balanced-disks-20270101/gluingclass107.md) 的粘合类可能给全局存在性障碍。对 $\delta=1$ 的 $N<s$ 短轨道和 $Z>1$ 数值先检验哪些低项能够移动这条类。继续单值群、多条匹配与高次伴随，不得把局部算术、有限树或小纵次排除当成一般解答。
+
 ## 接续第一百零六卷 · 从 G7168 开始
 
 在本项目 G 盘 `work/checkout` 核对 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57) 和 `research/20261229-contracted-lines` 的提交头。第 106 卷论文与复算提交 `69bc9fe7`，随后为索引提交。保留原有未跟踪 `research/contracted-lines-20261229/PAUSE.md`，不触碰旧盘和其他项目。

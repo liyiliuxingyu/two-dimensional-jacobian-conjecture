@@ -1,5 +1,13 @@
 # 失败方案与限制
 
+## 第一百零七卷 · 已排除的推断
+
+- **同距离不保证同解空间**　[G7186](./balanced-disks-20270101/twomodels107.md) 给出距离、尺度和 $\delta$ 完全相同的两族形式圆盘，次项改变后可从多项式代数变为只有常数。该样本没有对应的 Keller 对。[G7185](./balanced-disks-20270101/defects107.md) 的第一层线性方程不能只看指标。
+- **极阶与线丛**　极除子的公共因子不直接给函数开根。[G7179](./balanced-disks-20270101/poleorders107.md) 须检查全部极曲线，[G7181](./balanced-disks-20270101/thick107.md) 要保留幂零理想，[G7244](./balanced-disks-20270101/nozeros107.md) 要对允许共用分量的有效分拆证明正交数。
+- **消去高次幂**　改中心后只删去低次单项式会遗漏高次项在非零根上的值和导数。[G7194](./balanced-disks-20270101/formalpower107.md)、[G7195](./balanced-disks-20270101/killremainders107.md) 逐层对完整多项式取余。[G7199](./balanced-disks-20270101/multiplylow107.md) 需要至少一个本组一次低项，不能照搬到 $N<s$。
+- **重复计算回路**　[G7219](./balanced-disks-20270101/directional107.md) 的各顶点收缩可能保留同一条回路，不可全部相加。[G7240](./balanced-disks-20270101/regional107.md) 在同一水平顶点的互异方向内分开计数。[G7230](./balanced-disks-20270101/thirdshare107.md) 的低重根结论作用于方向公因数，不必有原线质量小于一半。
+- **范围**　[G7203](./balanced-disks-20270101/exactsplit107.md) 的精确亏格并不保证第一层一定有元素。[G7237](./balanced-disks-20270101/smalllast107.md) 不排除 $B_0=3$ 且 $\delta\ge2$。[G7241](./balanced-disks-20270101/threequotient107.md) 的局部公因数不必同时整除其他底值的质量。
+
 ## 第一百零六卷 · 已剔除的错误推断
 
 - **辅助坐标**　[G7095](./graded-sections-20270101/parameterplane106.md) 给双有理性。若 $D>1$，另一个单极函数直接显示坐标环还可能欠缺多项式。[G7101](./graded-sections-20270101/crossinterpolation106.md) 的商在零组上可有恒零剩余，须用 [G7105](./graded-sections-20270101/smallaxis106.md) 限制例外数。

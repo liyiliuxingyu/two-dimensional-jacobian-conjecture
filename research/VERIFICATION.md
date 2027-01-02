@@ -1,5 +1,26 @@
 # 验证记录 · 2026-12-14
 
+## 第一百零七卷 · 2027 年 1 月 2 日
+
+在 [核验程序](./balanced-disks-20270101/verify.py) 所在目录运行 `python verify.py` 与 `python replay107.py` 均以 0 退出，Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 与 Mathlib。[默认重放](./balanced-disks-20270101/replay107.py) 仅核对本卷，历史整链第 10 至 98 卷、分段第 99 至 103 卷以及第 104 至 106 卷默认重放沿用此前记录。Lean 共 66 条局部定理，允许的公理输出仅为 `propext`、`Classical.choice`、`Quot.sound`。
+
+| 源码 | 原始记录 | 复算内容 |
+| --- | --- | --- |
+| [BalancedOrders.lean](./balanced-disks-20270101/BalancedOrders.lean) | [balancedorderslean.log](./balanced-disks-20270101/balancedorderslean.log) | 14 条局部定理，含整性与奇偶 |
+| [balanced107.py](./balanced-disks-20270101/balanced107.py) | [balanced.log](./balanced-disks-20270101/balanced.log) | 14784 个局部配置，44352 次行列式检查，150 个有理矩阵维数 |
+| [ResidualPowers.lean](./balanced-disks-20270101/ResidualPowers.lean) | [residualpowerslean.log](./balanced-disks-20270101/residualpowerslean.log) | 18 条局部定理，含系数区间和重数 |
+| [residual107.py](./balanced-disks-20270101/residual107.py) | [residual.log](./balanced-disks-20270101/residual.log) | 151784 个位置，24301 个形式幂系数，9320 种重数拆分 |
+| [CycleWeights.lean](./balanced-disks-20270101/CycleWeights.lean) | [cycleweightslean.log](./balanced-disks-20270101/cycleweightslean.log) | 17 条局部定理，含方向计数 |
+| [cycles107.py](./balanced-disks-20270101/cycles107.py) | [cycles.log](./balanced-disks-20270101/cycles.log) | 425 棵带标记加权树，72079 个交矩阵模向量 |
+| [ClusterMass.lean](./balanced-disks-20270101/ClusterMass.lean) | [clustermasslean.log](./balanced-disks-20270101/clustermasslean.log) | 17 条局部定理，含质量与末端奇因子 |
+| [clusters107.py](./balanced-disks-20270101/clusters107.py) | [clusters.log](./balanced-disks-20270101/clusters.log) | 30799 个首项容量样本，9142 个形式正中心，302 种有效分拆 |
+
+- [核验记录](./balanced-disks-20270101/verify.log) SHA-256　`e1b85492d0990e7d24999040459ff5efc05d91efeef00d3ca336865730698904`
+- [重放记录](./balanced-disks-20270101/replay.log) SHA-256　`9b4b1def3eccbd7792cb7c08e58fca9fe5efcc18f437971c4131f607df65945e`
+- [中文论文](./balanced-disks-20270101/book.pdf) SHA-256　`2acd268760c60de92da4f1a1bae3fbe5b2b4a530207dc3a80bd26fdcb12e1dd4`。三遍 XeLaTeX 目录一致，无缺字或越界提示。86 页及 160 个分节标题逐页核对，抽查第 1、14、32、54、72、85 页。[主文件](./balanced-disks-20270101/book.tex) 和 [分章脚本](./balanced-disks-20270101/make_chapters.py) 一起保存。
+
+[G7197](./balanced-disks-20270101/nopure107.md) 的提升、[G7211](./balanced-disks-20270101/verticaldegree107.md) 的赋值曲线、[G7216](./balanced-disks-20270101/vertexgenus107.md) 的循环覆盖及 [G7246](./balanced-disks-20270101/gluingclass107.md) 的线丛障碍尚未整体形式化。计算样本不具备 Keller 可实现性保证。
+
 ## 第一百零六卷 · 2027 年 1 月 1 日
 
 Python 3.12.16、SymPy 1.14.0、Lean 4.37.1 与 Mathlib。进入 [核验脚本](./graded-sections-20270101/verify.py) 的目录运行 `python verify.py` 和 `python replay106.py`，均以 0 退出。[默认重放](./graded-sections-20270101/replay106.py) 的范围为本卷，未重新声称第 10 至 105 卷整链通过。Lean 共 61 条局部定理，公理依赖只接受 `propext`、`Classical.choice`、`Quot.sound`。

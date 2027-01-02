@@ -1,5 +1,11 @@
 # 研究进展
 
+## 第一百零七卷 · G7168–7247
+
+1. **独立复核**　[G7171](./balanced-disks-20270101/shrinkindex107.md) 先用格基求指标，[G7173](./balanced-disks-20270101/parity107.md)、[G7174](./balanced-disks-20270101/parityend107.md) 用不同中心之间的 Vandermonde 符号再验局部奇偶。[G7189](./balanced-disks-20270101/jetcount107.md)、[G7190](./balanced-disks-20270101/extraction107.md) 从部分分式和泰勒系数两边复核 [G7148](./graded-sections-20270101/straightweights106.md) 的消去位置。[G7220](./balanced-disks-20270101/directionzero107.md) 用整数图重证 [G7155](./graded-sections-20270101/divisibilitytree106.md) 的方向限制。
+2. **分量和余核**　[G7176](./balanced-disks-20270101/equilibrium107.md) 至 [G7185](./balanced-disks-20270101/defects107.md) 给根数、极除子整除和第一层算法。[G7186](./balanced-disks-20270101/twomodels107.md) 说明中心低项会改变答案。[G7191](./balanced-disks-20270101/cokernel107.md) 至 [G7197](./balanced-disks-20270101/nopure107.md) 用完整余式将高次幂降到第一层，[G7198](./balanced-disks-20270101/vanishcoeff107.md) 至 [G7205](./balanced-disks-20270101/ellipticdefect107.md) 给单位分子的乘法限制、亏格及第一层维数。
+3. **一般路线**　[G7208](./balanced-disks-20270101/assembled107.md) 至 [G7214](./balanced-disks-20270101/primitive107.md) 不假定有铅笔，拼合数值有效的整数除子 $D$ 并证明 $D^2=0$、$K_X\cdot D=2\delta-2$。[G7215](./balanced-disks-20270101/gcdgraph107.md) 至 [G7227](./balanced-disks-20270101/graphaudit107.md) 将方向模数与展开图相连，[G7229](./balanced-disks-20270101/heavier107.md) 至 [G7242](./balanced-disks-20270101/additive107.md) 提高多根下界并排除小分歧差的三个单位情形。[G7243](./balanced-disks-20270101/onetree107.md) 至 [G7246](./balanced-disks-20270101/gluingclass107.md) 将生成元的存在性归结为 $\mathcal O_D(D)$ 的类。
+
 ## 第一百零六卷 · G7088–7167
 
 1. **证明审查**　[G7089](./graded-sections-20270101/remainder106.md) 给剩余根的极阶取整，[G7091](./graded-sections-20270101/polesbasis106.md) 和 [G7093](./graded-sections-20270101/shortperiod106.md) 分别用单极函数和微分阶复核有理性。[G7104](./graded-sections-20270101/reciprocal106.md) 以共轭倒数和恢复完整赋值群及剩余域，[G7108](./graded-sections-20270101/planechart106.md) 单独处理竖直缺失线。[G7119](./graded-sections-20270101/pullpolars106.md) 保留单根时并列的后一项。

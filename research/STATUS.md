@@ -1,5 +1,19 @@
 # 续研记录
 
+## 2027 年 1 月 2 日 · 第一百零七卷
+
+**开放**　[本卷论文](./balanced-disks-20270101/book.pdf) 覆盖 G7168 至 G7247。已完成一轮条件推导和局部复算，尚无一般证明或实际反例。
+
+**分歧差**　[G7172](./balanced-disks-20270101/normalizeddefect107.md) 证明 [G7061](./paired-branches-20270101/indexdefects105.md) 的 $\Delta$ 被 $g_0$ 整除。记 $\delta=\Delta/g_0$。[G7217](./balanced-disks-20270101/graphformula107.md) 按曲面极支撑树给非负分解，[G7240](./balanced-disks-20270101/regional107.md) 给每个底值单独的亏格和回路贡献。令 $R_+$ 为 $A_c>B$ 的不同高重根数，$R$ 为全部不同有限根数。[G7242](./balanced-disks-20270101/additive107.md) 得
+$$
+  \delta\ge1+(R-3)B_0/3+R_+B_0/24,\qquad B_0=B/g_0.
+$$
+[G7229](./balanced-disks-20270101/heavier107.md) 给 $B_0\ge3$，[G7237](./balanced-disks-20270101/smalllast107.md) 给 $B_0=3$ 时 $\delta\ge\max(2,R)$。所以 $\delta\le1$ 要求 $B_0\ge4$ 且 $R\le2$。
+
+**有界多项式**　[G7183](./balanced-disks-20270101/firstlevel107.md) 给常数或单生成元的二分，[G7184](./balanced-disks-20270101/residualgenus107.md) 给生成元一般纤维的亏格 $\delta$。[G7191](./balanced-disks-20270101/cokernel107.md) 精确记录原盘与新盘条件的余核。[G7201](./balanced-disks-20270101/genusone107.md) 在差一、所有 $Z=1$ 且 $N\ge s$ 时给第一层原盘满纵次，[G7203](./balanced-disks-20270101/exactsplit107.md) 给实际亏格。两套盘的存在性不可混用。
+
+**验证**　[核验](./balanced-disks-20270101/verify.log) 和 [本卷重放](./balanced-disks-20270101/replay.log) 的范围见[验证记录](VERIFICATION.md)。几何整性、赋值中心、交数和线丛提升仍按手写证明管理。
+
 ## 2027 年 1 月 1 日 · 第一百零六卷
 
 **开放**　[本卷论文](./graded-sections-20270101/book.pdf) 覆盖 G7088 至 G7167，无一般证明或真实反例。下述全局结果为手写条件推导。

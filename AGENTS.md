@@ -1,5 +1,13 @@
 # 二维雅可比猜想研究
 
+## 第一百零七卷后的核查顺序
+
+只在本项目 G 盘 `work/checkout` 及 `research/20261229-contracted-lines` 继续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)。先核对本地与远端提交、[下一轮起点](research/NEXT_TASK.md) 和未提交内容。保留原有 `research/contracted-lines-20261229/PAUSE.md`，不合并、不重置、不清理、不改动其他项目或旧盘。
+
+- 从 [G7168](research/balanced-disks-20270101/allzero107.md) 读取新盘和 $g_0$ 的归一方式。[G7172](research/balanced-disks-20270101/normalizeddefect107.md)、[G7174](research/balanced-disks-20270101/parityend107.md)、[G7217](research/balanced-disks-20270101/graphformula107.md) 分别用格、符号与树核对 $\delta=\Delta/g_0$。[G7183](research/balanced-disks-20270101/firstlevel107.md) 只对新盘有界代数给出第一层判据。原盘上满纵次元素需要另查 [G7191](research/balanced-disks-20270101/cokernel107.md)、[G7201](research/balanced-disks-20270101/genusone107.md)。
+- 审查 [G7194](research/balanced-disks-20270101/formalpower107.md) 的完整余式、[G7196](research/balanced-disks-20270101/splitnew107.md) 的共轭分拆、[G7211](research/balanced-disks-20270101/verticaldegree107.md) 的竖直交数、[G7238](research/balanced-disks-20270101/localcanonical107.md) 的横截面吹起和 [G7240](research/balanced-disks-20270101/regional107.md) 的逐方向等式。[G7237](research/balanced-disks-20270101/smalllast107.md) 仅排除三个质量单位且分歧差至多一的情形。所有方向上的约去因子不能任意合并。
+- 以 [G7247](research/balanced-disks-20270101/lastchecks107.md) 的四单位局部问题和 [G7246](research/balanced-disks-20270101/gluingclass107.md) 的粘合类为下一步。继续中文 ctexbook、九份索引、计算源码和原始日志。有限模型、Lean 局部定理与手写几何证明分别列明，未完整复核前不得宣布解决。
+
 ## 第一百零六卷后的核查顺序
 
 只在 G 盘本项目 `work/checkout` 的 `research/20261229-contracted-lines` 继续 [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)，先核对本地与远端头、[下一轮起点](research/NEXT_TASK.md) 以及已有未提交内容。保留原有 `research/contracted-lines-20261229/PAUSE.md` 和全部历史。不要合并、清理、重置、移动、接触旧盘或其他项目。

@@ -1,5 +1,12 @@
 # 未决问题
 
+## 第一百零七卷后 · 分歧差、方向和全局存在性
+
+1. [G7240](./balanced-disks-20270101/regional107.md) 的局部余量如何取到最小值。若某一高重根的方向模数满足 $B_0/b_c=4$，按 [G7241](./balanced-disks-20270101/threequotient107.md) 在单个底值约去该公因数，全部中心的首幂、重数和最后分裂能否与正组首式同时相容。
+2. [G7246](./balanced-disks-20270101/gluingclass107.md) 的 $\omega_D$ 在改变正组中心的次要项时如何变动。能否从 $F,G$ 的两个首式直接读出其限制。[G7186](./balanced-disks-20270101/twomodels107.md) 已排除只靠距离和维数指标的判定。
+3. [G7199](./balanced-disks-20270101/multiplylow107.md) 在 $N<s$ 的轨道上缺可乘的一次低项。能否在高层利用另一轨道、两个互素目标或短点剩余加强 [G7201](./balanced-disks-20270101/genusone107.md)。若有 $Z>1$，[G7190](./balanced-disks-20270101/extraction107.md) 的整数层之间应怎样计入小数权。
+4. [G7225](./balanced-disks-20270101/tworootformula107.md)、[G7226](./balanced-disks-20270101/onevertex107.md) 的双根和单根还允许大纵次。继续多条补轴对应同一目标像、高次伴随分量和原始拓扑单值群的独立分析。现有辅助曲线判据尚未覆盖全部这些情况。
+
 ## 第一百零六卷后 · 分歧差的整数性和无穷纤维
 
 1. [G7150](./graded-sections-20270101/shrunken106.md) 的缩小尺度在没有 $P$ 时也由原始数据定义。将每个质量除以 $g_0$，能否对所有零组和缩小组重建 [G7043](./paired-branches-20270101/globallattice105.md) 的格指标，得到 $\Delta/g_0$ 的整性或进一步下界。

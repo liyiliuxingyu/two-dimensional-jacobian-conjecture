@@ -1,5 +1,17 @@
 # Two-Dimensional Jacobian Conjecture
 
+## 第一百零七卷 · 缩小圆盘与分歧差
+
+**二维雅可比猜想仍未解决。** [中文论文](research/balanced-disks-20270101/book.pdf) · [ctexbook 源码](research/balanced-disks-20270101/book.tex) · [研究状态](research/STATUS.md) · [验证记录](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
+
+对 [G247](research/rulings-20261219/rectangle18.md) 的假想普通矩形，$B_0=B/g_0$，$R$ 为纵首系数 $a(x)$ 的不同有限根数。下面结论是本卷的手写推导，曲面与赋值部分待独立复核。
+
+- [G7172](research/balanced-disks-20270101/normalizeddefect107.md) 得 $\delta=(H-J-G_*+2g_0)/(2g_0)\in\mathbb Z_{\ge0}$。[G7217](research/balanced-disks-20270101/graphformula107.md) 另将它写成循环覆盖的亏格和与展开图的回路秩。
+- [G7229](research/balanced-disks-20270101/heavier107.md) 得 $B_0\ge3$。[G7237](research/balanced-disks-20270101/smalllast107.md)、[G7242](research/balanced-disks-20270101/additive107.md) 推出 $\delta\le1$ 时必须有 $B_0\ge4$ 且 $R\le2$，若 $R\ge3$ 则 $\delta\ge R-1$。
+- [G7183](research/balanced-disks-20270101/firstlevel107.md) 将全部缩盘有界多项式的存在性降到第一层。[G7246](research/balanced-disks-20270101/gluingclass107.md) 给出一个 $\delta$ 维空间中的线丛障碍。[G7201](research/balanced-disks-20270101/genusone107.md) 与 [G7203](research/balanced-disks-20270101/exactsplit107.md) 在 $\delta=1$、全部正组 $Z=1$ 且 $N\ge s$ 时，从原盘构造亏格一的辅助铅笔。
+
+四份精确计算和 66 条 Lean 局部定理保留在[核验目录](research/balanced-disks-20270101/verify.py)。这些结果既没有排除全部剩余参数，也没有构造真实反例。
+
 ## 第一百零六卷 · 分歧取等与有理铅笔
 
 **二维雅可比猜想仍未解决。** [中文论文](research/graded-sections-20270101/book.pdf) · [ctexbook 源码](research/graded-sections-20270101/book.tex) · [研究状态](research/STATUS.md) · [验证记录](research/VERIFICATION.md) · [下一步](research/NEXT_TASK.md) · [PR #57](https://github.com/liyiliuxingyu/two-dimensional-jacobian-conjecture/pull/57)
