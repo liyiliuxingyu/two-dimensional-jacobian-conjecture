@@ -1,0 +1,20 @@
+two formulas for the expansions through weights 10 and 9 agree
+weights and support sizes [(7, 11), (8, 15), (9, 18), (27, 225), (28, 249), (29, 268), (10, 23)]
+weight 32
+TSV multipliers 337 monomials checked 350 out of 351
+normalized SHA256 fa69d03d1698e96aca491e1ba1e08d21d9b9d907fa36d5215e8706cf8032e368
+multipliers by input [(7, 184), (8, 97), (9, 47), (27, 5), (28, 3), (29, 0), (0, 1)]
+rows, columns 518 351
+rank 337 pivot length 301 bits 447
+remainder length 0 steps 321
+size 337 max bits 258 last 259524578279924609198987660335673891861881558147548733189352169390517086709200
+weight 34
+TSV multipliers 390 monomials checked 403 out of 411
+normalized SHA256 dc5b4cc8853f03da11dd85c5b2b1f025fec1a3e651b14b5a6edb4c65c1793c16
+multipliers by input [(7, 217), (8, 112), (9, 52), (27, 6), (28, 2), (29, 0), (10, 1)]
+rows, columns 642 411
+rank 397 pivot length 317 bits 499
+remainder length 0 steps 379
+size 390 max bits 275 last 362279120345055624506076424995244558390894471638459054698546231400936844785000
+d=1 bases 15 1 remainder of weight ten 0
+PASS - no high quartic with this low root under the stated equations
