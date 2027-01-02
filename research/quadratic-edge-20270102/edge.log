@@ -1,0 +1,24 @@
+two expansions agree; supports [(9, 23), (10, 30), (11, 37), (12, 47)]
+quadratic discriminant -10399504705446002688
+product 1 terms 97 columns 189 target coefficient 502267904
+product 2 terms 97 columns 189 target coefficient 5524946944
+product 3 terms 97 columns 189 target coefficient 5524946944
+product 4 terms 246 columns 367 target coefficient 1664366483153499586560
+normalized SHA256 0c00bde19e87ec8e4eb8e3b1b234dda0430beb328baaa316fdec02410b7c077f
+case 1 rows 108 cols 192
+rank 102 pivot length 136 bits 46
+remainder length 0 steps 97
+size 97 max bits 45 last 502267904
+case 2 rows 108 cols 192
+rank 102 pivot length 136 bits 46
+remainder length 0 steps 97
+size 97 max bits 47 last 5524946944
+case 3 rows 108 cols 192
+rank 102 pivot length 136 bits 46
+remainder length 0 steps 97
+size 97 max bits 47 last 5524946944
+case 4 rows 312 cols 377
+rank 258 pivot length 260 bits 176
+remainder length 0 steps 247
+size 246 max bits 105 last 1664366483153499586560
+PASS - polynomial consequences only; e nonzero is needed for cancellation
