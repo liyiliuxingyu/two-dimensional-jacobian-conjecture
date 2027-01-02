@@ -1,0 +1,5 @@
+G3290, G3294, G3299: axis example and polynomial identities checked
+G3296--3297, G3301--3302: secondary poles and leading cancellations checked
+G3301, G3302, G3306: direct polynomial tests 660 45 27
+G3300b: zero discriminant with a nonconstant critical pair checked
+G3302--3303: tested degree profiles 511875 passing relaxed bounds 7469

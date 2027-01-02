@@ -1,0 +1,7 @@
+'WeightSwitch.orientation' depends on axioms: [propext]
+'WeightSwitch.distinctResidues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightSwitch.poleAtInfinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightSwitch.finitePole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightSwitch.strictHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightSwitch.compareRatios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightSwitch.noLinearTerm' depends on axioms: [propext, Classical.choice, Quot.sound]

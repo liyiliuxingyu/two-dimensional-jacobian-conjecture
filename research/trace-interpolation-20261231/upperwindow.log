@@ -1,0 +1,2 @@
+parameter counts (including q) [('linear', 15627), ('low', 34700), ('possible_no_departure', 522), ('power', 24086), ('special', 110), ('upper', 49570)]
+largest power index 3

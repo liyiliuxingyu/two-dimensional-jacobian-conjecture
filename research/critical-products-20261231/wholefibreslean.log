@@ -1,0 +1,8 @@
+'WholeFibres.fullCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WholeFibres.tooLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WholeFibres.intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WholeFibres.nestedBlock' depends on axioms: [propext]
+'WholeFibres.doubleLeaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WholeFibres.genusDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WholeFibres.orderedPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WholeFibres.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]

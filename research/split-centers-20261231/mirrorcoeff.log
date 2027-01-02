@@ -1,0 +1,6 @@
+uniformization and order-two correction matched
+square of normalized derivative at y=-2: -4/2187
+both derivative contributions matched
+indices [0] K=0 True second Fourier coefficient nonzero
+indices [0, 1] K=0 False second Fourier coefficient nonzero
+indices [0, 16] K=0 True second Fourier coefficient nonzero

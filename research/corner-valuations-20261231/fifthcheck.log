@@ -1,0 +1,16 @@
+X: v**10/324 + 4*v**8/81 + 59*v**6/162 + 2*v**4 + 67*v**2/12 + 6
+Y: -v**15/5832 - v**13/243 - 91*v**11/1944 - 533*v**9/1458 - 143*v**7/72 - 65*v**5/9 - 143*v**3/8 - 39*v/2
+R: -2*v**4 - 5*v**2 + 18
+immersion gcd: 1
+graph: r**5 - 130*r**4 - 3146*r**3 - 50544*r**2*x + 894348*r**2 + 5618808*r*x - 28714959*r + 3359232*x**2 - 106525692*x + 266853366
+self resultant: (16*v**8 + 80*v**6 + 1008*v**4 + 2270*v**2 + 11449)*(v**14 + 24*v**12 + 273*v**10 + 2132*v**8 + 11583*v**6 + 42120*v**4 + 104247*v**2 + 113724)/16
+pullback on 5+ of 3 12 squarefree and coprime to Y
+pullback on 5+ of 5- 20 squarefree and coprime to Y
+pullback on 5+ of nodal 8 squarefree and coprime to Y
+the four parameter sets on 5+ are pairwise disjoint
+both nodal levels meet 3 away from Y=0
+level -1 has four simple preimages
+level 1 has four simple preimages
+degrees in X,Y 9 6
+degrees in X,Y 15 10
+degrees in X,Y 15 10

@@ -1,0 +1,188 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\pdfstringdefDisableCommands{\def\mu{μ}\def\le{≤}\def\ge{≥}}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 首边的良约化与根配置},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}首边的良约化与根配置}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第一百一十二卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}首边的良约化与根配置\par}
+\vspace{4mm}
+{\Large 短边十二的一项排除及正参数的首式计数\hfill\small G7568--G7647\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 本卷从一高一低的三张坐标图出发。先研究一元首式能否在约化时保持非退化，再将这一结论用于短边十二。第二部分转向任意长度的根配置。
+
+\medskip
+\noindent\textbf{首式与两次修正。}
+设首一多项式 $A,D$ 在零点消失，次数为 $eu,ev$，$u>v>1$ 互素，且
+\[
+                  uAD'-vA'D=\gamma p,\qquad \gamma\ne0 .
+\]
+对每个素数 $\ell>euv-v$，可以同时伸缩使两个一次系数成为单位。原点重数发生特殊抵消时，任意幂右端的无条件版本有反例。取 $(u,v)=(4,3)$，一张模三十七的乘子表排除七个间隙方程与六阶行列式的非退化共同解。
+
+\medskip
+\noindent\textbf{正参数。}
+将有公差的边式回到原序变量。两组根的加权幂和决定首式，子集和非零时可连续变形计数。在 $(u,v)=(11,7)$ 下，模二十九的单射与最高权消去共同给出一个四百九十五维商环。后续层次的可解性仍待判定。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2027 年 1 月 2 日（UTC）}\par
+\smallskip
+\noindent 四份精确脚本与四份 Lean 文件核对样本和 52 条局部定理。手写几何推导仍待独立复核。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　指数公差与伸缩}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\JCvolumeSection{二　赋值环的选择}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\JCvolumeSection{三　首一式的归一差}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\JCvolumeSection{四　共同底式的根重数}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\JCvolumeSection{五　素数界与退化反例}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{六　四次与三次的间隙}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\JCvolumeSection{七　八元行列式与截断}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\JCvolumeSection{八　齐次乘子表}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\JCvolumeSection{九　约消和理想包含}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\JCvolumeSection{十　复数域的条件排除}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十一　两个有理近似}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\JCvolumeSection{十二　根和与乘法迹}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\JCvolumeSection{十三　六行的线性消去}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\JCvolumeSection{十四　二阶式和平方关系}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\JCvolumeSection{十五　零值分支的核查}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十六　原序首式的幂和}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\JCvolumeSection{十七　标号与变形计数}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\JCvolumeSection{十八　约化单射和等权纤维}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\JCvolumeSection{十九　逆平方根与秩界}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\JCvolumeSection{二十　四百九十五维商环}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{结论与检查入口}
+\noindent\textbf{约化与证书。}
+G7582 的反例说明了原点阶的作用。G7587 汇总线性右端的良约化结论。G7593 至 G7601 给出乘子表的解码与逐行证明。用 \texttt{products112.py} 直接核乘，可独立于搜索程序检查 $x_8^{33}$ 的理想包含。
+
+\medskip
+\noindent\textbf{范围。}
+G7606 排除一高一低且短边十二、参数为零的一种配置。G7618 把前卷的六阶条件降到二阶，G7620 恢复平方条件，G7623 单列可能发生错误约消的零分支。尚无适用于任意首式的非零性证明。
+
+\medskip
+\noindent\textbf{正参数的入口。}
+G7635 计算按共同伸缩区分的首式对。G7638 证明满足给定子集和条件的约化单射。G7644 的商环可用于 G7647 所列的下一组参数。计数对象始终是最高权条件的解。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行 \texttt{research/edge-reduction-20270102/replay112.py}。加 \texttt{--previous} 可先运行第 10 至 111 卷默认链。实际进度见 \texttt{research/VERIFICATION.md}。生成分章后用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

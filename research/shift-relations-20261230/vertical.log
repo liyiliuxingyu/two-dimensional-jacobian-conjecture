@@ -1,0 +1,7 @@
+generic determinant, centered cubic and third difference: exact
+u 1 lengths [2, 11, 15, 23, 39]
+u 2 lengths [2, 11, 15, 23, 39]
+u 3 lengths [2, 11, 15, 23, 39]
+u 5 lengths [2, 11, 15, 23, 39]
+u=2 uses the ramified value w=1/4. All omitted double contributions restored.
+without J in the ideal: degree 2 vs length 0

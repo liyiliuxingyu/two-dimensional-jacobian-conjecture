@@ -1,0 +1,5 @@
+'PairIndex.signed_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairIndex.disjoint_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairIndex.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairIndex.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairIndex.no_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

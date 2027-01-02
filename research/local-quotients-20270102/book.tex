@@ -1,0 +1,185 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\pdfstringdefDisableCommands{\def\mu{μ}\def\le{≤}\def\ge{≥}}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 高重根的分裂与分歧差},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}高重根的分裂与分歧差}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第一百零八卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}高重根的分裂与分歧差\par}
+\vspace{4mm}
+{\Large 从局部公因数到多根插值和反演系数\hfill\small G7248--G7327\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 在普通矩形的每一个高重根 $c$，把全部末组按局部公因数 $g=g_0b_c$ 重新计量。首处分裂给出 $\gcd(B,A_c)>B_c$。归一质量 $B/g$ 至少为四，等于四时必有原短边 $B=4$。
+
+\medskip
+\noindent\textbf{方向的分歧。}
+在极支撑树上追踪第一处分裂，再以全部末组的整数逐段相减。对每个高重根都有 $L_c>B/g_0$。若至少有两个高重根，则
+\[
+     \delta=\frac{H_{\rm fin}-J_{\rm tot}-G_*+2g_0}{2g_0}\ge3 .
+\]
+若某一方向在原来的局部下界取等，则该方向上所有尺度大于一的真分裂同处一条下降路径。
+
+\medskip
+\noindent\textbf{条件性的排除。}
+当全部高重根在模数三处取等、有多个根且无低重根时，幂和与插值只留短边 $9,12,15,18$。反演系数的满秩证书进一步排除短边十五时恰有五根，以及短边十八时恰有六根。这些结论均保留相应的几何假设。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2027 年 1 月 2 日（UTC）}\par
+\smallskip
+\noindent 四份精确脚本与四份 Lean 文件核对样本和 72 条局部定理。手写几何推导仍待独立复核。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　局部约去与独立复核}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\JCvolumeSection{二　分裂的微分方程}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\JCvolumeSection{三　首边与正末组}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\JCvolumeSection{四　四单位的全部方向}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\JCvolumeSection{五　首个等号边界}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{六　曲面上的根方向}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\JCvolumeSection{七　极重数与回路秩}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\JCvolumeSection{八　多个高重根的下界}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\JCvolumeSection{九　六单位和两个截面值}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\JCvolumeSection{十　留数矛盾及其范围}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十一　带符号的分裂树}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\JCvolumeSection{十二　循环余类与非负性}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\JCvolumeSection{十三　只有一条下降路径}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\JCvolumeSection{十四　直接终止的方向}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\JCvolumeSection{十五　一高一低的分歧差}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十六　纵根均值与幂和}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\JCvolumeSection{十七　全局截面与临界次数}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\JCvolumeSection{十八　横向反演的间隙}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\JCvolumeSection{十九　加权系数矩阵}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\JCvolumeSection{二十　四次式的均值反射}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{分裂与下界}
+G7255 给局部首边公因数的严格界。G7276 通过标记的整除性改进高重根贡献，G7285 处理两个高重根的分歧差。G7294 从全部末组重新计算同一贡献，G7297 将局部取等转化为分裂路径条件。
+
+\section*{多根与插值}
+G7303 的模数三取等族允许无界的次数参数。G7306 的一高一低配置导出有理一般纤维。G7314 在每个高重根都属于此族时限制低重根和高重根的总数。G7321 的加权矩阵处理了两个指定根数，G7326 的反射只达到均值和圆盘。
+
+\section*{下一问题}
+先独立复核反演系数、矩阵秩与反射除法。原线三阶以后的各纵根要分别处理。再把多段间隙用于更多根和不等重数的配置，继续检查未排除的有理纤维与多条伴随分量。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行 \texttt{research/local-quotients-20270102/replay108.py}。加 \texttt{--previous} 可先运行第 10 至 107 卷默认链。实际进度见 \texttt{research/VERIFICATION.md}。生成分章后用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

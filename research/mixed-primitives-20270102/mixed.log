@@ -1,0 +1,6 @@
+four primitive derivatives and the shift checked symbolically
+single high and single low: exact quadratic primitive and reversed Jacobian
+order samples, e=0, possible numerator pole 44950 3625 39491
+k=3 low (r,m/3,rd) [(2, 1, 1)]
+through D=50 [(1, 0), (4, 1)]
+PASS - identities and finite checks, not a classification of Keller pairs

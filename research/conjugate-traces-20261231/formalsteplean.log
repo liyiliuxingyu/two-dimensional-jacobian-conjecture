@@ -1,0 +1,6 @@
+'FormalStep.constantStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalStep.affineStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalStep.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalStep.allSteps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalStep.nonzeroCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalStep.strictCount' depends on axioms: [propext, Classical.choice, Quot.sound]

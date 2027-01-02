@@ -1,0 +1,5 @@
+'TwistAction.move' depends on axioms: [propext]
+'TwistAction.double_move' depends on axioms: [propext]
+'TwistAction.full_turn' depends on axioms: [propext]
+'TwistAction.cube_turn' depends on axioms: [propext]
+'TwistAction.incompatible' depends on axioms: [propext]

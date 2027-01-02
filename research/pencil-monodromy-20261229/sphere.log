@@ -1,0 +1,20 @@
+orders 2 3 3 model (1, 0, 3, 2) (0, 2, 3, 1) size 12
+subgroups 10 maximal 5
+primitive degree 4 branch (2, 2) (1, 3) (1, 3)
+p,q,orbits(d,m,h,u),|H|,|max K| 3 2 ((4, 2, 3, 3),) 12 3 pairs 24
+skip unfaithful degree 3
+orders 2 3 4 model (0, 1, 3, 2) (1, 2, 0, 3) size 24
+subgroups 30 maximal 8
+primitive degree 4 branch (1, 1, 2) (1, 3) (4,)
+p,q,orbits(d,m,h,u),|H|,|max K| 3 2 ((4, 2, 3, 3),) 12 6 pairs 24
+p,q,orbits(d,m,h,u),|H|,|max K| 4 3 ((4, 1, 3, 2),) 24 2 pairs 24
+skip unfaithful degree 3
+skip unfaithful degree 2
+orders 2 3 5 model (0, 2, 1, 4, 3) (1, 3, 2, 0, 4) size 60
+subgroups 59 maximal 21
+primitive degree 10 branch (1, 1, 2, 2, 2, 2) (1, 3, 3, 3) (5, 5)
+no survivors
+primitive degree 6 branch (1, 1, 2, 2) (3, 3) (1, 5)
+no survivors
+primitive degree 5 branch (1, 2, 2) (1, 1, 3) (5,)
+p,q,orbits(d,m,h,u),|H|,|max K| 5 2 ((5, 1, 2, 3),) 60 3 pairs 120

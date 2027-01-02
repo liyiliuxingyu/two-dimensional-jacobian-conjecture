@@ -1,0 +1,9 @@
+case 1 k -3*c**2/4
+coefficients z^2,z 0 0
+case 2 k -(a**2 - 4*b)**2*(5*a**2 - 8*b)/1024
+coefficients z^2,z a*(a**2 - 4*b)**3/2048 (a**2 - 4*b)**3*(9*a**2 - 4*b)/16384
+D in z with b=-6: z**4 - 9*z**2 + 27/2
+pencil level -54 graph on normalization t**2 + 242/27
+pencil level 54 graph on normalization t**2 - 242/27
+Jacobian of the two defining equations: 2*u
+Only polynomial plane curves are constructed.

@@ -1,0 +1,4 @@
+'ThreeZeros.zeroCases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeZeros.positiveOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeZeros.twoMarks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeZeros.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

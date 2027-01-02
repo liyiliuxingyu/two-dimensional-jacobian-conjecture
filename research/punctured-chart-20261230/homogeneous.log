@@ -1,0 +1,3 @@
+Fourth level: coefficients at n-2 and n-3 verified over Q(alpha,n,b)
+Exact parity conversion and contiguous identities: 468 small cases
+Short interval bound: 12616 finite checks

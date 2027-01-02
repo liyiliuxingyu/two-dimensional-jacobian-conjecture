@@ -1,0 +1,8 @@
+Python 3.12.16 SymPy 1.14.0 mpmath 1.3.0 python-flint 0.9.0 numpy 2.3.5
+branches.log 7efd1a93eab060188a58d801fe41fb845d457b7ef0c21ab2314d2b243465207e
+height.log 8c4558589c3a5e4dcee4bc8616b8d25142b306ebfea834ab2bab2041ea3894cf
+roots.log 1b0665de5132e50f8efbc5cc5b65dce4f358a52140411dda7b83090cacf6a7b0
+bridge.log 6eef128730c201655603b4ddef300bb882dc23c903f46a2b6c8f78309eab3650
+exact.log 7f6a783548ece12bf774d47674ae0f1b680f7bdadb473d50891db2fb72a34f70
+independent.log 6cebe9df20b254fe3a79f24087f5aacba67e224e9d61fbde7af741f85dfad843
+Passed 6 programs.

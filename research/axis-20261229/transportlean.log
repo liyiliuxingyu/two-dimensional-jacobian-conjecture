@@ -1,0 +1,6 @@
+'BlockTransport.detects' depends on axioms: [propext, Quot.sound]
+'BlockTransport.unique_match' depends on axioms: [propext, Quot.sound]
+'BlockTransport.all_or_none' depends on axioms: [Quot.sound]
+'BlockTransport.whole_column' depends on axioms: [propext, Quot.sound]
+'BlockTransport.refines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockTransport.order_three' depends on axioms: [propext, Classical.choice, Quot.sound]

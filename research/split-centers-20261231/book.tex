@@ -1,0 +1,180 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\pdfstringdefDisableCommands{\def\mu{μ}\def\le{≤}\def\ge{≥}}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 多中心分取与外侧循环},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}多中心分取与外侧循环}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第八十七卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}多中心分取与外侧循环\par}
+\vspace{4mm}
+{\Large 从五次根分离到倒数对称\hfill\small G5568--G5647\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 若限制覆盖的一条几何分量只取一个中心附近的部分支，能否用另一中心的贡献抵消它在多项式迹中的负次项？本卷研究第八十三卷的真实偶次模型，在该模型内部允许任意多个中心。
+
+\medskip
+\noindent\textbf{五次根的分离。}
+对较晚出现的中心，先用五进距离比较五次域，再投影到各自的共轭空间。对较早出现的中心，提取首个仍有分取的响应，按特征标分组。配合正次幂和，得到每条普通分量都含外侧支的手写论证。
+
+\medskip
+\noindent\textbf{外侧幂次的限制。}
+若有非空真分量并，其标号集 $I\subset\mathbb Z/t$ 必须满足
+\[
+                I+4N=I,\qquad I+2N\ne I .
+\]
+对剩下的奇标号，旋转插值允许多个首次数重合。倒数对称再把两条迹的首项变化联系起来，仍须处理判据 $K=0$ 及参数 $a=1$ 的边界。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 31 日（UTC）}\par
+\smallskip
+\noindent 六份精确脚本、八份 Lean 源码及六十条局部定理供复算。几何归约、局部域与形式级数的综合推导仍需独立复核。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　第二类中心的低次响应}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\JCvolumeSection{二　五次共轭与整簇取舍}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\JCvolumeSection{三　第一类中心的最大响应}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{四　同标组及三阶商}
+\input{part20}
+\input{part21}
+\input{part22}
+\JCvolumeSection{五　没有外侧支的互补因子}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\JCvolumeSection{六　傅里叶阶与奇偶分取}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{七　隔离一个正整数首项}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\JCvolumeSection{八　最大阶三和六}
+\input{part47}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\input{part53}
+\JCvolumeSection{九　最大阶四与外侧循环}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十　相邻系数与同余限制}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\input{part64}
+\input{part65}
+\input{part66}
+\JCvolumeSection{十一　旋转插值和最后余数}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\input{part72}
+\JCvolumeSection{十二　倒数对称与两次反解}
+\input{part73}
+\input{part74}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{按结论回读}
+G5568 至 G5590 分开两类中心。G5591 至 G5598 再处理容纳全部外侧支的互补因子。这里需要逐条复核五次局部扩张、整簇误差和有界支在含第二坐标的迹中的贡献。
+
+G5600 至 G5626 排除平移 $2N$ 下封闭的非空真选择。G5627 至 G5634 引入四分之一次幂的整数格，说明按首次数直接分离可能失败。G5635 至 G5639 改用最后一次公因数下降和旋转插值。
+
+\section*{两个保留条件}
+G5640 至 G5647 在 $a\ge3$ 且 $s>2\mu$ 时引入倒数对称。G5644 的 $K$ 由直接修正和隐式反解两项构成，尚未排除其消失。$a=1$ 的相邻系数比较另有精度障碍。此处的不可约性结论只涉及特定模型的普通部分。
+
+\section*{精确验证}
+\raggedright
+\texttt{FifthDistances}、\texttt{FirstCharacters}、\texttt{WideDegrees} 核查中心和互补次数的若干步骤。\texttt{OuterRows} 与 \texttt{TailRows} 检验各阶的可用行数及误差。\texttt{QuarterPair}、\texttt{OrderDigits} 和 \texttt{MirrorWindow} 检验同余、余数和反解窗口。各章另列计算源码和输出。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行 \texttt{research/split-centers-20261231/replay87.py}。加 \texttt{--previous} 可先运行第 10 至 86 卷默认链。实际进度见 \texttt{research/VERIFICATION.md}。生成分章后用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

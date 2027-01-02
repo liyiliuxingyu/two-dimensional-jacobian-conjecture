@@ -1,0 +1,13 @@
+remainder terms 3 24
+remainder terms 4 60
+data 4 7 1000033 303071 ('L', 'r0', 'r1', 'r2', 'r3', 'r4', 'g2', 'g3', 'g4')
+rows by weight [1, 0, 29] 1911 1284
+diagnostic 1166 lack 118
+remainder terms 5 114
+data 5 7 65537 21708 ('L', 'r0', 'r1', 'r2', 'r3', 'r4', 'r5', 'g2', 'g3', 'g4', 'g5', 'g6')
+rows by weight [1, 3, 33] 4569 3816
+diagnostic 2928 lack 888
+remainder terms 5 114
+data 5 8 65537 21708 ('L', 'r0', 'r1', 'r2', 'r3', 'r4', 'r5', 'g2', 'g3', 'g4', 'g5', 'g6')
+rows by weight [1, 3, 33] 12866 8007
+diagnostic 7454 lack 553

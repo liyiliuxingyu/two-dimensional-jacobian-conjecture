@@ -1,0 +1,9 @@
+A5 root 0 det 6 eta 1/2 rank 2 c 3
+D6 root 1 det 4 eta 1/2 rank 1 c 2
+E7 root 6 det 2 eta 1/2 rank 0 c 1
+A1+D4 det 8 eta 1/2 rank 2 c 4
+A1+D5 det 8 eta 1/2 rank 1 c 4
+A1+D6 det 8 eta 1/2 rank 0 c 1
+cyclic quotients of meridians 6525
+rank-one losses 1579
+Intersection data only. Graph realizability is not assumed.

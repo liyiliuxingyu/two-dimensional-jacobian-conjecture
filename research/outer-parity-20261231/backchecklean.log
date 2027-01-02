@@ -1,0 +1,6 @@
+'BackCheck.residueMult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BackCheck.unitBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BackCheck.dropBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BackCheck.cubicOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BackCheck.cubicThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BackCheck.quintic' depends on axioms: [propext, Classical.choice, Quot.sound]

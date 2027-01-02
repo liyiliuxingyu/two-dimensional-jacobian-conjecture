@@ -1,0 +1,5 @@
+K 2*(2*t**2 + 1)/t**2
+G degree 2 lead (t - 1)*(t + 1)*(2*t - 1)*(2*t + 1)/t**2
+sharp powers 1..9
+generic inverse degree 6
+Exact comparison passed.

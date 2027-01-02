@@ -1,0 +1,8 @@
+G3281 three conditional exceptions: (E,J)=(4,1),(64,8),(24,3)
+G3394 inverse coefficients after dividing by N: OK
+G3396 five normalized moments by convolution and recurrence: OK
+G3397 displacement, G3398 cubic, G3402 endpoint identities: OK
+R=3 primitive numerator of remainder: 355186965308*t**3 - 278153698503*t
+R=5 primitive numerator of remainder: 147975519104535197794254458311945068032*t**7 - 393417153282325346509443973287231803904*t**5 + 353197783683252982806618468307217559012*t**3 - 107275074191771733447467167355866953885*t
+R=3..16 direct moments coprime to initial gap in QQ[t]: OK
+Integral representation and geometric input are not verified by this script.

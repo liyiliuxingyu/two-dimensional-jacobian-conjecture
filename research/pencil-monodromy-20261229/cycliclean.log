@@ -1,0 +1,5 @@
+'CyclicRoots.restricted' does not depend on any axioms
+'CyclicRoots.cyclic' depends on axioms: [propext, Quot.sound]
+'CyclicRoots.central' depends on axioms: [propext, Quot.sound]
+'CyclicRoots.homogeneous_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicRoots.finite_roots' depends on axioms: [propext, Classical.choice, Quot.sound]

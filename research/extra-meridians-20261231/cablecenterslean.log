@@ -1,0 +1,6 @@
+'CableCenters.adjust' depends on axioms: [propext]
+'CableCenters.centralDifference' depends on axioms: [propext]
+'CableCenters.conjugateCentral' depends on axioms: [propext]
+'CableCenters.slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CableCenters.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CableCenters.firstCable' depends on axioms: [propext, Classical.choice, Quot.sound]

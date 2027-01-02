@@ -1,0 +1,8 @@
+'CubicGraph.cubicDiscriminant' depends on axioms: [propext, Quot.sound]
+'CubicGraph.rootDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicGraph.criticalDet' depends on axioms: [propext]
+'CubicGraph.slopeConstraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicGraph.slopeEliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicGraph.scaleQuartic' depends on axioms: [propext, Quot.sound]
+'CubicGraph.conicDivision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicGraph.noDegree' depends on axioms: [propext, Classical.choice, Quot.sound]

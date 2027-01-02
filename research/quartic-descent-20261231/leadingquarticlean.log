@@ -1,0 +1,8 @@
+'LeadingQuartic.rankEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeadingQuartic.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeadingQuartic.determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeadingQuartic.recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeadingQuartic.detUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeadingQuartic.normalInv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeadingQuartic.errorRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeadingQuartic.dropDefect' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,184 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\pdfstringdefDisableCommands{\def\mu{μ}\def\le{≤}\def\ge{≥}}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 省项与中间域},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}省项与中间域}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第九十五卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}省项与中间域\par}
+\vspace{4mm}
+{\Large 从盘的活动片到下层首面方程\hfill\small G6208--G6287\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 从一个二维复 Keller 映射的假想反例出发，沿原函数域到目标域之间的任一非平凡覆盖，考察哪些分歧像在无穷远仍保留共同展开中的下一项。真像的最大保留位置可以在降到中间域时变小吗？
+
+\medskip
+\noindent\textbf{共同保留的盘。}
+由底圈在非单点轨道上的传递性，上层活动片恰为下层活动片的完整逆像。取首相位活动集的所有群共轭，由这些集合对标号的区分得到唯一最小的非平凡中间域。在源的一般纤维上逐段截取，另得活动片的精确计数
+\[
+               b_i a_i^+=\sum_{E\in\mathcal E(\theta)}J_E .
+\]
+两种计数合用，首次省去一项会迫使所有相关路径同步受到限制。
+
+\medskip
+\noindent\textbf{重构分裂与直接研究共轭。}
+保留指定点的三穿孔球面覆盖给出一个多项式分解。由其有限分歧总阶重构下层首面微分方程。若下层提前停止，保留部分必须有一次至少三倍的分母增长。独立地，用两个无穷赋值判别中间域何时含有横坐标的非常数多项式。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 31 日（UTC）}\par
+\smallskip
+\noindent 四份精确计算与五份 Lean 源码核对三十九条局部定理及相关算例。解析提升、覆盖和赋值论证仍须独立审查。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　共同活动片的逆像}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\JCvolumeSection{二　最小非平凡中间域}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\JCvolumeSection{三　首个省项与源切口}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\JCvolumeSection{四　保留侧与边界绕数}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{五　逐段返回与同时分裂}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\JCvolumeSection{六　两侧的重数差}
+\input{part25}
+\input{part26}
+\input{part27}
+\JCvolumeSection{七　子盘的像与局部次数}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\JCvolumeSection{八　终式极点与盘外轨道}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\JCvolumeSection{九　共同分母增长}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\input{part40}
+\input{part41}
+\JCvolumeSection{十　首面曲线的实际提升}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\JCvolumeSection{十一　穿过段和指定点}
+\input{part46}
+\input{part47}
+\input{part48}
+\JCvolumeSection{十二　球面覆盖的下降}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\JCvolumeSection{十三　零极点的剩余类}
+\input{part53}
+\input{part54}
+\input{part55}
+\JCvolumeSection{十四　重构下层首面}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十五　大局部次数的来源}
+\input{part60}
+\input{part61}
+\JCvolumeSection{十六　沿段比较返回长度}
+\input{part62}
+\input{part63}
+\input{part64}
+\input{part65}
+\JCvolumeSection{十七　至少三倍的增长}
+\input{part66}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\JCvolumeSection{十八　无穷赋值与中间域}
+\input{part71}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\JCvolumeSection{十九　单极轴的次数判别}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{活动片从哪里来}
+G6209 是等变集合论，只有上层轨道的传递性需要几何。G6227 的独立计数分别由 G6224 排除极点、G6225 保证每个部分有真分歧、G6226 排除其余分歧。G6230 的差数必须保留普通零和空方向。
+
+\section*{在何处使用下层仍有分歧}
+G6256 把无穷点标记为下一项的活动片，即使该处局部次数是一。G6257 在上下两层同时保留时才推出多项式性。G6267 单独补足任意整数输入的相位条件。G6273 至 G6275 只在某个选中的节点推出大的增长因子。
+
+\section*{仍需解决的问题}
+G6282 的一元底判别不需要次数最小性。在长边只有一条一次极轴时，G6284 至 G6286 给出迹的首个可能极点与临界有理函数。须核对该函数能在多大范围内控制实际共轭，并独立研究本原情形。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行 \texttt{research/omitted-exponents-20261231/replay95.py}。加 \texttt{--previous} 可先运行第 10 至 94 卷默认链。实际进度见 \texttt{research/VERIFICATION.md}。生成分章后用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

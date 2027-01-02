@@ -1,0 +1,8 @@
+'BoundaryStar.armDet' depends on axioms: [propext]
+'BoundaryStar.starDet' depends on axioms: [propext, Quot.sound]
+'BoundaryStar.starEquations' depends on axioms: [propext, Quot.sound]
+'BoundaryStar.interior' depends on axioms: [propext, Quot.sound]
+'BoundaryStar.canonical' depends on axioms: [propext]
+'BoundaryStar.degree' depends on axioms: [propext, Quot.sound]
+'BoundaryStar.liftFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryStar.parity' depends on axioms: [propext, Classical.choice, Quot.sound]

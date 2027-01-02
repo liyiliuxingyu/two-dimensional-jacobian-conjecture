@@ -1,0 +1,176 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 混合三次与真轴接触阶},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}混合三次与真轴接触阶}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第六十九卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}混合三次与真轴接触阶\par}
+\vspace{4mm}
+{\Large 从齐次层消元到局部梯度理想\hfill\small G4128--G4207\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 在复平面 Keller 扩张的一个中间层中，取互素次数比 $p:q$，其中 $p>q>1$。设中间层对目标的次数 $N$ 满足 $2p<N<3p$，且二次模型的判别式关于低次目标 $V$ 为一次。本卷以第六十六卷的几何归约为前提，研究剩余三次情形和真轴上的导数。
+\medskip
+
+\noindent\textbf{三次目标能否保留混合项。}
+保留 $V$ 中的一次横向项，按 $h=2p/(q(2a+1)-1)$ 除以三的余数分支。余一类使用最高权边上的二项系数。余二类需要将两个系数作为射影方向，并把额外行列式的来源追踪至第七次下降。
+\[
+   \deg\det M\le 299,\qquad
+   \deg\operatorname{Res}_b(K_4,K_5)\le 5999 .
+\]
+两个次数界分别决定二元和一元证书的完整范围。合并第六十八卷的非混合结论，得到上述假设下的三次排除候选。
+
+\medskip
+\noindent\textbf{真轴上哪些点能给导数之比带来极点。}
+在梯度理想模去真轴的指定幂后比较余长，再在面奇点的循环覆盖上计算非对角项。由此得到适用于其他奇数 $q$ 的分母总界与变换限制。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 30 日（UTC）}\par
+\smallskip
+\noindent 本卷含十一份精确计算程序、五份 Lean 文件和 45 条局部形式化命题。几何输入与整体验证仍有缺口。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　首项、符号与能量的复核}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\JCvolumeSection{二　混合项与余一类的偶数下降}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\JCvolumeSection{三　一次分母和两组起点}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\JCvolumeSection{四　二次分母的最高权边}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\JCvolumeSection{五　余二类的六层方程}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\JCvolumeSection{六　射影方向与差商行列式}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\JCvolumeSection{七　延长到第七次下降}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\input{part53}
+\input{part54}
+\JCvolumeSection{八　成对消元与三次排除}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\input{part60}
+\JCvolumeSection{九　真轴上的导数与局部长度}
+\input{part61}
+\input{part62}
+\input{part63}
+\input{part64}
+\input{part65}
+\input{part66}
+\JCvolumeSection{十　奇点覆盖和接触阶}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\input{part72}
+\JCvolumeSection{十一　有限极点和变换的限制}
+\input{part73}
+\input{part74}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{按结论回读}
+G4188 汇总一次判别式下的三次结论。余一类从 G4136 的初步化简出发，在 G4145 分流，G4151 和 G4158 处理两个例外。余二类要先检查 G4160 的下降表。对于 $a\ge2$，G4171 至 G4173 将真零点与矩阵固定的七个核方向区分，G4175 再验证指定子式。对于 $a=1$，G4180 保留第五层额外项，G4184 的四个乘积同时使用，G4187 的差分覆盖剩余整数。
+
+G4189 开始的局部论证不使用三次排除。G4191 在光滑点比较余长，G4200 把覆盖上的阶换回轴参数，G4201 给分母总量，G4204 至 G4206 检查变换的导数。
+
+\section*{依赖与复算}
+\raggedright
+几何输入包括 G3888、G3906、G3912 和 G3927。三次非混合部分见 G4127。局部形式化没有覆盖完整的几何论证和两个大行列式的计算。
+
+在仓库根以 \texttt{python -B} 运行本目录的 \texttt{replay69.py}。本卷新增使用 \texttt{python-flint}，其余环境与核查摘要见 \texttt{research/VERIFICATION.md}。加 \texttt{--previous} 会先重放第 10 至 68 卷的默认链。
+
+本卷路径为 \texttt{research/mixed-cubic-20261230/}。运行 \texttt{make\_chapters.py} 生成各章排版文件，再以 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

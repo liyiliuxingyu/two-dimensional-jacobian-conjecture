@@ -1,0 +1,185 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\pdfstringdefDisableCommands{\def\mu{μ}\def\le{≤}\def\ge{≥}}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 分歧取等与有理铅笔},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}分歧取等与有理铅笔}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第一百零六卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}分歧取等与有理铅笔\par}
+\vspace{4mm}
+{\Large 末组降阶、辅助平面的极线和无穷纤维的重数\hfill\small G7088--G7167\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 设普通矩形的两个目标乘子为 $u,v$，纵次为 $uB,vB$。以前卷的有限分歧差 $\Delta$ 为出发点，本卷在 $\Delta=0$ 时对各正极组同时消去低项，构造满纵次的辅助多项式 $P$。它在缩放和平移之外唯一，而且
+\[
+    \deg_y P=B/g_0,\qquad g(C_P)=0 .
+\]
+这里 $C_P$ 是一般纤维的光滑完备模型。这项推导不要求各中心的分子都等于同一公因数。
+
+\medskip
+\noindent\textbf{两种比较。}
+先在有长轨道且各归一分子为一时，构造有单个简单极的坐标，直接计算辅助平面上的二形式。再用特选的有理铅笔，在原边界树上区分各个共轭方向，在无穷纤维上比较它们的极重数。
+
+\medskip
+\noindent\textbf{分歧下界。}
+若纵首系数有至少三个不同根，或至少三条正中心轨道的归一质量和归一分子各自互素，则上述等号情形不能成立。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2027 年 1 月 1 日（UTC）}\par
+\smallskip
+\noindent 四份精确脚本与四份 Lean 文件核对样本和 61 条局部定理。手写几何推导仍待独立复核。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　最小高度与完整线性系}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\JCvolumeSection{二　短轨道的参数和单极坐标}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\JCvolumeSection{三　最小次数像和两点乘积}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\JCvolumeSection{四　整除与剩余参数}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\JCvolumeSection{五　两轨道的多项式坐标}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{六　缺失曲线的完整清单}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\JCvolumeSection{七　辅助雅可比与横坐标}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\JCvolumeSection{八　收缩曲线的整基变换}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\JCvolumeSection{九　长短两类横截系数}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\JCvolumeSection{十　直线交数和共同底值}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十一　无穷方向的自由变量}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\JCvolumeSection{十二　开根系数的有理原函数}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\JCvolumeSection{十三　正轨道计数和局部判据}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\JCvolumeSection{十四　逐根留数与最后分裂}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\JCvolumeSection{十五　所有高度的曲线限制}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十六　消去低项构造有理铅笔}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\JCvolumeSection{十七　两张曲面和重数标记}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\JCvolumeSection{十八　共轭分离和树中路径}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\JCvolumeSection{十九　三轨道的中位点限制}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\JCvolumeSection{二十　全部纵首系数根的限制}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{条件性结论}
+G7151 从 $\Delta=0$ 推出一支有理铅笔，使用 G7148 至 G7150 的逐次消去和根数计算。G7161 给三条正中心轨道的整除条件，G7164 将原线的次数下降转成首系数不同根数的限制。这些推导没有排除 $\Delta>0$。
+
+\section*{互相核对}
+G7136 与 G7161 在有长点、各轨道归一分子为一时都给出正轨道至多两条。前者计算辅助平面极线和有理原函数，后者依赖曲面分解、共轭倒数和及三方向的整除。两者仍共用前卷的分歧差分解。G7140 的局部留数判据不要求分歧取等。
+
+\section*{下一问题}
+优先独立复核 G7149 的各权独立性及 G7159 的共轭方向选择。将缩小后的正组与全部零组放入同一套格条件，计算新的整数指标和余核。保留一个或两个首系数根的情形，逐支比较极重数。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行 \texttt{research/graded-sections-20270101/replay106.py}。加 \texttt{--previous} 可先运行第 10 至 105 卷默认链。实际进度见 \texttt{research/VERIFICATION.md}。生成分章后用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

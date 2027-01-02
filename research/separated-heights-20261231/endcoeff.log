@@ -1,0 +1,4 @@
+coprime exponent pairs, p=3..12, 2<=q<p: 34
+cubic levels: -4 0
+normal coefficients: -a*y**2 + 3*a a*w**2/2 + 3*a/2
+No global polynomial solution was tested.

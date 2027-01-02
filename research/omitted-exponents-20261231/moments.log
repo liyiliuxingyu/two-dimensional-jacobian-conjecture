@@ -1,0 +1,6 @@
+symbolic differential residual = 0; J0 = b*e**2*s - b*e*s
+e s D k_N deg(Q) nonconstant-difference = 2 3 2 3 3 False
+e s D k_N deg(Q) nonconstant-difference = 3 2 3 4 4 True
+e s D k_N deg(Q) nonconstant-difference = 3 5 3 10 10 True
+e s D k_N deg(Q) nonconstant-difference = 4 3 4 9 9 True
+e s D k_N deg(Q) nonconstant-difference = 5 4 5 16 16 True

@@ -1,0 +1,9 @@
+input weights 12 13 14 15 16 17 18 24
+input supports 70 89 116 146 186 230 288 840
+table 5523201bbbbcb05329734b554dd211257b2375fbda792367b53ccf1a3bf99ed9
+row 8 weight 29 drop to 21 support 418
+row 241 weight 16 drop to 0 support 1
+rows by product weight [(11, 1), (13, 3), (15, 2), (16, 1), (19, 47), (20, 2), (21, 6), (22, 7), (23, 43), (24, 5), (25, 39), (26, 23), (27, 18), (28, 6), (29, 17), (30, 5), (31, 3), (32, 6)]
+steps 234 multiplier blocks 17553 nonzero terms 184165
+powers of x8 in the original ideal 39 33
+PASS - final polynomial 1, dividing only by powers of x8

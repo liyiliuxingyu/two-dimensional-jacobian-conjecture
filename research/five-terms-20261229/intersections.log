@@ -1,0 +1,6 @@
+Gradient polynomial: symbolic cubic and paired factors match.
+Boundary subtraction: symbolic identity verified.
+Nonreduced example: one point, length 3, coordinate span 3
+Double critical jets checked: 210
+Grid 48 pairs 711 ordered 505521 equal 711 eligible 176788 integral 20081 minimum 4
+All exact checks passed.

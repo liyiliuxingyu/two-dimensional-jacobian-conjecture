@@ -1,0 +1,7 @@
+'JetSigns.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JetSigns.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JetSigns.readDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JetSigns.dependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JetSigns.evenTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JetSigns.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JetSigns.signChange' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+OK 120 exact rational terms, 59 odd quotients, 511 counts of minimal pairs
+OK 5 steps in Q(t), d3, d4, d5 and cross product identically
+t = 0 mod 2; CJLMAEFG [1, 1, 1, 1, 1, 0, 1, 1]
+t = 1 mod 2; CJLMAEFG [1, 1, 1, 1, 0, 1, 0, 0]
+translation orders [3, 3, 0]
+translation orders [4, 2, 0]

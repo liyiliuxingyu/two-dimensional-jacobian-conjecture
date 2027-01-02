@@ -1,0 +1,4 @@
+matrix entry rows at pole orders 0 and 2: [[22937500, 2136875000], [-1000, -100000], [0, 0], [2136875000, 187832500000], [-100000, -9030000], [0, 0], [-5000, -367000], [0, 0]]
+nonpivot orders [6, 10, 11, 12, 13, 14, 15]
+absolute determinant after omitting the square of the fifth element 1348962471869869299159848701556809931250000
+trace matrix SHA256 ded8870af1e2452e1a73768bfd9f4e2a8ada83b34ea24756ac5c5edafdc28d85

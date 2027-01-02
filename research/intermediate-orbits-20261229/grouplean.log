@@ -1,0 +1,6 @@
+'GroupedEnds.group_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupedEnds.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupedEnds.singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupedEnds.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupedEnds.early_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupedEnds.twist' depends on axioms: [propext, Classical.choice, Quot.sound]

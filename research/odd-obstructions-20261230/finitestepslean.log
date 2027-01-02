@@ -1,0 +1,8 @@
+'FiniteSteps.index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteSteps.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteSteps.pure' depends on axioms: [propext, Quot.sound]
+'FiniteSteps.mixed' depends on axioms: [propext, Quot.sound]
+'FiniteSteps.determinant' depends on axioms: [propext, Quot.sound]
+'FiniteSteps.reverse' depends on axioms: [propext, Quot.sound]
+'FiniteSteps.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteSteps.containment' depends on axioms: [propext, Classical.choice, Quot.sound]

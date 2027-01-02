@@ -1,0 +1,6 @@
+'CriticalAdjunction.canonicalCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalAdjunction.terminalComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalAdjunction.crossWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalAdjunction.positiveCorrection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalAdjunction.twoAxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalAdjunction.oppositeSigns' depends on axioms: [propext, Classical.choice, Quot.sound]

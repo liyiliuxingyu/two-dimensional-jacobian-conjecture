@@ -1,0 +1,9 @@
+a b N pole 1 5 5 3 normalized -(z**8 + 1)/(2*z**8)
+a b N pole 2 5 5 1 normalized -(z**2 + 1)*(z**4 - z**2 + 1)/(2*z**6)
+a b N pole 2 4 4 0 normalized -(z**4 + 1)/(2*z**4)
+a b N pole 3 4 4 -2 normalized -(z**2 + 1)/(2*z**2)
+a b N pole 3 7 9 3 normalized -(z**8 + 1)/(2*z**8)
+affine covariance for p,B 2 4
+affine covariance for p,B 3 3
+affine covariance for p,B 5 2
+affine covariance for p,B 7 2

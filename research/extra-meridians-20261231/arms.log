@@ -1,0 +1,3 @@
+arms (1, 2, 2) torus 3 4 det (t**2 - t + 1)*(t**4 - t**2 + 1)
+arms (1, 2, 4) torus 3 5 det t**8 - t**7 + t**5 - t**4 + t**3 - t + 1
+path determinants for even orders 2..80 matched

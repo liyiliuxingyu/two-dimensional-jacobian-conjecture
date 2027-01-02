@@ -1,0 +1,5 @@
+'MiddleRoot.central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleRoot.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleRoot.twoPoint' does not depend on any axioms
+'MiddleRoot.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MiddleRoot.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

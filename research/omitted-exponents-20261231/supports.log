@@ -1,0 +1,5 @@
+3 [('tested', 4), ('transitive', 4)]
+4 [('invisible_quotient', 4), ('tested', 26), ('transitive', 30)]
+5 [('several_batches', 16), ('tested', 280), ('transitive', 296)]
+6 [('invisible_quotient', 296), ('proper_minimal', 64), ('several_batches', 552), ('tested', 1772), ('transitive', 2620)]
+two algorithms, support saturation and coarsest partitions: PASS

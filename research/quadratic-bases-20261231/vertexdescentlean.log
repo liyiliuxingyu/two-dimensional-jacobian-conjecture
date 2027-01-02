@@ -1,0 +1,5 @@
+'VertexDescent.rootBack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexDescent.powerBack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexDescent.vertexBack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexDescent.constantSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexDescent.recover' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,170 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 坐标曲线与分块系数},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}坐标曲线与分块系数}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第七十二卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}坐标曲线与分块系数\par}
+\vspace{4mm}
+{\Large 七次下界、一般水平和参数分离\hfill\small G4368--G4447\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 设二维 Keller 映射满足本卷 G4373 中的中间层、短截面与一根等条件。对合变换的分母中，将各个不同因子关于纤维坐标的次数记为 $n_i$。本卷给出候选下界
+\[
+                          \sum_i n_i\ge 7 .
+\]
+\noindent\textbf{极点与坐标曲线。}
+在分母的每条支撑上，比较一个有理微分在补点和其余极点的阶。若有两条支撑，且其中一条为坐标曲线，则可将另一条的临界值、对合的两个投影与无穷分支放在一起检验。
+
+\medskip
+\noindent\textbf{六次的不同分拆。}
+三条支撑时，在三维环面中考察一个关系式及其指数。单条六次时，先分清余下七组可能的无穷首项，再用判别式和一般水平上的微分。
+
+\medskip
+\noindent\textbf{同下标的系数方程。}
+对另一组条件中的两个有限和，若下标为一个小整数乘以素数幂，按幂次余类分组后可以比较差商与交叉导数。这个检验在两个初始多项式模素数有共同因子时仍能给出限制。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 30 日（UTC）}\par
+\smallskip
+\noindent 本卷含七份精确计算程序、七份 Lean 文件与 80 条局部形式化命题。手写推导及其几何输入仍须独立复核。二维雅可比猜想尚未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　末端消元的另一种复算}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\JCvolumeSection{二　加权微分与无穷点}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\JCvolumeSection{三　交换平面的两个方向}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\input{part20}
+\input{part21}
+\input{part22}
+\JCvolumeSection{四　任意坐标与另一条支撑}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{五　多条支撑的六次分拆}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\input{part53}
+\JCvolumeSection{六　单条六次与判别式}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\JCvolumeSection{七　素数幂分块与两个有理参数}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{按结论回读}
+G4368 至 G4372 从两个既有多项式出发，改用四十九阶矩阵与反向差分核查末端消元的正性。G4373 重新列出曲面部分的条件。G4384 至 G4390 处理交换坐标的开平面，G4406 排除两条支撑中出现坐标曲线。G4421 汇总多条支撑的六次分拆，G4430 给出单条六次的分类表和合并下界，G4431 指出待复核处。
+
+G4433 列出独立的有理参数问题。G4436 的两个最小值分别用于 G4442 与 G4444。G4439 至 G4440 说明为何可以仅在有限维代数中比较权。G4445 叙述参数分离结论及其应用，G4446 给出计算边界。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行本目录的 \texttt{replay72.py}。加 \texttt{--previous} 会先重放第 10 至 71 卷的默认链。独立的大整数全量计算须另对 \texttt{bezout72.py} 加 \texttt{--full}。计算记录与形式化边界见 \texttt{research/VERIFICATION.md}。
+
+本卷目录为 \texttt{research/coordinate-support-20261230/}。先运行 \texttt{make\_chapters.py} 生成各章文件，再以 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

@@ -1,0 +1,21 @@
+G268 local sums and nonvanishing cases 488
+G293 binary quadrics and derivative determinant: exact
+G276 polynomial parts on discs 24
+G279 crossing criterion identity: exact
+G297 capacities n<=23 113279
+G295 multiplicity, denominator, t cap, necessary zeros 4 2 4 5
+G295 multiplicity, denominator, t cap, necessary zeros 4 1 2 3
+G295 multiplicity, denominator, t cap, necessary zeros 5 2 4 4
+G295 multiplicity, denominator, t cap, necessary zeros 5 1 2 2
+G300 A_c, groups, lower bounds 22 (3,) [5, 10, 14, 16, 19]
+G300 A_c, groups, lower bounds 26 (2, 1, 1) [6, 11, 16, 21, 23]
+G300 A_c, groups, lower bounds 26 (2, 2) [6, 11, 16, 18, 23]
+G300 A_c, groups, lower bounds 26 (3, 1) [6, 11, 15, 18, 22]
+G300 A_c, groups, lower bounds 26 (4,) [6, 10, 14, 18, 22]
+G300 A_c, groups, lower bounds 30 (3,) [9, 12, 15, 24, 27]
+G302 positive subtypes, bounds (0,) [6, 12, 18, 24, 27]
+G302 positive subtypes, bounds (0, 0) [6, 12, 18, 21, 27]
+G302 positive subtypes, bounds (1,) [6, 12, 17, 22, 26]
+G302 positive subtypes, bounds (2,) [6, 12, 17, 22, 26]
+G302 positive subtypes, bounds (0, 1) [6, 11, 16, 21, 26]
+G302 positive subtypes, bounds (0, 2) [6, 11, 16, 21, 26]

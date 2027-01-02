@@ -1,0 +1,21 @@
+Running abel-20261215 replay11.py --previous
+contact-20261215 previous.log 1a1d09fcb19d865b1ba9b81368b2359adf740b716d99d417b397209eff34d553
+Running contact-20261215 replay12.py
+nodes-20261215 previous.log b63b7e32aea2f347c25b17c9f6f7bedee1c81167b1909c5e7baa2de9660eb205
+Running nodes-20261215 replay13.py
+triples-20261215 previous.log 13ac666fba971d7b87c543bda3cfb6d567990a9103a2f5f1d96ac1af3dda7fdd
+Running triples-20261215 replay14.py
+forks-20261215 previous.log 5826c9a627aa6ce42d4e632149191435cdb73bc2e31ef0902700d34d20ef0da9
+Running forks-20261215 replay15.py
+Running triples-20261215 pairs14.py
+pencils-20261219 previous.log 8d86a81392f68e403c5b339f3c07da012191a304f4944deb305b6ea1237ca119
+Running pencils-20261219 replay16.py
+Running forks-20261215 direct15.py
+tails-20261219 previous.log 9e2d6d94501dc8f2772d7df27a6803858c3289289e53d3001060882a25d763ee
+Running tails-20261219 replay17.py
+rulings-20261219 previous.log 56be4bc7e77962908188788e4fe4c9b56d376c17a37639970bbd6bb25a2098e3
+Running rulings-20261219 replay18.py
+square-20261219 previous.log ac354406e5c7eab04e688feea2a95cfafee503680ff2d67f246d7ecacd463761
+Running square-20261219 replay19.py
+contact-20261220 previous.log 4119fc74b1665c8d9a37386a5944dd4b60a380f37ea79e75c9b27b6282600443
+Running contact-20261220 replay20.py

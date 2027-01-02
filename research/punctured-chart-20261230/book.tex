@@ -1,0 +1,174 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 穿孔直线与三次低目标},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}穿孔直线与三次低目标}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第六十八卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}穿孔直线与三次低目标\par}
+\vspace{4mm}
+{\Large 从幂次分母到两个递推区间\hfill\small G4048--G4127\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 取复平面 Keller 扩张的一个非平凡中间层。设次数比为互素的 $p:q$，$p>q>1$，中间层对目标的次数严格介于 $2p$ 与 $3p$ 之间。本卷在前几卷二次模型的两组附加条件下研究行列式。
+\medskip
+
+\noindent\textbf{分母只有一条支撑时。}
+在上卷的单根与非一次情形，考察有平面坐标 $b,w$ 的曲线
+\[
+             b^k w+g(b)=0,\qquad g(0)\ne0,\quad k\ge 2 .
+\]
+将对合写在另一张图，比较正则函数的最高方向重数及补线次数，余下一个三次行列式方程。用六个齐次层和两个七次多项式给出条件排除，底坐标不必是 $b,w$ 的一次式。
+
+\medskip
+\noindent\textbf{判别式关于低次目标为一次时。}
+在反向归约的非混合情形取 $q=3$。第五次下降可以引入新的非零项，需再下降一次才能得到十七阶行列式。高次数分母留下的两个系数可写作同一递推的两项。它们若同时为零，两个区间的平均值与平方和就产生矛盾。最后一步也适用于已加权齐次的奇数 $q$。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 30 日（UTC）}\par
+\smallskip
+\noindent 十份精确程序、七份 Lean 源码及其中 56 条局部命题供复算。几何归约和手写证明仍需独立复核。混合项及多分量情形尚有缺口。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　单分母曲线与补线}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\JCvolumeSection{二　对角和反对角的重数}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\JCvolumeSection{三　线性底的三次方程}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{四　任意底坐标}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\JCvolumeSection{五　六个齐次层}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\JCvolumeSection{六　递推与消元证书}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\input{part48}
+\JCvolumeSection{七　独立计算与双参数推广}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{八　一次判别式及混合项}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\input{part64}
+\input{part65}
+\JCvolumeSection{九　第七层与齐次化}
+\input{part66}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\JCvolumeSection{十　两个零系数的冲突}
+\input{part71}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{按结论回读}
+G4096 概述单支撑结论，G4067 单列线性底。先核对 G4051 的共同补线，再查 G4075 的最高次系数和 G4078 的非零条件。G4079 至 G4095 把多项式方程的代数部分分出，G4097 至 G4099 对系数表作第二次计算。
+
+G4108 重启判别式一次的路线。G4110 列出所有改变第四与第五层的项。G4111 至 G4113 说明混合项怎样改变必要条件。G4116 处理最低分母次数，G4118 排除一次项，G4121 至 G4125 排除两个零系数。G4126 只推广已齐次的部分。
+
+\section*{依赖与形式化范围}
+前一路线沿用第六十七卷 G3968、G4000 的全部前提，后一路线用第六十六卷 G3888、G3906、G3912 及 G3927。前者涉及对合与平面换元，后者还涉及真轴、直线纤维化和反向归约。它们分别需要独立复核。Lean 只验证源码中逐条列出的局部命题。
+\section*{复算方法}
+\raggedright
+本卷位于 \texttt{research/punctured-chart-20261230/}。从仓库根以 \texttt{python -B} 执行本卷 \texttt{replay68.py} 核对全部计算和 Lean 的依赖输出。另加 \texttt{--previous} 将先重放第 10 至 67 卷的默认链。分段与整链实测详见 \texttt{research/VERIFICATION.md}。
+
+运行本卷 \texttt{make\_chapters.py} 生成各章排版文件，再以 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。各节的逐项引用、计算源码及实测记录见同目录文件。
+\end{document}

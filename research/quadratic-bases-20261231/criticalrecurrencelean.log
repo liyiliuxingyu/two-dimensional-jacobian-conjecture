@@ -1,0 +1,4 @@
+'CriticalRecurrence.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalRecurrence.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalRecurrence.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalRecurrence.rootIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]

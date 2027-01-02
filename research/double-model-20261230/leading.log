@@ -1,0 +1,12 @@
+a=1 K=2 q=3 p1=4 N=4 ratios=2 simple=yes
+  primitive: 40*u**4 - 72*u**2 + 27
+a=1 K=3 q=5 p1=14 N=7 ratios=3 simple=yes
+  primitive: 2816*u**7 - 9240*u**5 + 10500*u**3 - 4375*u
+a=2 K=2 q=3 p1=7 N=6 ratios=3 simple=yes
+  primitive: -128*u**6 + 360*u**4 - 324*u**2 + 81
+a=3 K=3 q=5 p1=34 N=15 ratios=7 simple=yes
+a=1 K=5 q=3 p1=16 N=13 ratios=6 simple=yes
+a=2 K=4 q=7 p1=51 N=16 ratios=8 simple=yes
+a=2 K=6 q=3 p1=35 N=26 ratios=13 simple=yes
+a=1 K=8 q=5 p1=49 N=22 ratios=11 simple=yes
+rational coefficient identities: PASS

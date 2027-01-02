@@ -1,0 +1,10 @@
+constant degree 5 rank 3
+constant moved degree 5 rank 3
+one degree 5 rank 4
+one moved degree 5 rank 4
+two degree 5 rank 5
+ determinant 4*(10*U - 3)
+two moved degree 5 rank 5
+ determinant 4*(10*U - 3)*(U*V + 1)**15/(U*V**4 + V**6 + V**2 + 1)
+mixed degree 7 rank 5
+repeated input rejected: pass the squarefree part first

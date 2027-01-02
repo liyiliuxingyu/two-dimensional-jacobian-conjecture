@@ -1,0 +1,8 @@
+'MarkedSphere.loopMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedSphere.twoFibres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedSphere.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedSphere.residueLift' depends on axioms: [propext]
+'MarkedSphere.signedGap' depends on axioms: [propext, Quot.sound]
+'MarkedSphere.representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedSphere.entryGap' depends on axioms: [propext]
+'MarkedSphere.restoreWidth' depends on axioms: [propext, Classical.choice, Quot.sound]

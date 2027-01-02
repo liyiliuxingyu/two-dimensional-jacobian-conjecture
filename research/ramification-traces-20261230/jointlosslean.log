@@ -1,0 +1,7 @@
+'JointLoss.pairSecant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointLoss.lossRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointLoss.sumBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointLoss.offSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointLoss.offBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointLoss.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointLoss.closure' depends on axioms: [propext, Classical.choice, Quot.sound]

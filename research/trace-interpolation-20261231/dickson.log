@@ -1,0 +1,6 @@
+4 Dickson normal form and addition identity passed
+5 Dickson normal form and addition identity passed
+4 3 equations 7 basis [v**6 - 3/16, a, b] required nonzero remainder 0
+5 2 equations 4 basis [v**4 - 3*v**2 - 9, a] required nonzero remainder 0
+5 3 equations 7 basis [v**6 - 3*v**3 - 9, a, b] required nonzero remainder 0
+none of the three cases permits a nonzero leading term of T

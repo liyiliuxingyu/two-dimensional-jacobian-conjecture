@@ -1,0 +1,4 @@
+charts 2 partitions 25 exterior stable 2 transitive inputs 20 invariant pairs 6
+charts 3 partitions 280 exterior stable 2 transitive inputs 592 invariant pairs 52
+integer profiles (W,q,d) 624
+D=8: residual cubic 7*z**3/128 + 91*z**2/512 + 201*z/1024 + 1225/16384 derivative constant -35/128

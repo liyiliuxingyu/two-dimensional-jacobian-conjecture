@@ -1,0 +1,3 @@
+values compared 780 distinct 670
+first and last triples (1, 1, 0) (923386, 920613, 29765)
+PASS - all normalization and determinant data agree with Lean

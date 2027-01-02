@@ -1,0 +1,10 @@
+grid 16 profiles 42 larger individual weights 4
+ratio 932987066721/1271763304448 1 max joint loss 15/16
+new domain 60889/67072 1
+grid 24 profiles 223 larger individual weights 24
+ratio 10408521685613004830796613/14593475093309109043200000 1 max joint loss 15/16
+new domain 3672748489/4357545984 1
+grid 32 profiles 834 larger individual weights 84
+ratio 75897053066072396751504573894820801/107682859831486755299739566080000000 1 max joint loss 15/16
+new domain 225326450447257/275703345971200 1
+ordered and unordered factorials verified through size 14

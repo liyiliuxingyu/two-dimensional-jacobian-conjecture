@@ -1,0 +1,8 @@
+'EllipticTrace.squareResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EllipticTrace.traceRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EllipticTrace.relativeOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EllipticTrace.localOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EllipticTrace.divisibleLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EllipticTrace.proportional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EllipticTrace.twoValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EllipticTrace.nonzeroMinor' does not depend on any axioms

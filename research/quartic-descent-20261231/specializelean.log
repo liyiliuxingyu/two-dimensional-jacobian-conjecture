@@ -1,0 +1,4 @@
+'SpecializeResult.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpecializeResult.detected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpecializeResult.rootForcesZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpecializeResult.liftCoprime' depends on axioms: [propext, Classical.choice, Quot.sound]

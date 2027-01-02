@@ -1,0 +1,174 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 真轴接触与分母多支撑},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}真轴接触与分母多支撑}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第七十卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}真轴接触与分母多支撑\par}
+\vspace{4mm}
+{\Large 退化临界点的形式方程与四次分拆\hfill\small G4208--G4287\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 在二维 Keller 映射给出的中间域上，目标多项式的临界点如何限制一条分歧曲线？本卷先重算上一卷的三次恒等式，再研究光滑曲面上满足下式的局部函数。
+\[
+       dV\wedge dU=E R^m\,dX\wedge dY,\qquad E(0)\ne0,\quad dR(0)\ne0 .
+\]
+\noindent\textbf{从导数之比看临界点。}
+当 $V$ 是二次加高幂，或还带一个一次因子时，分别列出 $dU/dV$ 沿 $R=0$ 有极点的接触类型。能否把首方向逐阶延拓取决于像空间中的缺项。含一次因子的情形给出首方向相容而高次不相容的例子。
+
+\medskip
+\noindent\textbf{从对合看曲面补集。}
+在另一组假设下，开平面坐标 $x$ 经对合变为有理函数。设其约分分母的各不可约支撑关于另一坐标的次数为 $n_i$。在单分歧短截面、一根、非一次解的情形，若至少有两条支撑，本卷提出条件下界
+\[
+                                \sum_i n_i\ge5 .
+\]
+单条四次支撑仍须另作分析。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 30 日（UTC）}\par
+\smallskip
+\noindent 本卷有十一份精确计算程序、四份 Lean 文件及 45 条局部形式化命题。几何归约和手写证明仍需独立复核。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　用不同算法核对三次证书}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\JCvolumeSection{二　覆盖与几何输入}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\JCvolumeSection{三　二次加高幂的接触阶}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\JCvolumeSection{四　首方向与整条形式曲线}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{五　带一次因子的临界点}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\JCvolumeSection{六　多项式余式和整除}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\JCvolumeSection{七　任意奇数目标的前几层}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\JCvolumeSection{八　约分分母的支撑分拆}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\JCvolumeSection{九　第三张图和无穷方向}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{按结论回读}
+G4217 界定三次证书的重算范围。G4218 至 G4223 核对奇点覆盖和轴上的次数。两组导数极点见 G4247 与 G4258。前一组的自由系数见 G4241 至 G4243，后一组的相容性反例见 G4253。方向多项式的模长界由 G4236、G4240 和 G4256 给出。
+
+G4260 至 G4266 研究末端图上的多项式积分。G4270 把一般奇数目标的一部分下降条件化为共同零点问题，G4271 给出能分离根的范围。
+
+G4272 重新列出对合分支的前提。G4275 处理两条二次支撑，G4277 至 G4280 限制三次支撑的方程，G4283 和 G4285 分别处理未覆盖点与小次数。G4287 给出适用范围和待查事项。
+
+\section*{依赖与复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行本目录的 \texttt{replay70.py}。加 \texttt{--previous} 会先重放第 10 至 69 卷的默认链。计算程序与 Lean 命题的验证范围见 \texttt{research/VERIFICATION.md}。
+
+本卷目录为 \texttt{research/axis-contact-20261230/}。运行 \texttt{make\_chapters.py} 生成各章排版文件，再以 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

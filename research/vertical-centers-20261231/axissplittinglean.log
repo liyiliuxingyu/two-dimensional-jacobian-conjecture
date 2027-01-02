@@ -1,0 +1,4 @@
+'AxisSplitting.orbitArithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxisSplitting.newFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxisSplitting.conserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxisSplitting.correction' depends on axioms: [propext, Quot.sound]

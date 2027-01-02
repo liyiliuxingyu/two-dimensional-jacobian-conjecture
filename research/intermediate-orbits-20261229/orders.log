@@ -1,0 +1,7 @@
+p=3..41, q=2..p-1, m=1..7, all permitted h
+explicit phase checks for p<=14, m<=4 and all permitted r<=9
+phase 2823
+three-1 19
+three-2 10
+three-3 20
+two 39

@@ -1,0 +1,4 @@
+distinct labeled weighted samples by delta = [(0, 102), (1, 193), (2, 16), (3, 16), (4, 92), (6, 1), (7, 5)]
+total trees = 425
+vertical kernel vectors tested = 72079 in kernels = 175
+PASS - finite tree arithmetic and matrix checks only

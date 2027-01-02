@@ -1,0 +1,12 @@
+'WeightedRoots.groupedZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedRoots.wrongCollision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedRoots.momentDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedRoots.tangentInvertible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedRoots.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedRoots.weightParameters' depends on axioms: [propext, Quot.sound]
+'WeightedRoots.inverseCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedRoots.noSubsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedRoots.determinantPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedRoots.freeScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedRoots.mod29Check' does not depend on any axioms
+'WeightedRoots.hilbertTotal' does not depend on any axioms

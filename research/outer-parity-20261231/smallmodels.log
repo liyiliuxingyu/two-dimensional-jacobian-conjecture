@@ -1,0 +1,14 @@
+critical values squared 27/65536
+critical values squared 1660753125/4
+both original F6 levels: branch and node checks passed
+m, D, deg(T), disc(J) 4 0 4 19683/8192
+intersections with other two [4, 4]
+m, D, deg(T), disc(J) 4 sqrt(3)/4 4 23/64
+intersections with other two [4, 3]
+m, D, deg(T), disc(J) 4 -sqrt(3)/4 4 23/64
+intersections with other two [4, 3]
+m, D, deg(T), disc(J) 5 52 5 7775684182425600
+all checks of simple crossings and disjoint node sets passed
+F8 free constant in P: resultant gcd (a - 4)*(a**2 - 5*a - 5)
+F8 nonzero difference at a=4: -81
+F6 free constant in P: a=1/4 or a=1/2 and b^2=1/48

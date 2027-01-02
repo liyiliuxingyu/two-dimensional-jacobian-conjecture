@@ -1,0 +1,26 @@
+packed products checked against long division 225
+system 1 size 12 determinant at T=0 9
+system 2 size 13 determinant at T=0 11
+system 3 size 14 determinant at T=0 12
+system 4 size 16 determinant at T=0 21
+system 5 size 13 determinant at T=0 6
+system 6 size 13 determinant at T=0 21
+artificial C at T=0 [((0, 2, 0), 16), ((1, 0, 1), 8), ((2, 1, 0), 25), ((4, 0, 0), 13)]
+weight six at T=0
+2 17 17 0 4 0 0
+0 2 17 17 0 4 0
+19 20 10 0 27 13 0
+22 15 17 0 16 10 0
+10 6 4 8 0 19 14
+0 7 28 17 13 10 25
+26 8 13 17 9 3 8
+determinant at T=0 12
+determinant coefficient vectors
+9ofa918qlee75443blc9a4rn8aiel5no8ehqqbnbf3da3c9kdolkp96a7cao7gdhk2eqr0b4c51659oqjgeqnp3ei652kfna66n
+b8d42o2a3fhdo3ne9q58kfhcj3enmpd323154bf5dgmjcd9bc5j7bkfpk6aqra0ksncean4do107sm7a9088i1i4r73d7jolofn
+clhd61ph3pfibipf837pmrp1nm09drqemra4mi5pa31i6gmeaoan1r990ap58f59q5hhmnq995poej477cefq0ae093flbd8ife
+lmn59ik4167nb7eh31l6cnd0oji239o6r35d564s6rf440ikpn6dbaom04jfl90d3oe9fe71235pk3ne4gg1sqr70i1ga96lcn5
+6mdpomq1b3jkpk51cfls1s86ldbscg4ri9ngorla11k8hcoe33q8o234344ce2epn1qi8noqsoj8pdki4slofnafc6nsnrr1ck3
+lj2faeb4m4c9o1dfl5ajjjng30sc2hin6ksb4f607eier46prm79giim4091q4adbcq2apjf9pimmp2o3qlqa4gosmifg39lkhf
+c50cdjle4n0q1j19fi9end7pmjd7hm0650aacrjas0830l90bo8a7epgjplejlcoafg4kkkj5goh7le69h6cnrb087i3d1ag2q7
+PASS - seven fixed matrices are invertible at every point of H

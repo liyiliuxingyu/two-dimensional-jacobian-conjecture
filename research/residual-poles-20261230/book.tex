@@ -1,0 +1,178 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 临界值范数与匹配根},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}临界值范数与匹配根}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第七十五卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}临界值范数与匹配根\par}
+\vspace{4mm}
+{\Large 从有限缺点的坐标阶到单支撑的次数限制\hfill\small G4608--G4687\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 一条补线上可以有多个缺点。它们在平面上已被删去，却仍能同时限制对合。若 $o$ 是其中一个缺点，$d_o$ 是底坐标 $x$ 在该点的极阶，则对每个平面坐标 $b$ 都有
+\[
+        -\frac{\operatorname{ord}_o b}{d_o}
+             =-\frac{\operatorname{ord}_{B} b}{R_B}.
+\]
+\noindent\textbf{支撑曲线。}
+本卷在指定中间层的几何条件下，先用临界值范数排除两条支撑中的任意一次投影图线，再以同一补线上的坐标阶分析单支撑七次。对不限次数的一个匹配根，反演临界值和固定曲线把问题限制到两条一元多项式方程。
+
+\medskip
+\noindent\textbf{独立的系数问题。}
+在两个有限和的共同因子问题中，三重整除对某些素数不能区分真因子与首式巧合。用四重整除和有限域幂和可以缩小第一族的候选位置。这一部分不依赖后文的曲面假设。
+
+\medskip
+\noindent\textbf{复核入口。}
+G4623 给出对所有模四余一素数的形式命题。G4637 只用范数的两个相邻系数。G4653 将对数导数的计数写成多项式整除。G4687 列出余下方程。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 30 日（UTC）}\par
+\smallskip
+\noindent 本卷含五份精确计算程序、七份 Lean 文件和 77 条局部命题。手写推导和所引几何输入仍待独立复核。二维雅可比猜想尚未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　四重整除和导数的首项}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\JCvolumeSection{二　第一族的唯一候选位置}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\JCvolumeSection{三　两条支撑的有限缺点}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\JCvolumeSection{四　双分母的临界值范数}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\JCvolumeSection{五　七次曲线的两组首指数}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\input{part40}
+\JCvolumeSection{六　乘法群参数的差商}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\JCvolumeSection{七　特殊直线和临界多项式}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\JCvolumeSection{八　一个匹配根的整数条件}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\JCvolumeSection{九　新平面与两种固定曲线}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\input{part72}
+\JCvolumeSection{十　最高权和剩余一元方程}
+\input{part73}
+\input{part74}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{按结论回读}
+G4608 从十一进样本开始，G4611 至 G4615 比较末层的微分方程。第一族的必要条件见 G4621。G4622 说明首项消去时如何保留相对常数。
+
+G4624 复述两条支撑的适用条件。两种缺点的分离见 G4626 至 G4630。对两个特殊值的交数分别在 G4631 计算。真实范数在 G4634 形成，G4637 给出指数矛盾。
+
+G4640 允许一个补线包含多个缺点。G4644 继而排除正方向的七次，G4645 给出负方向的六种可能。G4651 合并条件下界。G4654 说明旧枚举中的哪一项需要重新筛选。
+
+G4656 至 G4663 仍允许多个匹配根。G4664 只取一个，G4669 在参数平面上降到极阶一。G4673 的三种固定集分别由 G4676、G4680 和 G4681 至 G4687 处理。最后一种仍有未决次数。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行本目录的 \texttt{replay75.py}。加 \texttt{--previous} 会先重放第 10 至 74 卷的默认链。已实测的范围另见 \texttt{research/VERIFICATION.md}。
+
+本卷目录为 \texttt{research/residual-poles-20261230/}。先运行 \texttt{make\_chapters.py} 生成各章文件，再以 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

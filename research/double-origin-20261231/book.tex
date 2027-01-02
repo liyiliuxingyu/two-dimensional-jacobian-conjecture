@@ -1,0 +1,186 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\pdfstringdefDisableCommands{\def\mu{μ}\def\le{≤}\def\ge{≥}}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 双重原点与系数曲面},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}双重原点与系数曲面}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第九十九卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}双重原点与系数曲面\par}
+\vspace{4mm}
+{\Large 从二阶补轴到插值多项式的单值群\hfill\small G6528--G6607\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 在矩形型 Keller 对的假设下，记 $L=\mathbb C(x,y)$，$K=\mathbb C(U,V)$。考虑 $K\subseteq F\subseteq L$ 及横坐标在 $F$ 上的最小多项式。其系数经射影化和正规化得到一张曲面。下面的结论分为两层。
+
+\medskip
+\noindent\textbf{纵次数二。}
+从短边变量极阶为二的无分歧补轴出发，研究两种二次分支模型及它们的反向构造。论证只给出几种存在条件之间的等价。对于二次曲线与直线的分支模型，另算出伴随方程及其两个投影。
+
+\medskip
+\noindent\textbf{底函数次数二。}
+在两张平面图沿非零底值粘合的曲面上，考虑
+\[
+             Z^2=H(z)^2-z^m u,\qquad
+                 \omega=\frac{dZ\wedge dz}{z^m},\qquad m\ge2 .
+\]
+若底函数在系数曲面上只有二阶边界极点，利用异号插值限制 $H$，再由显式解消计算极化平方。最后确定这一模型的有限下降与上层中间域。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 31 日（UTC）}\par
+\smallskip
+\noindent 五份精确计算和五份 Lean 文件复核部分代数步骤，共四十二条局部定理。几何推导仍待独立审查。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　保留长边的矩形化}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\JCvolumeSection{二　二次分支和面积}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\JCvolumeSection{三　切点及其参数}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\JCvolumeSection{四　最小式与剩余}
+\input{part12}
+\input{part13}
+\input{part14}
+\JCvolumeSection{五　二次曲线的长边轴}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{六　伴随曲线的方程}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\JCvolumeSection{七　原函数与高重方向}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\JCvolumeSection{八　开浸入及二次商}
+\input{part28}
+\input{part29}
+\input{part30}
+\JCvolumeSection{九　两个平面构造}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\JCvolumeSection{十　三次映射的纤维}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十一　次数比与文献}
+\input{part40}
+\input{part41}
+\input{part42}
+\JCvolumeSection{十二　一般双图的异号插值}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\JCvolumeSection{十三　修正项和整性限制}
+\input{part47}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\JCvolumeSection{十四　首一式与系数锥}
+\input{part52}
+\input{part53}
+\input{part54}
+\JCvolumeSection{十五　反向的平面映射}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十六　紧化和最小解消}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\JCvolumeSection{十七　极化与正交补}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\JCvolumeSection{十八　边界自同构与下降}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\JCvolumeSection{十九　等号的实现与核算}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\JCvolumeSection{二十　根旋转及中间域}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{两种次数二}
+G6567 归纳二阶极点的存在性分类。G6572 的条件换成底函数有二阶极点。G6578 至 G6581 得到单项过渡主部及纵次数 $2m-2$，只有 $m=2$ 时这个数才为二。
+
+\section*{几种不同的次数}
+G6583 至 G6589 确认反向构造的域次数、特殊纤维及正规化。G6590 至 G6593 用边界和超平面两种方式重算纵次数。G6597 至 G6600 的有限下降保持同一组域嵌入。G6606 的列表只在所给上层范围内完整。
+
+\section*{未决的范围}
+还没有方法排除双图曲面上的目标函数对。非有限下降、底极阶超过二、没有真中间域以及所有补轴均有分歧的可能都需另行考察。有限验算与局部代数形式化未覆盖这些问题。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行 \texttt{research/double-origin-20261231/replay99.py}。加 \texttt{--previous} 可先运行第 10 至 98 卷默认链。实际进度见 \texttt{research/VERIFICATION.md}。生成分章后用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

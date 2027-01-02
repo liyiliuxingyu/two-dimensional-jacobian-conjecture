@@ -1,0 +1,5 @@
+'ProjectiveEnd.pole_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectiveEnd.derivative_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectiveEnd.wedge_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectiveEnd.both_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectiveEnd.area_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+resonant counterexample -3*a**4*ell**2*p**5
+difference differential samples 4
+linear bounds and local order samples 77412 271964
+k a0 u v n bound prime 4 0 4 3 1 33 37
+k a0 u v n bound prime 3 1 11 7 4 56 59
+PASS - identities and finite bounds, valuation argument in text

@@ -1,0 +1,4 @@
+G3280--3281: residual identity and arithmetic exceptions [(3, 2), (5, 1), (5, 3)]
+G3282--3285: slack identity and relaxed numerical profiles 26055
+G3287--3288: periods and first return in either cyclic order 312
+G3288: connected orbits of a transposition on 3..7 points 872

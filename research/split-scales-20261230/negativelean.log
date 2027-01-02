@@ -1,0 +1,6 @@
+'NegativeBound.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NegativeBound.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NegativeBound.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NegativeBound.grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NegativeBound.remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NegativeBound.pole_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

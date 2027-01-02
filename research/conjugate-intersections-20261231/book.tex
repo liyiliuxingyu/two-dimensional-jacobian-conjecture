@@ -1,0 +1,185 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\pdfstringdefDisableCommands{\def\mu{μ}\def\le{≤}\def\ge{≥}}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 共轭交数与无分歧补轴},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}共轭交数与无分歧补轴}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第九十八卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}共轭交数与无分歧补轴\par}
+\vspace{4mm}
+{\Large 从四个中间域到两张仿射图\hfill\small G6448--G6527\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 对矩形型 Keller 反例，记原函数域为 $L=\mathbb C(x,y)$，目标域为 $K=\mathbb C(U,V)$。本卷从两个不同方向检验中间域的限制。
+
+\medskip
+\noindent\textbf{全体共轭横坐标。}
+把正规闭包中的共轭横坐标同时提升到一张光滑曲面。每个中间域的纵次数等于对应分块中一行交数之和。利用交点形式、无穷处的剩余次数及两个光滑开集，研究比较等号与正规子扩张。
+
+\medskip
+\noindent\textbf{无分歧补轴。}
+假设某个反例在原平面外有横向指数一的补轴。局部选三次方程的小根，截断并重选平面坐标，可以得到纵次数二的多项式三次模型。也可将这类反例的存在性改写为在下列环中寻找常数非零雅可比对，
+\[
+     \mathbb C[z,v]\cap\mathbb C[z,v-h(z)],\qquad
+                0\ne h\in z^{-2}\mathbb C[z^{-1}].
+\]
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 31 日（UTC）}\par
+\smallskip
+\noindent 五份精确计算和四份 Lean 文件核查部分代数步骤，共三十条局部定理。几何推导仍待独立复核。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　共轭纤维与行和}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\JCvolumeSection{二　平均类与等号}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\JCvolumeSection{三　剩余次数与活动集合}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\JCvolumeSection{四　四域不等式}
+\input{part13}
+\input{part14}
+\input{part15}
+\JCvolumeSection{五　交叉轨道与交数}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{六　两个光滑开集}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\JCvolumeSection{七　正规子扩张}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\JCvolumeSection{八　子群和边界环}
+\input{part29}
+\input{part30}
+\input{part31}
+\JCvolumeSection{九　解消的整数格}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\JCvolumeSection{十　边界自交的比较}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十一　有限态射与等号}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\JCvolumeSection{十二　纵次数二的例外树}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\JCvolumeSection{十三　有限下降的来源}
+\input{part48}
+\input{part49}
+\input{part50}
+\JCvolumeSection{十四　从无分歧补轴出发}
+\input{part51}
+\input{part52}
+\input{part53}
+\input{part54}
+\JCvolumeSection{十五　三次模型的域塔}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十六　平移参数与纵向首根}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\input{part64}
+\JCvolumeSection{十七　权二和权三的积分常数}
+\input{part65}
+\input{part66}
+\input{part67}
+\input{part68}
+\JCvolumeSection{十八　两张仿射图的交环}
+\input{part69}
+\input{part70}
+\input{part71}
+\input{part72}
+\input{part73}
+\JCvolumeSection{十九　另外两根的重新定心}
+\input{part74}
+\input{part75}
+\input{part76}
+\JCvolumeSection{二十　验证范围和未决问题}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{从共轭交数到有限下降}
+G6451 和 G6454 把纵次数写为分块行和及平均类之差。G6462 讨论两个子群相乘仍为子群时的四域不等式。G6472 的循环性仅用于域塔中正规的一段。G6486 的边界比较等号和 G6489 的纵次数等号应分别检查。
+
+\section*{从局部坐标到环方程}
+G6500 把原竖线限制到较小域。G6504 利用负幂系数在开集为零，得到整张平面的多项式对。G6515 定位例外平移。G6518 和 G6526 总结与交环以及非平凡换片的存在性等价。
+
+\section*{未决的范围}
+尚需研究 $a=2$ 的重根模型、一般交环内的括号以及没有无分歧补轴的情况。子域链缩成两端时，应直接使用全体共轭的交数。G6525 的计算只检验局部恒等式。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行 \texttt{research/conjugate-intersections-20261231/replay98.py}。加 \texttt{--previous} 可先运行第 10 至 97 卷默认链。实际进度见 \texttt{research/VERIFICATION.md}。生成分章后用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

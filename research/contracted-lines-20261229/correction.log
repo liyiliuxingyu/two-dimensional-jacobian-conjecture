@@ -1,0 +1,5 @@
+G3272--3273: both signed quadratic corrections from the two roots
+G3154--3156: rational endpoint estimates and dodecagon bound
+G3273: exact sign at all positive roots for even l=4..32: 135
+G3274--3277: endpoint exponents, leading coefficients and Jacobian
+G3278--3279: candidate pairs of initial orders checked 197540

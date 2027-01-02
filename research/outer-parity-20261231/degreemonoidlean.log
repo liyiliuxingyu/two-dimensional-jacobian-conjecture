@@ -1,0 +1,8 @@
+'DegreeMonoid.addRep' depends on axioms: [propext]
+'DegreeMonoid.scaleRep' depends on axioms: [propext]
+'DegreeMonoid.firstColumn' depends on axioms: [propext]
+'DegreeMonoid.belowLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DegreeMonoid.indecomposable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DegreeMonoid.onlyOnce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DegreeMonoid.gapFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DegreeMonoid.thirdFive' depends on axioms: [propext, Classical.choice, Quot.sound]

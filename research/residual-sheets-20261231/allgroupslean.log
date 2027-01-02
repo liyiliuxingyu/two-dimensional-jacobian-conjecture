@@ -1,0 +1,7 @@
+'AllGroups.groupWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllGroups.groupSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllGroups.groupSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllGroups.effectiveCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllGroups.minRepresentative' depends on axioms: [propext]
+'AllGroups.sumLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllGroups.clash' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,180 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 二次坐标与伴随曲线},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}二次坐标与伴随曲线}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第七十九卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}二次坐标与伴随曲线\par}
+\vspace{4mm}
+{\Large 从混合系数到临界曲线上的迹\hfill\small G4928--G5007\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 研究可在两张图上同时写成多项式的一对坐标。在 $w,X$ 图上，
+\[
+          V=A(w)X^2-2D(w)X+G(w),\qquad
+          V_w U_X-V_X U_w=wX^4-4X^2+16c ,
+\]
+\noindent 其中 $c\ne0$。若存在满足交环条件的配对，就能构造整平面上的反例。迄今未找到这样的配对。
+
+\medskip
+\noindent\textbf{次数限制。}
+本卷先处理前卷稀疏输入的两个未决情形，再撤去项数限制。若 $\deg A>1$，以 $z$ 表示 $D/A$ 的无穷次数，G4966 推出 $\deg A=2j$，其中 $j$ 为偶数且 $9j\le28z+18$。
+
+\medskip
+\noindent\textbf{覆盖和伴随曲线。}
+把原平面补上一条直线后得到有限映射。两个奇指数保证临界曲线的参数本原。G4984 由一般直线证明单值群是全对称群。对 $A=w$，G5002 另用迹的多项式性论证临界像的其余原像构成一条不可约曲线。
+
+\medskip
+\noindent\textbf{适用范围。}
+以上为限定模型上的条件推导，仍需独立复核。没有将任意的潜在反例归约到这个模型。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 30 日（UTC）}\par
+\smallskip
+\noindent 六个精确计算程序、七份 Lean 文件及 71 条局部形式命题。二维雅可比猜想尚未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　共线指标的两个端点}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\JCvolumeSection{二　对数间距与五个函数}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\JCvolumeSection{三　平方根的混合系数}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\input{part20}
+\input{part21}
+\input{part22}
+\JCvolumeSection{四　无穷远首项和修正}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\JCvolumeSection{五　二次坐标的竖直交长}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\JCvolumeSection{六　加权三次式的次数}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\input{part40}
+\JCvolumeSection{七　参数本原性与两张图}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\input{part48}
+\JCvolumeSection{八　有限性和全对称单值群}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\JCvolumeSection{九　伴随曲线在无穷处的支}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\input{part64}
+\input{part65}
+\JCvolumeSection{十　幂和与不可约性}
+\input{part66}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\input{part72}
+\input{part73}
+\input{part74}
+\JCvolumeSection{十一　独立核查与未决问题}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{按结论回读}
+G4928 至 G4941 用拉盖尔方程给出对数间距，再同时比较两对共轭根。G4942 至 G4955 通过中心矩和带标号的平方根展开，给出任意阶首项的符号及两个常数组的排除。
+
+从 G4956 可独立阅读二次坐标的推导。G4960 和 G4961 提供两个长度估计，G4964 排除整个例外分支，G4966 比较四个等距分母。
+
+G4969 的参数本原性只要求关于 $w$ 的最高系数为常数及所列临界条件。G4973 至 G4985 回到二次模型。G4986 至 G5002 另要求 $A=w$，G5003 至 G5007 给出反检与复核范围。
+
+\section*{复算}
+\raggedright
+在仓库根用 \texttt{python -B} 执行本卷的 \texttt{replay79.py}。加 \texttt{--previous} 会先重放第 10 至 78 卷默认链。实测覆盖范围见 \texttt{research/VERIFICATION.md}。
+
+本卷目录为 \texttt{research/shift-relations-20261230/}。运行 \texttt{make\_chapters.py} 后以 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

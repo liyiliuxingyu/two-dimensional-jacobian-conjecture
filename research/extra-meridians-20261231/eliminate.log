@@ -1,0 +1,4 @@
+degree 4: equal a, both reductions and residual factorizations ok
+degree 5: equal a forces h^2 = 0
+degree 5: all five differences zero; constant row -24300
+degree 5: singular pivot with t=1 and t=0 verified

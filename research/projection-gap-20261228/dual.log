@@ -1,0 +1,8 @@
+G3158, G3169: rational differential identities, reciprocal swap and translation
+G3161: both homogeneous derivatives at a root
+G3164, G3165, G3167, G3171: exact degree expansions
+G3160: local rational polar and zero orders 90
+G3167: finite endpoint rows 53 all s=2, K=2D+1, l=e, min(D,e)=1
+G3168: 30 endpoint chain-rule coefficients
+G3171, G3172: finite endpoint rows 1884 both required fibres fully ramified
+Divisor, envelope, and degree arguments require the written proofs.

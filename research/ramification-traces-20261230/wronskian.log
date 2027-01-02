@@ -1,0 +1,7 @@
+q,ord B,c 2 1 1 degree 8 extra orders at 0 and w* 0 0
+q,ord B,c 3 2 -2 degree 11 extra orders at 0 and w* 0 0
+q,ord B,c 4 3 2 degree 14 extra orders at 0 and w* 1 0
+q,ord B,c 5 5 1 degree 16 extra orders at 0 and w* 3 0
+q,ord B,c 11 6 -1 degree 39 extra orders at 0 and w* 4 0
+q,ord B,c 17 1 1 degree 68 extra orders at 0 and w* 0 0
+ramified columns 1936 allocations 46464

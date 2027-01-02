@@ -1,0 +1,5 @@
+G3136 first and second jets, congruence and n=1 specialization: exact
+G3134-35 both gradings and extreme coefficients: exact
+G3135-37 monomial Jacobian and reverse substitution: R=2,...,25
+G3131 finite check, n<=100, opposite congruence class: 3367
+All checks passed. These tests do not prove existence or nonexistence of a Keller pair.

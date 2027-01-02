@@ -1,0 +1,7 @@
+'QuarterPair.twoSteps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarterPair.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarterPair.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarterPair.relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarterPair.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarterPair.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarterPair.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+orders 0..7: logarithmic and squared equations agree
+conditions and b-degrees [(3, 1), (5, 2), (6, 3), (7, 3)]
+first -4*a**3*d + a**3 - 64*a**2*d + 8*a**2 + 16*a*b*d - 4*a*b - 896*a*d + 256*b*d - 32*b + 6912*d
+degrees in a [5, 7, 8]
+degrees in d [41, 44]
+gcd over QQ up to scalar d**15*(4*d - 1)**9*(332*d - 55)**6

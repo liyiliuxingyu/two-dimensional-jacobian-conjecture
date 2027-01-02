@@ -1,0 +1,186 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\pdfstringdefDisableCommands{\def\mu{μ}\def\le{≤}\def\ge{≥}}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 末组插值与一般纤维},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}末组插值与一般纤维}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第一百零五卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}末组插值与一般纤维\par}
+\vspace{4mm}
+{\Large 近根差商、分歧下界和辅助曲线的亏格\hfill\small G7008--G7087\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 在普通矩形的末组上，对每个多项式同时规定极阶界 $tE_i$。本卷从根的插值、行列式和共轭分母出发，研究这样得到的全局空间 $\mathcal V_t$。对一般 $F$ 纤维，原矩形的两乘子为 $u,v$，另一目标的极除子为 $D_G$。手写推导给
+\[
+       0\le t<u\quad\Longrightarrow\quad
+     \mathcal V_t\simeq L\big(C_F,\lfloor (t/v)D_G\rfloor\big).
+\]
+交换目标后仍用同一批多项式。因此可比较两条曲线在每一有理高度上的线性系。
+
+\medskip
+\noindent\textbf{分歧与亏格。}
+局部格指标与正极组的允许首项数有相同的周期修正。消去这些项，得到有限分歧下界。对达到纵次上界的元素，根差的上凸壳进一步控制辅助曲线的亏格。
+
+\medskip
+\noindent\textbf{带有仿射对称的情形。}
+在前卷的一般直线假设下，通过重合首方向的差商、修正项并列与三阶极点的整数性，推得不可逆候选必须有 $B\ge2e+5$。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2027 年 1 月 1 日（UTC）}\par
+\smallskip
+\noindent 四份精确脚本与四份 Lean 文件核对样本和 50 条局部定理。手写几何推导仍待独立复核。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　三次换底和并列余类}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\JCvolumeSection{二　二次余式与面积}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\JCvolumeSection{三　多重方向的根组}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\JCvolumeSection{四　重支差商与旋转限制}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\JCvolumeSection{五　任意多组近根}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{六　三阶极点和断点的整数性}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\JCvolumeSection{七　圆盘约束与部分分式}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\JCvolumeSection{八　局部格与全局维数}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\JCvolumeSection{九　两类末组的取整}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\JCvolumeSection{十　一般纤维的直接核对}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十一　严格平衡选根}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\JCvolumeSection{十二　两个投影的共同延拓}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\JCvolumeSection{十三　正组首项和三角形计数}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\JCvolumeSection{十四　分歧差与早期缺口}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\JCvolumeSection{十五　评价与辅助生成元}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十六　重复标签与等势权重}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\JCvolumeSection{十七　纵次筛选与满纵次元素}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\JCvolumeSection{十八　一般辅助曲线的典范微分}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\JCvolumeSection{十九　上凸壳和最优局部损失}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\JCvolumeSection{二十　有理纤维的条件判据}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{条件和结论}
+G7031 只用于一般直线上有仿射对称的目标。G7032 起使用普通矩形，包含任意多个正极组和零高度组。G7043 与 G7047 分别从格和一般纤维核对指标。G7053 的限制同构不需要旋转。G7061 将分歧差分成三个非负整数。
+
+\section*{独立检验}
+G7048 至 G7051 允许有限标签不重复选取。G7068 至 G7069 的第二条证明允许同一个圆盘内取不同样点，有限选择步骤由 Lean 验证。G7072 从接触矩阵另证纵次界。G7082 的局部下界一方面由轨道和折线证明，另一方面在有限范围按所有轨道长度分拆核对。
+
+\section*{继续研究}
+G7086 给出有理一般纤维所需的分歧等号和逐轨参数条件。G7087 的非零首根给出一批可能的简单极点，剩余首根的局部次数和线性系的二维映射仍待核对。一般情形不能预设分歧等号。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行 \texttt{research/paired-branches-20270101/replay105.py}。加 \texttt{--previous} 可先运行第 10 至 104 卷默认链。实际进度见 \texttt{research/VERIFICATION.md}。生成分章后用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

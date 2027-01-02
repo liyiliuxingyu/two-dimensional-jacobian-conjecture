@@ -1,0 +1,6 @@
+slope -2*b*(6*a**3 - 3*a**2*p - 6*a*p**2 + 4*b**2 + 3*p**3)
+even -(2*a - 1)**3*(6*a + 1)
+eliminant 2*h*p + 20*h*v + p**2*v**4 + 3*p*t*v**2 - 2*t*v**3 - 4*v**2*w
+last condition -4*r*(25*r - 4)*(675*r**2 - 108*r + 4)/(10*r - 1)
+discriminant -108*r**3*(25*r - 4)**2*(75*r - 8)*(675*r**2 - 108*r + 4)/(10*r - 1)**2
+Every admissible common cubic has a repeated root.

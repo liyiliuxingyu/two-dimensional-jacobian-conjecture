@@ -1,0 +1,7 @@
+'ModelWeight.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModelWeight.low_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModelWeight.high_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModelWeight.single_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModelWeight.order_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModelWeight.order_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModelWeight.order_double' depends on axioms: [propext, Classical.choice, Quot.sound]

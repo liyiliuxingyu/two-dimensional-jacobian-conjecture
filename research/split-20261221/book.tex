@@ -1,0 +1,99 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 分裂二次投影的唯一高重底值},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}分裂二次投影的唯一高重底值}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第三十一卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 分裂二次投影的唯一高重底值\par}
+\vspace{5mm}
+{\Large 无穷端配对、旋转平均与雅可比子式\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+本卷研究复平面上雅可比行列式为非零常数的多项式映射。一般猜想仍未解决。下文的唯一性定理以给定的辅助余式和二次投影为前提。
+
+\medskip
+\noindent\textbf{主要结果。}
+若最高权部按重数为两个投影次数一的因子，则仿射直线纤维化的所有原源极组给出同一底值。这也是首系数多项式唯一的高重根。证明见第二十七章，不需要假定两个因子不同，也不要求额外极点的辅助坐标值不同。
+
+\medskip
+\noindent\textbf{证明方法。}
+先把固定辅助坐标和共同伸缩方向的两个无穷展开配对。再比较全部旋转的平均接触次数。截断范数排除常根，平均图导数与特殊纤维的整除性排除最后一个分离情形。
+
+\medskip
+\noindent\textbf{推广与限制。}
+第十一至十四章研究一般中间域，分清哪些推导只使用原源极组。第二十八章起保留二重最高系数，给出仍须处理的分支。末两章列出依赖、核验范围与可继续检验的问题。
+
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.93}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{0.955}\selectfont
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\backmatter
+\chapter*{输入与复算}
+\addcontentsline{toc}{chapter}{输入与复算}
+\section*{入口}
+沿用第十八卷的直线纤维化，第二十六卷的余式和极组，第二十七卷的终式与二次覆盖，以及第二十八卷的一般边界输入。本文与第三十卷研究二次投影的不同情形，未把情形 I 的特殊曲面当作情形 II 的模型。
+
+\section*{复算命令}
+在仓库根运行 \texttt{python -B research/split-20261221/replay31.py}。环境与核验范围见研究验证记录。用 \texttt{--previous} 递归核对第十至第三十卷的常规验证。用 \texttt{--matrix} 单独重算第二十八卷权 47 的两项矩阵检验，\texttt{--large} 对应第二十卷大矩阵。
+
+\medskip
+四项 Python 检验与 \texttt{SplitOrbit.lean} 和逐项日志在同一目录。所有正文均可从列入 \texttt{make\_chapters.py} 的 Markdown 文件重建。按章号保留了未完成的路线和无法直接交换极限的原因。
+\end{document}

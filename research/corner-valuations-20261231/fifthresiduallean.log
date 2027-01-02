@@ -1,0 +1,7 @@
+'FifthResidual.norm' depends on axioms: [propext, Quot.sound]
+'FifthResidual.elim' depends on axioms: [propext, Quot.sound]
+'FifthResidual.doubleRoot' depends on axioms: [propext, Quot.sound]
+'FifthResidual.fifthModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FifthResidual.cubicConstants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FifthResidual.scaledG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FifthResidual.scaledA' depends on axioms: [propext, Classical.choice, Quot.sound]

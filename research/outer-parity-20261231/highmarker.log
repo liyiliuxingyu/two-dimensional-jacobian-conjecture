@@ -1,0 +1,9 @@
+first reserved degrees (g,v,b): 172 2 642
+E=5 1477
+E>=9 87143
+fifth step 39041
+resonance 11
+upper row 20797
+relative terms through order four: 1 -1 3/5
+cubic normalized through degree two: 1 - 3*f**2/8
+All sample checks passed. No existence claim.

@@ -1,0 +1,173 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 补线上的微分与根间距},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}补线上的微分与根间距}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第七十一卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}补线上的微分与根间距\par}
+\vspace{4mm}
+{\Large 分母总次数下界和奇数目标系数方程\hfill\small G4288--G4367\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 在二维 Keller 映射的一个中间层上，若存在单分歧短截面，又满足前卷的一根、非一次解条件，则二次模型的对合可在一张开平面中写为有理变换。设约分分母的不同不可约因子关于纤维坐标的次数为 $n_i$。本卷提出条件下界
+\[
+                          \sum_i n_i\ge6 .
+\]
+\noindent\textbf{一条支撑的缺点。}
+在曲线 $f=0$ 上取余数微分 $dx/f_u$。即使补点处的曲面可能奇异，利用原目标的两个正则商，也可给微分的零阶下界。通过比较无穷根的差阶，确定哪些根必须来自同一轨道。
+
+\medskip
+\noindent\textbf{多条支撑的分拆。}
+在两个因子中有一条一次图线时，以另一条支撑的偏导范数限制临界值。两条支撑分别为二次和三次时，使用分歧曲线、九次体积项与二十组限定方向。
+
+\medskip
+\noindent\textbf{不同指数的同下标系数。}
+在另一组几何条件下，格点正交给出正实方向上的严格根间距。素数幂判据还能排除若干非实方向。负实轴上给出一个缺少几何整数关系时的反例。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 30 日（UTC）}\par
+\smallskip
+\noindent 本卷有七份精确计算程序、五份 Lean 文件及 67 条局部形式化命题。手写推导和所依赖的几何输入仍须独立复核。二维雅可比猜想尚未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　对合、临界值与共同漏点}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\JCvolumeSection{二　任意一次投影和四次单支撑}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\JCvolumeSection{三　余数微分与五次单支撑}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\JCvolumeSection{四　投影范数与临界值}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\JCvolumeSection{五　任意次数的一次图线分拆}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\JCvolumeSection{六　三条支撑和三次负极阶}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\input{part48}
+\input{part49}
+\JCvolumeSection{七　二次负极阶的二十种方向}
+\input{part50}
+\input{part51}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\JCvolumeSection{八　局部与整体公式复查}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\input{part60}
+\input{part61}
+\input{part62}
+\JCvolumeSection{九　格点正交与实根间距}
+\input{part63}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\JCvolumeSection{十　素数约分和不可约性}
+\input{part71}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{按结论回读}
+G4345 列出总次数五的全部分拆。单支撑从 G4299 的接触阶和 G4306 的零阶开始，G4308 确定最接近的两根属于同一轨道。G4312 用一般水平的三个缺点约束底域中的比例因子。一次图线分支见 G4316 至 G4330。对于二次加三次，G4336 检查分歧像，G4341 确定首项范围，G4342 与 G4343 至 G4344 以两种方法检验系数方程。
+
+G4346 至 G4350 复核前卷的根模长、奇次余式与子环整除。G4351 重新列出奇数目标的整数关系。G4354 的严格间距用到离散正权，G4358 说明负实根的区别。G4361 与 G4364 的素数判据只处理各自的参数，后续仍有整数幂层和低权相容性。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行本目录的 \texttt{replay71.py}。加 \texttt{--previous} 会先重放第 10 至 70 卷的默认链。局部形式化的范围与重放日志见 \texttt{research/VERIFICATION.md}。
+
+本卷目录为 \texttt{research/quartic-support-20261230/}。运行 \texttt{make\_chapters.py} 生成各章排版文件，再以 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

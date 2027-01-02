@@ -1,0 +1,186 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\pdfstringdefDisableCommands{\def\mu{μ}\def\le{≤}\def\ge{≥}}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 旋转中心与短边下界},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}旋转中心与短边下界}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第一百零二卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}旋转中心与短边下界\par}
+\vspace{4mm}
+{\Large 从固定图线的奇异像支到多方向插值\hfill\small G6768--G6847\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 设平面多项式对的 Jacobian 行列式为非零常数。本卷考察一个目标在一般坐标直线上允许非平凡仿射对称的情形，中心可以是底变量的有理函数。若映射不可逆，令对称的阶为 $e$，则保持旋转归约后的两纵次数为 $pB,qB$，满足
+\[
+           e\mid p,\quad qB\equiv1\bmod e,\quad
+                      \boxed{B\ge 2e+2}.
+\]
+这里 $p,q$ 互素且都大于一。结论以仿射对称存在为前提。
+
+\medskip
+\noindent\textbf{固定图线的像。}
+去掉伴随坐标中的不变项后，它在中心上恒为零。沿中心追踪两个目标在有限极点与长边无穷处的最低权，得到一条强制奇异的解析像支。剥离参数覆盖并计算接触阶，可找出一批必然出现的匹配端。其全局分量的数目尚未确定。
+
+\medskip
+\noindent\textbf{从各图的直线到次数障碍。}
+同一底值上的全部图线共同限制首面重数。短边不足两个轨道时，低重根的微分方程排除多余底值，清分母后只需在一个多项式图上比较。以幂和逼近简单根组，在所有方向同时插值，迫使第一目标的中心值为常数，与有极点矛盾。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2027 年 1 月 1 日（UTC）}\par
+\smallskip
+\noindent 四份精确脚本及四份 Lean 文件核对样本与四十五条局部定理。手写证明尚未完整形式化。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　一般直线上的仿射对称}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\JCvolumeSection{二　正则中心与内在长边}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\JCvolumeSection{三　多张图与有理中心}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\JCvolumeSection{四　最低权的首次换比}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\JCvolumeSection{五　无穷处的参数与消失阶}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{六　横截图与奇异像支}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\JCvolumeSection{七　轴上和中心上的交数}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\JCvolumeSection{八　最深匹配端与稳定子}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\JCvolumeSection{九　互素首阶和局部模型}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\JCvolumeSection{十　复算与全局次数}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十一　极点处的图线重数}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\JCvolumeSection{十二　次数上界与最小候选}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\JCvolumeSection{十三　唯一底值与根分组}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\JCvolumeSection{十四　幂和与多方向插值}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\JCvolumeSection{十五　只检测中心线的判据}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十六　不足两个轨道的参数}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\JCvolumeSection{十七　低重根与长边末组}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\JCvolumeSection{十八　整指数图与条件下界}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\JCvolumeSection{十九　等号时的首面分拆}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\JCvolumeSection{二十　首面对称与证据范围}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{直接阅读下界的路径}
+先按 G6769 至 G6778 确定旋转、长底与固定图线。G6779 至 G6783 给出目标有极时的严格权差。G6808 至 G6813 把原线和其余图线共同计入。G6824 至 G6827 给出独立的多项式判据。G6828 至 G6839 由整数条件和低重根微分方程完成小指数排除。中间的解析支计算可以另行复核。
+
+\section*{哪些结论保持局部性质}
+G6797 至 G6799 在一个给定解析支上计数。取商后端数、交数与全局不可约分量数是三个不同量。G6838 在严格权界的边缘给出辅助多项式，未构造常 Jacobian 对。
+
+\section*{继续研究的起点}
+G6842 的四个首面还需逐一检验。优先取第二行，区分首面的额外旋转和整个映射的旋转，尝试通过两次幂和重建全部简单方向。对没有旋转的原映射，独立考察多方向判据的可用范围。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行 \texttt{research/rotating-centers-20270101/replay102.py}。加 \texttt{--previous} 可先运行第 10 至 101 卷默认链。实际进度见 \texttt{research/VERIFICATION.md}。生成分章后用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

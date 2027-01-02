@@ -1,0 +1,8 @@
+'SmallIntersections.minDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallIntersections.equalLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallIntersections.uniqueRepresentative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallIntersections.oddDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallIntersections.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallIntersections.projected' does not depend on any axioms
+'SmallIntersections.firstJump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallIntersections.smallJump' depends on axioms: [propext, Classical.choice, Quot.sound]

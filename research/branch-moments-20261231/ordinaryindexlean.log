@@ -1,0 +1,13 @@
+'OrdinaryIndex.blockKernel' depends on axioms: [propext]
+'OrdinaryIndex.composeTest' does not depend on any axioms
+'OrdinaryIndex.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryIndex.thick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryIndex.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryIndex.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryIndex.direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryIndex.directionGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryIndex.maxAtZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryIndex.degreeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryIndex.equalDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryIndex.zeroWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrdinaryIndex.otherWeight' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+integral at w0: 128*c*u/5 - 64*u**3/15
+order 2 value and number of nonunit roots {2: 1}
+order 3 value and number of nonunit roots {2: 2}
+order 4 value and number of nonunit roots {1: 2, 2: 1}
+order 6 value and number of nonunit roots {0: 2, 2: 3}
+z=1..200: {'small': 20835, 'large': 52401} extra 22 first [(5, 9, 3, 6, 10), (14, 24, 8, 16, 28), (23, 39, 13, 26, 46)]
+Only row counts and identities, no map construction.

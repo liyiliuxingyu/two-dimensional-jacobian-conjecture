@@ -1,0 +1,6 @@
+integral bases 12855 origin and orbit checks 97935
+two roots n<1000 [(6, (2, 1, 9), (2, 1, 9)), (6, (2, 1, 9), (3, 1, 15)), (6, (3, 1, 15), (3, 1, 15)), (9, (2, 1, 15), (3, 2, 12)), (9, (3, 1, 24), (3, 2, 12))]
+remaining slopes after the local tests [(6, 3, 1, 5, Fraction(7, 1))]
+arithmetic endpoints u<90 [(7, 3), (12, 5), (17, 7), (22, 9), (27, 11), (32, 13), (37, 15), (42, 17), (47, 19), (52, 21), (57, 23), (62, 25), (67, 27), (72, 29), (77, 31), (82, 33), (87, 35)]
+inverse square residue -2/d**3 and pulled-back determinant checked
+PASS - exact identities and finite necessary tests, not existence

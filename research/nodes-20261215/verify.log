@@ -1,0 +1,223 @@
+Python 3.12.16 SymPy 1.14.0 mpmath 1.3.0 python-flint 0.9.0
+Running sections13.py
+G181 boundary equality K^2=4, conditional allocs [((2, 2), (2, 4)), ((2, 2), (3, 2)), ((2, 6),), ((4, 2),)]
+G181 degree >=8 terms of the residual [(2, 2, 3*k**2/4)]
+Running fourth13.py
+r,n 1 -1 weights M to N [-3, -1] possible (b,mu) [(3, (1, 2, 2, 2)), (4, (1, 1, 1, 1, 3))]
+r,n 3 0 weights M to N [-2, -3, -1] possible (b,mu) [(2, (2, 2, 2)), (3, (1, 1, 1, 3))]
+r,n 5 1 weights M to N [-2, -2, -3, -1] possible (b,mu) [(2, (1, 1, 3))]
+r,n 7 2 weights M to N [-2, -2, -2, -3, -1] possible (b,mu) [(1, (1, 3))]
+r,n 9 3 weights M to N [-2, -2, -2, -2, -3, -1] possible (b,mu) []
+r,n 11 4 weights M to N [-2, -2, -2, -2, -2, -3, -1] possible (b,mu) []
+r,n 13 5 weights M to N [-2, -2, -2, -2, -2, -2, -3, -1] possible (b,mu) []
+r,n 15 6 weights M to N [-2, -2, -2, -2, -2, -2, -2, -3, -1] possible (b,mu) []
+r,n 17 7 weights M to N [-2, -2, -2, -2, -2, -2, -2, -2, -3, -1] possible (b,mu) []
+r,n 19 8 weights M to N [-2, -2, -2, -2, -2, -2, -2, -2, -2, -3, -1] possible (b,mu) []
+r,n 21 9 weights M to N [-2, -2, -2, -2, -2, -2, -2, -2, -2, -2, -3, -1] possible (b,mu) []
+r,n 23 10 weights M to N [-2, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2, -3, -1] possible (b,mu) []
+r,n 25 11 weights M to N [-2, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2, -2, -3, -1] possible (b,mu) []
+r 1 contact [1, 2] poles [8, 15] L, KD+b, pa+b 8 -2 18
+r 3 contact [0, 3, 1] poles [8, 7, 15] L, KD+b, pa+b 9 -4 15
+r 7 contact [0, 0, 1, 4, 0] poles [8, 7, 6, 6, 15] L, KD+b, pa+b 11 -7 9
+G182a-b row 39: 13 fans; 9 plane exclusions, one integral slope, 3 adjunctions.
+Running mixed13.py
+4 1 [-2, -1] K projection -1/3 b > 16/3
+4 3 [-1, -3, -1] K projection -1 b > 5
+4 5 [-1, -2, -3, -1] K projection -3 b > 6
+12 2 [-3, -2, -1] K projection 4/3 b > 5/3
+contact [0, 2, 1] poles [6, 10, 16] KD+b -7 pa+b 12
+12 5 [-2, -3, -2, -1] K projection 6/5 b > 4/5
+contact [0, 1, 3, 0] poles [6, 5, 9, 16] KD+b -9 pa+b 8
+12 8 [-2, -2, -3, -2, -1] K projection 1 b > 0
+non-root fork
+12 11 [-2, -2, -2, -3, -2, -1] K projection 2/3 b > -2/3
+non-root fork
+12 14 [-2, -2, -2, -2, -3, -2, -1] K projection 0 b > -1
+non-root fork
+12 17 [-2, -2, -2, -2, -2, -3, -2, -1] K projection -2 b > 0
+non-root fork
+Running plane13.py
+G182c-e symbolic identities OK; 2<=q<=12, 1<=t<=12, 1<=r<=q*(t+1)
+candidates/fans/negative n/extra blowups/t=1 2707 749 120 210 154
+row 12 after rank bound: r=2,5; row 39: r=1,3,5,7
+Running dual13.py
+7 (1, 6) n 1 g b_R=23
+7 (1, 6) n 2 g b_R=19
+7 (1, 6) n 3 g b_R=15
+7 (1, 6) n 4 g b_R=11
+7 (1, 6) n 5 g b_R=7
+7 (1, 6) n 6 h  tree
+7 (3, 4) n 1 g b_R=20
+7 (3, 4) n 2 g b_R=13
+7 (3, 4) n 3 g b_R=6
+9 (1, 6) n 1 g b_R=18
+9 (1, 6) n 2 g b_R=14
+9 (1, 6) n 3 g b_R=10
+9 (1, 6) n 4 H b_R=6 tree
+9 (1, 6) n 5 h  tree
+9 (1, 6) n 6 h  tree
+9 (4, 3) n 1 g b_R=15
+9 (4, 3) n 2 g b_R=8
+9 (5, 2) n 1 g b_R=16
+9 (5, 2) n 2 g b_R=10
+9 (5, 2) n 3 h  tree
+9 (2, 5) n 1 g b_R=16
+9 (2, 5) n 2 g b_R=10
+9 (2, 5) n 3 p K_B^2=-18
+13 (3, 5) n 1 g b_R=18
+13 (3, 5) n 2 h  tree
+16 (4, 4) n 1 i integer scale=2
+16 (4, 4) n 2 i integer scale=4
+23 (5, 4) n 1 f fiber
+23 (2, 7) n 1 g b_R=13
+23 (2, 7) n 2 f fiber
+29 (2, 2) n 1 i integer scale=1
+29 (2, 2) n 2 i integer scale=2
+29 (2, 2) n 3 i integer scale=3
+29 (2, 2) n 4 i integer scale=4
+29 (2, 2) n 5 i integer scale=5
+29 (2, 2) n 6 i integer scale=6
+29 (2, 2) n 7 i integer scale=7
+34 (2, 3) n 1 g b_R=22
+34 (2, 3) n 2 g b_R=18
+34 (2, 3) n 3 g b_R=14
+34 (2, 3) n 4 g b_R=10
+34 (2, 3) n 5 i integer scale=6
+34 (2, 3) n 6 P K_B^2=-14
+34 (2, 3) n 7 P K_B^2=-32
+34 (3, 2) n 1 g b_R=22
+34 (3, 2) n 2 g b_R=18
+34 (3, 2) n 3 g b_R=14
+34 (3, 2) n 4 g b_R=10
+34 (3, 2) n 5 i integer scale=6
+37 (2, 3) n 1 g b_R=15
+37 (2, 3) n 2 g b_R=11
+37 (2, 3) n 3 d b_R=7
+37 (2, 3) n 4 d b_R=3
+37 (2, 3) n 5 i integer scale=6
+G185 verified numerical inputs 14 allocations, 54 bridge lengths
+d = separate geometry in G185d (row 37, n=3,4)
+Running quadric13.py
+n 1 b_R from centers [2, 3] b_R from simple axis 15
+n 2 b_R from centers [1, 2] b_R from simple axis 11
+n 3 b_R from centers [1] b_R from simple axis 7
+n 4 b_R from centers [] b_R from simple axis 3
+n 5 b_R from centers [] b_R from simple axis None
+G185d row 37 double component only: all five graph tests OK
+Running norm13.py
+n 2 inverse row [6/5, 3/5, 4/5, 2/5] fiber solutions [((0, 1, 0, 1), (1, 1, 1, 1))]
+n 3 inverse row [3/2, 3/4, 1, 1/2, 5/4] fiber solutions [((0, 0, 0, 2, 0), (2, 1, 2, 2, 1)), ((0, 0, 1, 0, 0), (2, 1, 2, 1, 1))]
+n 4 inverse row [2, 1, 4/3, 2/3, 5/3, 4/3] fiber solutions [((0, 1, 0, 0, 0, 0), (3, 2, 2, 1, 2, 1))]
+n 5 inverse row [3, 3/2, 2, 1, 5/2, 2, 3/2] fiber solutions [((0, 0, 0, 1, 0, 0, 0), (4, 2, 3, 2, 3, 2, 1))]
+n 6 inverse row [6, 3, 4, 2, 5, 4, 3, 2] fiber solutions []
+b_R,delta,degree ceilings 1 14 [2, 0, -1]
+b_R,delta,degree ceilings 2 13 [3, 1, -1]
+G189 all coefficient checks passed
+Running twoarms13.py
+G189d n=1 b_R=13, n=2 b_R=1 and K^2=K_B^2=2
+Running lattice13.py
+((3, 3, 3), 0, (0, 0, 0), (4, 6, 6)) labelings 4
+((3, 6), 0, (0, 3), (12,)) labelings 4
+((3, 6), 0, (0, 5), (10,)) labelings 4
+((3, 3), 1, (0, 0), (6,)) labelings 4
+Running sextic13.py
+G187 leading equations [a, c, b**2 + 2*b + 10, 2*b + 4*d + 5]
+G187 leading equations [a**4 + 1480*a**2 + 9680, -59*a**2 + 164*b + 620, -21*a**3 + 655*a + 451*c, 215*a**2 + 164*d + 840]
+matrix (9, 9) rank 8 free [4]
+necessary at T^3 H**2 - 6*b/49 - 1/7
+matrix (8, 7) rank 6 free [6]
+T^2 obstruction -1032345*b/1229312 - 3428325/614656 coprime to b**2 + 2*b + 10
+matrix (9, 9) rank 8 free [4]
+(3,3) T^3 obstruction -135*b/7 - 2295/56
+matrix (9, 9) rank 8 free [4]
+necessary at T^3 H**2 + 3*H*a/14 + 15*a**2/8036 + 643/2009
+matrix (8, 7) rank 6 free [6]
+T^2 obstruction 19740779481450523189248000*a**2/4823609 + 129691065684481856381260800/4823609 coprime to a**4 + 1480*a**2 + 9680
+matrix (9, 9) rank 8 free [4]
+(3,3) T^3 obstruction -23895000*a**3/41 + 1116406800*a**2/287 - 156984480*a/41 + 7334400960/287
+Running cubic13.py
+(1, 1) 8*a - 4*l - 12
+(1, 2) 8*a + 16*b - 8*l - 4*m - 18
+(2, 1) 12*a + 16*c - 6*l - 6*n - 26
+(2, 2) 36*b + 24*c + 24*d - 9*l - 9*m - 12*n - 6*o - 21
+(3, 2) -4*a + 16*b + 24*c + 48*d - 2*l - 4*m - 15*n - 12*o - 6
+G188 obstruction -12
+Running rank13.py
+b_R 3 (s,l,delta,square,c,hits), then intersections
+(((1, 1, 0, 0, 0, 0), (1, 4, 9, 21, 0, 0)), (6,))
+(((1, 5, 14, 33, 0, 0),), ())
+b_R 4 (s,l,delta,square,c,hits), then intersections
+(((1, 1, 0, 0, 0, 0), (1, 4, 8, 20, 0, 0)), (6,))
+(((2, 1, 0, 0, 1, 1), (1, 3, 4, 10, 0, 0)), (5,))
+Running travel13.py
+G183a error terms 37 33
+G183b error terms 31 47
+G183c error terms 16
+G183c rational identity mod 2 passed
+Running odd13.py
+n 15 p 101 lambda 40 eta**2 pivot 78
+weights (6, 5, 4, 3, 2, 1) degree 23 matrix 538 454 rank 454
+weights (6, 5, 4, 3, 2) degree 24 matrix 153 78 rank 78
+weights (5,) degree 25 matrix 5 1 rank 1
+n 19 p 107 lambda 30 eta**2 pivot 55
+weights (8, 7, 6, 5, 4, 3, 2, 1) degree 34 matrix 5363 4417 rank 4417
+weights (8, 7, 6, 5, 4, 3) degree 35 matrix 372 140 rank 140
+weights (8, 6, 4, 3) degree 36 matrix 155 34 rank 34
+weights (8,) degree 40 matrix 4 1 rank 1
+n 23 p 107 lambda 92 eta**2 pivot 64
+n=23 weight 46, rows 46122 used 37685 products 23173761 result e21^46
+weights (10, 9, 8, 7, 6, 5, 4, 3, 2) degree 46 matrix 7621 4646 rank 4646
+weights (10, 9, 8, 7, 6, 5, 4, 3) degree 48 matrix 2834 1177 rank 1177
+weights (10, 9, 7, 5) degree 45 matrix 81 13 rank 13
+weights (10, 7) degree 70 matrix 10 2 rank 2
+Running cross13.py
+G183e ignored terms in class 1 66
+Running weight13.py
+G183f pivot 3*(y + 1)*(y**3 + 5*y**2 + 11*y - 9)/(y*(y + 3)**2)
+n 27 p 127 lambda 19
+weights (12, 11, 10, 9, 8, 7, 6, 5, 4, 3) degree 48 matrix 2788 2132 rank 2132
+weights (11, 10, 9, 7, 5) degree 70 matrix 766 83 rank 83
+weights (11, 9) degree 99 matrix 9 2 rank 2
+weights (12, 11, 10, 9, 8, 7, 6, 2, 1) degree 42 matrix 2724 2397 rank 2397
+weights (12, 11, 10, 9, 8, 7, 6, 3, 1) degree 42 matrix 1964 1687 rank 1687
+weights (12, 11, 10, 9, 8, 7, 6, 4, 1) degree 42 matrix 1591 1334 rank 1334
+weights (12, 11, 10, 9, 8, 7, 6, 5, 1) degree 42 matrix 1369 1123 rank 1123
+weights (12, 11, 10, 9, 8, 7, 6, 3, 2) degree 42 matrix 1065 900 rank 900
+weights (12, 11, 10, 9, 8, 7, 6, 4, 2) degree 42 matrix 872 753 rank 753
+weights (12, 11, 10, 9, 8, 7, 6, 5, 2) degree 42 matrix 743 600 rank 600
+n 27 p 127 lambda 59
+weights (12, 11, 10, 9, 8, 7, 6, 5, 4, 3) degree 48 matrix 2788 2132 rank 2132
+weights (11, 10, 9, 7, 5) degree 70 matrix 766 83 rank 83
+weights (11, 9) degree 99 matrix 9 2 rank 2
+weights (12, 11, 10, 9, 8, 7, 6, 2, 1) degree 42 matrix 2724 2397 rank 2397
+weights (12, 11, 10, 9, 8, 7, 6, 3, 1) degree 42 matrix 1964 1687 rank 1687
+weights (12, 11, 10, 9, 8, 7, 6, 4, 1) degree 42 matrix 1591 1334 rank 1334
+weights (12, 11, 10, 9, 8, 7, 6, 5, 1) degree 42 matrix 1369 1123 rank 1123
+weights (12, 11, 10, 9, 8, 7, 6, 3, 2) degree 42 matrix 1065 900 rank 900
+weights (12, 11, 10, 9, 8, 7, 6, 4, 2) degree 42 matrix 872 753 rank 753
+weights (12, 11, 10, 9, 8, 7, 6, 5, 2) degree 42 matrix 743 600 rank 600
+Running count13.py
+1 (3, 2, 6, 6, 2) (1, 1, 3) [((1,), (1,)), ((1,), (1,)), ((2, 2), (1, 3))]
+1 (3, 2, 6, 6, 2) (1, 2, 2) [((1,), (1,)), ((1, 2), (3,)), ((2,), (1, 1))]
+1 (3, 2, 6, 6, 2) (1, 5) [((1,), (1,)), ((1, 2, 2), (1, 1, 3))]
+1 (3, 2, 6, 6, 2) (4, 2) [((1, 1, 2), (1, 3)), ((2,), (1, 1))]
+7 (3, 2, 7, 7, 3) (1, 3, 2) [((1,), (1,)), ((1, 1, 1), (3,)), ((1, 2), (3,))]
+9 (3, 2, 7, 8, 2) (1, 1, 4) [((1,), (1,)), ((1,), (1,)), ((2, 2, 2), (3, 3))]
+9 (3, 2, 7, 8, 2) (1, 2, 3) [((1,), (1,)), ((1, 2), (3,)), ((2, 2), (1, 3))]
+9 (3, 2, 7, 8, 2) (8,) [((1, 1, 2, 2, 2), (1, 1, 3, 3))]
+9 (3, 2, 7, 8, 2) (2, 2, 2) [((1, 2), (3,)), ((1, 2), (3,)), ((2,), (1, 1))]
+13 (3, 2, 8, 9, 3) (3, 2, 2) [((1, 1, 1), (3,)), ((1, 2), (3,)), ((1, 2), (3,))]
+13 (3, 2, 8, 9, 3) (9,) [((1, 1, 1, 1, 1, 2, 2), (3, 3, 3))]
+13 (3, 2, 8, 9, 3) (6, 2) [((1, 1, 1, 1, 2), (3, 3)), ((1, 2), (3,))]
+16 (3, 2, 8, 10, 2) (1, 2, 4) [((1,), (1,)), ((1, 2), (3,)), ((2, 2, 2), (3, 3))]
+16 (3, 2, 8, 10, 2) (9,) [((1, 1, 2, 2, 2, 2), (1, 3, 3, 3))]
+16 (3, 2, 8, 10, 2) (2, 2, 3) [((1, 2), (3,)), ((1, 2), (3,)), ((2, 2), (1, 3))]
+16 (3, 2, 8, 10, 2) (2, 6) [((1, 2), (3,)), ((1, 2, 2, 2), (1, 3, 3))]
+23 (3, 2, 9, 12, 2) (2, 2, 4) [((1, 2), (3,)), ((1, 2), (3,)), ((2, 2, 2), (3, 3))]
+29 (4, 3, 4, 6, 2) (5,) [((3, 3), (1, 1, 2, 2))]
+34 (4, 3, 5, 8, 3) (6,) [((1, 1, 3, 3), (2, 2, 4))]
+37 (4, 3, 5, 9, 2) (6,) [((3, 3, 3), (1, 2, 2, 4))]
+G179b 41 allocated by size {3: 10, 2: 24, 1: 7}
+conditional exclusions {'G181': 1, 'G182': 1, 'G184': 2, 'G185': 14, 'G186-188': 1, 'G189': 2}
+remaining 20 row counts {1: 4, 7: 1, 9: 4, 13: 3, 16: 4, 23: 1, 29: 1, 34: 1, 37: 1} size counts {1: 6, 2: 4, 3: 10}
+Passed 17 programs.

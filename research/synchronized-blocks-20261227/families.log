@@ -1,0 +1,5 @@
+exact models 600 max (g, nR, leaves, critical selected, zero) (9, 1288, 141, 1, 1)
+multiple positive weights 400
+selected positive direction 180
+zero numerator at finite pole 125
+constant or linear leading polynomials 308

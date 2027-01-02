@@ -1,0 +1,7 @@
+'CubicLift.repeatedTangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicLift.liftedPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicLift.determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicLift.projectionCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicLift.divisorGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicLift.bothSides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicLift.exactShort' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'SixthCase.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixthCase.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixthCase.scale' depends on axioms: [propext, Quot.sound]
+'SixthCase.lagrange' depends on axioms: [propext, Quot.sound]
+'SixthCase.first' depends on axioms: [propext, Quot.sound]
+'SixthCase.second' depends on axioms: [propext, Quot.sound]
+'SixthCase.rows' depends on axioms: [propext, Quot.sound]
+'SixthCase.lift' depends on axioms: [propext, Classical.choice, Quot.sound]

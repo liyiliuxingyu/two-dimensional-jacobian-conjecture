@@ -1,0 +1,7 @@
+'WideDegrees.constantTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WideDegrees.twoOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WideDegrees.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WideDegrees.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WideDegrees.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WideDegrees.middleCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WideDegrees.lastCell' depends on axioms: [propext, Classical.choice, Quot.sound]

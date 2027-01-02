@@ -1,0 +1,34 @@
+degree 11 columns 11.0.0.0 9.1.0.0 7.2.0.0 5.3.0.0 3.4.0.0 1.5.0.0 8.0.1.0 6.1.1.0 4.2.1.0 2.3.1.0 0.4.1.0 5.0.2.0 3.1.2.0 1.2.2.0 2.0.3.0 0.1.3.0 6.0.0.1 4.1.0.1 2.2.0.1 0.3.0.1 3.0.1.1 1.1.1.1 0.0.2.1 1.0.0.2
+edge / layer determinants 1..11 / weight 11 minor / three pure coefficients
+0-1-2-6-9 s000 s000 5000 a000 r000 5000 s000 j000 h000 l000 h000 o000 5000 8000 7000
+0-1-3-5-6 p000 p000 n000 2000 p000 t000 p000 6000 b000 6000 k000 p000 k000 2000 3000
+0-1-3-7-11 s000 s000 h000 q000 l000 h000 s000 9000 e000 h000 1000 f000 9000 p000 k000
+0-1-2-3-4 blru blru 6jk5 1gpe 8uc3 7n3o blru o1js p52g rcbq hn3o uhdb 4s59 ihdb cqtf
+0-1-2-3-8 6n3o 6n3o kuc3 4k82 252g jk82 6n3o dpai 3i18 8pai 6oml sf6h omfr ms59 g79a
+0-1-2-4-11 9eik 9eik d79a 0s59 q9g4 8s59 9eik g3qm hf6h ejk5 8dun dcbq p8s7 04ej cjk5
+0-1-2-7-8 pto6 pto6 nqtf d27p o1js mrhc pto6 ucbq rbnt 36ld e9g4 08s7 bs59 na41 7jk5
+0-1-4-7-8 r4ej r4ej 0n3o l52g i4ej 5oml r4ej heik soml p27p i4ej pa41 ocbq ogpe a27p
+0-1-4-7-10 boml boml os59 i3qm 8f6h 7mfr boml u6ld 5eik scbq ouc3 t4ej 2uc3 qqtf ceik
+0-1-2-3-5 etp6 etp6 mjpu mi11 hra1 4a9c etp6 j4j5 4b62 p106 n7ti lp8b hgfd pnb9 c017
+0-1-2-3-6 s192 s192 iau8 sf3h dh1j 2f1r s192 ijpu h898 40mr le6b ns6g arhh 9ofg e06h
+0-1-2-3-7 gc1i gc1i d07u hsr2 2a72 6dk6 gc1i 6io7 bjlo rq7q qdl2 l88h 5gkh foj6 a5eu
+0-1-2-4-5 p6od p6od rcot hqmm 02c1 1mpb p6od 764k o14k aqn6 4i2o pe1g c0q9 qra8 4q2l
+0-1-2-4-6 gq5n gq5n jf75 kg8r i6up jil5 gq5n ote0 8grb 236t it0m g3ak 5u7a 9kib fgb1
+0-1-2-4-7 kg7t kg7t q3j0 g29t t958 sf8r kg7t sjkr dotd tudo g6bm 8cbb h8mt 44bs ltt5
+0-1-2-4-8 sa0j sa0j f2ll 8muh lnfo ffqt sa0j 83fg 8un6 n0l5 af3r c1rg 7le3 80sr irrr
+0-1-2-4-9 mikb mikb 1cs3 8u9d u291 rp40 mikb gm4a fgkt rpoi jmt6 j9t0 akq3 586n rbch
+0-1-2-4-10 fpul fpul 62g5 c68m ltbr tmo9 fpul ud8m tfas 97ht eu87 ku8l 8ngb jq99 lnje
+0-1-2-5-6 fglg fglg hcqu fb0d nooo bqlg fglg sb9k 7580 m2r0 r5hd 17lh 1meb uht7 uadl
+0-1-2-5-7 u1nb u1nb 2i4k b5nn 29s6 64e0 u1nb l9rf 6oq2 d7g0 en47 t1l5 co0o r100 3i4g
+0-1-2-5-9 qtp0 qtp0 hdhc oo4j 7lds bc9p qtp0 hjhh rs9f 5ep5 665r cege r4ub qtrr eej1
+0-1-2-6-7 sd5b sd5b f3ra s20n faaf 85lr sd5b d55g l824 tqhr m09k tkrl 28t8 8q1l pkuh
+0-1-2-6-8 0q2j 0q2j ftrn knh8 qb9o h2lc 0q2j 2uki 6pqi jb6r qd5s hou8 lg7t p3sa rm77
+0-1-3-4-6 btrg btrg uis5 0g5t ek0u uuu9 btrg ogsl uiir 025i lt7n 89q2 r6p9 8ebj 1i6m
+0-1-3-4-7 2i25 2i25 g8m7 58g5 i55o lcms 2i25 umui m2lb aobp e34q qd30 l5gh dusl 36l6
+0-1-3-5-7 hrbu hrbu adc5 a99m 8u4b 2fmt hrbu dum8 q113 aabc d0mj 2fc0 f17r mlgs b9ao
+0-1-3-5-9 j4qq j4qq gsn8 q8n4 m55q dmqb j4qq 12ap sqer 77k0 81ls 3nsc p472 rrji l6b2
+0-1-3-7-9 ao53 ao53 lkob a46t 3sni t13b ao53 a88k 31ru n2ke ostj 5gio lrdh 8irb u5q6
+0-1-3-7-10 f54s f54s pi3c uql0 29ak fk3g f54s 361a 7j38 h2fd an8t c53m lg84 2pg3 98oc
+0-1-3-9-10 is1m is1m m5nk cm9f jm6q 9fbh is1m k1se 8q79 i8r3 0bfb 2b9a rfq5 mdun p55a
+joint product over 99 classes 6
+PASS - 11 square systems, 24-row minor and three pure coefficients

@@ -1,0 +1,5 @@
+'LeadingRange.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeadingRange.output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeadingRange.linearTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeadingRange.quadTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeadingRange.inductionBound' depends on axioms: [propext, Classical.choice, Quot.sound]

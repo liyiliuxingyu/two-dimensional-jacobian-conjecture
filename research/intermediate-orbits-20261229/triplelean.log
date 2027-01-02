@@ -1,0 +1,5 @@
+'TripleCounts.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleCounts.rank_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleCounts.hodge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleCounts.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleCounts.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

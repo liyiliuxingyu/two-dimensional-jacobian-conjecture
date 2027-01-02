@@ -1,0 +1,8 @@
+'TraceArea.hermiteSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceArea.implicitArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceArea.rootPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceArea.centeredResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceArea.areaAtVertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceArea.scaledDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceArea.splitSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceArea.gapBound' depends on axioms: [propext, Classical.choice, Quot.sound]

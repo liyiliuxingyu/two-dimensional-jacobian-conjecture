@@ -1,0 +1,176 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 平面搭档判据与三项式极限},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}平面搭档判据与三项式极限}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第七十七卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}平面搭档判据与三项式极限\par}
+\vspace{4mm}
+{\Large 从一元方程到两个重根退化\hfill\small G4768--G4847\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 取特征零域上的 $B,p\in K[w]$，$B(0)=0,\ p(0)=-4$，另取 $c\ne0$。本卷从以下一元关系出发，
+\[
+       p(p-2wp')=(6wB^2-4)p-3w^2B^4+12wB^2-48cw .
+\]
+\noindent\textbf{如果找到输入。}
+由上述数据可以构造两个整平面多项式，雅可比行列式为 $32$，并且不能用这两个多项式恢复第一个输入。G4775 给出该条件蕴含的 Lean 证明。尚未找到满足全部假设的数据。
+
+\medskip
+\noindent\textbf{限制可能的坐标。}
+对一族平面多项式，一元关系同时是常行列式搭档存在的判据。对更一般的二次坐标，另给出首系数的次数限制和两份六次排除证书。
+
+\medskip
+\noindent\textbf{三项式会怎样退化。}
+在复数域令 $B=B_q w^q(1-X/w-Y/w^D)$。若次数无界，两个尺度的极限和低次正序列将 $D$ 限制到二或三，分别留下一个重根极限。G4846 说明量词及依赖范围。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 30 日（UTC）}\par
+\smallskip
+\noindent 本卷含六份精确程序、六份 Lean 源文件和 84 条形式命题。解析证明及几何归约仍须独立复核。二维雅可比猜想尚未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　从标量方程到平面映射}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\JCvolumeSection{二　固定坐标的逆向判据和交环}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\JCvolumeSection{三　二次坐标与有理函数}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\JCvolumeSection{四　六次首系数的两个证书}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\JCvolumeSection{五　低次正定性和有限域}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{六　截断方程和算子界}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\JCvolumeSection{七　连续极限与共同单根}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\input{part60}
+\input{part61}
+\JCvolumeSection{八　正序列和短段的二阶差分}
+\input{part62}
+\input{part63}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\JCvolumeSection{九　长段的凸性冲突与固定间距}
+\input{part71}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{按结论回读}
+G4768 至 G4775 从一元方程构造平面多项式。这部分不需要上游几何归约。G4780 给出固定族的逆向判据，G4781 至 G4783 将权限制推广到交环。G4799 汇总一般二次坐标留下的次数，六次排除见 G4792 至 G4798。
+
+低次系数由 G4801 至 G4805 的严格正定性和全正性控制。G4806 至 G4807 另用有限域处理 $8\le q\le106$ 的相邻三项。它们在大次数论证中的作用不同。
+
+若假定存在无界次数序列，先看 G4808 的列满秩问题。G4818 与 G4823 从截断方程推出仿射恒等式。G4826 用四次式的单根排除它。由此间距 $D$ 只能是 $o(q)$。
+
+G4838 处理 $D\to\infty$ 的短段，G4842 处理相应长段。两者合起来限制 $D$ 有界，G4843 再按有限极点数分类。G4846 给出总定理和未有效化的范围，G4847 列出两个重根分支尚缺的步骤。
+
+\section*{复算}
+\raggedright
+在仓库根用 \texttt{python -B} 执行本卷的 \texttt{replay77.py}。加 \texttt{--previous} 会先重放第 10 至 76 卷默认链。已实测的范围见 \texttt{research/VERIFICATION.md}。
+
+本卷目录为 \texttt{research/adjacent-coefficients-20261230/}。先运行 \texttt{make\_chapters.py} 生成章节，再用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

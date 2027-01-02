@@ -1,0 +1,6 @@
+'HeightRoots.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeightRoots.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeightRoots.decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeightRoots.reflectedWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeightRoots.reflectedPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeightRoots.twoSides' depends on axioms: [propext, Classical.choice, Quot.sound]

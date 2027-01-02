@@ -1,0 +1,6 @@
+'AxisVariation.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxisVariation.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxisVariation.adjacentSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxisVariation.clearOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxisVariation.offgrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxisVariation.precisionGap' depends on axioms: [propext, Classical.choice, Quot.sound]

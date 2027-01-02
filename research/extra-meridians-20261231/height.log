@@ -1,0 +1,22 @@
+d=1 m=3 inner=0 Laurent, differential and contact checks OK
+d=2 m=5 inner=1 Laurent, differential and contact checks OK
+d=3 m=7 inner=2 Laurent, differential and contact checks OK
+d=4 m=9 inner=3 Laurent, differential and contact checks OK
+d=5 m=11 inner=4 Laurent, differential and contact checks OK
+d=6 m=13 inner=5 Laurent, differential and contact checks OK
+d=7 m=15 inner=6 Laurent, differential and contact checks OK
+d=8 m=17 inner=7 Laurent, differential and contact checks OK
+d=9 m=19 inner=8 Laurent, differential and contact checks OK
+d=10 m=21 inner=9 Laurent, differential and contact checks OK
+d=11 m=23 inner=10 Laurent, differential and contact checks OK
+d=12 m=25 inner=11 Laurent, differential and contact checks OK
+d=13 m=27 inner=12 Laurent, differential and contact checks OK
+d=14 m=29 inner=13 Laurent, differential and contact checks OK
+d=15 m=31 inner=14 Laurent, differential and contact checks OK
+d=16 m=33 inner=15 Laurent, differential and contact checks OK
+fixed-grid counterexample, coefficients 1,q,r,rq: [455920634740864047396502208851245639/655360000000000000000000000000000000, -62743113335087092328924366585469/409600000000000000000000000000000, -128063528855880441424254475617/819200000000000000000000000000, -322317869774053485811208103/4096000000000000000000000000]
+d=17 m=35 inner=16 Laurent, differential and contact checks OK
+d=18 m=37 inner=17 Laurent, differential and contact checks OK
+d=19 m=39 inner=18 Laurent, differential and contact checks OK
+d=20 m=41 inner=19 Laurent, differential and contact checks OK
+Finite polynomial checks only. No Keller map constructed.

@@ -1,0 +1,4 @@
+1 {'single': 2, 'spare': 2} 4
+2 {'pair': 4, 'single': 40, 'spare': 12} 56
+3 {'pair': 108, 'single': 1092, 'spare': 120} 1320
+4 {'pair': 2832, 'single': 39168, 'spare': 1680} 43680

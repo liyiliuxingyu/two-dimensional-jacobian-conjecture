@@ -1,0 +1,188 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 一元参数与二次坐标},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}一元参数与二次坐标}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第八十二卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}一元参数与二次坐标\par}
+\vspace{4mm}
+{\Large 四次、八次首系数的消元与验证\hfill\small G5168--G5247\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 在交环内研究关于 $X$ 分别为二次、三次的两个多项式
+\[
+       V=AX^2-2DX+G,\qquad U=hX^3+rX^2+kX+l .
+\]
+目标是使它们关于 $(w,X)$ 的雅可比行列式等于 $wX^4-4X^2+16c$，并在换回原平面时成为一对行列式为 $32$ 的多项式。设 $c\ne0$。
+
+\medskip
+\noindent\textbf{一元输入。}
+G5205 把归一模型写成四个一元多项式、两个恒等式和一个整除条件。G5213 在 Lean 中核对双向参数化，并由该输入推出平面映射不能有多项式逆。尚未找到这样的输入。
+
+\medskip
+\noindent\textbf{两个有限范围。}
+令 $z$ 为 $D/A$ 在无穷的极阶。用结果式、带权齐次行和多组核向量的比较，排除下表中低于界限的次数。
+\[
+\begin{array}{c|c|c}
+ \deg A & z & \deg G\\ \hline
+ 4 & \ge8 & \ge20\\
+ 8 & \ge8 & \ge24
+\end{array}
+\]
+八次情形先在固定缩放下将最高项方程归为五个候选，再分别在两个数域中检验。最后三章转向伴随分量上的幂和与留数。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 31 日（UTC）}\par
+\smallskip
+\noindent 七份精确计算程序和九份 Lean 文件中的 92 条定理供复算。结论限于指定模型和所列假设。没有证明一般归约，也没有找到真实反例。二维雅可比猜想仍未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　四次首系数的线性余式}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\JCvolumeSection{二　三次和四次中心的结果式}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\JCvolumeSection{三　平移后的齐次消元}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\input{part20}
+\input{part21}
+\JCvolumeSection{四　五次中心的三次约束}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\JCvolumeSection{五　七次中心与两层核向量}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\JCvolumeSection{六　一元参数与平面坐标}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\JCvolumeSection{七　任意次数的线性秩}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\JCvolumeSection{八　剩余条件与降幂递推}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\JCvolumeSection{九　八次首系数的五个候选}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\input{part64}
+\JCvolumeSection{十　八次模型的两种数域}
+\input{part65}
+\input{part66}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\input{part72}
+\JCvolumeSection{十一　三份核向量与伴随分量}
+\input{part73}
+\input{part74}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{按结论回读}
+G5168 至 G5183 从原系数检验四次首系数下的三次、四次中心。G5184 至 G5204 从平移方程另作检验，并用齐次方程排除五次、七次中心。六次已由中心的自由方向排除。
+
+G5205 至 G5215 独立于这些矩阵，给出一元输入和恢复坐标的全部公式。G5216 至 G5226 解释一般余空间和高端降次。G5229 至 G5232 给出八次首系数的分类，G5236、G5240 和 G5244 逐步提高所需中心次数。
+
+\section*{依赖与复核}
+交环和原坐标见第七十七卷 G4770、G4782、G4786、G4787。保留次数的来源见第七十九卷 G4956 至 G4966。四次首系数的归一与最小次数排除见第八十一卷 G5150 至 G5155。G5245 至 G5247 另用第八十卷 G5063、G5071 和第八十一卷 G5125、G5126，几何部分仍需独立复核。
+
+\section*{形式化边界}
+\raggedright
+\texttt{PolynomialPair.lean} 从输入条件直接推出行列式和不可逆性。\texttt{RankWindow.lean} 给出次数缺口。有限矩阵由程序精确计算，Lean 只检查所列代数推断。不存在从一般潜在反例到本模型的形式证明。
+
+\section*{独立复算}
+\raggedright
+本卷位于 \texttt{research/quartic-descent-20261231/}。在仓库根用 \texttt{python -B} 执行本卷 \texttt{replay82.py}，加 \texttt{--previous} 时先重放第 10 至 81 卷默认链。\texttt{products82.py} 另有 \texttt{--full-eight} 和 \texttt{--diagnostics} 两项可选检查。
+
+先运行本卷 \texttt{make\_chapters.py}，再在本卷目录以 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。源码、逐项输出、章节原稿均在同一目录。
+\end{document}

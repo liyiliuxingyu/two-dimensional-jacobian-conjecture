@@ -1,0 +1,17 @@
+Bezout signs and scaling against 28 Sylvester matrices
+Leading coefficients positive for h >= 2, degree bound 5999
+h 512 sign 1 bits 70390
+h 1024 sign 1 bits 76216
+h 1536 sign 1 bits 79624
+h 2048 sign 1 bits 82042
+h 2560 sign 1 bits 83918
+h 3072 sign 1 bits 85451
+h 3584 sign 1 bits 86746
+h 4096 sign 1 bits 87869
+h 4608 sign 1 bits 88859
+h 5120 sign 1 bits 89745
+h 5632 sign 1 bits 90546
+Signed hexadecimal evaluations 7dd8abbd3750e14facd241c34e0653c4587264fdb534f3bb920c1b49b09be1c8
+Signed hexadecimal diagonal 5780bd23630d98e412e74610c7f72130a8b0835b910df76e786b719a72ec2de7
+Nonzero on 2 through 127, last negative 93
+Positive differences 0 through 5828, zero 5829 through 5999

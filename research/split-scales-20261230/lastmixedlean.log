@@ -1,0 +1,5 @@
+'LastMixed.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LastMixed.positive_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LastMixed.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LastMixed.zero_present' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LastMixed.empty_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

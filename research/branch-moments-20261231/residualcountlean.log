@@ -1,0 +1,8 @@
+'ResidualCount.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidualCount.pairCoeff' depends on axioms: [propext, Quot.sound]
+'ResidualCount.lowerGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidualCount.eu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidualCount.weightedLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidualCount.byPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidualCount.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidualCount.meet' depends on axioms: [propext, Classical.choice, Quot.sound]

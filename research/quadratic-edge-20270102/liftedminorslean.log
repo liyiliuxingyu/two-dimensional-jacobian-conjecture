@@ -1,0 +1,11 @@
+'LiftedMinors.read19' does not depend on any axioms
+'LiftedMinors.detLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiftedMinors.columnObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiftedMinors.reductionObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiftedMinors.firstUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiftedMinors.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiftedMinors.constantColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiftedMinors.product10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiftedMinors.nonzero10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiftedMinors.product7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiftedMinors.nonzero7' depends on axioms: [propext, Classical.choice, Quot.sound]

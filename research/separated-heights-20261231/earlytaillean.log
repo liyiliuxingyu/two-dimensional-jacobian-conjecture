@@ -1,0 +1,6 @@
+'EarlyTail.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyTail.longFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyTail.obstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyTail.precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyTail.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EarlyTail.channels' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'ShortComplement.positivePairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortComplement.ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortComplement.fewFibres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortComplement.reducedPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortComplement.factorShape' depends on axioms: [propext, Classical.choice, Quot.sound]

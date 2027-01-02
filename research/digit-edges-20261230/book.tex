@@ -1,0 +1,174 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 数位下边与双曲线投影},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}数位下边与双曲线投影}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第七十三卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}数位下边与双曲线投影\par}
+\vspace{4mm}
+{\Large 两参数的共同因子及多条支撑的次数限制\hfill\small G4448--G4527\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 本卷分别研究一个系数问题和一个曲面问题。前者来自一次判别式的后段方程，后者沿用中间层、单分歧短截面、一根且非一次等假设。两项的适用条件需要分开核对。
+\medskip
+
+\noindent\textbf{参数与下标。}
+对同一下标的两个有限和，在根代数上用平移公式处理同余单位。再从阶乘的进位数计算全部下边，将微分方程产生的三重、四重整除与最低权比较。若 $C=1/2+\epsilon$，两个不同有理参数中一个的最简分母与下标 $M$ 有共同素因子 $\pi\ge5$，得到无共同复根的候选结论。
+
+\medskip
+\noindent\textbf{三条支撑。}
+若两条为 $a=0$ 和 $a^r w+P(a)=0$，可在环面中比较第三条的 Laurent 指数。共线情形还需区分两个不同的平面方程，并沿原底计算极阶。
+
+\medskip
+\noindent\textbf{两条支撑。}
+对 $2+5$ 分别分析图线和二重覆盖。再对任意双曲线 $AB=1$，用缺点的局部长度与临界值的范数给出不限制另一条次数的排除。结合前卷的输入，恰有两条支撑时得到候选下界
+\[
+                         \deg_u p_1+\deg_u p_2\ge8 .
+\]
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 30 日（UTC）}\par
+\smallskip
+\noindent 本卷含六份精确计算程序、六份 Lean 文件和 73 条局部命题。几何输入与手写推导仍待独立复核。二维雅可比猜想尚未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　参数差分与局部可逆性}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\JCvolumeSection{二　进位代价与全部下边}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{三　交叉式与共同因子的次数}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\JCvolumeSection{四　前卷三处几何输入}
+\input{part34}
+\input{part35}
+\input{part36}
+\JCvolumeSection{五　三条支撑与环面的方程}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\JCvolumeSection{六　穿孔底、固定曲线与乘积图}
+\input{part45}
+\input{part46}
+\input{part47}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\JCvolumeSection{七　五次曲线的两种匹配}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\input{part64}
+\input{part65}
+\input{part66}
+\JCvolumeSection{八　双曲线和任意次数的伴随曲线}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{按结论回读}
+G4448 给出有限和。G4453 对同余单位不限制下标，G4454 说明非整数层上的应用。G4465 检查除去步长后的无重根性。G4468 至 G4475 研究交叉式在各下边的最低权，G4479 指出仍需保留的同时例外。G4481 标明形式化范围。
+
+G4482 至 G4484 复查前卷的三个投影。G4485 至 G4502 处理三条支撑，其中 G4491 和 G4493 的清分母问题可与 G4503 的例子对照。G4504 至 G4513 处理双支撑七次分拆，G4514 记录临界方程的求导误差。
+
+G4515 另起双曲线投影。G4518 的非固有值、G4519 的局部长度与 G4525 的范数首项分别解决三个不同的环节，G4526 合并论证，G4527 列出复核范围。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行本目录的 \texttt{replay73.py}。加 \texttt{--previous} 会先重放第 10 至 72 卷的默认链。各项的实际运行范围见 \texttt{research/VERIFICATION.md}。
+
+本卷目录为 \texttt{research/digit-edges-20261230/}。先运行 \texttt{make\_chapters.py} 生成各章文件，再以 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

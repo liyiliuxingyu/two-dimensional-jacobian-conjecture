@@ -1,0 +1,7 @@
+'AxialSign.cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxialSign.gcdParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxialSign.coprimeParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxialSign.normalParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxialSign.towerParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxialSign.blockParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxialSign.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+'QuadraticFlow.monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticFlow.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticFlow.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticFlow.logarithmic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticFlow.lowering' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticFlow.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticFlow.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticFlow.cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticFlow.discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticFlow.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticFlow.degreeBounds' does not depend on any axioms

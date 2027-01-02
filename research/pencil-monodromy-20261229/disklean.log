@@ -1,0 +1,5 @@
+'DiskGenus.planar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskGenus.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskGenus.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskGenus.small_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskGenus.repeated_too_long' depends on axioms: [propext, Classical.choice, Quot.sound]

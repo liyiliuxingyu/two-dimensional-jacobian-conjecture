@@ -1,0 +1,5 @@
+'TriangleBound.at_most_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleBound.exactly_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleBound.reciprocal_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleBound.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleBound.degree_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

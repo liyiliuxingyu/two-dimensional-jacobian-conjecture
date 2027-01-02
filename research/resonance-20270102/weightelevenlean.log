@@ -1,0 +1,12 @@
+'WeightEleven.gaugeKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightEleven.gaugeUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightEleven.ringLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightEleven.indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightEleven.degreeEleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightEleven.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightEleven.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightEleven.viaMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightEleven.onlyOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightEleven.pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightEleven.allZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightEleven.weightFiveSubset' does not depend on any axioms

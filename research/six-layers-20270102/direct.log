@@ -1,0 +1,22 @@
+layer 1 columns 12 powers det0 9
+layer 2 columns 13 powers 10 det0 11
+layer 3 columns 14 powers 9 10 det0 12
+layer 4 columns 16 powers 9 10 det0 21
+layer 5 columns 13 powers 7 det0 6
+layer 6 columns 13 powers 6 det0 21
+interpolation determinant 24
+2 17 17 0 4 0 0
+0 2 17 17 0 4 0
+19 20 10 0 27 13 0
+22 15 17 0 16 10 0
+10 12 26 1 0 2 14
+0 7 28 17 13 10 25
+26 8 13 17 9 3 8
+det 1 equal True value at zero 9
+det 2 equal True value at zero 11
+det 3 equal True value at zero 12
+det 4 equal True value at zero 21
+det 5 equal True value at zero 6
+det 6 equal True value at zero 21
+det 7 equal True value at zero 12
+PASS - direct substitution and interpolation

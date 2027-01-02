@@ -1,0 +1,7 @@
+'TwoCharts.long_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCharts.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCharts.at_least_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCharts.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCharts.both_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCharts.one_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCharts.last_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

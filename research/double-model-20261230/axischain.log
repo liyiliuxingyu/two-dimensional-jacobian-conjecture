@@ -1,0 +1,13 @@
+280 integral identities: PASS
+a 1 chains 5460 gcd>1 before G3863 17
+a 2 chains 1092 gcd>1 before G3863 0
+a 3 chains 1092 gcd>1 before G3863 0
+a 4 chains 1092 gcd>1 before G3863 0
+a 5 chains 1092 gcd>1 before G3863 0
+a 6 chains 1092 gcd>1 before G3863 0
+block size 2 blocks 2 fixed 2 moving 2
+block size 2 blocks 3 fixed 3 moving 14
+block size 2 blocks 4 fixed 4 moving 92
+block size 3 blocks 2 fixed 10 moving 12
+block size 4 blocks 2 fixed 40 moving 144
+finite checks: PASS

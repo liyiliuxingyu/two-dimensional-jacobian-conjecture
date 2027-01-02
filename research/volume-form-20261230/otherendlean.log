@@ -1,0 +1,8 @@
+'OtherEnd.finiteCenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OtherEnd.highRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OtherEnd.missingValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OtherEnd.infiniteOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OtherEnd.otherOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OtherEnd.poleNonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OtherEnd.limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OtherEnd.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]

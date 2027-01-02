@@ -1,0 +1,7 @@
+'OctaveTop.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctaveTop.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctaveTop.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctaveTop.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctaveTop.twoValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctaveTop.normZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OctaveTop.lifts' depends on axioms: [propext, Classical.choice, Quot.sound]

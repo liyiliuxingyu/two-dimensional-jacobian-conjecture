@@ -1,0 +1,11 @@
+p 3 det 3 third finite roots 2
+p 5 det 15/4 third finite roots 4
+p 7 det 35/8 third finite roots 6
+p 9 det 315/64 third finite roots 8
+p 11 det 693/128 third finite roots 10
+p 13 det 3003/512 third finite roots 12
+p 15 det 6435/1024 third finite roots 14
+p 17 det 109395/16384 third finite roots 16
+p 19 det 230945/32768 third finite roots 18
+Laurent exponent pairs 62325
+restricted cyclic actions for degrees 3..40 verified

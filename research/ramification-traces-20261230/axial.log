@@ -1,0 +1,6 @@
+axis 0 e 2 ordinary degree 1 conductor and intersection degrees [2, 12, 18, 20]
+axis 1 e 2 ordinary degree 2 conductor and intersection degrees [6, 12, 27, 30]
+axis 2 e 3 ordinary degree 6 conductor and intersection degrees [24, 18, 27, 40]
+axis 3 e 4 ordinary degree 6 conductor and intersection degrees [18, 20, 30, 40]
+cusp: 30 smooth cases, 15 quotient cases
+axial permutations checked 5832

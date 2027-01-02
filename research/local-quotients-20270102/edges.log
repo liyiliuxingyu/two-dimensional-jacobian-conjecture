@@ -1,0 +1,5 @@
+pre-split divisibilities = 3056 strict drops = 16373
+first edge gcd bounds = 1189
+small branches retained by stated tests = [(4, 3, 3, 4, 5)]
+last equation, u<=75: k from 1 through 24
+PASS - necessary arithmetic only

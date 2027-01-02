@@ -1,0 +1,12 @@
+p 5 first 206 second 94 quotient terms 564
+p 7 first 140 second 96 quotient terms 406
+p 11 first 152 second 4 quotient terms 520
+p 13 first 144 second 4 quotient terms 598
+depth 3 251 31/125 quotient terms 0
+depth 3 252 31/125 quotient terms 7
+depth 3 312 31/125 quotient terms 10
+depth 3 627 63/250 quotient terms 7
+depth 3 637 63/250 quotient terms 8
+depth 4 1252 156/625 quotient terms 11
+depth 4 1277 156/625 quotient terms 19
+n=71 p=11: reduced gcd x^2+3; its cube divides reduced W; rational gcd degree 0

@@ -1,0 +1,4 @@
+sign, exponent, line, other curve [(-1, 1, 1, 0), (1, 1, 0, 1), (1, 2, 1, 1)]
+generic odd/even coefficient identities checked
+degree 1 equations 6 unknowns 4 basis [1]
+degree 2 equations 10 unknowns 7 basis [1]

@@ -1,0 +1,6 @@
+'FirstVariation.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstVariation.changeDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstVariation.unchangedAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstVariation.changedAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstVariation.boundary' depends on axioms: [propext]
+'FirstVariation.zerosCount' depends on axioms: [propext, Classical.choice, Quot.sound]

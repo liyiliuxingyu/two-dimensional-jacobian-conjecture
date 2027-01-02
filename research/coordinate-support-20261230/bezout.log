@@ -1,0 +1,11 @@
+Bezout signs and scaling against 28 Sylvester matrices
+Leading coefficients positive for h >= 2, degree bound 5999
+h 2 sign -1 bits 24606
+h 5 sign 1 bits 31888
+h 93 sign -1 bits 56056
+h 94 sign 1 bits 56143
+h 128 sign 1 bits 58743
+h 1334 sign 1 bits 78439
+h 6127 sign 1 bits 91254
+Signed hexadecimal evaluations dffc65033c346b98e34ca9084e78a4c6580381465c2389c638ddd58d8f53e376
+Sample only, use --full for the degree argument

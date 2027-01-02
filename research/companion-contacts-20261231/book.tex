@@ -1,0 +1,184 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\pdfstringdefDisableCommands{\def\mu{μ}\def\le{≤}\def\ge{≥}}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 系数曲面与有限交数},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}系数曲面与有限交数}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第九十七卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}系数曲面与有限交数\par}
+\vspace{4mm}
+{\Large 从共轭根的齐次式到三次切线\hfill\small G6368--G6447\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 对二维 Keller 映射，记 $L=\mathbb C(x,y)$ 为原函数域，$K=\mathbb C(U,V)$ 为目标函数域。假定它是矩形型反例。在中间域 $F$ 上写出 $x$ 的首一最小多项式，能否同时从系数恢复边界与交数？
+
+\medskip
+\noindent\textbf{取系数的射影闭包。}
+若 $F\cap\mathbb C(x)=\mathbb C$，在 $F$ 中正规化系数像，得到带极化的曲面。极曲线只有一条。一般原竖线的像是完整的超平面截面。极化自交数 $r_F$ 等于系数公共分母的纵次数。比较两层得到
+\[
+                   r_{F'}\ge [F:F']\,r_F\qquad(K\subseteq F'\subset F).
+\]
+
+\medskip
+\noindent\textbf{从等号追到切线。}
+辅助多项式非一次且上方次数超过横截指数时，可把自交数差解释为新合并参数的交数和的两倍。纵次数二会给一张分支含固定直线的二重平面。沿其切线族排除等号，再对三次分支的分母、无穷极阶与中心原线作分类。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 31 日（UTC）}\par
+\smallskip
+\noindent 三份精确脚本和三份 Lean 源码核查二十条局部定理及相关代数计算。几何证明仍需独立复核。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　复核纵向根与逆映射}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\JCvolumeSection{二　有限参数的交数}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\JCvolumeSection{三　从根到正规曲面}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\JCvolumeSection{四　边界曲线和一般截面}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\JCvolumeSection{五　解消与极阶方程}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\input{part20}
+\input{part21}
+\input{part22}
+\JCvolumeSection{六　仿射补集与相邻极阶}
+\input{part23}
+\input{part24}
+\input{part25}
+\JCvolumeSection{七　收缩的曲线}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\JCvolumeSection{八　普通底的有限局部代表}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\JCvolumeSection{九　首项截面与原目标边界}
+\input{part34}
+\input{part35}
+\input{part36}
+\JCvolumeSection{十　原目标的两端}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\input{part40}
+\JCvolumeSection{十一　中间域之间的交数}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\JCvolumeSection{十二　完整线性系与尾项}
+\input{part46}
+\input{part47}
+\input{part48}
+\JCvolumeSection{十三　二重平面与切线族}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\JCvolumeSection{十四　换片与仿射开集}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\JCvolumeSection{十五　纵次数二的严格性}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十六　切线的重复参数}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\JCvolumeSection{十七　斜率的全部分歧}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\JCvolumeSection{十八　面积形式和最高权项}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\JCvolumeSection{十九　多项式三次的坐标}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\JCvolumeSection{二十　中心相消与复核范围}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{从一条竖线到整个系数曲面}
+G6379 对每条素曲线选择横坐标变化的延拓。G6385 将一般原竖线的像识别为完整截面。G6390 在解消上比较自交数，G6401 计算普通底可见的局部商。只有原目标域才能直接使用 G6406 的开根图。
+
+\section*{从自交数到有限交数}
+G6410 以混合交数得到一般不等式。G6421 通过原竖线的相同目标像固定对偶曲线，G6426 排除纵次数二的等号。G6427 的下界按交数加权，重接触仍需要单独分析。
+
+\section*{尚待复核与推进}
+G6435 的三种模型没有全部排除。须检查多项式三次的其余两张片，以及重根分母的两个平面开图。一般层可将所有共轭横坐标同时提升到一张曲面，继续比较无包含关系的子域。一次辅助多项式和本原单值群仍是开放方向。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行 \texttt{research/companion-contacts-20261231/replay97.py}。加 \texttt{--previous} 可先运行第 10 至 96 卷默认链。实际进度见 \texttt{research/VERIFICATION.md}。生成分章后用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

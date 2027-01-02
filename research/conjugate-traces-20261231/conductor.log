@@ -1,0 +1,9 @@
+f = v**2 E = 2 normalized leading coefficient = v**2
+f = v**2 E = 3 normalized leading coefficient = v**4
+f = v**3 E = 2 normalized leading coefficient = v**6
+f = v**3 E = 3 normalized leading coefficient = v**12
+f = v**4 E = 2 normalized leading coefficient = v**12
+f = v**5 E = 2 normalized leading coefficient = v**20
+f = v**3 - 3*v E = 2 normalized leading coefficient = (v - 1)**2*(v + 1)**2*(v**2 - 3)
+Two cusps and a transverse double point account for total degree 6.
+Three order-12 inverse checks passed.

@@ -1,0 +1,5 @@
+Circuit Hessian and determinant: exact.
+Vertical tangent: X quadratic, G cubic, Gx and Gyy linear.
+Moment kernels: 1820 quadratic tests: 5460
+Cross weights: 193200 equal: 1260
+Upper recurrence for j=1..11 checked for S=0..39.

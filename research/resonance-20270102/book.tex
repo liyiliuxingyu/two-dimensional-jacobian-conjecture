@@ -1,0 +1,184 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\pdfstringdefDisableCommands{\def\mu{μ}\def\le{≤}\def\ge{≥}}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 雅可比逐层延拓与终止问题},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}雅可比逐层延拓与终止问题}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第一百一十四卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}雅可比逐层延拓与终止问题\par}
+\vspace{4mm}
+{\Large 一般层的可解性与短边九的第三项排除\hfill\small G7728--G7807\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 设 $A,D$ 为正参数的首式，满足 $uAD'-vA'D=\gamma p$。前卷求出了每个低层的线性核与一条兼容条件。本卷先说明旧层产生的非齐次右端必满足该条件，再分清形式延拓与多项式解。
+
+\medskip
+\noindent\textbf{任意层的雅可比方程。}
+由双常数项消失推导兼容关系，临界层 $i=u+v$ 改用互素多项式及普通导数求解，越过该层后逐项反解。第一图的横次零项与最高横次项可分别给定。固定首式后，全部形式解由两条形式级数、一个常数及 $u+v-1$ 个标量确定。
+
+\medskip
+\noindent\textbf{坐标图的附加限制。}
+短边九的特定普通矩形分支若有 $a_0=2$，则 $(u,v)=(19,12)$。在模三十一下，首式由十三次单位根中的五元子集决定。十一层的雅可比行和第三图负次行给出一个二十四阶可逆矩阵，迫使图参数 $C$ 为零。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2027 年 1 月 2 日（UTC）}\par
+\smallskip
+\noindent 四份精确脚本与四份 Lean 文件核对证书和 44 条局部定理。手写几何推导仍待独立复核。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　双常数项的准备}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\JCvolumeSection{二　欧拉导数与兼容性}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\JCvolumeSection{三　可解条件的等价形式}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\JCvolumeSection{四　辅助多项式的反解}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\JCvolumeSection{五　从截断到具体次数}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{六　十三次单位根与约化}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\JCvolumeSection{七　四次扩域和同步伸缩}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\JCvolumeSection{八　原图负次方程}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\JCvolumeSection{九　十一层与乘子表}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\JCvolumeSection{十　权十一的列基与秩}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十一　递推与正向复算}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\JCvolumeSection{十二　两套数表的逐项核验}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\JCvolumeSection{十三　局部环上的矩阵提升}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\JCvolumeSection{十四　矩形参数的第三项排除}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\JCvolumeSection{十五　非常值与常值限制}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十六　正反方向的整性}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\JCvolumeSection{十七　两个目标之间的传递}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\JCvolumeSection{十八　临界层及其后续}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\JCvolumeSection{十九　横次零的首次出现}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\JCvolumeSection{二十　全部形式解及终止性}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{结论与检查入口}
+\noindent\textbf{一般层。}
+G7736 证明带正确支撑的旧层右端自动兼容。G7740 至 G7743 给出无需大型矩阵的显式反解。G7799 单列临界层，G7804 与 G7805 给出形式解的自由坐标。
+
+\medskip
+\noindent\textbf{条件排除。}
+G7773 的两条程序比较 5280 个对象。G7777 由内核核验 670 条不同的有限域非零证书。G7782 得到三图代数矛盾，G7784 将短边九且局部取等、多首根的分支推进至 $a_0\ge3$。一般的矩形候选仍未排除。
+
+\medskip
+\noindent\textbf{其余边界。}
+G7791、G7795 分别从两个方向给出整性传递的充分条件。G7807 的下一步是理解形式级数何时终止，随后还须满足其他图中的正则性。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行 \texttt{research/resonance-20270102/replay114.py}。加 \texttt{--previous} 可先运行第 10 至 113 卷默认链。实际进度见 \texttt{research/VERIFICATION.md}。生成分章后用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

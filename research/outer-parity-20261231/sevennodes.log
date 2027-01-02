@@ -1,0 +1,4 @@
+Q basis on seven points: g+v/165, u/3
+quartic component: g=2a^2-15a-5, all have a nonzero quadratic correction
+919 [4, 33, 426, 457, 557, 718, 891] ordered pair counts [(0, 2), (5, 4), (6, 36)]
+good reduction at 919: 7 nodal curves, all pairwise tests and triple exclusions passed

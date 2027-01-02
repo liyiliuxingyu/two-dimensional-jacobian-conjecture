@@ -1,0 +1,8 @@
+'SingleEdge.origins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleEdge.sixthAndSeventh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleEdge.slopeDegrees' depends on axioms: [propext]
+'SingleEdge.mixedWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleEdge.crossWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleEdge.combineNumerators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleEdge.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleEdge.residual' depends on axioms: [propext, Classical.choice, Quot.sound]

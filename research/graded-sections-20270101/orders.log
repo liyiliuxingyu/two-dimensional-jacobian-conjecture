@@ -1,0 +1,5 @@
+Nonunit short lengths 2203 horizontal cases 12032
+Positive drops 11032 zero drops before obstruction 1000
+Equal parameter, defect and drop bins 0
+Symbolic short Wronskians 21 line intersections 54
+These samples only check formulas, not existence of a global Keller pair.

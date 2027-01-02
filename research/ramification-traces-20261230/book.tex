@@ -1,0 +1,175 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 临界像的分歧与同像参数},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}临界像的分歧与同像参数}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第八十卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}临界像的分歧与同像参数\par}
+\vspace{4mm}
+{\Large 从局部置换到无穷处的三个尺度\hfill\small G5008--G5087\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 给定一个曲面到平面的有限映射，沿一条临界像的正规化参数取逆像。删去已知的轴解后，剩余各分量到参数直线的次数、分歧和亏格还能从像曲线上读出多少信息？
+
+\medskip
+\noindent\textbf{局部公式。}
+设横截指数为 $e$，像支重数为 $m$，另一支重数为 $r$，交数为 $I$。在光滑源上的秩一情形，G5025 按 $I$ 与 $r((e-1)m+1)$ 的比较给出分歧数。G5037 放开秩一，给出允许多个像和循环商点的判别式平方类。
+
+\medskip
+\noindent\textbf{二次模型。}
+对前卷的 $V=A(w)X^2-2D(w)X+G(w)$，取 $z=\deg_\infty(D/A)$。若 $A=w$，本卷约束临界参数的重合对数。若 $\deg A=2j>1$，则须在三个尺度上计数。G5070 记录初算漏掉的 $j$ 张片，G5072 与 G5075 给出修正。G5085 在附加条件下给出伴随曲线的分量数上界。
+
+\medskip
+\noindent\textbf{证明状态。}
+局部计算不能保证模型存在。没有构造满足全部条件的输入，几何推导仍待独立复核。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 30 日（UTC）}\par
+\smallskip
+\noindent 六份精确计算程序、六份 Lean 文件和 59 条局部命题。二维雅可比猜想尚未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　混合系数与公共长度}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\JCvolumeSection{二　远支迹的独立检查}
+\input{part8}
+\input{part9}
+\input{part10}
+\JCvolumeSection{三　秩一映射的局部分歧}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\input{part20}
+\JCvolumeSection{四　循环商点上的轴置换}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\JCvolumeSection{五　多分量的判别式}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\JCvolumeSection{六　局部检验与欧拉数}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\JCvolumeSection{七　一次模型的切线与导子}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\JCvolumeSection{八　四个共轭的朗斯基行列式}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\JCvolumeSection{九　偶次模型的三种尺度}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\JCvolumeSection{十　重中心、片数与交数}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\input{part68}
+\JCvolumeSection{十一　外侧范数与伴随分量}
+\input{part69}
+\input{part70}
+\input{part71}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{按结论回读}
+G5008 至 G5018 复查上卷的三个步骤。G5011 给出混合系数的加强界。G5015 与 G5044 用不同方法计算临界参数的驻点总阶。
+
+一般局部问题可从 G5019 读起。G5025 给出光滑秩一的三段公式。G5033 计算自参数置换，G5039 与 G5040 用迹配对的行列式再次推导。
+
+一次首系数的分支从 G5045 开始。读 G5058 时需要把 G5051 的合并重数下界和 G5056 的高重驻点限制都计入。偶次分支从 G5061 开始。三个尺度见 G5064、G5065 和 G5071，G5085 的额外假设在 G5077 列出。
+
+\section*{复算}
+\raggedright
+在仓库根用 \texttt{python -B} 执行本卷的 \texttt{replay80.py}。加 \texttt{--previous} 会先重放第 10 至 79 卷默认链。实测范围见 \texttt{research/VERIFICATION.md}。
+
+本卷目录为 \texttt{research/ramification-traces-20261230/}。运行 \texttt{make\_chapters.py} 后以 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

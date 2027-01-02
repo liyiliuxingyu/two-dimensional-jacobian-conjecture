@@ -1,0 +1,6 @@
+u 1 (ord(x-c), pole y, pole t, ord(y dx)) (2, 1, 1, 0)
+u -1 (ord(x-c), pole y, pole t, ord(y dx)) (2, 1, 1, 0)
+u I (ord(x-c), pole y, pole t, ord(y dx)) (1, 2, 0, -2)
+u 0 third coefficient 4 + 2*I
+u oo third coefficient 4 - 2*I
+49 leading monomials. This is a differential model only.

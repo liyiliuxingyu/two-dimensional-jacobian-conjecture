@@ -1,0 +1,196 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 终式覆盖与四面体支撑},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}终式覆盖与四面体支撑}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第六十一卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}终式覆盖与四面体支撑\par}
+\vspace{4mm}
+{\Large 从固定列到临界点的接触阶\hfill\small G3473--G3567\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 本卷研究复平面上雅可比行列式为非零常数的多项式对。前半从无穷远各张终式图的有理覆盖，追踪到整个函数域的最小中间域。后半从一个候选有理根出发，用非固有值集限制它的临界曲线。
+
+\medskip
+\noindent\textbf{多分量与开根。}
+不再固定首边分母。对每张终式图，除去首面函数的全部内层旋转，保留标号内的循环平移。若有一张图在第三个分歧值上至少有三个不动标号，则得到唯一最粗的多块分划，其商含交错群。最后五章把纯对角交错作用所需的固定列数降到二，补入次数比 $5:2$ 的一类图。
+
+\medskip
+\noindent\textbf{单棱上的任意项。}
+若三变量 Laurent 方程的 Newton 多面体为四面体，且除顶点外的支撑均在其中一条棱上，则本卷的手写论证给出
+\[
+     F(P,Q,w)=0,\quad w\in\mathbb C(x,y)^*
+                         \ \Longrightarrow\ w\in\mathbb C(P,Q).
+\]
+不再要求四个顶点的根次数互异。证明分别处理零权、非整比、整比与两端同次。一次项的最后分支在对数外积中保留了正的接触阶。
+
+\medskip
+\noindent\textbf{独立复核。}
+复核前卷的有限路径、共轭支撑、稳定子、轴极限和因子重排。指出选向的符号勘误，列出不能从长轮换单独推出大交错商的群论模型。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 29 日（UTC）}\par
+\smallskip
+\noindent 九份 Lean 源码共 58 条局部定理，另有九份精确计算程序。整体推导尚待独立复核。未建立一般情形的归约，未得到反例，二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　任意终式图的本原覆盖}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\JCvolumeSection{二　开根与盘外单值}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\JCvolumeSection{三　纯交错群与最粗分划}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\JCvolumeSection{四　同步平移和中间域}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\input{part32}
+\input{part33}
+\input{part34}
+\JCvolumeSection{五　复合与特殊支撑}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\input{part40}
+\input{part41}
+\input{part42}
+\JCvolumeSection{六　交叉同次的非零权分支}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\JCvolumeSection{七　零权与轴外因子}
+\input{part59}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\input{part64}
+\input{part65}
+\input{part66}
+\JCvolumeSection{八　整比与射影导数}
+\input{part67}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\JCvolumeSection{九　一次项与临界接触}
+\input{part79}
+\input{part80}
+\input{part81}
+\input{part82}
+\input{part83}
+\input{part84}
+\input{part85}
+\JCvolumeSection{十　合并结论与独立复核}
+\input{part86}
+\input{part87}
+\input{part88}
+\input{part89}
+\JCvolumeSection{十一　只需两个固定列}
+\input{part90}
+\input{part91}
+\input{part92}
+\input{part93}
+\input{part94}
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{从结论回读假设}
+多图问题先看 G3494 与 G3495，再看 G3563 至 G3567 的改证。图中一个标号可以包括多片，固定一个标号一般不能替代逐点固定这些片。G3481 使用整盘上的解析逆支证明后一条件。G3501 给出最粗分划的行相位。
+
+单棱问题先看 G3559。四个顶点根次数互异的情形依赖前卷 G3467。其余情形从 G3512、G3513 和 G3516 分流。最后一步 G3558 的形式化输入保留了关于整除、分母与实际根重数的几何假设。
+
+\section*{使用的外部结论}
+非固有值曲线的参数次数与共同首值使用
+\href{https://www.impan.pl/shop/en/publication/transaction/download/product/85283\#page=2}{Nguyen Van Chau，\emph{Note on the Jacobian condition and the non-proper value set}，定理 1}。
+单张终式图上的交错群下界使用
+\href{https://arxiv.org/pdf/1209.5169\#page=2}{Gareth A. Jones，\emph{Primitive permutation groups containing a cycle}，推论 1.3}。
+该输入对单个轮换有效，不能将多图同步轮换的乘积直接代入。
+
+\section*{独立复算}
+\raggedright
+本卷位于 \texttt{research/terminal-covers-20261229/}。从仓库根用 \texttt{python -B} 执行本卷 \texttt{replay61.py}，核对九份精确程序和九份 Lean 记录。用 \texttt{--previous} 追加第 10 至 60 卷的默认递归重放。实际运行范围和环境见 \texttt{research/VERIFICATION.md}。
+
+运行本卷 \texttt{make\_chapters.py} 后，在本卷目录以 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。源文与计算输出均随卷保存，数值测试只用于检验所列条件。
+\end{document}

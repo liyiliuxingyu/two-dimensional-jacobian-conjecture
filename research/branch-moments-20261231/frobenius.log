@@ -1,0 +1,6 @@
+sample 4 1 1019 8 16
+sample 6 3 1009 6 32
+sample 8 3 1009 6 40
+sample 8 5 1009 6 48
+admissible 603 cycles [(1, 309), (2, 153), (4, 71), (8, 70)]
+full ranks [(1009, 602), (1019, 1)] 45e4e4cdbe3b4be3f6c109985d10c6614978d1c6d6fb19452ac10aac0cbe9e5e

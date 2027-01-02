@@ -1,0 +1,7 @@
+'SameWeight.lower_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SameWeight.upper_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SameWeight.middle_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SameWeight.integral_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SameWeight.middle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SameWeight.balanced_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SameWeight.negative_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

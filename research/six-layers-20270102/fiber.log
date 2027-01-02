@@ -1,0 +1,7 @@
+g1=0 homogeneous quotient counts 1 0 1 1 2 2 3 3 5 4 6 5 7 6 7 6 7 5 6 4 5 3 3 2 2 1 1 0 1 0 0 0 0 0
+full ranks 29 to 33 63 71 74 83 87
+points99.tsv 524ed0e63796ecc4e5f5047f925c9e993864aebb8efc136d53a0c0d58014e000
+polynomial degrees 99 1 98 98 97
+Frobenius cycles {1: 1, 5: 1, 8: 1, 33: 1, 52: 1}
+coefficients at T=0 1 14 4 27 9 15 0 13 11 / 1 1 0 7 8 18
+PASS - 99 distinct normalized edge pairs and both top coefficients invertible

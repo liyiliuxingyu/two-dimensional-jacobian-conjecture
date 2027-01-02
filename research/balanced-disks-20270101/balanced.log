@@ -1,0 +1,8 @@
+two positive-radius center orbits and an affine line = 14784
+odd block permutation signs = 4448
+local determinant checks = 44352
+d, c, delta, dimensions = 3 -2 1 [1, 1, 1, 1, 1]
+d, c, delta, dimensions = 3 0 1 [2, 3, 4, 5, 6]
+d, c, delta, dimensions = 3 1 1 [1, 1, 1, 1, 1]
+rational matrix dimension checks = 150
+PASS - formal disk data only, no Keller map constructed

@@ -1,0 +1,116 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,xcolor,fancyhdr}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 漏片权、消失环与根簇分裂},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}漏片权、消失环与根簇分裂}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{12mm}
+{\large\color{pine}二维雅可比猜想研究\quad 第四卷\par}
+\vspace{6mm}
+{\Huge\bfseries\color{ink} 漏片权、消失环与根簇分裂\par}
+\vspace{5mm}
+{\Large 浸入分量的全局限制与局部实现的精确条件\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{7mm}
+研究对象为复平面上雅可比行列式为非零常数的多项式映射。若源点逃向无穷而像趋于有限点，所得极限的集合称为非固有值集。本卷分别研究一般映射上的浸入分量、奇异支的局部模型，以及指定曲线的伴随分量。一般猜想仍未解决。
+
+\medskip
+\noindent\textbf{全局几何。}
+设一般纤维有 $N$ 片。把沿一个分量的一般点消失的片数记为 $w$，含横向指数一的漏片。对有限处正规化浸入的分量，给出严格界 $2w<N$ 的手证。完整集合恰有两条浸入分量时，权和迫使 $N$ 为奇数。原单值群含交错群。由消失环交图排除平行纤维后，本文推得 $N\le1+2\max(\delta_1,\delta_2)$，并给出排除等号的待审稿，并给出排除等号的待审稿，其中 $\delta_i$ 为有限自交数。各步骤的手审范围见卷末索引。
+
+\medskip
+\noindent\textbf{局部解析。}
+在光滑边界上，根簇沿同一路径分裂 $d\ge2$ 次时，横向指数满足 $e\ge3\cdot2^{d-1}$。给出等号的整数条件与留数构造，并用加权二分树处理任意横向指数的临界首面。对一般分裂树提出移圈和隐函数构造，给出包含指定循环作用的整数判据。沿边界分歧的局部模型不构成 Keller 反例。
+
+\medskip
+\noindent\textbf{指定曲线。}
+对 $B=(s^6+s^2,s^9+3s^5/5)(\mathbb C)$，在前卷六次七阶表和拼合假设下，对全部 $9591$ 个双伴随选择给出共同经线论证。整数圆盘计算只验证其中的代数与路径不等式。
+
+\vfill
+\noindent\small 2026 年 12 月 14 日\quad 研究稿\quad 章节记号各自局部使用。详见末尾的证据索引。
+\clearpage
+\begingroup\small
+\setlength{\parskip}{0pt}
+\tableofcontents
+\endgroup
+\mainmatter
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\chapter*{文献、依赖与复算入口}
+\noindent 各章对应的中文证明和验证程序位于仓库
+\texttt{research/seven-20261214}。本卷沿用第三卷 C8 的固定边界标记和 Laurent 判据。局部根分裂在光滑解析芽上证明。应用于一般 Keller 映射时，须另证前卷 C0 的边界输入。各章节按编号交叉引用，C18 在 C17 之前给出，便于先读通用构造。
+
+\section*{局部实现}
+临界面使用
+\href{https://www.labri.fr/perso/zvonkin/Research/wt.pdf\#page=10}{\textcolor{pine}{Pakovich--Zvonkin 定理 2.24 与 3.1，第 10--11 页}}。
+解析延拓见
+\href{https://research-portal.uu.nl/files/243981114/A_topological_construction_of_families_of_Galois_covers_of_the_line.pdf\#page=22}{\textcolor{pine}{Ghigi--Tamborini 定理 7.4}}。
+正规曲面的光滑判据见
+\href{https://www.dam.brown.edu/people/mumford/alg_geom/papers/1961a--TopSingSurface-NumDam.pdf}{\textcolor{pine}{Mumford 原文}}、
+\href{https://arxiv.org/pdf/2405.03475\#page=26}{\textcolor{pine}{定理 2.11 的两个版本}}。
+\section*{浸入分量}
+有限正规化的分组见 \texttt{research/JC-plane-local-branches.md}。
+权和及余项见第五层历史工程 \texttt{JC-plane-immersed-branches.md} 的式 (1)、(2)。
+光滑直线像的排除见
+\href{https://arxiv.org/pdf/0711.3894\#page=3}{\textcolor{pine}{Chau 定理 4}}。
+Stein 分解见
+\href{https://stacks.math.columbia.edu/tag/03H0}{\textcolor{pine}{Stacks Project 03H0}}。
+多扭转与谱半径见
+\href{https://pagine.dm.unipi.it/~a019210/Farb\%20Magalit_Primer\%20on\%20Teichmuller\%20theory.pdf}{\textcolor{pine}{Farb--Margalit 第 3、14 章}}，
+弧序见
+\href{https://arxiv.org/pdf/math/0510639\#page=4}{\textcolor{pine}{Honda--Kazez--Matić 引理 2.5}}。
+\section*{伴随与证书}
+B6-4、B6-5 依赖第二卷多穿孔盘和第三卷 B6-3，及第三层旧卷
+\texttt{paired-move.md} 指定结点与拼合。历史压缩包索引见第二卷
+\texttt{inventory.log}。在仓库根目录执行
+\texttt{python -B research/seven-20261214/verify.py}。
+Lean 源为 \texttt{Rigidity.lean} 与 \texttt{Blocks.lean}。
+完整复算及假设逐条列在 \texttt{research/VERIFICATION.md}
+和 \texttt{research/PROOF\_DEPENDENCIES.md}。
+\end{document}

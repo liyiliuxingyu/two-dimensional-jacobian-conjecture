@@ -1,0 +1,21 @@
+q 2 prime 1009 roots 1 336
+weights (1,) degree 6 rows 1 columns = rank 1
+q 3 prime 1009 roots 32 667
+weights (1, 2) degree 11 rows 6 columns = rank 6
+weights (2,) degree 8 rows 1 columns = rank 1
+q 4 prime 1009 roots 182 768
+weights (1, 2, 3) degree 18 rows 39 columns = rank 37
+q 5 prime 1009 roots 163 558
+weights (1, 2, 3, 4) degree 26 rows 223 columns = rank 206
+weights (3, 4) degree 15 rows 2 columns = rank 2
+weights (4,) degree 12 rows 1 columns = rank 1
+q 6 prime 1009 roots 254 392
+weights (1, 2, 3, 4, 5) degree 34 rows 1042 columns = rank 1014
+weights (3, 4, 5) degree 21 rows 6 columns = rank 6
+weights (4, 5) degree 16 rows 1 columns = rank 1
+weights (5,) degree 15 rows 1 columns = rank 1
+q 7 prime 1009 roots 498 546
+weights (1, 2, 3, 4, 5, 6) degree 44 rows 5786 columns = rank 5427
+weights (3, 5, 6) degree 27 rows 11 columns = rank 8
+weights (5, 6) degree 20 rows 1 columns = rank 1
+weights (6,) degree 18 rows 1 columns = rank 1

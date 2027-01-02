@@ -1,0 +1,11 @@
+g 1 b 0 a -u**3 - u - 1 inverse and area OK
+g u b -1 a -u**2 - 1 inverse and area OK
+g u**2 b u + 1 a 1 - u inverse and area OK
+g u**2 - 1 b u a 1 - u inverse and area OK
+nodal lift with a cuspidal limit (t - u)**2*(2*t + u)
+degree of tangent family 3 at g 1
+degree of tangent family 4 at g u
+degree of tangent family 3 at g u**2
+degree of tangent family 4 at g u**2 - 1
+tower rows after the strict degree-two step 40513
+Formal charts and inequalities only. No Keller pair constructed.

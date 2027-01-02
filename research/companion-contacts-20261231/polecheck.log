@@ -1,0 +1,6 @@
+degrees 4 3 slope (2*A*u**3 + B*u**2 - D)/u**2 intercept (-A*u**3 + C*u + 2*D)/u
+degrees 4 4 slope (A*u**4 - 2*A*u**3 + A*u**2 - C*u**2 + 2*C*u - C - D*u**2)/(u**4 - 2*u**3 + u**2) intercept (B*u**3 - 2*B*u**2 + B*u + 2*C*u**2 - 4*C*u + 2*C + 2*D*u**2 - D*u)/(u**3 - 2*u**2 + u)
+degrees 3 3 slope (A*u**3 - C*u - 2*D)/u**3 intercept (B*u**2 + 2*C*u + 3*D)/u**2
+degrees 3 2 slope 3*u**2 intercept -2*u**3
+symbolic determinants 16; parity checks 255; strict nondivisibility 65408
+No conclusion about all algebraic surfaces or all Keller maps.

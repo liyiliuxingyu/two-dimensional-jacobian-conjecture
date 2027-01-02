@@ -1,0 +1,4 @@
+unit 1+3x+2v, m=1..5, e=2..5
+intersection resultants vs lifted cycles {'heavy': 200, 'low': 146, 'regular': 40, 'zero': 80}
+discriminant orders 138
+all branch degrees, bounds and parities matched

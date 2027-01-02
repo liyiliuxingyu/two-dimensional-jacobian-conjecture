@@ -1,0 +1,5 @@
+weight, rows, cols, rank, nullity, top free weight 15 182 174 137 37 9
+necessary quadratic 3086626816*x^2 + (-805901184)*x + 52606827
+second (-285741/499408)*x + 28431/351232
+third (-51882420708207/1017621699657472)*x + 375415912593/55053075890176
+constant-row minor gcd 1

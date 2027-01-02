@@ -1,0 +1,11 @@
+'OrbitUnits.plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitUnits.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitUnits.mult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitUnits.modcast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitUnits.zeroVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitUnits.oneVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitUnits.unitAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitUnits.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitUnits.checked' does not depend on any axioms
+'OrbitUnits.allUnits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitUnits.powerUnit' depends on axioms: [propext, Classical.choice, Quot.sound]

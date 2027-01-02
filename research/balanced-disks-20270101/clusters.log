@@ -1,0 +1,7 @@
+affine mass, first coefficient class and denominator samples = 30799
+single positive formal orbit samples = 9142
+smallest (d,local cost) for three units = [(5, 6), (7, 8), (8, 8), (9, 10), (11, 12), (12, 12)]
+directional modulus samples = 1660
+distance checks by r = {1: 1770, 2: 5337} last candidates = 0
+proper effective splittings with positive intersection = 302
+PASS - exact arithmetic samples, no global existence assertion

@@ -1,0 +1,5 @@
+An extra finite puncture: Q=2, r=4
+13 families with p=1-r: degree d=r, zero projection 1, norm degree 1
+126 degree comparisons for the two monomial charts
+Bounds: positive k, negative k with b>=2, negative k with b=1 82373 82373 2632
+Local checks only; no geometric existence assumed.

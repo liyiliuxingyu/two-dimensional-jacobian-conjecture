@@ -1,0 +1,182 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 分离高度与交数下界},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}分离高度与交数下界}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第八十六卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}分离高度与交数下界\par}
+\vspace{4mm}
+{\Large 从普通片的接触到多中心根簇\hfill\small G5488--G5567\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 两条有多项式参数的平面曲线，在一对坐标下的参数次数分别为 $(pd,qd)$ 与 $(pe,qe)$，其中 $p>q>1$ 互素。若两曲线在仿射平面相交，交数可以多小？取到下界时，能否把两套参数放入同一个子环中研究？
+
+\medskip
+\noindent\textbf{交数下界及其取等条件。}
+本卷先对非固有值分量及普通片比较分离高度，再回到任意本原多项式参数曲线。利用全部特征指数证明相交时交数至少 $q$。取等时，两侧次数半群都有两个生成元。在二次投影情形，对首一切比雪夫多项式 $C_m$，分类
+\[
+              \deg_t(C_m(X)-Y^2)=2,\qquad
+                           m\ge3\text{ 为奇数},\quad \deg_t X>0 .
+\]
+三种可能的 $(m,\deg X)$ 为 $(3,2),(3,6),(5,2)$。
+
+\medskip
+\noindent\textbf{多中心的分量。}
+末篇回到第八十三卷的偶次模型。将平方根尾项的位置从 $j$ 提前至 $j/2$，并用正次幂和限制互补因子。窄区间中若有分量不含外侧支，它必在非单位中心拆开一簇五条支。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 31 日（UTC）}\par
+\smallskip
+\noindent 五个精确脚本、五份 Lean 源码和三十四条局部定理供复算。手写分类和几何应用仍须独立复核。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　首次分离和自交数}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\JCvolumeSection{二　边界独立性与片集}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\input{part8}
+\JCvolumeSection{三　单个临界值的分组}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\input{part13}
+\input{part14}
+\JCvolumeSection{四　系数比较与低阶坐标}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{五　普通像的接触与不交}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\JCvolumeSection{六　局部方程与正幂层}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\JCvolumeSection{七　半群与交数下界}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{八　共同子环和二次对合}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\JCvolumeSection{九　切比雪夫方程的反向代入}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\input{part52}
+\JCvolumeSection{十　三种次数与直接复算}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十一　混合组与提升障碍}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\JCvolumeSection{十二　拓扑与交矩阵复核}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\JCvolumeSection{十三　平方根尾项与多中心迹}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\input{part72}
+\input{part73}
+\JCvolumeSection{十四　互补因子及分取问题}
+\input{part74}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{按结论回读}
+G5488 至 G5496 将分离高度与分歧轴的自交数联系起来。G5497 至 G5519 对单一临界值分组，列出普通片与真正分歧片之间的交数及不交时的必要条件。
+
+G5520 至 G5535 从次数半群得到交数下界和取等约束。G5536 至 G5546 研究二次切比雪夫方程，G5547 至 G5551 区分独立的参数曲线、非固有值分量和覆盖的提升问题。
+
+\section*{复核与未决条件}
+G5552 至 G5555 回看穿孔曲面的有限阶、绕缆接面群和例外交矩阵。G5556 至 G5566 放宽第八十三卷的互素条件，但需要在非单位中心整簇取迹。G5567 给出部分选取时误差放大的阶数。
+
+\section*{精确验证}
+\raggedright
+\texttt{CriticalPieces.lean} 与 \texttt{SmallIntersections.lean} 核对分组和交数的算术步骤。\texttt{RotatedSquares.lean} 检查相位比较的若干消去式。末篇的 \texttt{EarlyTail.lean} 和 \texttt{ShortComplement.lean} 核对次数与互补因子所用的局部命题。尚未形式化整卷的几何推导。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行 \texttt{research/separated-heights-20261231/replay86.py}。加 \texttt{--previous} 可先运行第 10 至 85 卷默认链。实际进度见 \texttt{research/VERIFICATION.md}。生成分章后用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

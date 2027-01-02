@@ -1,0 +1,7 @@
+'ResidualSheets.oneDifferent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidualSheets.leafBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidualSheets.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidualSheets.treeInduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidualSheets.bothLeaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidualSheets.equalSizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidualSheets.invariantSet' does not depend on any axioms

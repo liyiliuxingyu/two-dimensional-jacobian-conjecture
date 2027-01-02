@@ -1,0 +1,9 @@
+Coefficient change and direct reduction in the cubic algebra passed.
+line K [-3*b**3 - b**2*p + c, -2*b*(3*b*c + c*p - l)]
+line b=0 [0, 0, -3*l*p, 3*p*r, -(5*l*p**2 + 16*r)/16, (64*l**2 + 5*p**2*r)/16]
+line b=1 [-3*(p + 2)**2*(p + 4), 3*(p + 4)*(4*p**2 + 22*p + r + 30), -(5*p**4 + 40*p**3 + 116*p**2 + 240*p + 16*r + 288)/16, (84*p**4 + 702*p**3 + 5*p**2*r + 1614*p**2 + 20*p*r - 72*p - 112*r - 2592)/16]
+(-2, -2) [0, 0, 0, 0, 0, 0] (X + 1)**3
+(-4, 6) [0, 0, 0, 0, 0, -36] X**3 + 3*X**2 - 9*X + 9
+quadratic lambda b**2 - 2*b*p/3 + 2*b*r + b - c - p*r - p/9 + r**2 + 5*r/3 + 1/9
+basis size 21 finite False
+cubic discriminant remainder over QQ 0

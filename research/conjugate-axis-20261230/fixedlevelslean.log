@@ -1,0 +1,8 @@
+'FixedLevels.noMinusOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLevels.noMinusEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLevels.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLevels.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLevels.evenLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLevels.oddLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLevels.minOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLevels.lastOrder' depends on axioms: [propext, Classical.choice, Quot.sound]

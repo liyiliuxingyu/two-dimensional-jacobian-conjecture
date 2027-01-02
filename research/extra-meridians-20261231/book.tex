@@ -1,0 +1,180 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 不交对与分量交数},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}不交对与分量交数}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第八十五卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}不交对与分量交数\par}
+\vspace{4mm}
+{\Large 从无穷端的中心到共同展开的分层\hfill\small G5408--G5487\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 若两条有多项式参数的奇异平面曲线彼此不交，把它们放入同一平面坐标后，参数的两个次数能有哪些取值？若还有第三条非固有值分量，它与前两条的交数又受什么限制？
+
+\medskip
+\noindent\textbf{不交对的三种类型。}
+在第八十四卷的消失圈及无穷端论证上，本卷利用有限阶作用和绕缆补群的中心，把约简后的参数次数限制为
+\[
+           (2,m)\quad(m\ge3\text{ 为奇数}),\qquad (3,4),\qquad (3,5).
+\]
+系数消元给出各类的方程。再用同一映射的公共展开比较，得到非固有值分量的相交图至多缺一条边的手写证明。
+
+\medskip
+\noindent\textbf{全部分量的交数。}
+回到任意约简矩形，记两目标为 $U,V$，各分量的本原参数次数为 $pd,qd$。固定 $U=T^p$。本卷把乘积 $UV$ 的正幂部分写为同一个有限和中指数至少为 $1/d$ 的部分。比较相位给出不同层之间的精确交数，并将每条曲线的仿射余长与未被正幂区分的换根联系起来。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2026 年 12 月 31 日（UTC）}\par
+\smallskip
+\noindent 六个精确脚本和三份 Lean 源码中的十九条局部定理供复算。几何分类、公共展开及其在有限覆盖中的应用仍需独立复核。本卷没有解决二维雅可比猜想。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　从一般纤维到无穷纽结}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\JCvolumeSection{二　中心方向与互素参数}
+\input{part7}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\input{part12}
+\JCvolumeSection{三　路径与三次投影}
+\input{part13}
+\input{part14}
+\input{part15}
+\input{part16}
+\input{part17}
+\input{part18}
+\JCvolumeSection{四　五次高度的方程}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\input{part24}
+\input{part25}
+\JCvolumeSection{五　补空间和额外经线}
+\input{part26}
+\input{part27}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\JCvolumeSection{六　伴随分量的交数下界}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\input{part36}
+\input{part37}
+\input{part38}
+\JCvolumeSection{七　极小曲线的普通结点}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\input{part44}
+\input{part45}
+\input{part46}
+\JCvolumeSection{八　多个不交对的权比较}
+\input{part47}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\JCvolumeSection{九　三次投影的极小候选}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\input{part56}
+\JCvolumeSection{十　共同接点与唯一缺边}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\input{part60}
+\input{part61}
+\JCvolumeSection{十一　首边与最后一次分裂}
+\input{part62}
+\input{part63}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\input{part68}
+\JCvolumeSection{十二　一般矩形中的正幂截断}
+\input{part69}
+\input{part70}
+\input{part71}
+\input{part72}
+\input{part73}
+\JCvolumeSection{十三　余长、例子与复核}
+\input{part74}
+\input{part75}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{按结论回读}
+G5408 至 G5420 从消失圈比较无穷纽结的两个描述。G5421 至 G5433 将各类还原为方程。G5434 至 G5439 检查补群以及一般水平集上额外穿孔的作用，区分经线与全体共轭。
+
+G5440 至 G5454 讨论二次投影。G5448 是固定网格判据的反例。G5449 至 G5451 将取样点移至分支点两侧，计算全部结点。G5455 至 G5464 处理多对比较及三次投影。G5465 至 G5468 把共同接点转为严格上界，G5469 给出剩余互素次数候选。
+
+\section*{无互素参照的部分}
+G5470 至 G5476 先保留一条本原参数次数互素的分量。G5477 至 G5483 再从任意约简矩形出发，连接第五十六卷的正宽度分裂树与实际参数曲线的截断。G5482 保留负幂修正项，G5485 仅演示分母运算。
+
+\section*{验证范围}
+\raggedright
+\texttt{CableCenters.lean}、\texttt{HeightRoots.lean} 和 \texttt{PrefixLevels.lean} 核对若干群等式、数值比较和求和步骤。分裂图的解析控制、曲面拓扑和曲线分类仍是手证。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行 \texttt{research/extra-meridians-20261231/replay85.py}。加 \texttt{--previous} 可先实跑第 10 至 84 卷默认链。实际进度见 \texttt{research/VERIFICATION.md}。在本卷生成分章后用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}
