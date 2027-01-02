@@ -1,0 +1,11 @@
+'DescentChain.scaleMember' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DescentChain.oneRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DescentChain.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DescentChain.powerCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DescentChain.fieldRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DescentChain.images' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DescentChain.noImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DescentChain.digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DescentChain.rootStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DescentChain.degreeShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DescentChain.blockCount' does not depend on any axioms
