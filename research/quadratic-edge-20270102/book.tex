@@ -1,0 +1,192 @@
+\documentclass[UTF8,zihao=-4,fontset=fandol,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=24mm,right=24mm,top=22mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,xcolor,fancyhdr}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5<6.5-8>rsfs7<8->rsfs10}{}
+\usepackage{hyperref,bookmark}
+\pdfstringdefDisableCommands{\def\mu{μ}\def\le{≤}\def\ge{≥}}
+\definecolor{ink}{HTML}{173954}
+\definecolor{pine}{HTML}{086559}
+\hypersetup{hidelinks,pdftitle={二维雅可比猜想研究 · 共轭首式与第二次修正},pdfauthor={二维雅可比猜想研究项目}}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{corollary}[theorem]{推论}
+\ctexset{chapter={number=\arabic{chapter},beforeskip=9pt,afterskip=16pt,format=\color{ink}\bfseries\raggedright\zihao{-2}},
+section={format=\color{pine}\raggedright\bfseries\zihao{4},beforeskip=13pt,afterskip=6pt}}
+\setcounter{tocdepth}{0}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}二维雅可比猜想研究}
+\fancyhead[R]{\small\color{pine}共轭首式与第二次修正}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{8mm}
+\begingroup\setlength{\parindent}{0pt}
+{\large\color{pine}二维雅可比猜想研究\quad 第一百一十一卷\par}
+\vspace{7mm}
+{\Huge\bfseries\color{ink}共轭首式与第二次修正\par}
+\vspace{4mm}
+{\Large 一高一低的最小参数排除及六阶必要条件\hfill\small G7488--G7567\par}
+\vspace{7mm}
+{\color{pine}\hrule height 1pt}
+\vspace{8mm}
+\endgroup
+
+\noindent 设普通矩形至少有两个不同的纵首根，全部高重根在模数三时局部取等。前卷将短边九的候选限制为一高一低。本卷先检查这一情形的最小参数，再把前两次修正推广到更长的短边。
+
+\medskip
+\noindent\textbf{最小参数。}
+若 $u=3,v=2$，第三张图中首式的次数为八和五。五次式的 $3/2$ 次幂须有连续四项消失。四个整数恒等式把非退化首式限定在一个二次数域的一对共轭点。回到第二张图，下一层先确定两项平移系数，再下一层的线性条件彼此不相容。另一项计算在第三张图中核验两个子式。
+
+\medskip
+\noindent\textbf{更长的短边。}
+对一高一低、$u=k,v=k-1$，比较相同二形式的形式模型与真实目标。恢复第二次修正时用形式根的高次截断。由第三张图的整性取得
+\[
+      [z^{-1}]Y=O(q^{-3}),\qquad (-1)^{k-1}Y^{k-1}=G .
+\]
+六个待消失的系数给一个权为 $6k$ 的行列式。其在最小参数的两个归一首式上都非零。
+
+\vfill
+\noindent{\color{pine}\bfseries 研究状态\quad 2027 年 1 月 2 日（UTC）}\par
+\smallskip
+\noindent 四份精确脚本与四份 Lean 文件核对样本和 49 条局部定理。手写几何推导仍待独立复核。二维雅可比猜想未解决。
+\vspace*{5mm}
+\clearpage
+\begingroup\setlength{\parskip}{0pt}\small\renewcommand{\baselinestretch}{0.81}\selectfont\tableofcontents\endgroup
+\mainmatter
+\renewcommand{\baselinestretch}{1.115}\selectfont
+\setlength{\parskip}{3.4pt plus 0.8pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\JCvolumeSection}[1]{\clearpage\phantomsection\addcontentsline{toc}{part}{#1}}
+\JCvolumeSection{一　首边的接触阶}
+\input{part0}
+\input{part1}
+\input{part2}
+\input{part3}
+\JCvolumeSection{二　四个缺项与证书}
+\input{part4}
+\input{part5}
+\input{part6}
+\input{part7}
+\JCvolumeSection{三　缩放与归一化}
+\input{part8}
+\input{part9}
+\input{part10}
+\input{part11}
+\JCvolumeSection{四　共轭首式}
+\input{part12}
+\input{part13}
+\input{part14}
+\input{part15}
+\JCvolumeSection{五　第二张图的系数}
+\input{part16}
+\input{part17}
+\input{part18}
+\input{part19}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{六　第一层消元}
+\input{part20}
+\input{part21}
+\input{part22}
+\input{part23}
+\JCvolumeSection{七　两次修正的冲突}
+\input{part24}
+\input{part25}
+\input{part26}
+\input{part27}
+\JCvolumeSection{八　剩余条件与规范化}
+\input{part28}
+\input{part29}
+\input{part30}
+\input{part31}
+\JCvolumeSection{九　两环之间的比较}
+\input{part32}
+\input{part33}
+\input{part34}
+\input{part35}
+\JCvolumeSection{十　最小参数排除}
+\input{part36}
+\input{part37}
+\input{part38}
+\input{part39}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十一　第三张图的方程}
+\input{part40}
+\input{part41}
+\input{part42}
+\input{part43}
+\JCvolumeSection{十二　十阶子式}
+\input{part44}
+\input{part45}
+\input{part46}
+\input{part47}
+\JCvolumeSection{十三　七列独立}
+\input{part48}
+\input{part49}
+\input{part50}
+\input{part51}
+\JCvolumeSection{十四　余数与左逆}
+\input{part52}
+\input{part53}
+\input{part54}
+\input{part55}
+\JCvolumeSection{十五　一般参数的第一层}
+\input{part56}
+\input{part57}
+\input{part58}
+\input{part59}
+\addtocontents{toc}{\protect\newpage}
+\JCvolumeSection{十六　第一层的自由度}
+\input{part60}
+\input{part61}
+\input{part62}
+\input{part63}
+\JCvolumeSection{十七　平移模型}
+\input{part64}
+\input{part65}
+\input{part66}
+\input{part67}
+\JCvolumeSection{十八　齐次方程的截断}
+\input{part68}
+\input{part69}
+\input{part70}
+\input{part71}
+\JCvolumeSection{十九　六个系数的消失}
+\input{part72}
+\input{part73}
+\input{part74}
+\input{part75}
+\JCvolumeSection{二十　缩放与退化}
+\input{part76}
+\input{part77}
+\input{part78}
+\input{part79}
+
+\backmatter
+\chapter*{阅读路径与复算}
+\addcontentsline{toc}{chapter}{阅读路径与复算}
+\section*{结论与检查入口}
+\noindent\textbf{两种消元。}
+G7497 的四个等式消除首式退化。G7525 给出一个只需两环和前三个行列式系数的代数命题。G7526 再使用前卷的几何输入。正参数 $(u,v)=(11,7)$ 没有被这项结果排除。
+
+\medskip
+\noindent\textbf{独立核对。}
+G7534 和 G7538 使用第三张图的十阶、七阶子式。G7542 核对具体左逆。此处约化的是已知数域中的矩阵。G7565 改用根的二次修正，在保留中心第二次平移的情况下重新得到矛盾。
+
+\medskip
+\noindent\textbf{下一组参数。}
+G7566 列出六行条件的输入。G7567 的 $k=4$ 首式应满足
+\[
+                   f^3\equiv g^4 \pmod {t^{19}} .
+\]
+须先防止非退化解在约化时失去首项，然后检查代数闭包中的全部解。仍须另查正参数、混合根集、非取等情形及其他分量。
+
+\section*{复算}
+\raggedright
+在仓库根以 \texttt{python -B} 运行 \texttt{research/quadratic-edge-20270102/replay111.py}。加 \texttt{--previous} 可先运行第 10 至 110 卷默认链。实际进度见 \texttt{research/VERIFICATION.md}。生成分章后用 XeLaTeX 编译 \texttt{book.tex} 至目录稳定。
+\end{document}

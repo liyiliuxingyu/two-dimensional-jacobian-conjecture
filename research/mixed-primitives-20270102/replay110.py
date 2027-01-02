@@ -14,7 +14,7 @@ args.add_argument("--previous",action="store_true",
                   help="rerun the default historical chain of volumes 10 through 109")
 options = args.parse_args()
 here = Path(__file__).resolve().parent
-prev = here.parent / "root-jets-20270109"
+prev = here.parent / "root-jets-20270102"
 os.environ.update(PYTHONUTF8="1", PYTHONDONTWRITEBYTECODE="1",
                   SYMPY_GROUND_TYPES="python", PYTHONHASHSEED="0")
 
